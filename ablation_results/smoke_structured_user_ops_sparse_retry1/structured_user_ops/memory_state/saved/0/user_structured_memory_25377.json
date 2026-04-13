@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Progressive Rock / Progressive Metal",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'A Show of Hands' was wrong, indicating a dislike for its genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rock / Hard Rock",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.44000000000000006,
+      "evidence": "After listening, I discovered my choice of 'Hooker' was wrong, implying my earlier inference about preferring blues-influenced genres from 'Attitude' was incorrect; 'Attitude' is more directly rock/hard rock. Further confirmed by rejecting 'R.E.O./T.W.O.' which is Classic Rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Blues / Delta Blues",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered my choice of 'Hooker' was wrong, indicating a dislike for its Delta Blues genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop / Dance Pop",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "After listening, I discovered my choice of 'Hooker' was wrong, implying a preference for 'Dru Hill' and its Pop/Dance Pop genres. Confirmed by enjoying 'Billy Ocean's Greatest Hits' which shares similar danceable qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Disco / Dance & Electronic",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "After listening, I confirmed my choice of 'Billy Ocean's Greatest Hits' was correct, enjoying its disco and electronic dance elements which align with my taste for danceable pop music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Alternative Rock / New Wave & Post-Punk",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.6,
+      "evidence": "After listening, I confirmed my rejection of 'Warm, In Your Coat' was correct, finding its alternative rock and post-punk styles less appealing compared to dance-pop genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Reggae / Dance Hall",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "After listening, I confirmed my choice of 'The Best Of Buju Banton' was correct, enjoying its rhythmic and danceable qualities that align with my taste for dance-pop and disco music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Classic Rock / AOR",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "After listening, I confirmed my rejection of 'R.E.O./T.W.O.' was correct, finding its Classic Rock/AOR style less appealing compared to danceable genres like reggae and dancehall.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Dance & Electronic / House",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "After listening, I confirmed my choice of 'Gonna Make You Sweat' was correct, enjoying its rhythmic, danceable house music which aligns with my taste for dance-pop, disco, and electronic dance music.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Progressive Rock / Progressive Metal",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'A Show of Hands' was wrong, indicating a dislike for its genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rock / Hard Rock",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.44000000000000006,
+      "evidence": "After listening, I discovered my choice of 'Hooker' was wrong, implying my earlier inference about preferring blues-influenced genres from 'Attitude' was incorrect; 'Attitude' is more directly rock/hard rock. Further confirmed by rejecting 'R.E.O./T.W.O.' which is Classic Rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Blues / Delta Blues",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered my choice of 'Hooker' was wrong, indicating a dislike for its Delta Blues genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop / Dance Pop",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "After listening, I discovered my choice of 'Hooker' was wrong, implying a preference for 'Dru Hill' and its Pop/Dance Pop genres. Confirmed by enjoying 'Billy Ocean's Greatest Hits' which shares similar danceable qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Disco / Dance & Electronic",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "After listening, I confirmed my choice of 'Billy Ocean's Greatest Hits' was correct, enjoying its disco and electronic dance elements which align with my taste for danceable pop music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Alternative Rock / New Wave & Post-Punk",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.6,
+      "evidence": "After listening, I confirmed my rejection of 'Warm, In Your Coat' was correct, finding its alternative rock and post-punk styles less appealing compared to dance-pop genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Reggae / Dance Hall",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "After listening, I confirmed my choice of 'The Best Of Buju Banton' was correct, enjoying its rhythmic and danceable qualities that align with my taste for dance-pop and disco music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Classic Rock / AOR",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "After listening, I confirmed my rejection of 'R.E.O./T.W.O.' was correct, finding its Classic Rock/AOR style less appealing compared to danceable genres like reggae and dancehall.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Dance & Electronic / House",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "After listening, I confirmed my choice of 'Gonna Make You Sweat' was correct, enjoying its rhythmic, danceable house music which aligns with my taste for dance-pop, disco, and electronic dance music.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Progressive Rock / Progressive Metal",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'A Show of Hands' was wrong, indicating a dislike for its genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rock / Hard Rock",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.44000000000000006,
+      "evidence": "After listening, I discovered my choice of 'Hooker' was wrong, implying my earlier inference about preferring blues-influenced genres from 'Attitude' was incorrect; 'Attitude' is more directly rock/hard rock. Further confirmed by rejecting 'R.E.O./T.W.O.' which is Classic Rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Blues / Delta Blues",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered my choice of 'Hooker' was wrong, indicating a dislike for its Delta Blues genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop / Dance Pop",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "After listening, I discovered my choice of 'Hooker' was wrong, implying a preference for 'Dru Hill' and its Pop/Dance Pop genres. Confirmed by enjoying 'Billy Ocean's Greatest Hits' which shares similar danceable qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Disco / Dance & Electronic",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "After listening, I confirmed my choice of 'Billy Ocean's Greatest Hits' was correct, enjoying its disco and electronic dance elements which align with my taste for danceable pop music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Alternative Rock / New Wave & Post-Punk",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.6,
+      "evidence": "After listening, I confirmed my rejection of 'Warm, In Your Coat' was correct, finding its alternative rock and post-punk styles less appealing compared to dance-pop genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Reggae / Dance Hall",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "After listening, I confirmed my choice of 'The Best Of Buju Banton' was correct, enjoying its rhythmic and danceable qualities that align with my taste for dance-pop and disco music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Classic Rock / AOR",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "After listening, I confirmed my rejection of 'R.E.O./T.W.O.' was correct, finding its Classic Rock/AOR style less appealing compared to danceable genres like reggae and dancehall.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Dance & Electronic / House",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "After listening, I confirmed my choice of 'Gonna Make You Sweat' was correct, enjoying its rhythmic, danceable house music which aligns with my taste for dance-pop, disco, and electronic dance music.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

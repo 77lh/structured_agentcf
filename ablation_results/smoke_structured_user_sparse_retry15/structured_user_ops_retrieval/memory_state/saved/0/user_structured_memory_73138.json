@@ -1,0 +1,308 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered I did not enjoy 'Vault: Def Leppard Greatest Hits' as expected based on its mainstream popularity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "World Music; Europe; Continental Europe; Italy",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.315,
+      "evidence": "After listening, I discovered I enjoyed 'Eh Paisano!' more than the rock compilation, but this preference may not generalize to all cohesive studio albums as shown by my dislike of 'Abbey Road'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; Jeff Beck",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered I enjoyed 'Loud Hailer' more than expected, despite its pop categorization and my previous skepticism about mainstream music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "British Isles World Music Compilations",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.52,
+      "evidence": "After listening, I discovered I did not enjoy the British Isles world music compilation as expected based on its description of niche discovery and cultural distinctness.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "The Beatles; Abbey Road",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered I did not enjoy 'Abbey Road' as expected based on its description as a landmark, cohesively structured studio album that rejects compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Dixie Chicks; Taking The Long Way",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.9,
+      "evidence": "After listening, I discovered I enjoyed 'Taking The Long Way' more than expected, and this appreciation for country-influenced work extends to Johnny Cash's 'American IV' and now to 'The Traveling Wilburys Collection', confirming broad enjoyment of Americana storytelling across formats and collaborative supergroups.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Alternative Rock; Indie & Lo-Fi; Indie Rock",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.55,
+      "evidence": "After listening, I discovered I did not enjoy 'Cowboys and Englishmen' as expected based on my reasoning that its alternative/indie rock style and thematic qualities would align with my preferences for genre-blended, thematic material.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Comedy & Spoken Word; Spoken Word; Johnny Cash",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered I enjoyed 'American IV: The Man Comes Around' more than expected, and this appreciation for Johnny Cash's musical storytelling extends to similar genre-blended, narrative-rich works like 'The Traveling Wilburys Collection', showing consistent preference for Americana storytelling across spoken-word and supergroup formats.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "The Traveling Wilburys; Americana Supergroups; Genre-Blended Storytelling",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered I enjoyed 'The Traveling Wilburys Collection' as expected, confirming my preference for cohesive, intentional studio albums that blend rock, folk, country, and Americana into narrative-rich listening experiences with collaborative artistry.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Southern Rock; Raw Guitar-Driven Niche Rock",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered I did not enjoy 'La Futura' as expected, confirming that raw, gritty Southern rock focused on niche energy over nuanced storytelling or genre-blending does not align with my documented preference for thematic, narrative-driven works.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered I did not enjoy 'Vault: Def Leppard Greatest Hits' as expected based on its mainstream popularity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "World Music; Europe; Continental Europe; Italy",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.315,
+      "evidence": "After listening, I discovered I enjoyed 'Eh Paisano!' more than the rock compilation, but this preference may not generalize to all cohesive studio albums as shown by my dislike of 'Abbey Road'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; Jeff Beck",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered I enjoyed 'Loud Hailer' more than expected, despite its pop categorization and my previous skepticism about mainstream music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "British Isles World Music Compilations",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.52,
+      "evidence": "After listening, I discovered I did not enjoy the British Isles world music compilation as expected based on its description of niche discovery and cultural distinctness.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "The Beatles; Abbey Road",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered I did not enjoy 'Abbey Road' as expected based on its description as a landmark, cohesively structured studio album that rejects compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Dixie Chicks; Taking The Long Way",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.9,
+      "evidence": "After listening, I discovered I enjoyed 'Taking The Long Way' more than expected, and this appreciation for country-influenced work extends to Johnny Cash's 'American IV' and now to 'The Traveling Wilburys Collection', confirming broad enjoyment of Americana storytelling across formats and collaborative supergroups.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Alternative Rock; Indie & Lo-Fi; Indie Rock",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.55,
+      "evidence": "After listening, I discovered I did not enjoy 'Cowboys and Englishmen' as expected based on my reasoning that its alternative/indie rock style and thematic qualities would align with my preferences for genre-blended, thematic material.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Comedy & Spoken Word; Spoken Word; Johnny Cash",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered I enjoyed 'American IV: The Man Comes Around' more than expected, and this appreciation for Johnny Cash's musical storytelling extends to similar genre-blended, narrative-rich works like 'The Traveling Wilburys Collection', showing consistent preference for Americana storytelling across spoken-word and supergroup formats.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "The Traveling Wilburys; Americana Supergroups; Genre-Blended Storytelling",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered I enjoyed 'The Traveling Wilburys Collection' as expected, confirming my preference for cohesive, intentional studio albums that blend rock, folk, country, and Americana into narrative-rich listening experiences with collaborative artistry.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Southern Rock; Raw Guitar-Driven Niche Rock",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered I did not enjoy 'La Futura' as expected, confirming that raw, gritty Southern rock focused on niche energy over nuanced storytelling or genre-blending does not align with my documented preference for thematic, narrative-driven works.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered I did not enjoy 'Vault: Def Leppard Greatest Hits' as expected based on its mainstream popularity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "World Music; Europe; Continental Europe; Italy",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.315,
+      "evidence": "After listening, I discovered I enjoyed 'Eh Paisano!' more than the rock compilation, but this preference may not generalize to all cohesive studio albums as shown by my dislike of 'Abbey Road'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; Jeff Beck",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered I enjoyed 'Loud Hailer' more than expected, despite its pop categorization and my previous skepticism about mainstream music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "British Isles World Music Compilations",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.52,
+      "evidence": "After listening, I discovered I did not enjoy the British Isles world music compilation as expected based on its description of niche discovery and cultural distinctness.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "The Beatles; Abbey Road",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered I did not enjoy 'Abbey Road' as expected based on its description as a landmark, cohesively structured studio album that rejects compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Dixie Chicks; Taking The Long Way",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.9,
+      "evidence": "After listening, I discovered I enjoyed 'Taking The Long Way' more than expected, and this appreciation for country-influenced work extends to Johnny Cash's 'American IV' and now to 'The Traveling Wilburys Collection', confirming broad enjoyment of Americana storytelling across formats and collaborative supergroups.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Alternative Rock; Indie & Lo-Fi; Indie Rock",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.55,
+      "evidence": "After listening, I discovered I did not enjoy 'Cowboys and Englishmen' as expected based on my reasoning that its alternative/indie rock style and thematic qualities would align with my preferences for genre-blended, thematic material.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Comedy & Spoken Word; Spoken Word; Johnny Cash",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered I enjoyed 'American IV: The Man Comes Around' more than expected, and this appreciation for Johnny Cash's musical storytelling extends to similar genre-blended, narrative-rich works like 'The Traveling Wilburys Collection', showing consistent preference for Americana storytelling across spoken-word and supergroup formats.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "The Traveling Wilburys; Americana Supergroups; Genre-Blended Storytelling",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered I enjoyed 'The Traveling Wilburys Collection' as expected, confirming my preference for cohesive, intentional studio albums that blend rock, folk, country, and Americana into narrative-rich listening experiences with collaborative artistry.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Southern Rock; Raw Guitar-Driven Niche Rock",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered I did not enjoy 'La Futura' as expected, confirming that raw, gritty Southern rock focused on niche energy over nuanced storytelling or genre-blending does not align with my documented preference for thematic, narrative-driven works.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 18,
+  "memory_id_counter": 11,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

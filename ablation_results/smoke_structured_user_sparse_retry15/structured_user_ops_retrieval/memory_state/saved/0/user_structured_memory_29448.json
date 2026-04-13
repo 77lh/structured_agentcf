@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "progressive rock concept albums",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.15,
+      "evidence": "Chose 'In Search of the Lost Chord' over 'El Camino' based on its status as a classic progressive rock album, but discovered the choice was wrong. Further confirmed by rejecting 'Phoenix' (another progressive rock album) in favor of classic rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "modern garage rock revival / blues-rock pop",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "Rejected 'El Camino' in favor of a progressive rock classic, but the choice was incorrect, suggesting a potential dislike for the modern style of 'El Camino'. However, after choosing 'Double Dose' (blues rock) over 'Sixties Hits' (country) and confirming this choice was correct, I discovered I actually enjoy blues rock more than anticipated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "pop/disco and baroque pop",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.31849999999999995,
+      "evidence": "After choosing 'Diver Down' over 'Best of Bee Gees, Vol. 1' based on presumed preference for guitar-driven rock, discovered the choice was wrong, suggesting I actually enjoy pop/disco and baroque pop more than anticipated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Van Halen's 'Diver Down' style rock",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.264,
+      "evidence": "Chose 'Diver Down' over 'Best of Bee Gees, Vol. 1' expecting to prefer its guitar-driven classic rock, but discovered the choice was wrong upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "blues rock",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.5599999999999999,
+      "evidence": "Chose 'Double Dose' (blues rock) over 'Sixties Hits' (country) based on corrected preferences from previous mistakes, and confirmed the choice was correct upon listening. This aligns with my enjoyment of accessible, rhythm-oriented rock similar to 'El Camino'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "classic rock / album-oriented rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.6000000000000001,
+      "evidence": "Chose 'The Worst Of Jefferson Airplane' (Classic Rock; AOR) over 'Phoenix' (Progressive Rock) and confirmed the choice was correct, aligning with my preference for accessible, rhythm-oriented, guitar-based rock over complex progressive rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "progressive rock",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Rejected 'Phoenix' (Progressive Rock) in favor of classic rock, confirming my earlier negative experience with 'In Search of the Lost Chord' and solidifying my dislike for the complex, layered nature of progressive rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "comedy/spoken word albums",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.65,
+      "evidence": "Chose 'The Best of Cranberries' over 'Cheech & Chong' (comedy album) based on my established musical preferences, but discovered the choice was wrong, indicating I actually enjoy comedy/spoken word more than anticipated.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "progressive rock concept albums",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.15,
+      "evidence": "Chose 'In Search of the Lost Chord' over 'El Camino' based on its status as a classic progressive rock album, but discovered the choice was wrong. Further confirmed by rejecting 'Phoenix' (another progressive rock album) in favor of classic rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "modern garage rock revival / blues-rock pop",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "Rejected 'El Camino' in favor of a progressive rock classic, but the choice was incorrect, suggesting a potential dislike for the modern style of 'El Camino'. However, after choosing 'Double Dose' (blues rock) over 'Sixties Hits' (country) and confirming this choice was correct, I discovered I actually enjoy blues rock more than anticipated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "pop/disco and baroque pop",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.31849999999999995,
+      "evidence": "After choosing 'Diver Down' over 'Best of Bee Gees, Vol. 1' based on presumed preference for guitar-driven rock, discovered the choice was wrong, suggesting I actually enjoy pop/disco and baroque pop more than anticipated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Van Halen's 'Diver Down' style rock",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.264,
+      "evidence": "Chose 'Diver Down' over 'Best of Bee Gees, Vol. 1' expecting to prefer its guitar-driven classic rock, but discovered the choice was wrong upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "blues rock",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.5599999999999999,
+      "evidence": "Chose 'Double Dose' (blues rock) over 'Sixties Hits' (country) based on corrected preferences from previous mistakes, and confirmed the choice was correct upon listening. This aligns with my enjoyment of accessible, rhythm-oriented rock similar to 'El Camino'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "classic rock / album-oriented rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.6000000000000001,
+      "evidence": "Chose 'The Worst Of Jefferson Airplane' (Classic Rock; AOR) over 'Phoenix' (Progressive Rock) and confirmed the choice was correct, aligning with my preference for accessible, rhythm-oriented, guitar-based rock over complex progressive rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "progressive rock",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Rejected 'Phoenix' (Progressive Rock) in favor of classic rock, confirming my earlier negative experience with 'In Search of the Lost Chord' and solidifying my dislike for the complex, layered nature of progressive rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "comedy/spoken word albums",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.65,
+      "evidence": "Chose 'The Best of Cranberries' over 'Cheech & Chong' (comedy album) based on my established musical preferences, but discovered the choice was wrong, indicating I actually enjoy comedy/spoken word more than anticipated.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "progressive rock concept albums",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.15,
+      "evidence": "Chose 'In Search of the Lost Chord' over 'El Camino' based on its status as a classic progressive rock album, but discovered the choice was wrong. Further confirmed by rejecting 'Phoenix' (another progressive rock album) in favor of classic rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "modern garage rock revival / blues-rock pop",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "Rejected 'El Camino' in favor of a progressive rock classic, but the choice was incorrect, suggesting a potential dislike for the modern style of 'El Camino'. However, after choosing 'Double Dose' (blues rock) over 'Sixties Hits' (country) and confirming this choice was correct, I discovered I actually enjoy blues rock more than anticipated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "pop/disco and baroque pop",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.31849999999999995,
+      "evidence": "After choosing 'Diver Down' over 'Best of Bee Gees, Vol. 1' based on presumed preference for guitar-driven rock, discovered the choice was wrong, suggesting I actually enjoy pop/disco and baroque pop more than anticipated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Van Halen's 'Diver Down' style rock",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.264,
+      "evidence": "Chose 'Diver Down' over 'Best of Bee Gees, Vol. 1' expecting to prefer its guitar-driven classic rock, but discovered the choice was wrong upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "blues rock",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.5599999999999999,
+      "evidence": "Chose 'Double Dose' (blues rock) over 'Sixties Hits' (country) based on corrected preferences from previous mistakes, and confirmed the choice was correct upon listening. This aligns with my enjoyment of accessible, rhythm-oriented rock similar to 'El Camino'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "classic rock / album-oriented rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.6000000000000001,
+      "evidence": "Chose 'The Worst Of Jefferson Airplane' (Classic Rock; AOR) over 'Phoenix' (Progressive Rock) and confirmed the choice was correct, aligning with my preference for accessible, rhythm-oriented, guitar-based rock over complex progressive rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "progressive rock",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Rejected 'Phoenix' (Progressive Rock) in favor of classic rock, confirming my earlier negative experience with 'In Search of the Lost Chord' and solidifying my dislike for the complex, layered nature of progressive rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "comedy/spoken word albums",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.65,
+      "evidence": "Chose 'The Best of Cranberries' over 'Cheech & Chong' (comedy album) based on my established musical preferences, but discovered the choice was wrong, indicating I actually enjoy comedy/spoken word more than anticipated.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 19,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

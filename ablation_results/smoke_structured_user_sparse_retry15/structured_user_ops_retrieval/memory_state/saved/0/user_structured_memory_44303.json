@@ -1,0 +1,335 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 5,
+      "confidence": 0.9,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Led Zeppelin",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.9,
+      "evidence": "Selected Led Zeppelin over an ambiguous Folk Rock CD; confirmed correct after listening. Led Zeppelin's legendary status, production quality, and historical significance align with CD enthusiast values.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rock music with guitar virtuosity",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "Previously chose Led Zeppelin over Folk Rock; recent incorrect choice of Classic Rock/AOR over Pop/Teen Pop and correct choice of 'Greatest Hits' compilation over 'Grace Potter & The Nocturnals' confirms preference for rock with guitar virtuosity, but specifically in curated, highlights-focused formats that ensure intensity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "well-defined, recognizable CD titles",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.5599999999999999,
+      "evidence": "Rejected a CD with an ambiguous/corrupted title ('<span class...') in favor of clearly identified Led Zeppelin; confirmed correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock/Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "Chose 'Hi Infidelity' (REO Speedwagon, Classic Rock/AOR) over New Kids on the Block's pop/teen pop CD and found it incorrect; but later correctly chose 'Greatest Hits' Classic Rock/AOR compilation over Pop/Adult Alternative, indicating dislike may be specific to certain Classic Rock/AOR albums rather than the genre entirely when presented as a curated highlights collection.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop/Teen Pop with dance elements",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.35,
+      "evidence": "Rejected New Kids on the Block's 'The Block' (Pop/Teen Pop/Dance) in favor of Classic Rock/AOR, but discovered the choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock/AOR greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.85,
+      "evidence": "Correctly chose 'Greatest Hits' definitive Classic Rock/AOR compilation over 'Grace Potter & The Nocturnals' (Pop/Adult Alternative) because the curated selection offers reliable, broad appeal with high replay value and likely emphasizes guitar-driven rock energy, reducing risk of disappointment compared to single pop-oriented albums. Recently confirmed correct choice of 'Greatest Hits, Vol. 1' (implied Classic Rock/AOR) over 'All-Time Greatest Hits' (Pop; Vocal Pop) because classic compilations deliver curated iconic tracks with accessible satisfaction, matching preference for hit-driven collections over pop genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop/Adult Alternative",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Grace Potter & The Nocturnals' (Pop/Adult Alternative) in favor of Classic Rock/AOR 'Greatest Hits' compilation due to concern that its pop blend might repeat past error of choosing something seemingly rock-aligned but too pop-influenced; confirmed correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "classic greatest hits compilations (Classic Rock/AOR specifically)",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.65,
+      "evidence": "Chose 'Greatest Hits, Vol. 1' over 'All-Time Greatest Hits' (Pop; Vocal Pop) and was correct, but incorrectly chose a Country 'Best Of' compilation over a NOW Pop compilation, indicating my preference for curated compilations may be strongest for Classic Rock/AOR specifically rather than all genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Pop; Vocal Pop",
+      "attitude": "dislike",
+      "timestamp": 21,
+      "confidence": 0.48999999999999994,
+      "evidence": "Rejected 'All-Time Greatest Hits' (Pop; Vocal Pop) in favor of 'Greatest Hits, Vol. 1' (classic compilation) because vocal pop focuses on vocal melody and pop arrangement rather than guitar virtuosity and rock energy preferred; confirmed correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "NOW That's What I Call Music series (Pop compilations)",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.75,
+      "evidence": "Chose 'Something To Be Proud Of: The Best Of 1999-2005' (Country compilation) over 'NOW That's What I Call Music, Vol. 55' (Pop compilation) based on preference for curated hits collections, but discovered the choice was wrong after listening, indicating the NOW series' broad pop hits actually satisfy my preference for accessible, familiar satisfaction with high replay value.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m12",
+      "entity_or_aspect": "Country; Today's Country compilations",
+      "attitude": "dislike",
+      "timestamp": 20,
+      "confidence": 0.7,
+      "evidence": "Chose 'Something To Be Proud Of: The Best Of 1999-2005' (Country; Today's Country) over 'NOW That's What I Call Music, Vol. 55' (Pop) expecting its curated hits and pop-influenced arrangements to match my preferences, but discovered the choice was wrong after listening, indicating this specific Country compilation style doesn't satisfy despite being a 'Best Of' collection.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 5,
+      "confidence": 0.9,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Led Zeppelin",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.9,
+      "evidence": "Selected Led Zeppelin over an ambiguous Folk Rock CD; confirmed correct after listening. Led Zeppelin's legendary status, production quality, and historical significance align with CD enthusiast values.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rock music with guitar virtuosity",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "Previously chose Led Zeppelin over Folk Rock; recent incorrect choice of Classic Rock/AOR over Pop/Teen Pop and correct choice of 'Greatest Hits' compilation over 'Grace Potter & The Nocturnals' confirms preference for rock with guitar virtuosity, but specifically in curated, highlights-focused formats that ensure intensity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "well-defined, recognizable CD titles",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.5599999999999999,
+      "evidence": "Rejected a CD with an ambiguous/corrupted title ('<span class...') in favor of clearly identified Led Zeppelin; confirmed correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock/Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "Chose 'Hi Infidelity' (REO Speedwagon, Classic Rock/AOR) over New Kids on the Block's pop/teen pop CD and found it incorrect; but later correctly chose 'Greatest Hits' Classic Rock/AOR compilation over Pop/Adult Alternative, indicating dislike may be specific to certain Classic Rock/AOR albums rather than the genre entirely when presented as a curated highlights collection.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop/Teen Pop with dance elements",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.35,
+      "evidence": "Rejected New Kids on the Block's 'The Block' (Pop/Teen Pop/Dance) in favor of Classic Rock/AOR, but discovered the choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock/AOR greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.85,
+      "evidence": "Correctly chose 'Greatest Hits' definitive Classic Rock/AOR compilation over 'Grace Potter & The Nocturnals' (Pop/Adult Alternative) because the curated selection offers reliable, broad appeal with high replay value and likely emphasizes guitar-driven rock energy, reducing risk of disappointment compared to single pop-oriented albums. Recently confirmed correct choice of 'Greatest Hits, Vol. 1' (implied Classic Rock/AOR) over 'All-Time Greatest Hits' (Pop; Vocal Pop) because classic compilations deliver curated iconic tracks with accessible satisfaction, matching preference for hit-driven collections over pop genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop/Adult Alternative",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Grace Potter & The Nocturnals' (Pop/Adult Alternative) in favor of Classic Rock/AOR 'Greatest Hits' compilation due to concern that its pop blend might repeat past error of choosing something seemingly rock-aligned but too pop-influenced; confirmed correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "classic greatest hits compilations (Classic Rock/AOR specifically)",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.65,
+      "evidence": "Chose 'Greatest Hits, Vol. 1' over 'All-Time Greatest Hits' (Pop; Vocal Pop) and was correct, but incorrectly chose a Country 'Best Of' compilation over a NOW Pop compilation, indicating my preference for curated compilations may be strongest for Classic Rock/AOR specifically rather than all genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Pop; Vocal Pop",
+      "attitude": "dislike",
+      "timestamp": 21,
+      "confidence": 0.48999999999999994,
+      "evidence": "Rejected 'All-Time Greatest Hits' (Pop; Vocal Pop) in favor of 'Greatest Hits, Vol. 1' (classic compilation) because vocal pop focuses on vocal melody and pop arrangement rather than guitar virtuosity and rock energy preferred; confirmed correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "NOW That's What I Call Music series (Pop compilations)",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.75,
+      "evidence": "Chose 'Something To Be Proud Of: The Best Of 1999-2005' (Country compilation) over 'NOW That's What I Call Music, Vol. 55' (Pop compilation) based on preference for curated hits collections, but discovered the choice was wrong after listening, indicating the NOW series' broad pop hits actually satisfy my preference for accessible, familiar satisfaction with high replay value.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m12",
+      "entity_or_aspect": "Country; Today's Country compilations",
+      "attitude": "dislike",
+      "timestamp": 20,
+      "confidence": 0.7,
+      "evidence": "Chose 'Something To Be Proud Of: The Best Of 1999-2005' (Country; Today's Country) over 'NOW That's What I Call Music, Vol. 55' (Pop) expecting its curated hits and pop-influenced arrangements to match my preferences, but discovered the choice was wrong after listening, indicating this specific Country compilation style doesn't satisfy despite being a 'Best Of' collection.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 5,
+      "confidence": 0.9,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Led Zeppelin",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.9,
+      "evidence": "Selected Led Zeppelin over an ambiguous Folk Rock CD; confirmed correct after listening. Led Zeppelin's legendary status, production quality, and historical significance align with CD enthusiast values.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rock music with guitar virtuosity",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "Previously chose Led Zeppelin over Folk Rock; recent incorrect choice of Classic Rock/AOR over Pop/Teen Pop and correct choice of 'Greatest Hits' compilation over 'Grace Potter & The Nocturnals' confirms preference for rock with guitar virtuosity, but specifically in curated, highlights-focused formats that ensure intensity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "well-defined, recognizable CD titles",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.5599999999999999,
+      "evidence": "Rejected a CD with an ambiguous/corrupted title ('<span class...') in favor of clearly identified Led Zeppelin; confirmed correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock/Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "Chose 'Hi Infidelity' (REO Speedwagon, Classic Rock/AOR) over New Kids on the Block's pop/teen pop CD and found it incorrect; but later correctly chose 'Greatest Hits' Classic Rock/AOR compilation over Pop/Adult Alternative, indicating dislike may be specific to certain Classic Rock/AOR albums rather than the genre entirely when presented as a curated highlights collection.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop/Teen Pop with dance elements",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.35,
+      "evidence": "Rejected New Kids on the Block's 'The Block' (Pop/Teen Pop/Dance) in favor of Classic Rock/AOR, but discovered the choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock/AOR greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.85,
+      "evidence": "Correctly chose 'Greatest Hits' definitive Classic Rock/AOR compilation over 'Grace Potter & The Nocturnals' (Pop/Adult Alternative) because the curated selection offers reliable, broad appeal with high replay value and likely emphasizes guitar-driven rock energy, reducing risk of disappointment compared to single pop-oriented albums. Recently confirmed correct choice of 'Greatest Hits, Vol. 1' (implied Classic Rock/AOR) over 'All-Time Greatest Hits' (Pop; Vocal Pop) because classic compilations deliver curated iconic tracks with accessible satisfaction, matching preference for hit-driven collections over pop genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop/Adult Alternative",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Grace Potter & The Nocturnals' (Pop/Adult Alternative) in favor of Classic Rock/AOR 'Greatest Hits' compilation due to concern that its pop blend might repeat past error of choosing something seemingly rock-aligned but too pop-influenced; confirmed correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "classic greatest hits compilations (Classic Rock/AOR specifically)",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.65,
+      "evidence": "Chose 'Greatest Hits, Vol. 1' over 'All-Time Greatest Hits' (Pop; Vocal Pop) and was correct, but incorrectly chose a Country 'Best Of' compilation over a NOW Pop compilation, indicating my preference for curated compilations may be strongest for Classic Rock/AOR specifically rather than all genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Pop; Vocal Pop",
+      "attitude": "dislike",
+      "timestamp": 21,
+      "confidence": 0.48999999999999994,
+      "evidence": "Rejected 'All-Time Greatest Hits' (Pop; Vocal Pop) in favor of 'Greatest Hits, Vol. 1' (classic compilation) because vocal pop focuses on vocal melody and pop arrangement rather than guitar virtuosity and rock energy preferred; confirmed correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "NOW That's What I Call Music series (Pop compilations)",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.75,
+      "evidence": "Chose 'Something To Be Proud Of: The Best Of 1999-2005' (Country compilation) over 'NOW That's What I Call Music, Vol. 55' (Pop compilation) based on preference for curated hits collections, but discovered the choice was wrong after listening, indicating the NOW series' broad pop hits actually satisfy my preference for accessible, familiar satisfaction with high replay value.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m12",
+      "entity_or_aspect": "Country; Today's Country compilations",
+      "attitude": "dislike",
+      "timestamp": 20,
+      "confidence": 0.7,
+      "evidence": "Chose 'Something To Be Proud Of: The Best Of 1999-2005' (Country; Today's Country) over 'NOW That's What I Call Music, Vol. 55' (Pop) expecting its curated hits and pop-influenced arrangements to match my preferences, but discovered the choice was wrong after listening, indicating this specific Country compilation style doesn't satisfy despite being a 'Best Of' collection.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 21,
+  "memory_id_counter": 12,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

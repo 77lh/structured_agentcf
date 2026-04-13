@@ -1,0 +1,308 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered my choice of 'She's So Unusual' was wrong. This specific dislike is for pop-associated New Wave, not all alternative genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country; Classic Country; Nashville Sound",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered my choice of 'She's So Unusual' was wrong, implying a preference for the other candidate, 'Inspirational Favorites'. Further confirmed by choosing 'Hag: The Best Of Merle Haggard' for its traditional, genre-authentic qualities, and reinforced by choosing 'Wanted! The Outlaws' for similar reasons.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Gospel music",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "Chose 'Heartwarming Gospel: 18 Greatest Hits' over 'All-Time Greatest Hits' because its inspirational and gospel nature directly mirrors the 'Inspirational Favorites' I previously favored.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Vocal Pop compilations",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Rejected 'All-Time Greatest Hits' because its pop genre is too closely associated with the style of 'She's So Unusual' which I identified as a wrong choice for my tastes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country; Classic Country; Bakersfield Sound",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.88,
+      "evidence": "Chose 'Hag: The Best Of Merle Haggard' over 'Greatest Hits by Pat Benatar' because its classic country/Bakersfield Sound genre mirrors the sincerity and genre-specific authenticity I appreciated in previous choices, and after listening confirmed this was correct. This preference for authentic country traditions is reinforced by my subsequent choice of 'Wanted! The Outlaws'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Greatest Hits by Pat Benatar' because its classic rock/AOR category carries mainstream, arena-rock associations similar to the pop sensibility I previously rejected in 'She's So Unusual'. This dislike for polished, mainstream rock compilations is reinforced by rejecting 'America - The Complete Greatest Hits' for similar reasons.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Alternative Rock; Greatest Hits compilations",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "Chose 'Greatest Hits - ICON' over a polished Motown crossover compilation because its Alternative Rock category represents genre authenticity and avoids mainstream pop polish, consistent with my pattern of preferring sincere, genre-specific collections over broadly accessible crossover hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "R&B/Funk; Polished Motown crossover compilations",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "Rejected the quintessential 'Best Of' with massive crossover hits because its emphasis on polished production, universal appeal, and accessible classics mirrors the pop crossover sensibility I previously rejected in 'She's So Unusual' and 'All-Time Greatest Hits'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Country; Classic Country; Outlaw Country",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.85,
+      "evidence": "Chose 'Wanted! The Outlaws 1976-1996 20th Anniversary' over 'America - The Complete Greatest Hits' because its Outlaw Country genre represents a raw, authentic reaction against polished Nashville Sound, embodying the sincere, genre-specific, and traditionally rooted qualities I value, and after listening confirmed this was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Classic Rock; Broadly acclaimed, polished greatest hits compilations",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.72,
+      "evidence": "Rejected 'America - The Complete Greatest Hits' because its presentation as a definitive, broadly acclaimed anthology with 'AOR legacy' and 'high-value listening experience' suggests a polished, mainstream-friendly compilation that aligns with the type of broadly accessible hits I have previously avoided.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered my choice of 'She's So Unusual' was wrong. This specific dislike is for pop-associated New Wave, not all alternative genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country; Classic Country; Nashville Sound",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered my choice of 'She's So Unusual' was wrong, implying a preference for the other candidate, 'Inspirational Favorites'. Further confirmed by choosing 'Hag: The Best Of Merle Haggard' for its traditional, genre-authentic qualities, and reinforced by choosing 'Wanted! The Outlaws' for similar reasons.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Gospel music",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "Chose 'Heartwarming Gospel: 18 Greatest Hits' over 'All-Time Greatest Hits' because its inspirational and gospel nature directly mirrors the 'Inspirational Favorites' I previously favored.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Vocal Pop compilations",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Rejected 'All-Time Greatest Hits' because its pop genre is too closely associated with the style of 'She's So Unusual' which I identified as a wrong choice for my tastes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country; Classic Country; Bakersfield Sound",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.88,
+      "evidence": "Chose 'Hag: The Best Of Merle Haggard' over 'Greatest Hits by Pat Benatar' because its classic country/Bakersfield Sound genre mirrors the sincerity and genre-specific authenticity I appreciated in previous choices, and after listening confirmed this was correct. This preference for authentic country traditions is reinforced by my subsequent choice of 'Wanted! The Outlaws'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Greatest Hits by Pat Benatar' because its classic rock/AOR category carries mainstream, arena-rock associations similar to the pop sensibility I previously rejected in 'She's So Unusual'. This dislike for polished, mainstream rock compilations is reinforced by rejecting 'America - The Complete Greatest Hits' for similar reasons.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Alternative Rock; Greatest Hits compilations",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "Chose 'Greatest Hits - ICON' over a polished Motown crossover compilation because its Alternative Rock category represents genre authenticity and avoids mainstream pop polish, consistent with my pattern of preferring sincere, genre-specific collections over broadly accessible crossover hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "R&B/Funk; Polished Motown crossover compilations",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "Rejected the quintessential 'Best Of' with massive crossover hits because its emphasis on polished production, universal appeal, and accessible classics mirrors the pop crossover sensibility I previously rejected in 'She's So Unusual' and 'All-Time Greatest Hits'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Country; Classic Country; Outlaw Country",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.85,
+      "evidence": "Chose 'Wanted! The Outlaws 1976-1996 20th Anniversary' over 'America - The Complete Greatest Hits' because its Outlaw Country genre represents a raw, authentic reaction against polished Nashville Sound, embodying the sincere, genre-specific, and traditionally rooted qualities I value, and after listening confirmed this was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Classic Rock; Broadly acclaimed, polished greatest hits compilations",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.72,
+      "evidence": "Rejected 'America - The Complete Greatest Hits' because its presentation as a definitive, broadly acclaimed anthology with 'AOR legacy' and 'high-value listening experience' suggests a polished, mainstream-friendly compilation that aligns with the type of broadly accessible hits I have previously avoided.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered my choice of 'She's So Unusual' was wrong. This specific dislike is for pop-associated New Wave, not all alternative genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country; Classic Country; Nashville Sound",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered my choice of 'She's So Unusual' was wrong, implying a preference for the other candidate, 'Inspirational Favorites'. Further confirmed by choosing 'Hag: The Best Of Merle Haggard' for its traditional, genre-authentic qualities, and reinforced by choosing 'Wanted! The Outlaws' for similar reasons.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Gospel music",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "Chose 'Heartwarming Gospel: 18 Greatest Hits' over 'All-Time Greatest Hits' because its inspirational and gospel nature directly mirrors the 'Inspirational Favorites' I previously favored.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Vocal Pop compilations",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Rejected 'All-Time Greatest Hits' because its pop genre is too closely associated with the style of 'She's So Unusual' which I identified as a wrong choice for my tastes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country; Classic Country; Bakersfield Sound",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.88,
+      "evidence": "Chose 'Hag: The Best Of Merle Haggard' over 'Greatest Hits by Pat Benatar' because its classic country/Bakersfield Sound genre mirrors the sincerity and genre-specific authenticity I appreciated in previous choices, and after listening confirmed this was correct. This preference for authentic country traditions is reinforced by my subsequent choice of 'Wanted! The Outlaws'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Greatest Hits by Pat Benatar' because its classic rock/AOR category carries mainstream, arena-rock associations similar to the pop sensibility I previously rejected in 'She's So Unusual'. This dislike for polished, mainstream rock compilations is reinforced by rejecting 'America - The Complete Greatest Hits' for similar reasons.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Alternative Rock; Greatest Hits compilations",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "Chose 'Greatest Hits - ICON' over a polished Motown crossover compilation because its Alternative Rock category represents genre authenticity and avoids mainstream pop polish, consistent with my pattern of preferring sincere, genre-specific collections over broadly accessible crossover hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "R&B/Funk; Polished Motown crossover compilations",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "Rejected the quintessential 'Best Of' with massive crossover hits because its emphasis on polished production, universal appeal, and accessible classics mirrors the pop crossover sensibility I previously rejected in 'She's So Unusual' and 'All-Time Greatest Hits'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Country; Classic Country; Outlaw Country",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.85,
+      "evidence": "Chose 'Wanted! The Outlaws 1976-1996 20th Anniversary' over 'America - The Complete Greatest Hits' because its Outlaw Country genre represents a raw, authentic reaction against polished Nashville Sound, embodying the sincere, genre-specific, and traditionally rooted qualities I value, and after listening confirmed this was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Classic Rock; Broadly acclaimed, polished greatest hits compilations",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.72,
+      "evidence": "Rejected 'America - The Complete Greatest Hits' because its presentation as a definitive, broadly acclaimed anthology with 'AOR legacy' and 'high-value listening experience' suggests a polished, mainstream-friendly compilation that aligns with the type of broadly accessible hits I have previously avoided.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 18,
+  "memory_id_counter": 11,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

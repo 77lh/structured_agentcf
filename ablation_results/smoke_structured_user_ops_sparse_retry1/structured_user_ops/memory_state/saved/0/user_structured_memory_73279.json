@@ -1,0 +1,308 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.35,
+      "evidence": "My dislike of 'Warm, In Your Coat' may have been too broadly applied to similar genres; 'War' shows I can enjoy Alternative Rock/Post-Punk when well-executed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.4,
+      "evidence": "After listening, I enjoyed 'Winds of Change' more than anticipated, but my recent experience with a reflective classic rock album suggests my preference for Classic Rock/AOR may be more specific than initially thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; piano-driven intimacy; authentic songwriting",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.45499999999999996,
+      "evidence": "After listening, I found 'Tapestry' less appealing than expected despite its description emphasizing authentic craftsmanship and piano-driven intimacy.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; Post-Punk",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "After listening, I enjoyed 'War' more than anticipated, suggesting my initial rejection based on genre caution was mistaken.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; energetic or rock-influenced pop",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered 'Magnetic' was more appealing than expected, suggesting my previous dislike of pop may not apply to all pop subgenres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Greatest Hits compilations; single-band retrospectives",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.35,
+      "evidence": "After listening, 'Styx: Greatest Hits' was less appealing than expected, but my recent experience with 'Greatest Hits, Vol. 1' shows I can enjoy well-curated greatest hits compilations despite my initial assumption.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "reflective classic rock with layered songwriting",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Memory Almost Full', I found it less appealing than expected despite its description emphasizing layered songwriting and melodic depth, suggesting my preference for rock may be more specific to certain styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop; energetic or synth-driven pop",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Dopamine', I discovered it was more appealing than expected despite its generic pop categorization, reinforcing that my previous dislike of pop does not apply to all pop subgenres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Greatest Hits compilations; well-curated anthologies",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.55,
+      "evidence": "After listening to 'Greatest Hits, Vol. 1', I discovered it was more appealing than expected despite my previous negative experience with 'Styx: Greatest Hits', showing I can enjoy definitive, landmark collections when well-executed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Progressive Rock; conceptual albums",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.5,
+      "evidence": "After listening to 'Pictures at an Exhibition', I found it less appealing than expected despite its Progressive Rock categorization and conceptual nature, suggesting my appreciation for rock may not extend to certain progressive styles.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.35,
+      "evidence": "My dislike of 'Warm, In Your Coat' may have been too broadly applied to similar genres; 'War' shows I can enjoy Alternative Rock/Post-Punk when well-executed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.4,
+      "evidence": "After listening, I enjoyed 'Winds of Change' more than anticipated, but my recent experience with a reflective classic rock album suggests my preference for Classic Rock/AOR may be more specific than initially thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; piano-driven intimacy; authentic songwriting",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.45499999999999996,
+      "evidence": "After listening, I found 'Tapestry' less appealing than expected despite its description emphasizing authentic craftsmanship and piano-driven intimacy.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; Post-Punk",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "After listening, I enjoyed 'War' more than anticipated, suggesting my initial rejection based on genre caution was mistaken.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; energetic or rock-influenced pop",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered 'Magnetic' was more appealing than expected, suggesting my previous dislike of pop may not apply to all pop subgenres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Greatest Hits compilations; single-band retrospectives",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.35,
+      "evidence": "After listening, 'Styx: Greatest Hits' was less appealing than expected, but my recent experience with 'Greatest Hits, Vol. 1' shows I can enjoy well-curated greatest hits compilations despite my initial assumption.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "reflective classic rock with layered songwriting",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Memory Almost Full', I found it less appealing than expected despite its description emphasizing layered songwriting and melodic depth, suggesting my preference for rock may be more specific to certain styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop; energetic or synth-driven pop",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Dopamine', I discovered it was more appealing than expected despite its generic pop categorization, reinforcing that my previous dislike of pop does not apply to all pop subgenres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Greatest Hits compilations; well-curated anthologies",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.55,
+      "evidence": "After listening to 'Greatest Hits, Vol. 1', I discovered it was more appealing than expected despite my previous negative experience with 'Styx: Greatest Hits', showing I can enjoy definitive, landmark collections when well-executed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Progressive Rock; conceptual albums",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.5,
+      "evidence": "After listening to 'Pictures at an Exhibition', I found it less appealing than expected despite its Progressive Rock categorization and conceptual nature, suggesting my appreciation for rock may not extend to certain progressive styles.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.35,
+      "evidence": "My dislike of 'Warm, In Your Coat' may have been too broadly applied to similar genres; 'War' shows I can enjoy Alternative Rock/Post-Punk when well-executed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.4,
+      "evidence": "After listening, I enjoyed 'Winds of Change' more than anticipated, but my recent experience with a reflective classic rock album suggests my preference for Classic Rock/AOR may be more specific than initially thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; piano-driven intimacy; authentic songwriting",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.45499999999999996,
+      "evidence": "After listening, I found 'Tapestry' less appealing than expected despite its description emphasizing authentic craftsmanship and piano-driven intimacy.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; Post-Punk",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "After listening, I enjoyed 'War' more than anticipated, suggesting my initial rejection based on genre caution was mistaken.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; energetic or rock-influenced pop",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered 'Magnetic' was more appealing than expected, suggesting my previous dislike of pop may not apply to all pop subgenres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Greatest Hits compilations; single-band retrospectives",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.35,
+      "evidence": "After listening, 'Styx: Greatest Hits' was less appealing than expected, but my recent experience with 'Greatest Hits, Vol. 1' shows I can enjoy well-curated greatest hits compilations despite my initial assumption.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "reflective classic rock with layered songwriting",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Memory Almost Full', I found it less appealing than expected despite its description emphasizing layered songwriting and melodic depth, suggesting my preference for rock may be more specific to certain styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop; energetic or synth-driven pop",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Dopamine', I discovered it was more appealing than expected despite its generic pop categorization, reinforcing that my previous dislike of pop does not apply to all pop subgenres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Greatest Hits compilations; well-curated anthologies",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.55,
+      "evidence": "After listening to 'Greatest Hits, Vol. 1', I discovered it was more appealing than expected despite my previous negative experience with 'Styx: Greatest Hits', showing I can enjoy definitive, landmark collections when well-executed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Progressive Rock; conceptual albums",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.5,
+      "evidence": "After listening to 'Pictures at an Exhibition', I found it less appealing than expected despite its Progressive Rock categorization and conceptual nature, suggesting my appreciation for rock may not extend to certain progressive styles.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 17,
+  "memory_id_counter": 11,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

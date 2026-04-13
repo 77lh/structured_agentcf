@@ -1,0 +1,200 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "My recent listening has reinforced a strong preference for cohesive albums that showcase a clear singer-songwriter vision, particularly within the pop tradition, as exemplified by works like 'It Never Rains in Southern California'",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has reinforced a strong preference for cohesive albums that showcase a clear singer-songwriter vision, particularly within the pop tradition, as exemplified by works like 'It Never Rains in Southern California'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "This extends to curated reissues or compilations dedicated to a singular artist's body of work, which honor a personal artistic statement",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This extends to curated reissues or compilations dedicated to a singular artist's body of work, which honor a personal artistic statement.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "This complements my longstanding appreciation for World Music from the British Isles and for influential, artistically unified works within soul, folk, country, and rock traditions",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my longstanding appreciation for World Music from the British Isles and for influential, artistically unified works within soul, folk, country, and rock traditions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "value personal artistic statements and albums with enduring cultural impact",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I value personal artistic statements and albums with enduring cultural impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m25",
+      "entity_or_aspect": "distinctly hit-driven compilations and era-specific mixes that lack a singular artistic or documentary focus, such as generic 'Now That's",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I distinctly dislike hit-driven compilations and era-specific mixes that lack a singular artistic or documentary focus, such as generic 'Now That's.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m26",
+      "entity_or_aspect": "' collections or multi-artist, multi-genre scene surveys 'Living In Oblivion: The 80's Greatest Hits'",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "' collections or multi-artist, multi-genre scene surveys like 'Living In Oblivion: The 80's Greatest Hits'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m27",
+      "entity_or_aspect": "also maintain an aversion to surf rock, to CDs that are primarily insubstantial remixes, and remain cautious of soundtrack albums unless they demonstrably function as a coherent original work",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also maintain an aversion to surf rock, to CDs that are primarily insubstantial remixes, and remain cautious of soundtrack albums unless they demonstrably function as a coherent original work.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "My recent listening has reinforced a strong preference for cohesive albums that showcase a clear singer-songwriter vision, particularly within the pop tradition, as exemplified by works like 'It Never Rains in Southern California'",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has reinforced a strong preference for cohesive albums that showcase a clear singer-songwriter vision, particularly within the pop tradition, as exemplified by works like 'It Never Rains in Southern California'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "This extends to curated reissues or compilations dedicated to a singular artist's body of work, which honor a personal artistic statement",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This extends to curated reissues or compilations dedicated to a singular artist's body of work, which honor a personal artistic statement.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "This complements my longstanding appreciation for World Music from the British Isles and for influential, artistically unified works within soul, folk, country, and rock traditions",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my longstanding appreciation for World Music from the British Isles and for influential, artistically unified works within soul, folk, country, and rock traditions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "value personal artistic statements and albums with enduring cultural impact",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I value personal artistic statements and albums with enduring cultural impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m25",
+      "entity_or_aspect": "distinctly hit-driven compilations and era-specific mixes that lack a singular artistic or documentary focus, such as generic 'Now That's",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I distinctly dislike hit-driven compilations and era-specific mixes that lack a singular artistic or documentary focus, such as generic 'Now That's.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m26",
+      "entity_or_aspect": "' collections or multi-artist, multi-genre scene surveys 'Living In Oblivion: The 80's Greatest Hits'",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "' collections or multi-artist, multi-genre scene surveys like 'Living In Oblivion: The 80's Greatest Hits'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m27",
+      "entity_or_aspect": "also maintain an aversion to surf rock, to CDs that are primarily insubstantial remixes, and remain cautious of soundtrack albums unless they demonstrably function as a coherent original work",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also maintain an aversion to surf rock, to CDs that are primarily insubstantial remixes, and remain cautious of soundtrack albums unless they demonstrably function as a coherent original work.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "My recent listening has reinforced a strong preference for cohesive albums that showcase a clear singer-songwriter vision, particularly within the pop tradition, as exemplified by works like 'It Never Rains in Southern California'",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has reinforced a strong preference for cohesive albums that showcase a clear singer-songwriter vision, particularly within the pop tradition, as exemplified by works like 'It Never Rains in Southern California'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "This extends to curated reissues or compilations dedicated to a singular artist's body of work, which honor a personal artistic statement",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This extends to curated reissues or compilations dedicated to a singular artist's body of work, which honor a personal artistic statement.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "This complements my longstanding appreciation for World Music from the British Isles and for influential, artistically unified works within soul, folk, country, and rock traditions",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my longstanding appreciation for World Music from the British Isles and for influential, artistically unified works within soul, folk, country, and rock traditions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "value personal artistic statements and albums with enduring cultural impact",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I value personal artistic statements and albums with enduring cultural impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m25",
+      "entity_or_aspect": "distinctly hit-driven compilations and era-specific mixes that lack a singular artistic or documentary focus, such as generic 'Now That's",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I distinctly dislike hit-driven compilations and era-specific mixes that lack a singular artistic or documentary focus, such as generic 'Now That's.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m26",
+      "entity_or_aspect": "' collections or multi-artist, multi-genre scene surveys 'Living In Oblivion: The 80's Greatest Hits'",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "' collections or multi-artist, multi-genre scene surveys like 'Living In Oblivion: The 80's Greatest Hits'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m27",
+      "entity_or_aspect": "also maintain an aversion to surf rock, to CDs that are primarily insubstantial remixes, and remain cautious of soundtrack albums unless they demonstrably function as a coherent original work",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also maintain an aversion to surf rock, to CDs that are primarily insubstantial remixes, and remain cautious of soundtrack albums unless they demonstrably function as a coherent original work.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 27,
+  "last_raw_text": "My recent listening has reinforced a strong preference for cohesive albums that showcase a clear singer-songwriter vision, particularly within the pop tradition, as exemplified by works like 'It Never Rains in Southern California'. This extends to curated reissues or compilations dedicated to a singular artist's body of work, which honor a personal artistic statement. This complements my longstanding appreciation for World Music from the British Isles and for influential, artistically unified works within soul, folk, country, and rock traditions. I value personal artistic statements and albums with enduring cultural impact. I distinctly dislike hit-driven compilations and era-specific mixes that lack a singular artistic or documentary focus, such as generic 'Now That's...' collections or multi-artist, multi-genre scene surveys like 'Living In Oblivion: The 80's Greatest Hits'. I also maintain an aversion to surf rock, to CDs that are primarily insubstantial remixes, and remain cautious of soundtrack albums unless they demonstrably function as a coherent original work."
+}

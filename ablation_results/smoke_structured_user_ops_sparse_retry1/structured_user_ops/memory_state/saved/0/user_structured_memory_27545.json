@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop music",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.5,
+      "evidence": "Chose 'Playlist: The Very Best Of Air Supply' (Pop) over an ambiguous Rap/Hip-Hop CD, and later found the choice was wrong, indicating a potential preference for Pop. However, also chose 'The Best of Cranberries' (Pop) over a Rap/Hip-Hop CD and later found that choice was wrong too.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rap & Hip-Hop music",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.15,
+      "evidence": "Rejected a CD with unclear title in Rap & Hip-Hop category, and later discovered the choice was wrong, suggesting a possible dislike for that genre. However, also rejected another Rap/Hip-Hop CD with unclear title and later found that rejection was wrong too. Additionally, rejected 'Greatest Hits' (Rap & Hip-Hop; East Coast) due to unclear title and genre uncertainty, but this choice was also wrong, further weakening evidence for actual dislike of Rap & Hip-Hop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "clear album titles",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.55,
+      "evidence": "Chose 'The Best of Cranberries' with clear title over CD with HTML code title (though later found wrong), and chose 'Turn It On Again: The Hits' with clear descriptive title over ambiguous 'Here We Are Again' title. However, chose 'Hatful of Rain: Best of Del Amitri' with clear title over 'Greatest Hits' with unclear title, and this choice was wrong. Additionally, chose 'Songs in the Attic' with clear title over an R&B CD with HTML code title and found this choice was wrong, indicating title clarity is an unreliable predictor of preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "comprehensive hits compilations",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.85,
+      "evidence": "Chose 'Turn It On Again: The Hits' (Genesis hits compilation) over a landmark psychedelic rock album with unclear title, and confirmed the choice was correct after listening. The format provides a thorough, representative overview of an artist's work, aligning with preferences for complete listening experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock and Progressive Rock genres",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.45,
+      "evidence": "Selected 'Turn It On Again: The Hits' (Rock/Progressive Rock) over a Classic/Psychedelic Rock album and confirmed the choice was correct. However, chose 'Hatful of Rain: Best of Del Amitri' (described as guitar-driven rock) over a Rap/Hip-Hop compilation and found the choice was wrong. Additionally, chose 'Songs in the Attic' (Classic Rock; AOR) over an R&B CD with unclear title and found this choice was wrong, further weakening evidence for strong rock genre preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "World Music categorization as misleading indicator",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "Chose 'Hatful of Rain: Best of Del Amitri' despite its World Music categorization because its description emphasized rock sound, but this choice was wrong, indicating that relying on descriptions to override official genre categorizations can lead to incorrect decisions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "R&B and Contemporary R&B music",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Songs in the Attic' (Classic Rock) in favor of an R&B/Contemporary R&B CD with unclear HTML title, and discovered this rejection was wrong, indicating I actually prefer the R&B genre over Classic Rock in this comparison.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop music",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.5,
+      "evidence": "Chose 'Playlist: The Very Best Of Air Supply' (Pop) over an ambiguous Rap/Hip-Hop CD, and later found the choice was wrong, indicating a potential preference for Pop. However, also chose 'The Best of Cranberries' (Pop) over a Rap/Hip-Hop CD and later found that choice was wrong too.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rap & Hip-Hop music",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.15,
+      "evidence": "Rejected a CD with unclear title in Rap & Hip-Hop category, and later discovered the choice was wrong, suggesting a possible dislike for that genre. However, also rejected another Rap/Hip-Hop CD with unclear title and later found that rejection was wrong too. Additionally, rejected 'Greatest Hits' (Rap & Hip-Hop; East Coast) due to unclear title and genre uncertainty, but this choice was also wrong, further weakening evidence for actual dislike of Rap & Hip-Hop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "clear album titles",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.55,
+      "evidence": "Chose 'The Best of Cranberries' with clear title over CD with HTML code title (though later found wrong), and chose 'Turn It On Again: The Hits' with clear descriptive title over ambiguous 'Here We Are Again' title. However, chose 'Hatful of Rain: Best of Del Amitri' with clear title over 'Greatest Hits' with unclear title, and this choice was wrong. Additionally, chose 'Songs in the Attic' with clear title over an R&B CD with HTML code title and found this choice was wrong, indicating title clarity is an unreliable predictor of preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "comprehensive hits compilations",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.85,
+      "evidence": "Chose 'Turn It On Again: The Hits' (Genesis hits compilation) over a landmark psychedelic rock album with unclear title, and confirmed the choice was correct after listening. The format provides a thorough, representative overview of an artist's work, aligning with preferences for complete listening experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock and Progressive Rock genres",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.45,
+      "evidence": "Selected 'Turn It On Again: The Hits' (Rock/Progressive Rock) over a Classic/Psychedelic Rock album and confirmed the choice was correct. However, chose 'Hatful of Rain: Best of Del Amitri' (described as guitar-driven rock) over a Rap/Hip-Hop compilation and found the choice was wrong. Additionally, chose 'Songs in the Attic' (Classic Rock; AOR) over an R&B CD with unclear title and found this choice was wrong, further weakening evidence for strong rock genre preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "World Music categorization as misleading indicator",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "Chose 'Hatful of Rain: Best of Del Amitri' despite its World Music categorization because its description emphasized rock sound, but this choice was wrong, indicating that relying on descriptions to override official genre categorizations can lead to incorrect decisions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "R&B and Contemporary R&B music",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Songs in the Attic' (Classic Rock) in favor of an R&B/Contemporary R&B CD with unclear HTML title, and discovered this rejection was wrong, indicating I actually prefer the R&B genre over Classic Rock in this comparison.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop music",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.5,
+      "evidence": "Chose 'Playlist: The Very Best Of Air Supply' (Pop) over an ambiguous Rap/Hip-Hop CD, and later found the choice was wrong, indicating a potential preference for Pop. However, also chose 'The Best of Cranberries' (Pop) over a Rap/Hip-Hop CD and later found that choice was wrong too.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rap & Hip-Hop music",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.15,
+      "evidence": "Rejected a CD with unclear title in Rap & Hip-Hop category, and later discovered the choice was wrong, suggesting a possible dislike for that genre. However, also rejected another Rap/Hip-Hop CD with unclear title and later found that rejection was wrong too. Additionally, rejected 'Greatest Hits' (Rap & Hip-Hop; East Coast) due to unclear title and genre uncertainty, but this choice was also wrong, further weakening evidence for actual dislike of Rap & Hip-Hop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "clear album titles",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.55,
+      "evidence": "Chose 'The Best of Cranberries' with clear title over CD with HTML code title (though later found wrong), and chose 'Turn It On Again: The Hits' with clear descriptive title over ambiguous 'Here We Are Again' title. However, chose 'Hatful of Rain: Best of Del Amitri' with clear title over 'Greatest Hits' with unclear title, and this choice was wrong. Additionally, chose 'Songs in the Attic' with clear title over an R&B CD with HTML code title and found this choice was wrong, indicating title clarity is an unreliable predictor of preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "comprehensive hits compilations",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.85,
+      "evidence": "Chose 'Turn It On Again: The Hits' (Genesis hits compilation) over a landmark psychedelic rock album with unclear title, and confirmed the choice was correct after listening. The format provides a thorough, representative overview of an artist's work, aligning with preferences for complete listening experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock and Progressive Rock genres",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.45,
+      "evidence": "Selected 'Turn It On Again: The Hits' (Rock/Progressive Rock) over a Classic/Psychedelic Rock album and confirmed the choice was correct. However, chose 'Hatful of Rain: Best of Del Amitri' (described as guitar-driven rock) over a Rap/Hip-Hop compilation and found the choice was wrong. Additionally, chose 'Songs in the Attic' (Classic Rock; AOR) over an R&B CD with unclear title and found this choice was wrong, further weakening evidence for strong rock genre preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "World Music categorization as misleading indicator",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "Chose 'Hatful of Rain: Best of Del Amitri' despite its World Music categorization because its description emphasized rock sound, but this choice was wrong, indicating that relying on descriptions to override official genre categorizations can lead to incorrect decisions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "R&B and Contemporary R&B music",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Songs in the Attic' (Classic Rock) in favor of an R&B/Contemporary R&B CD with unclear HTML title, and discovered this rejection was wrong, indicating I actually prefer the R&B genre over Classic Rock in this comparison.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 17,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.44799999999999995,
+      "evidence": "After listening, I discovered my choice of 'Best of' (categorized as Alternative Rock, New Wave & Post-Punk, New Wave) was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "World Music; Europe; British Isles; Britain",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I discovered my choice was wrong and I should have preferred 'Come & See the Show: Best of Emerson Lake Palmer' (categorized as World Music; Europe; British Isles; Britain).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock anthologies/compilations",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.72,
+      "evidence": "Selected 'Ride Captain Ride: Anthology of Classics' over 'The Best of Village People' and confirmed correct; also confirmed correct choice of 'The Very Best of The Doobie Brothers' (rock-blended R&B/soul compilation) over generic Pop, showing preference extends beyond pure Classic Rock to compilations of rock-adjacent genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Dance & Electronic; Disco",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.6000000000000001,
+      "evidence": "Rejected 'The Best of Village People' (Dance & Electronic; Disco) in favor of Classic Rock, and confirmed this rejection was correct after listening, indicating dislike for Disco genre compared to Classic Rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Soundtracks; Television Soundtracks (specifically 1980s synth-pop/rock style)",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "After listening to both 'Fork In The Road' (Classic Rock; AOR) and 'Miami Vice: Music From the Television Series' (Soundtrack), I discovered my choice was wrong and should have preferred the Miami Vice soundtrack, indicating an appreciation for 1980s television soundtracks with synth-pop/rock elements.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "R&B/Soul with rock fusion (specifically blue-eyed soul/rock-blended R&B)",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.68,
+      "evidence": "After listening, confirmed choice of 'The Very Best of The Doobie Brothers' (R&B/Soul with strong, danceable rhythms and blue-eyed soul) over 'Songs i Wrote With Amy' (Pop) was correct, indicating appreciation for rock-driven R&B/soul compilations that blend rock and soul elements.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Artist compilations of rock-blended genres (e.g., 'Very Best of' collections)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.72,
+      "evidence": "Confirmed correct choice of 'The Very Best of The Doobie Brothers' compilation, reinforcing preference for anthologies/collections of artists whose sound incorporates rock elements, even when categorized under R&B/Soul.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Jazz; Vocal Jazz (especially when compared to pop/country-pop)",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "After listening, confirmed choice of 'Every Man Should Know' (Jazz; Vocal Jazz) over Taylor Swift's 'Fearless' (pop/Today's Country) was correct, indicating appreciation for jazz's rhythmic sophistication and soulful phrasing over mainstream pop-country.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Pop/Today's Country blend",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.55,
+      "evidence": "Rejected Taylor Swift's 'Fearless' (blend of pop and Today's Country) in favor of Jazz/Vocal Jazz, and confirmed this rejection was correct after listening, indicating dislike for contemporary pop-country compared to jazz.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.44799999999999995,
+      "evidence": "After listening, I discovered my choice of 'Best of' (categorized as Alternative Rock, New Wave & Post-Punk, New Wave) was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "World Music; Europe; British Isles; Britain",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I discovered my choice was wrong and I should have preferred 'Come & See the Show: Best of Emerson Lake Palmer' (categorized as World Music; Europe; British Isles; Britain).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock anthologies/compilations",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.72,
+      "evidence": "Selected 'Ride Captain Ride: Anthology of Classics' over 'The Best of Village People' and confirmed correct; also confirmed correct choice of 'The Very Best of The Doobie Brothers' (rock-blended R&B/soul compilation) over generic Pop, showing preference extends beyond pure Classic Rock to compilations of rock-adjacent genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Dance & Electronic; Disco",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.6000000000000001,
+      "evidence": "Rejected 'The Best of Village People' (Dance & Electronic; Disco) in favor of Classic Rock, and confirmed this rejection was correct after listening, indicating dislike for Disco genre compared to Classic Rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Soundtracks; Television Soundtracks (specifically 1980s synth-pop/rock style)",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "After listening to both 'Fork In The Road' (Classic Rock; AOR) and 'Miami Vice: Music From the Television Series' (Soundtrack), I discovered my choice was wrong and should have preferred the Miami Vice soundtrack, indicating an appreciation for 1980s television soundtracks with synth-pop/rock elements.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "R&B/Soul with rock fusion (specifically blue-eyed soul/rock-blended R&B)",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.68,
+      "evidence": "After listening, confirmed choice of 'The Very Best of The Doobie Brothers' (R&B/Soul with strong, danceable rhythms and blue-eyed soul) over 'Songs i Wrote With Amy' (Pop) was correct, indicating appreciation for rock-driven R&B/soul compilations that blend rock and soul elements.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Artist compilations of rock-blended genres (e.g., 'Very Best of' collections)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.72,
+      "evidence": "Confirmed correct choice of 'The Very Best of The Doobie Brothers' compilation, reinforcing preference for anthologies/collections of artists whose sound incorporates rock elements, even when categorized under R&B/Soul.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Jazz; Vocal Jazz (especially when compared to pop/country-pop)",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "After listening, confirmed choice of 'Every Man Should Know' (Jazz; Vocal Jazz) over Taylor Swift's 'Fearless' (pop/Today's Country) was correct, indicating appreciation for jazz's rhythmic sophistication and soulful phrasing over mainstream pop-country.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Pop/Today's Country blend",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.55,
+      "evidence": "Rejected Taylor Swift's 'Fearless' (blend of pop and Today's Country) in favor of Jazz/Vocal Jazz, and confirmed this rejection was correct after listening, indicating dislike for contemporary pop-country compared to jazz.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.44799999999999995,
+      "evidence": "After listening, I discovered my choice of 'Best of' (categorized as Alternative Rock, New Wave & Post-Punk, New Wave) was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "World Music; Europe; British Isles; Britain",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I discovered my choice was wrong and I should have preferred 'Come & See the Show: Best of Emerson Lake Palmer' (categorized as World Music; Europe; British Isles; Britain).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock anthologies/compilations",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.72,
+      "evidence": "Selected 'Ride Captain Ride: Anthology of Classics' over 'The Best of Village People' and confirmed correct; also confirmed correct choice of 'The Very Best of The Doobie Brothers' (rock-blended R&B/soul compilation) over generic Pop, showing preference extends beyond pure Classic Rock to compilations of rock-adjacent genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Dance & Electronic; Disco",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.6000000000000001,
+      "evidence": "Rejected 'The Best of Village People' (Dance & Electronic; Disco) in favor of Classic Rock, and confirmed this rejection was correct after listening, indicating dislike for Disco genre compared to Classic Rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Soundtracks; Television Soundtracks (specifically 1980s synth-pop/rock style)",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "After listening to both 'Fork In The Road' (Classic Rock; AOR) and 'Miami Vice: Music From the Television Series' (Soundtrack), I discovered my choice was wrong and should have preferred the Miami Vice soundtrack, indicating an appreciation for 1980s television soundtracks with synth-pop/rock elements.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "R&B/Soul with rock fusion (specifically blue-eyed soul/rock-blended R&B)",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.68,
+      "evidence": "After listening, confirmed choice of 'The Very Best of The Doobie Brothers' (R&B/Soul with strong, danceable rhythms and blue-eyed soul) over 'Songs i Wrote With Amy' (Pop) was correct, indicating appreciation for rock-driven R&B/soul compilations that blend rock and soul elements.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Artist compilations of rock-blended genres (e.g., 'Very Best of' collections)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.72,
+      "evidence": "Confirmed correct choice of 'The Very Best of The Doobie Brothers' compilation, reinforcing preference for anthologies/collections of artists whose sound incorporates rock elements, even when categorized under R&B/Soul.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Jazz; Vocal Jazz (especially when compared to pop/country-pop)",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "After listening, confirmed choice of 'Every Man Should Know' (Jazz; Vocal Jazz) over Taylor Swift's 'Fearless' (pop/Today's Country) was correct, indicating appreciation for jazz's rhythmic sophistication and soulful phrasing over mainstream pop-country.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Pop/Today's Country blend",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.55,
+      "evidence": "Rejected Taylor Swift's 'Fearless' (blend of pop and Today's Country) in favor of Jazz/Vocal Jazz, and confirmed this rejection was correct after listening, indicating dislike for contemporary pop-country compared to jazz.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 16,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

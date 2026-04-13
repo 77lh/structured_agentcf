@@ -1,0 +1,200 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Greatest Hits' (Classic Rock/AOR) was wrong, indicating a mismatch with my taste. This was reinforced by rejecting 'Double Dose' (Blues Rock) in favor of a Pop/Easy Listening album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "World Music (British Isles focus)",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "I rejected 'Greatest Hits, Vol. 1' (World Music/British Isles) initially, but my choice was wrong, suggesting I actually enjoy this genre more.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Folk music (especially Don McLean-style folk/folk-rock)",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After comparing 'The Union' (Pop) and 'The Greatest Hits - Don McLean' (Folk), I selected and confirmed enjoyment of the Folk album, which aligns with my discovered appreciation for folk-influenced music and avoids rock-oriented styles I previously mismatched with.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Easy Listening (especially melodic, accessible, non-rock styles like Liberace)",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After comparing 'Double Dose' (Blues Rock) and '16 Biggest Hits by Liberace' (Pop/Easy Listening), I selected and confirmed enjoyment of the Liberace album, which aligns with my discovered preference for melodic, non-rock genres and avoids rock-oriented styles I previously mismatched with. However, I later selected 'Golden Age of Rock 'n' Roll' (Pop; Vocal Pop) over a Disco album based on this preference, but discovered my choice was wrong, suggesting my preference for Pop/Easy Listening may be less strong or more nuanced than initially thought. After comparing 'Wanted! The Outlaws 1976-1996 20th Anniversary' (Country) and 'Liberace: The Ultimate Entertainer' (Pop/Easy Listening), I selected and confirmed enjoyment of the Liberace album, reinforcing my preference for this specific Pop/Easy Listening style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Dance & Electronic; Disco",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "I selected 'Golden Age of Rock 'n' Roll' (Pop; Vocal Pop) over 'Millennium Collection - 20th Century Masters' (Dance & Electronic; Disco) based on my stated preference for melodic pop, but discovered my choice was wrong, indicating I actually enjoy Disco more than I anticipated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Easy Listening (specifically Liberace's style)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Wanted! The Outlaws 1976-1996 20th Anniversary' (Country) and 'Liberace: The Ultimate Entertainer' (Pop/Easy Listening), I selected and confirmed enjoyment of the Liberace album, which directly matches my previously confirmed enjoyment of Liberace's music and reinforces my preference for this specific melodic, accessible Pop/Easy Listening style.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Greatest Hits' (Classic Rock/AOR) was wrong, indicating a mismatch with my taste. This was reinforced by rejecting 'Double Dose' (Blues Rock) in favor of a Pop/Easy Listening album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "World Music (British Isles focus)",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "I rejected 'Greatest Hits, Vol. 1' (World Music/British Isles) initially, but my choice was wrong, suggesting I actually enjoy this genre more.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Folk music (especially Don McLean-style folk/folk-rock)",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After comparing 'The Union' (Pop) and 'The Greatest Hits - Don McLean' (Folk), I selected and confirmed enjoyment of the Folk album, which aligns with my discovered appreciation for folk-influenced music and avoids rock-oriented styles I previously mismatched with.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Easy Listening (especially melodic, accessible, non-rock styles like Liberace)",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After comparing 'Double Dose' (Blues Rock) and '16 Biggest Hits by Liberace' (Pop/Easy Listening), I selected and confirmed enjoyment of the Liberace album, which aligns with my discovered preference for melodic, non-rock genres and avoids rock-oriented styles I previously mismatched with. However, I later selected 'Golden Age of Rock 'n' Roll' (Pop; Vocal Pop) over a Disco album based on this preference, but discovered my choice was wrong, suggesting my preference for Pop/Easy Listening may be less strong or more nuanced than initially thought. After comparing 'Wanted! The Outlaws 1976-1996 20th Anniversary' (Country) and 'Liberace: The Ultimate Entertainer' (Pop/Easy Listening), I selected and confirmed enjoyment of the Liberace album, reinforcing my preference for this specific Pop/Easy Listening style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Dance & Electronic; Disco",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "I selected 'Golden Age of Rock 'n' Roll' (Pop; Vocal Pop) over 'Millennium Collection - 20th Century Masters' (Dance & Electronic; Disco) based on my stated preference for melodic pop, but discovered my choice was wrong, indicating I actually enjoy Disco more than I anticipated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Easy Listening (specifically Liberace's style)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Wanted! The Outlaws 1976-1996 20th Anniversary' (Country) and 'Liberace: The Ultimate Entertainer' (Pop/Easy Listening), I selected and confirmed enjoyment of the Liberace album, which directly matches my previously confirmed enjoyment of Liberace's music and reinforces my preference for this specific melodic, accessible Pop/Easy Listening style.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Greatest Hits' (Classic Rock/AOR) was wrong, indicating a mismatch with my taste. This was reinforced by rejecting 'Double Dose' (Blues Rock) in favor of a Pop/Easy Listening album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "World Music (British Isles focus)",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "I rejected 'Greatest Hits, Vol. 1' (World Music/British Isles) initially, but my choice was wrong, suggesting I actually enjoy this genre more.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Folk music (especially Don McLean-style folk/folk-rock)",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After comparing 'The Union' (Pop) and 'The Greatest Hits - Don McLean' (Folk), I selected and confirmed enjoyment of the Folk album, which aligns with my discovered appreciation for folk-influenced music and avoids rock-oriented styles I previously mismatched with.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Easy Listening (especially melodic, accessible, non-rock styles like Liberace)",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After comparing 'Double Dose' (Blues Rock) and '16 Biggest Hits by Liberace' (Pop/Easy Listening), I selected and confirmed enjoyment of the Liberace album, which aligns with my discovered preference for melodic, non-rock genres and avoids rock-oriented styles I previously mismatched with. However, I later selected 'Golden Age of Rock 'n' Roll' (Pop; Vocal Pop) over a Disco album based on this preference, but discovered my choice was wrong, suggesting my preference for Pop/Easy Listening may be less strong or more nuanced than initially thought. After comparing 'Wanted! The Outlaws 1976-1996 20th Anniversary' (Country) and 'Liberace: The Ultimate Entertainer' (Pop/Easy Listening), I selected and confirmed enjoyment of the Liberace album, reinforcing my preference for this specific Pop/Easy Listening style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Dance & Electronic; Disco",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "I selected 'Golden Age of Rock 'n' Roll' (Pop; Vocal Pop) over 'Millennium Collection - 20th Century Masters' (Dance & Electronic; Disco) based on my stated preference for melodic pop, but discovered my choice was wrong, indicating I actually enjoy Disco more than I anticipated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Easy Listening (specifically Liberace's style)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Wanted! The Outlaws 1976-1996 20th Anniversary' (Country) and 'Liberace: The Ultimate Entertainer' (Pop/Easy Listening), I selected and confirmed enjoyment of the Liberace album, which directly matches my previously confirmed enjoyment of Liberace's music and reinforces my preference for this specific melodic, accessible Pop/Easy Listening style.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 11,
+  "memory_id_counter": 7,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

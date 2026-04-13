@@ -1,0 +1,84 @@
+{
+  "experiment_name": "structured_user_only",
+  "dataset": "CDs-100-user-sparse",
+  "memory_backend": "structured_user",
+  "reflection_update_mode": "text",
+  "enable_structured_retrieval": false,
+  "retrieval_topk": 3,
+  "enable_stage2_selection": false,
+  "stage2_topk": 2,
+  "stage2_scoring_mode": "heuristic",
+  "final_ranking_metrics": {
+    "recall@1": 0.2,
+    "recall@3": 0.51,
+    "recall@5": 0.69,
+    "recall@7": 0.82,
+    "recall@10": 1.0,
+    "ndcg@1": 0.2,
+    "ndcg@3": 0.3733,
+    "ndcg@5": 0.4465,
+    "ndcg@7": 0.4912,
+    "ndcg@10": 0.5453
+  },
+  "per_step_accuracy_before_optimization": [
+    0.638
+  ],
+  "per_step_accuracy_after_optimization": [
+    0.8260000000000001
+  ],
+  "per_step_accuracy_by_round": {
+    "0": {
+      "before_optimization": 0.638,
+      "after_optimization": 0.8260000000000001
+    }
+  },
+  "average_injected_memory_unit_count": 3.8363636363636364,
+  "average_injected_memory_unit_count_by_phase": {
+    "train_forward": 3.42,
+    "overall": 3.8363636363636364,
+    "train_after_optimization": 4.12,
+    "evaluation": 4.5
+  },
+  "average_prompt_length": 4041.763125258371,
+  "average_prompt_length_by_phase": {
+    "train_forward": 2649.1,
+    "overall": 4041.763125258371,
+    "train_user_reflection": 5508.254143646409,
+    "train_item_reflection": 6115.723756906077,
+    "train_user_reflection_true": 5783.664576802508,
+    "train_item_reflection_true": 3818.512539184953,
+    "train_after_optimization": 3252.556,
+    "evaluation": 4410.57
+  },
+  "proposed_edit_count": 0,
+  "accepted_edit_count": 0,
+  "rejected_edit_count": 0,
+  "operation_distribution": {
+    "ADD": 0,
+    "MERGE": 0,
+    "REVISE": 0,
+    "DELETE": 0,
+    "DECAY": 0,
+    "UNKNOWN": 0
+  },
+  "operation_distribution_proposed": {
+    "ADD": 0,
+    "MERGE": 0,
+    "REVISE": 0,
+    "DELETE": 0,
+    "DECAY": 0,
+    "UNKNOWN": 0
+  },
+  "operation_distribution_rejected": {
+    "ADD": 0,
+    "MERGE": 0,
+    "REVISE": 0,
+    "DELETE": 0,
+    "DECAY": 0,
+    "UNKNOWN": 0
+  },
+  "record_idx": 0,
+  "setting": "structured_user_only",
+  "model": "AgentCF",
+  "status": "ok"
+}

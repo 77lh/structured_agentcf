@@ -1,0 +1,335 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pyromania by Def Leppard",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.7200000000000001,
+      "evidence": "Selected it over 'He !' because it is widely regarded as an iconic, influential, and enduring album with stronger mainstream footprint and broader appeal in rock history. Confirmed correct after actual listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "1980s hard rock/glam metal albums",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.6400000000000001,
+      "evidence": "Chose 'Pyromania' (a landmark 1983 album) and confirmed enjoyment, indicating preference for this era and style over 1960s British Invasion rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "commercially successful and culturally impactful rock albums",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "Explicitly valued 'Pyromania' for its massive commercial success, broad cultural recognition, and status as a genre-defining classic.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Album-Oriented Rock (AOR) and Classic Rock compilations",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "Chose 'Yeah!' over Linda Ronstadt's folk collection because its AOR/Classic Rock categorization aligns with my preference for the polished, anthemic rock style exemplified by Pyromania, and confirmed correct after listening. However, recent experience shows AOR categorization alone doesn't guarantee preference over well-curated supergroup collections. Chose 'Retro Active' (explicitly categorized as Classic Rock/AOR) over 'Best of: Santana' and confirmed it delivers the focused AOR experience I prefer.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "high-energy, guitar-driven rock over vocal-centric folk/pop",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.7,
+      "evidence": "Rejected Linda Ronstadt's contemporary folk compilation in favor of 'Yeah!' due to preference for driving rock instrumentation and anthemic quality over emotive vocal storytelling.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "progressive rock albums with cohesive suites",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.52,
+      "evidence": "Selected a landmark progressive rock album over 'On Through The Night' based on stated preferences for album-oriented experiences, but discovered after listening that this choice was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "early Def Leppard/raw hard rock",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "Rejected 'On Through The Night' based on categorization and assumptions about its style, but actual listening revealed a preference for it over the progressive rock album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "supergroup collections with cohesive artistic statements",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "After listening, discovered that 'The Traveling Wilburys Collection' (a supergroup's complete studio albums) was preferred over a single AOR/Classic Rock album 'X', despite initial assumptions about collections being less focused.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "pop-rock supergroup collaborations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Found 'The Traveling Wilburys Collection' more enjoyable than expected, appreciating the collaborative chemistry and cohesive artistic statement across multiple albums, despite initial skepticism about collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Classic Rock/AOR compilations over guitar-centric Latin-rock collections",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.78,
+      "evidence": "Chose 'Retro Active' (Classic Rock/AOR) over 'Best of: Santana' because its categorization aligns with my preference for polished, anthemic rock, and confirmed after listening that its focused AOR experience matches my taste better than Santana's improvisational, rhythmically diverse style despite the latter's audiophile appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m12",
+      "entity_or_aspect": "focused AOR listening experiences over genre-blending compilations",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.73,
+      "evidence": "Rejected 'Best of: Santana' (blending rock, blues, and Latin influences) in favor of 'Retro Active' because my preference is specifically for the direct, big-chorus, polished AOR sound rather than improvisational guitar virtuosity or diverse rhythmic styles.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pyromania by Def Leppard",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.7200000000000001,
+      "evidence": "Selected it over 'He !' because it is widely regarded as an iconic, influential, and enduring album with stronger mainstream footprint and broader appeal in rock history. Confirmed correct after actual listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "1980s hard rock/glam metal albums",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.6400000000000001,
+      "evidence": "Chose 'Pyromania' (a landmark 1983 album) and confirmed enjoyment, indicating preference for this era and style over 1960s British Invasion rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "commercially successful and culturally impactful rock albums",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "Explicitly valued 'Pyromania' for its massive commercial success, broad cultural recognition, and status as a genre-defining classic.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Album-Oriented Rock (AOR) and Classic Rock compilations",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "Chose 'Yeah!' over Linda Ronstadt's folk collection because its AOR/Classic Rock categorization aligns with my preference for the polished, anthemic rock style exemplified by Pyromania, and confirmed correct after listening. However, recent experience shows AOR categorization alone doesn't guarantee preference over well-curated supergroup collections. Chose 'Retro Active' (explicitly categorized as Classic Rock/AOR) over 'Best of: Santana' and confirmed it delivers the focused AOR experience I prefer.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "high-energy, guitar-driven rock over vocal-centric folk/pop",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.7,
+      "evidence": "Rejected Linda Ronstadt's contemporary folk compilation in favor of 'Yeah!' due to preference for driving rock instrumentation and anthemic quality over emotive vocal storytelling.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "progressive rock albums with cohesive suites",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.52,
+      "evidence": "Selected a landmark progressive rock album over 'On Through The Night' based on stated preferences for album-oriented experiences, but discovered after listening that this choice was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "early Def Leppard/raw hard rock",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "Rejected 'On Through The Night' based on categorization and assumptions about its style, but actual listening revealed a preference for it over the progressive rock album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "supergroup collections with cohesive artistic statements",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "After listening, discovered that 'The Traveling Wilburys Collection' (a supergroup's complete studio albums) was preferred over a single AOR/Classic Rock album 'X', despite initial assumptions about collections being less focused.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "pop-rock supergroup collaborations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Found 'The Traveling Wilburys Collection' more enjoyable than expected, appreciating the collaborative chemistry and cohesive artistic statement across multiple albums, despite initial skepticism about collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Classic Rock/AOR compilations over guitar-centric Latin-rock collections",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.78,
+      "evidence": "Chose 'Retro Active' (Classic Rock/AOR) over 'Best of: Santana' because its categorization aligns with my preference for polished, anthemic rock, and confirmed after listening that its focused AOR experience matches my taste better than Santana's improvisational, rhythmically diverse style despite the latter's audiophile appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m12",
+      "entity_or_aspect": "focused AOR listening experiences over genre-blending compilations",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.73,
+      "evidence": "Rejected 'Best of: Santana' (blending rock, blues, and Latin influences) in favor of 'Retro Active' because my preference is specifically for the direct, big-chorus, polished AOR sound rather than improvisational guitar virtuosity or diverse rhythmic styles.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pyromania by Def Leppard",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.7200000000000001,
+      "evidence": "Selected it over 'He !' because it is widely regarded as an iconic, influential, and enduring album with stronger mainstream footprint and broader appeal in rock history. Confirmed correct after actual listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "1980s hard rock/glam metal albums",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.6400000000000001,
+      "evidence": "Chose 'Pyromania' (a landmark 1983 album) and confirmed enjoyment, indicating preference for this era and style over 1960s British Invasion rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "commercially successful and culturally impactful rock albums",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "Explicitly valued 'Pyromania' for its massive commercial success, broad cultural recognition, and status as a genre-defining classic.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Album-Oriented Rock (AOR) and Classic Rock compilations",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "Chose 'Yeah!' over Linda Ronstadt's folk collection because its AOR/Classic Rock categorization aligns with my preference for the polished, anthemic rock style exemplified by Pyromania, and confirmed correct after listening. However, recent experience shows AOR categorization alone doesn't guarantee preference over well-curated supergroup collections. Chose 'Retro Active' (explicitly categorized as Classic Rock/AOR) over 'Best of: Santana' and confirmed it delivers the focused AOR experience I prefer.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "high-energy, guitar-driven rock over vocal-centric folk/pop",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.7,
+      "evidence": "Rejected Linda Ronstadt's contemporary folk compilation in favor of 'Yeah!' due to preference for driving rock instrumentation and anthemic quality over emotive vocal storytelling.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "progressive rock albums with cohesive suites",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.52,
+      "evidence": "Selected a landmark progressive rock album over 'On Through The Night' based on stated preferences for album-oriented experiences, but discovered after listening that this choice was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "early Def Leppard/raw hard rock",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "Rejected 'On Through The Night' based on categorization and assumptions about its style, but actual listening revealed a preference for it over the progressive rock album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "supergroup collections with cohesive artistic statements",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "After listening, discovered that 'The Traveling Wilburys Collection' (a supergroup's complete studio albums) was preferred over a single AOR/Classic Rock album 'X', despite initial assumptions about collections being less focused.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "pop-rock supergroup collaborations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Found 'The Traveling Wilburys Collection' more enjoyable than expected, appreciating the collaborative chemistry and cohesive artistic statement across multiple albums, despite initial skepticism about collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Classic Rock/AOR compilations over guitar-centric Latin-rock collections",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.78,
+      "evidence": "Chose 'Retro Active' (Classic Rock/AOR) over 'Best of: Santana' because its categorization aligns with my preference for polished, anthemic rock, and confirmed after listening that its focused AOR experience matches my taste better than Santana's improvisational, rhythmically diverse style despite the latter's audiophile appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m12",
+      "entity_or_aspect": "focused AOR listening experiences over genre-blending compilations",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.73,
+      "evidence": "Rejected 'Best of: Santana' (blending rock, blues, and Latin influences) in favor of 'Retro Active' because my preference is specifically for the direct, big-chorus, polished AOR sound rather than improvisational guitar virtuosity or diverse rhythmic styles.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 17,
+  "memory_id_counter": 12,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

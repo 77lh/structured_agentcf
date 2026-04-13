@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits/Compilation albums when a specific studio album is available",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.52,
+      "evidence": "After choosing 'Greatest Hits, Vol. 1' over a specific studio album and finding the choice was wrong, I infer a preference for studio albums or specific works over curated compilations in this context. However, when forced to choose between a compilation and a non-musical genre, I will select the compilation if it represents an artist's work within my preferred musical genres. This preference is not absolute, as shown by my incorrect rejection of a contemporary blues album in favor of 'The Greatest Hits' compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "Rejecting 'R.E.O./T.W.O.' was incorrect, suggesting an actual preference for the Classic Rock/AOR genre or for specific artist albums over broad compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Artist-focused collections over genre mismatches",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "When choosing between a compilation from a preferred musical genre (Pop/Adult Alternative with rock sensibility) and a non-musical comedy album, I selected 'Rearviewmirror: Greatest Hits 1991-2003' because it represents Pearl Jam's specific body of work, aligning with my preference for artist-focused content within rock/pop genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Stand-Up Comedy albums",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Cheech & Chong' because it falls completely outside my expressed musical genre preferences (Classic Rock/AOR), showing a clear preference for musical content over comedy/spoken word formats.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock/Progressive Rock compilations over Pop/Oldies compilations",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.8,
+      "evidence": "Selected 'Turn It On Again: The Hits' (Rock/Progressive Rock compilation by Genesis) over 'John Denver's Greatest Hits' (Pop/Oldies compilation) due to genre alignment with rock preferences and appreciation for musical complexity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock/Psych Rock compilations over contemporary blues albums",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "Despite previously inferring a preference for specific studio albums over compilations, I incorrectly rejected a contemporary blues album in favor of 'The Greatest Hits' (Classic Rock; Psychedelic Rock compilation), indicating that when the compilation aligns strongly with my preferred genres (Classic Rock, Psychedelic Rock), I may choose it over a specific album from a less preferred genre (contemporary blues).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Contemporary blues albums",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "I incorrectly chose a Classic Rock/Psych Rock compilation over a contemporary blues album praised for authentic emotional depth and skilled guitar work, suggesting that contemporary blues does not align as strongly with my preferences as Classic Rock compilations do, despite blues being a foundational genre for rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Progressive Rock studio albums",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "After incorrectly rejecting 'Let It Flow' (Rock; Progressive; Progressive Rock) in favor of 'Q: Are We Not Men? We Are Devo', I discovered that Progressive Rock studio albums, even when not by a named artist in the description, align more strongly with my preferences than experimental punk/alternative albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Experimental Punk/Alternative Rock",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "I incorrectly chose 'Q: Are We Not Men? We Are Devo' (experimental American Punk and Alternative Rock) over a Progressive Rock album, suggesting that experimental punk/alternative does not align with my preferences as strongly as I assumed, despite its rock-adjacent nature.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits/Compilation albums when a specific studio album is available",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.52,
+      "evidence": "After choosing 'Greatest Hits, Vol. 1' over a specific studio album and finding the choice was wrong, I infer a preference for studio albums or specific works over curated compilations in this context. However, when forced to choose between a compilation and a non-musical genre, I will select the compilation if it represents an artist's work within my preferred musical genres. This preference is not absolute, as shown by my incorrect rejection of a contemporary blues album in favor of 'The Greatest Hits' compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "Rejecting 'R.E.O./T.W.O.' was incorrect, suggesting an actual preference for the Classic Rock/AOR genre or for specific artist albums over broad compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Artist-focused collections over genre mismatches",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "When choosing between a compilation from a preferred musical genre (Pop/Adult Alternative with rock sensibility) and a non-musical comedy album, I selected 'Rearviewmirror: Greatest Hits 1991-2003' because it represents Pearl Jam's specific body of work, aligning with my preference for artist-focused content within rock/pop genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Stand-Up Comedy albums",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Cheech & Chong' because it falls completely outside my expressed musical genre preferences (Classic Rock/AOR), showing a clear preference for musical content over comedy/spoken word formats.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock/Progressive Rock compilations over Pop/Oldies compilations",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.8,
+      "evidence": "Selected 'Turn It On Again: The Hits' (Rock/Progressive Rock compilation by Genesis) over 'John Denver's Greatest Hits' (Pop/Oldies compilation) due to genre alignment with rock preferences and appreciation for musical complexity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock/Psych Rock compilations over contemporary blues albums",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "Despite previously inferring a preference for specific studio albums over compilations, I incorrectly rejected a contemporary blues album in favor of 'The Greatest Hits' (Classic Rock; Psychedelic Rock compilation), indicating that when the compilation aligns strongly with my preferred genres (Classic Rock, Psychedelic Rock), I may choose it over a specific album from a less preferred genre (contemporary blues).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Contemporary blues albums",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "I incorrectly chose a Classic Rock/Psych Rock compilation over a contemporary blues album praised for authentic emotional depth and skilled guitar work, suggesting that contemporary blues does not align as strongly with my preferences as Classic Rock compilations do, despite blues being a foundational genre for rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Progressive Rock studio albums",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "After incorrectly rejecting 'Let It Flow' (Rock; Progressive; Progressive Rock) in favor of 'Q: Are We Not Men? We Are Devo', I discovered that Progressive Rock studio albums, even when not by a named artist in the description, align more strongly with my preferences than experimental punk/alternative albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Experimental Punk/Alternative Rock",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "I incorrectly chose 'Q: Are We Not Men? We Are Devo' (experimental American Punk and Alternative Rock) over a Progressive Rock album, suggesting that experimental punk/alternative does not align with my preferences as strongly as I assumed, despite its rock-adjacent nature.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits/Compilation albums when a specific studio album is available",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.52,
+      "evidence": "After choosing 'Greatest Hits, Vol. 1' over a specific studio album and finding the choice was wrong, I infer a preference for studio albums or specific works over curated compilations in this context. However, when forced to choose between a compilation and a non-musical genre, I will select the compilation if it represents an artist's work within my preferred musical genres. This preference is not absolute, as shown by my incorrect rejection of a contemporary blues album in favor of 'The Greatest Hits' compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "Rejecting 'R.E.O./T.W.O.' was incorrect, suggesting an actual preference for the Classic Rock/AOR genre or for specific artist albums over broad compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Artist-focused collections over genre mismatches",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "When choosing between a compilation from a preferred musical genre (Pop/Adult Alternative with rock sensibility) and a non-musical comedy album, I selected 'Rearviewmirror: Greatest Hits 1991-2003' because it represents Pearl Jam's specific body of work, aligning with my preference for artist-focused content within rock/pop genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Stand-Up Comedy albums",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Cheech & Chong' because it falls completely outside my expressed musical genre preferences (Classic Rock/AOR), showing a clear preference for musical content over comedy/spoken word formats.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock/Progressive Rock compilations over Pop/Oldies compilations",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.8,
+      "evidence": "Selected 'Turn It On Again: The Hits' (Rock/Progressive Rock compilation by Genesis) over 'John Denver's Greatest Hits' (Pop/Oldies compilation) due to genre alignment with rock preferences and appreciation for musical complexity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock/Psych Rock compilations over contemporary blues albums",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "Despite previously inferring a preference for specific studio albums over compilations, I incorrectly rejected a contemporary blues album in favor of 'The Greatest Hits' (Classic Rock; Psychedelic Rock compilation), indicating that when the compilation aligns strongly with my preferred genres (Classic Rock, Psychedelic Rock), I may choose it over a specific album from a less preferred genre (contemporary blues).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Contemporary blues albums",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "I incorrectly chose a Classic Rock/Psych Rock compilation over a contemporary blues album praised for authentic emotional depth and skilled guitar work, suggesting that contemporary blues does not align as strongly with my preferences as Classic Rock compilations do, despite blues being a foundational genre for rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Progressive Rock studio albums",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "After incorrectly rejecting 'Let It Flow' (Rock; Progressive; Progressive Rock) in favor of 'Q: Are We Not Men? We Are Devo', I discovered that Progressive Rock studio albums, even when not by a named artist in the description, align more strongly with my preferences than experimental punk/alternative albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Experimental Punk/Alternative Rock",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "I incorrectly chose 'Q: Are We Not Men? We Are Devo' (experimental American Punk and Alternative Rock) over a Progressive Rock album, suggesting that experimental punk/alternative does not align with my preferences as strongly as I assumed, despite its rock-adjacent nature.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 13,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

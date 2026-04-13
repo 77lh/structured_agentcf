@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock / Album-Oriented Rock (AOR) albums and compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.9,
+      "evidence": "Selected 'Their Greatest Hits' (likely Eagles) over 'Christmas Songs By Sinatra' and 'Evolver' by John Legend because Classic Rock/AOR compilations offer broad, timeless appeal, cultural impact, and year-round listening relevance. Also chose 'Sleeping With The Past Remastered' (a Classic Rock/AOR album) over 'Evolver' because the genre's hallmark anthemic, accessible qualities align with my preference for landmark, mainstream rock releases.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Seasonal/holiday-themed albums",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Christmas Songs By Sinatra' due to its narrow seasonal theme and traditional pop style, which limits year-round listening relevance compared to universally celebrated classic rock compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Best-selling/iconic compilation albums",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.9,
+      "evidence": "Chose 'Their Greatest Hits' specifically because it represents one of the best-selling albums of all time with iconic tracks, indicating a preference for CDs with enduring popularity and cultural significance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Greatest Hits compilations over concept albums",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.9,
+      "evidence": "Chose 'Greatest Hits, Vol. 2' over 'Evolver' by John Legend, and 'Greatest Hits, Vol. 1' over an ambiguous R&B/Funk album, because definitive compilations of iconic hits provide immediate, broad-based appeal, universal recognition, and mainstream accessibility, while concept albums or niche genre projects focus on cohesive artistic vision rather than widely recognized tracks.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Guitar-centric rock albums with virtuosic riffs and powerful solos",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.85,
+      "evidence": "Chose a guitar-centric Rock album over 'Disintegration' by The Cure because its focus on virtuosic riffs, powerful solos, and raw energy aligns with my preference for dynamic, instrumentally masterful music with broad, timeless appeal and year-round listening relevance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Atmospheric, melancholic concept albums in alternative/goth genres",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Disintegration' by The Cure because its cohesive artistic vision, atmospheric soundscapes, and melancholic themes represent a niche, concept-driven aesthetic that lacks the immediate, universal recognition and broad-based appeal I prefer in landmark rock releases.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Definitive 'Greatest Hits' compilations with proven tracklists",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "Selected 'Greatest Hits, Vol. 1' over an ambiguous R&B/Funk album because it delivers a proven, hit-packed tracklist with timeless, cross-generational appeal, broad listener enjoyment, and mainstream accessibility\u2014directly aligning with my preference for enduring popularity over niche or era-specific projects.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Albums with clear, recognizable titles indicating mainstream status",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.5249999999999999,
+      "evidence": "Rejected a CD with an unclear, technical HTML fragment as a title because it lacks universal recognition and suggests it does not have the landmark, best-selling status I seek in compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Remastered Classic Rock/AOR albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "Chose 'Sleeping With The Past Remastered' over 'Evolver' by John Legend because even as a remastered album rather than a 'Greatest Hits' compilation, its Classic Rock/AOR classification suggests it contains the genre's anthemic, accessible qualities and aligns with my preference for broad-based appeal and year-round listening relevance.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock / Album-Oriented Rock (AOR) albums and compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.9,
+      "evidence": "Selected 'Their Greatest Hits' (likely Eagles) over 'Christmas Songs By Sinatra' and 'Evolver' by John Legend because Classic Rock/AOR compilations offer broad, timeless appeal, cultural impact, and year-round listening relevance. Also chose 'Sleeping With The Past Remastered' (a Classic Rock/AOR album) over 'Evolver' because the genre's hallmark anthemic, accessible qualities align with my preference for landmark, mainstream rock releases.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Seasonal/holiday-themed albums",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Christmas Songs By Sinatra' due to its narrow seasonal theme and traditional pop style, which limits year-round listening relevance compared to universally celebrated classic rock compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Best-selling/iconic compilation albums",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.9,
+      "evidence": "Chose 'Their Greatest Hits' specifically because it represents one of the best-selling albums of all time with iconic tracks, indicating a preference for CDs with enduring popularity and cultural significance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Greatest Hits compilations over concept albums",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.9,
+      "evidence": "Chose 'Greatest Hits, Vol. 2' over 'Evolver' by John Legend, and 'Greatest Hits, Vol. 1' over an ambiguous R&B/Funk album, because definitive compilations of iconic hits provide immediate, broad-based appeal, universal recognition, and mainstream accessibility, while concept albums or niche genre projects focus on cohesive artistic vision rather than widely recognized tracks.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Guitar-centric rock albums with virtuosic riffs and powerful solos",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.85,
+      "evidence": "Chose a guitar-centric Rock album over 'Disintegration' by The Cure because its focus on virtuosic riffs, powerful solos, and raw energy aligns with my preference for dynamic, instrumentally masterful music with broad, timeless appeal and year-round listening relevance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Atmospheric, melancholic concept albums in alternative/goth genres",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Disintegration' by The Cure because its cohesive artistic vision, atmospheric soundscapes, and melancholic themes represent a niche, concept-driven aesthetic that lacks the immediate, universal recognition and broad-based appeal I prefer in landmark rock releases.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Definitive 'Greatest Hits' compilations with proven tracklists",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "Selected 'Greatest Hits, Vol. 1' over an ambiguous R&B/Funk album because it delivers a proven, hit-packed tracklist with timeless, cross-generational appeal, broad listener enjoyment, and mainstream accessibility\u2014directly aligning with my preference for enduring popularity over niche or era-specific projects.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Albums with clear, recognizable titles indicating mainstream status",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.5249999999999999,
+      "evidence": "Rejected a CD with an unclear, technical HTML fragment as a title because it lacks universal recognition and suggests it does not have the landmark, best-selling status I seek in compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Remastered Classic Rock/AOR albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "Chose 'Sleeping With The Past Remastered' over 'Evolver' by John Legend because even as a remastered album rather than a 'Greatest Hits' compilation, its Classic Rock/AOR classification suggests it contains the genre's anthemic, accessible qualities and aligns with my preference for broad-based appeal and year-round listening relevance.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock / Album-Oriented Rock (AOR) albums and compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.9,
+      "evidence": "Selected 'Their Greatest Hits' (likely Eagles) over 'Christmas Songs By Sinatra' and 'Evolver' by John Legend because Classic Rock/AOR compilations offer broad, timeless appeal, cultural impact, and year-round listening relevance. Also chose 'Sleeping With The Past Remastered' (a Classic Rock/AOR album) over 'Evolver' because the genre's hallmark anthemic, accessible qualities align with my preference for landmark, mainstream rock releases.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Seasonal/holiday-themed albums",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Christmas Songs By Sinatra' due to its narrow seasonal theme and traditional pop style, which limits year-round listening relevance compared to universally celebrated classic rock compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Best-selling/iconic compilation albums",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.9,
+      "evidence": "Chose 'Their Greatest Hits' specifically because it represents one of the best-selling albums of all time with iconic tracks, indicating a preference for CDs with enduring popularity and cultural significance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Greatest Hits compilations over concept albums",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.9,
+      "evidence": "Chose 'Greatest Hits, Vol. 2' over 'Evolver' by John Legend, and 'Greatest Hits, Vol. 1' over an ambiguous R&B/Funk album, because definitive compilations of iconic hits provide immediate, broad-based appeal, universal recognition, and mainstream accessibility, while concept albums or niche genre projects focus on cohesive artistic vision rather than widely recognized tracks.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Guitar-centric rock albums with virtuosic riffs and powerful solos",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.85,
+      "evidence": "Chose a guitar-centric Rock album over 'Disintegration' by The Cure because its focus on virtuosic riffs, powerful solos, and raw energy aligns with my preference for dynamic, instrumentally masterful music with broad, timeless appeal and year-round listening relevance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Atmospheric, melancholic concept albums in alternative/goth genres",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Disintegration' by The Cure because its cohesive artistic vision, atmospheric soundscapes, and melancholic themes represent a niche, concept-driven aesthetic that lacks the immediate, universal recognition and broad-based appeal I prefer in landmark rock releases.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Definitive 'Greatest Hits' compilations with proven tracklists",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "Selected 'Greatest Hits, Vol. 1' over an ambiguous R&B/Funk album because it delivers a proven, hit-packed tracklist with timeless, cross-generational appeal, broad listener enjoyment, and mainstream accessibility\u2014directly aligning with my preference for enduring popularity over niche or era-specific projects.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Albums with clear, recognizable titles indicating mainstream status",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.5249999999999999,
+      "evidence": "Rejected a CD with an unclear, technical HTML fragment as a title because it lacks universal recognition and suggests it does not have the landmark, best-selling status I seek in compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Remastered Classic Rock/AOR albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "Chose 'Sleeping With The Past Remastered' over 'Evolver' by John Legend because even as a remastered album rather than a 'Greatest Hits' compilation, its Classic Rock/AOR classification suggests it contains the genre's anthemic, accessible qualities and aligns with my preference for broad-based appeal and year-round listening relevance.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

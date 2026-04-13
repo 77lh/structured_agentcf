@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Vocal Pop",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'All-Time Greatest Hits' was wrong, indicating I do not prefer this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Blues; Contemporary Blues",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "My correct choice of 'Grace Potter & The Nocturnals' (Adult Alternative, which can incorporate blues influences) supports a continued preference for blues-infused contemporary styles, but in a more polished, accessible form rather than raw or revivalist approaches.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.4,
+      "evidence": "While I previously preferred 'Talk Is Cheap' (Classic Rock/AOR), my rejection of 'Joe Dirt - Music From The Motion Picture' (also Classic Rock/AOR) suggests my preference for this genre may be narrower or more conditional than initially thought, possibly limited to specific sub-styles rather than the category broadly.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Garage-rock revival; contemporary raw energy; blues-infused pop hooks",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.8,
+      "evidence": "After listening, I discovered my choice of 'El Camino' (a 2011 garage-rock revival album) was wrong, indicating I do not prefer this specific contemporary sound despite its raw, energetic description. My incorrect rejection of the similar 2011 album in this comparison confirms this dislike extends to albums blending raw garage-rock energy with blues-infused pop hooks.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Adult Alternative",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.4800000000000001,
+      "evidence": "After comparing 'Joe Dirt - Music From The Motion Picture' (Classic Rock/AOR) and 'Grace Potter & The Nocturnals' (Pop/Adult Alternative), I selected and confirmed my preference for the latter, as its melodic, polished Adult Alternative style aligns with my aversion to raw, high-energy rock while incorporating accessible pop sensibilities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Punk; Alternative Rock; intellectually provocative styles",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "After discovering my choice was wrong, I realized I actually enjoy 'Q: Are We Not Men? We Are Devo' despite its punk energy and intellectual provocation, indicating an appreciation for inventive, quirky, and challenging alternative rock that I previously underestimated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Compilation albums; 'Best of' collections",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "After discovering my choice of 'Disintegration' was wrong, I realized I actually enjoy 'Playlist: The Very Best Of The Jeff Healey Band', indicating an appreciation for compilation albums and 'best of' collections despite previously assuming I preferred cohesive artistic statements over standalone hits.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Vocal Pop",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'All-Time Greatest Hits' was wrong, indicating I do not prefer this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Blues; Contemporary Blues",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "My correct choice of 'Grace Potter & The Nocturnals' (Adult Alternative, which can incorporate blues influences) supports a continued preference for blues-infused contemporary styles, but in a more polished, accessible form rather than raw or revivalist approaches.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.4,
+      "evidence": "While I previously preferred 'Talk Is Cheap' (Classic Rock/AOR), my rejection of 'Joe Dirt - Music From The Motion Picture' (also Classic Rock/AOR) suggests my preference for this genre may be narrower or more conditional than initially thought, possibly limited to specific sub-styles rather than the category broadly.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Garage-rock revival; contemporary raw energy; blues-infused pop hooks",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.8,
+      "evidence": "After listening, I discovered my choice of 'El Camino' (a 2011 garage-rock revival album) was wrong, indicating I do not prefer this specific contemporary sound despite its raw, energetic description. My incorrect rejection of the similar 2011 album in this comparison confirms this dislike extends to albums blending raw garage-rock energy with blues-infused pop hooks.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Adult Alternative",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.4800000000000001,
+      "evidence": "After comparing 'Joe Dirt - Music From The Motion Picture' (Classic Rock/AOR) and 'Grace Potter & The Nocturnals' (Pop/Adult Alternative), I selected and confirmed my preference for the latter, as its melodic, polished Adult Alternative style aligns with my aversion to raw, high-energy rock while incorporating accessible pop sensibilities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Punk; Alternative Rock; intellectually provocative styles",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "After discovering my choice was wrong, I realized I actually enjoy 'Q: Are We Not Men? We Are Devo' despite its punk energy and intellectual provocation, indicating an appreciation for inventive, quirky, and challenging alternative rock that I previously underestimated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Compilation albums; 'Best of' collections",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "After discovering my choice of 'Disintegration' was wrong, I realized I actually enjoy 'Playlist: The Very Best Of The Jeff Healey Band', indicating an appreciation for compilation albums and 'best of' collections despite previously assuming I preferred cohesive artistic statements over standalone hits.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Vocal Pop",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'All-Time Greatest Hits' was wrong, indicating I do not prefer this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Blues; Contemporary Blues",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "My correct choice of 'Grace Potter & The Nocturnals' (Adult Alternative, which can incorporate blues influences) supports a continued preference for blues-infused contemporary styles, but in a more polished, accessible form rather than raw or revivalist approaches.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.4,
+      "evidence": "While I previously preferred 'Talk Is Cheap' (Classic Rock/AOR), my rejection of 'Joe Dirt - Music From The Motion Picture' (also Classic Rock/AOR) suggests my preference for this genre may be narrower or more conditional than initially thought, possibly limited to specific sub-styles rather than the category broadly.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Garage-rock revival; contemporary raw energy; blues-infused pop hooks",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.8,
+      "evidence": "After listening, I discovered my choice of 'El Camino' (a 2011 garage-rock revival album) was wrong, indicating I do not prefer this specific contemporary sound despite its raw, energetic description. My incorrect rejection of the similar 2011 album in this comparison confirms this dislike extends to albums blending raw garage-rock energy with blues-infused pop hooks.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Adult Alternative",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.4800000000000001,
+      "evidence": "After comparing 'Joe Dirt - Music From The Motion Picture' (Classic Rock/AOR) and 'Grace Potter & The Nocturnals' (Pop/Adult Alternative), I selected and confirmed my preference for the latter, as its melodic, polished Adult Alternative style aligns with my aversion to raw, high-energy rock while incorporating accessible pop sensibilities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Punk; Alternative Rock; intellectually provocative styles",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "After discovering my choice was wrong, I realized I actually enjoy 'Q: Are We Not Men? We Are Devo' despite its punk energy and intellectual provocation, indicating an appreciation for inventive, quirky, and challenging alternative rock that I previously underestimated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Compilation albums; 'Best of' collections",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "After discovering my choice of 'Disintegration' was wrong, I realized I actually enjoy 'Playlist: The Very Best Of The Jeff Healey Band', indicating an appreciation for compilation albums and 'best of' collections despite previously assuming I preferred cohesive artistic statements over standalone hits.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

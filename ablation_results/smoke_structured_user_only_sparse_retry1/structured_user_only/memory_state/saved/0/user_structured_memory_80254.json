@@ -1,0 +1,173 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My listening is fundamentally defined by a pursuit of authentic, immersive live energy from iconic rock acts, where the in-the-moment performance is paramount",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My listening is fundamentally defined by a pursuit of authentic, immersive live energy from iconic rock acts, where the in-the-moment performance is paramount.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "This now explicitly includes classic rock and Album-Oriented Rock (AOR) live concerts, which value for their narrative-driven song structures and atmospheric depth, capturing a band's vital concert essence",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This now explicitly includes classic rock and Album-Oriented Rock (AOR) live concerts, which I value for their narrative-driven song structures and atmospheric depth, capturing a band's vital concert essence.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "My past preference for the intricate complexity of progressive rock remains, but is joined by this appreciation for classic rock's live power",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My past preference for the intricate complexity of progressive rock remains, but is joined by this appreciation for classic rock's live power.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "strongly mainstream pop and have a pronounced aversion to studio-based compilations, which lack raw vitality and a cohesive narrative",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I strongly dislike mainstream pop and have a pronounced aversion to studio-based compilations, which lack raw vitality and a cohesive narrative.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "This aversion extends firmly to country music compilations and the 'Today's Country' genre, which find completely outside my interests",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This aversion extends firmly to country music compilations and the 'Today's Country' genre, which I find completely outside my interests.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "generally albums that prioritize technical virtuosity over cohesive songwriting",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I generally avoid albums that prioritize technical virtuosity over cohesive songwriting.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My listening is fundamentally defined by a pursuit of authentic, immersive live energy from iconic rock acts, where the in-the-moment performance is paramount",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My listening is fundamentally defined by a pursuit of authentic, immersive live energy from iconic rock acts, where the in-the-moment performance is paramount.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "This now explicitly includes classic rock and Album-Oriented Rock (AOR) live concerts, which value for their narrative-driven song structures and atmospheric depth, capturing a band's vital concert essence",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This now explicitly includes classic rock and Album-Oriented Rock (AOR) live concerts, which I value for their narrative-driven song structures and atmospheric depth, capturing a band's vital concert essence.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "My past preference for the intricate complexity of progressive rock remains, but is joined by this appreciation for classic rock's live power",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My past preference for the intricate complexity of progressive rock remains, but is joined by this appreciation for classic rock's live power.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "strongly mainstream pop and have a pronounced aversion to studio-based compilations, which lack raw vitality and a cohesive narrative",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I strongly dislike mainstream pop and have a pronounced aversion to studio-based compilations, which lack raw vitality and a cohesive narrative.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "This aversion extends firmly to country music compilations and the 'Today's Country' genre, which find completely outside my interests",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This aversion extends firmly to country music compilations and the 'Today's Country' genre, which I find completely outside my interests.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "generally albums that prioritize technical virtuosity over cohesive songwriting",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I generally avoid albums that prioritize technical virtuosity over cohesive songwriting.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My listening is fundamentally defined by a pursuit of authentic, immersive live energy from iconic rock acts, where the in-the-moment performance is paramount",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My listening is fundamentally defined by a pursuit of authentic, immersive live energy from iconic rock acts, where the in-the-moment performance is paramount.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "This now explicitly includes classic rock and Album-Oriented Rock (AOR) live concerts, which value for their narrative-driven song structures and atmospheric depth, capturing a band's vital concert essence",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This now explicitly includes classic rock and Album-Oriented Rock (AOR) live concerts, which I value for their narrative-driven song structures and atmospheric depth, capturing a band's vital concert essence.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "My past preference for the intricate complexity of progressive rock remains, but is joined by this appreciation for classic rock's live power",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My past preference for the intricate complexity of progressive rock remains, but is joined by this appreciation for classic rock's live power.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "strongly mainstream pop and have a pronounced aversion to studio-based compilations, which lack raw vitality and a cohesive narrative",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I strongly dislike mainstream pop and have a pronounced aversion to studio-based compilations, which lack raw vitality and a cohesive narrative.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "This aversion extends firmly to country music compilations and the 'Today's Country' genre, which find completely outside my interests",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This aversion extends firmly to country music compilations and the 'Today's Country' genre, which I find completely outside my interests.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "generally albums that prioritize technical virtuosity over cohesive songwriting",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I generally avoid albums that prioritize technical virtuosity over cohesive songwriting.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 23,
+  "last_raw_text": "My listening is fundamentally defined by a pursuit of authentic, immersive live energy from iconic rock acts, where the in-the-moment performance is paramount. This now explicitly includes classic rock and Album-Oriented Rock (AOR) live concerts, which I value for their narrative-driven song structures and atmospheric depth, capturing a band's vital concert essence. My past preference for the intricate complexity of progressive rock remains, but is joined by this appreciation for classic rock's live power. I strongly dislike mainstream pop and have a pronounced aversion to studio-based compilations, which lack raw vitality and a cohesive narrative. This aversion extends firmly to country music compilations and the 'Today's Country' genre, which I find completely outside my interests. I generally avoid albums that prioritize technical virtuosity over cohesive songwriting."
+}

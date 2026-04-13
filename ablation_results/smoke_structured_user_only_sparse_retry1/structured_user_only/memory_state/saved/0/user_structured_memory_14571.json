@@ -1,0 +1,146 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "My newfound appreciation includes the raw, expressive power of Contemporary Blues, valuing its direct emotional delivery and riff-driven intensity, which previously misunderstood",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My newfound appreciation includes the raw, expressive power of Contemporary Blues, valuing its direct emotional delivery and riff-driven intensity, which I previously misunderstood.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "My longstanding musical affinity remains rooted in the rich, production-centric sounds of early-1970s soul and R&B, including Southern Soul and Norman Whitfield's sophisticated, psychedelic-edged funk",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My longstanding musical affinity remains rooted in the rich, production-centric sounds of early-1970s soul and R&B, including Southern Soul and Norman Whitfield's sophisticated, psychedelic-edged funk.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "cherish intricate arrangements, assertive vocals, and the profound stylistic resonance of complete historical collections from storied studios Motown",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I cherish intricate arrangements, assertive vocals, and the profound stylistic resonance of complete historical collections from storied studios like Motown.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "consistently drawn to stylistically complex genres Baroque Pop for their era-defined niche appeal",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I am consistently drawn to stylistically complex genres like Baroque Pop for their era-defined niche appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "straightforward, hook-driven pop compilations and vocal-centric soft rock ballads from the early 1970s that prioritize melodic simplicity over rhythmic drive or textural depth, as well as mainstream adult-contemporary pop-soul from later decades",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I dislike straightforward, hook-driven pop compilations and vocal-centric soft rock ballads from the early 1970s that prioritize melodic simplicity over rhythmic drive or textural depth, as well as mainstream adult-contemporary pop-soul from later decades.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "My newfound appreciation includes the raw, expressive power of Contemporary Blues, valuing its direct emotional delivery and riff-driven intensity, which previously misunderstood",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My newfound appreciation includes the raw, expressive power of Contemporary Blues, valuing its direct emotional delivery and riff-driven intensity, which I previously misunderstood.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "My longstanding musical affinity remains rooted in the rich, production-centric sounds of early-1970s soul and R&B, including Southern Soul and Norman Whitfield's sophisticated, psychedelic-edged funk",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My longstanding musical affinity remains rooted in the rich, production-centric sounds of early-1970s soul and R&B, including Southern Soul and Norman Whitfield's sophisticated, psychedelic-edged funk.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "cherish intricate arrangements, assertive vocals, and the profound stylistic resonance of complete historical collections from storied studios Motown",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I cherish intricate arrangements, assertive vocals, and the profound stylistic resonance of complete historical collections from storied studios like Motown.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "consistently drawn to stylistically complex genres Baroque Pop for their era-defined niche appeal",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I am consistently drawn to stylistically complex genres like Baroque Pop for their era-defined niche appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "straightforward, hook-driven pop compilations and vocal-centric soft rock ballads from the early 1970s that prioritize melodic simplicity over rhythmic drive or textural depth, as well as mainstream adult-contemporary pop-soul from later decades",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I dislike straightforward, hook-driven pop compilations and vocal-centric soft rock ballads from the early 1970s that prioritize melodic simplicity over rhythmic drive or textural depth, as well as mainstream adult-contemporary pop-soul from later decades.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "My newfound appreciation includes the raw, expressive power of Contemporary Blues, valuing its direct emotional delivery and riff-driven intensity, which previously misunderstood",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My newfound appreciation includes the raw, expressive power of Contemporary Blues, valuing its direct emotional delivery and riff-driven intensity, which I previously misunderstood.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "My longstanding musical affinity remains rooted in the rich, production-centric sounds of early-1970s soul and R&B, including Southern Soul and Norman Whitfield's sophisticated, psychedelic-edged funk",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My longstanding musical affinity remains rooted in the rich, production-centric sounds of early-1970s soul and R&B, including Southern Soul and Norman Whitfield's sophisticated, psychedelic-edged funk.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "cherish intricate arrangements, assertive vocals, and the profound stylistic resonance of complete historical collections from storied studios Motown",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I cherish intricate arrangements, assertive vocals, and the profound stylistic resonance of complete historical collections from storied studios like Motown.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "consistently drawn to stylistically complex genres Baroque Pop for their era-defined niche appeal",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I am consistently drawn to stylistically complex genres like Baroque Pop for their era-defined niche appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "straightforward, hook-driven pop compilations and vocal-centric soft rock ballads from the early 1970s that prioritize melodic simplicity over rhythmic drive or textural depth, as well as mainstream adult-contemporary pop-soul from later decades",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I dislike straightforward, hook-driven pop compilations and vocal-centric soft rock ballads from the early 1970s that prioritize melodic simplicity over rhythmic drive or textural depth, as well as mainstream adult-contemporary pop-soul from later decades.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 24,
+  "last_raw_text": "My newfound appreciation includes the raw, expressive power of Contemporary Blues, valuing its direct emotional delivery and riff-driven intensity, which I previously misunderstood. My longstanding musical affinity remains rooted in the rich, production-centric sounds of early-1970s soul and R&B, including Southern Soul and Norman Whitfield's sophisticated, psychedelic-edged funk. I cherish intricate arrangements, assertive vocals, and the profound stylistic resonance of complete historical collections from storied studios like Motown. I am consistently drawn to stylistically complex genres like Baroque Pop for their era-defined niche appeal. I dislike straightforward, hook-driven pop compilations and vocal-centric soft rock ballads from the early 1970s that prioritize melodic simplicity over rhythmic drive or textural depth, as well as mainstream adult-contemporary pop-soul from later decades."
+}

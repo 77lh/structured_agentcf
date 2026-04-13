@@ -1,0 +1,200 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Dance & Electronic; Trance",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'In Search of Sunrise 2' was wrong, indicating a dislike for this genre despite its iconic status.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I realized I should have chosen 'Invisible Touch', suggesting a preference for this genre over trance/electronic.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "R&B; Soul; Blue-Eyed Soul",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "After listening to 'Home' and discovering my choice of 'Alice Cooper Classicks' was wrong, I realized I actually enjoy R&B, Soul, and Blue-Eyed Soul music more than I expected based on my previous rock preference. After comparing and choosing 'Motown 1980's 1: 20th Century Masters' over a British World Music album, and confirming my choice was correct after listening, I demonstrated a preference for 1980s Motown/R&B/Soul music, even when categorized under Dance & Electronic/Disco.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Blues; Raw/Expressive Blues; Soulful Blues",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "After comparing and choosing a raw, expressive blues album over 'Van Lear Rose' (Country), and confirming my choice was correct after listening, I demonstrated a preference for blues music with passionate vocal performances and authentic emotional delivery, which aligns with my established taste for R&B and Soul.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "R&B; Funk",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.85,
+      "evidence": "After comparing and choosing 'Something Special' (R&B; Funk) over 'The Long Black Veil' (World Music; Europe; British Isles; Britain), and confirming my choice was correct after listening, I demonstrated a preference for R&B and Funk music, which aligns with my established taste for soulful, rhythmic, and emotionally expressive music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "World Music; Europe; British Isles; Britain",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "After rejecting 'The Long Black Veil' (World Music; Europe; British Isles; Britain) in favor of 'Something Special' (R&B; Funk), and confirming my choice was correct after listening, I demonstrated a consistent dislike for British world music, as I previously chose Motown over a similar genre.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Dance & Electronic; Trance",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'In Search of Sunrise 2' was wrong, indicating a dislike for this genre despite its iconic status.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I realized I should have chosen 'Invisible Touch', suggesting a preference for this genre over trance/electronic.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "R&B; Soul; Blue-Eyed Soul",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "After listening to 'Home' and discovering my choice of 'Alice Cooper Classicks' was wrong, I realized I actually enjoy R&B, Soul, and Blue-Eyed Soul music more than I expected based on my previous rock preference. After comparing and choosing 'Motown 1980's 1: 20th Century Masters' over a British World Music album, and confirming my choice was correct after listening, I demonstrated a preference for 1980s Motown/R&B/Soul music, even when categorized under Dance & Electronic/Disco.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Blues; Raw/Expressive Blues; Soulful Blues",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "After comparing and choosing a raw, expressive blues album over 'Van Lear Rose' (Country), and confirming my choice was correct after listening, I demonstrated a preference for blues music with passionate vocal performances and authentic emotional delivery, which aligns with my established taste for R&B and Soul.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "R&B; Funk",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.85,
+      "evidence": "After comparing and choosing 'Something Special' (R&B; Funk) over 'The Long Black Veil' (World Music; Europe; British Isles; Britain), and confirming my choice was correct after listening, I demonstrated a preference for R&B and Funk music, which aligns with my established taste for soulful, rhythmic, and emotionally expressive music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "World Music; Europe; British Isles; Britain",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "After rejecting 'The Long Black Veil' (World Music; Europe; British Isles; Britain) in favor of 'Something Special' (R&B; Funk), and confirming my choice was correct after listening, I demonstrated a consistent dislike for British world music, as I previously chose Motown over a similar genre.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Dance & Electronic; Trance",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'In Search of Sunrise 2' was wrong, indicating a dislike for this genre despite its iconic status.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I realized I should have chosen 'Invisible Touch', suggesting a preference for this genre over trance/electronic.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "R&B; Soul; Blue-Eyed Soul",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "After listening to 'Home' and discovering my choice of 'Alice Cooper Classicks' was wrong, I realized I actually enjoy R&B, Soul, and Blue-Eyed Soul music more than I expected based on my previous rock preference. After comparing and choosing 'Motown 1980's 1: 20th Century Masters' over a British World Music album, and confirming my choice was correct after listening, I demonstrated a preference for 1980s Motown/R&B/Soul music, even when categorized under Dance & Electronic/Disco.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Blues; Raw/Expressive Blues; Soulful Blues",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "After comparing and choosing a raw, expressive blues album over 'Van Lear Rose' (Country), and confirming my choice was correct after listening, I demonstrated a preference for blues music with passionate vocal performances and authentic emotional delivery, which aligns with my established taste for R&B and Soul.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "R&B; Funk",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.85,
+      "evidence": "After comparing and choosing 'Something Special' (R&B; Funk) over 'The Long Black Veil' (World Music; Europe; British Isles; Britain), and confirming my choice was correct after listening, I demonstrated a preference for R&B and Funk music, which aligns with my established taste for soulful, rhythmic, and emotionally expressive music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "World Music; Europe; British Isles; Britain",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "After rejecting 'The Long Black Veil' (World Music; Europe; British Isles; Britain) in favor of 'Something Special' (R&B; Funk), and confirming my choice was correct after listening, I demonstrated a consistent dislike for British world music, as I previously chose Motown over a similar genre.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 10,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

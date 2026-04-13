@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.9,
+      "evidence": "After listening, I discovered my choice of 'Greatest Hits' was wrong, and I rejected 'Through The Past, Darkly Big Hits Vol. 2' for the same reason, confirming my dislike for broad, commercially curated compilations. This was reinforced by rejecting 'Heartwarming Gospel: 18 Greatest Hits' because its compilation format contradicts my preference for cohesive albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Progressive Rock/Metal (e.g., Rush)",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for the complex, niche style of 'A Show of Hands' over the safer 'Greatest Hits' compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music (specifically focused regional/cultural explorations like British Isles music)",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "I correctly chose 'Face the Music' over a hits compilation, confirming I enjoy niche, culturally deep albums that offer specialized listening experiences. I also chose 'Face the Music' over 'Emergency' (R&B/Funk) because its World Music category suggests a focused, culturally immersive album that matches my preference for depth and specialization.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music (specifically focused regional/cultural explorations like British Isles music) over broadly popular mainstream genres like R&B/Funk",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.8,
+      "evidence": "I chose 'Face the Music' (World Music; Europe; British Isles; Britain) over 'Emergency' (R&B; Funk) because the former promises a niche, culturally deep exploration while the latter's genre is broadly popular and commercially significant, not guaranteeing the specialized experience I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "culturally specific, niche albums over broadly popular mainstream genres",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "I rejected 'Emergency' (R&B/Funk) in favor of 'Face the Music' (World Music; British Isles) because the former is associated with mainstream appeal while the latter offers specialized cultural depth. This was reinforced by rejecting 'Discovery' (Pop; Euro Pop) for similar mainstream commercial characteristics.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Album-Oriented Rock (AOR) and Classic Rock albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.85,
+      "evidence": "I chose 'Against the Wind' (Classic Rock; AOR) over 'Discovery' (Pop; Euro Pop; French Pop) because AOR emphasizes cohesive albums meant for deeper engagement and specialized listening, aligning with my preference for non-mainstream, album-focused experiences over broadly popular commercial genres. This preference was confirmed by choosing 'Homo Erraticus 5.1 Mi Media Book' (Classic Rock) over a hits compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop and Euro Pop genres",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "I rejected 'Discovery' (Pop; Euro Pop; French Pop) because its genres are inherently broad, commercially driven, and mainstream, lacking the niche cultural depth and specialized listening experience I prefer.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "specialized/deluxe album formats (e.g., media books, surround sound editions)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "I chose 'Homo Erraticus 5.1 Mi Media Book' over 'Heartwarming Gospel: 18 Greatest Hits' because the specialized '5.1 Mi Media Book' format indicates a deluxe, immersive edition that aligns with my preference for non-mainstream, album-focused listening experiences.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.9,
+      "evidence": "After listening, I discovered my choice of 'Greatest Hits' was wrong, and I rejected 'Through The Past, Darkly Big Hits Vol. 2' for the same reason, confirming my dislike for broad, commercially curated compilations. This was reinforced by rejecting 'Heartwarming Gospel: 18 Greatest Hits' because its compilation format contradicts my preference for cohesive albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Progressive Rock/Metal (e.g., Rush)",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for the complex, niche style of 'A Show of Hands' over the safer 'Greatest Hits' compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music (specifically focused regional/cultural explorations like British Isles music)",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "I correctly chose 'Face the Music' over a hits compilation, confirming I enjoy niche, culturally deep albums that offer specialized listening experiences. I also chose 'Face the Music' over 'Emergency' (R&B/Funk) because its World Music category suggests a focused, culturally immersive album that matches my preference for depth and specialization.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music (specifically focused regional/cultural explorations like British Isles music) over broadly popular mainstream genres like R&B/Funk",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.8,
+      "evidence": "I chose 'Face the Music' (World Music; Europe; British Isles; Britain) over 'Emergency' (R&B; Funk) because the former promises a niche, culturally deep exploration while the latter's genre is broadly popular and commercially significant, not guaranteeing the specialized experience I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "culturally specific, niche albums over broadly popular mainstream genres",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "I rejected 'Emergency' (R&B/Funk) in favor of 'Face the Music' (World Music; British Isles) because the former is associated with mainstream appeal while the latter offers specialized cultural depth. This was reinforced by rejecting 'Discovery' (Pop; Euro Pop) for similar mainstream commercial characteristics.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Album-Oriented Rock (AOR) and Classic Rock albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.85,
+      "evidence": "I chose 'Against the Wind' (Classic Rock; AOR) over 'Discovery' (Pop; Euro Pop; French Pop) because AOR emphasizes cohesive albums meant for deeper engagement and specialized listening, aligning with my preference for non-mainstream, album-focused experiences over broadly popular commercial genres. This preference was confirmed by choosing 'Homo Erraticus 5.1 Mi Media Book' (Classic Rock) over a hits compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop and Euro Pop genres",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "I rejected 'Discovery' (Pop; Euro Pop; French Pop) because its genres are inherently broad, commercially driven, and mainstream, lacking the niche cultural depth and specialized listening experience I prefer.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "specialized/deluxe album formats (e.g., media books, surround sound editions)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "I chose 'Homo Erraticus 5.1 Mi Media Book' over 'Heartwarming Gospel: 18 Greatest Hits' because the specialized '5.1 Mi Media Book' format indicates a deluxe, immersive edition that aligns with my preference for non-mainstream, album-focused listening experiences.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.9,
+      "evidence": "After listening, I discovered my choice of 'Greatest Hits' was wrong, and I rejected 'Through The Past, Darkly Big Hits Vol. 2' for the same reason, confirming my dislike for broad, commercially curated compilations. This was reinforced by rejecting 'Heartwarming Gospel: 18 Greatest Hits' because its compilation format contradicts my preference for cohesive albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Progressive Rock/Metal (e.g., Rush)",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for the complex, niche style of 'A Show of Hands' over the safer 'Greatest Hits' compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music (specifically focused regional/cultural explorations like British Isles music)",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "I correctly chose 'Face the Music' over a hits compilation, confirming I enjoy niche, culturally deep albums that offer specialized listening experiences. I also chose 'Face the Music' over 'Emergency' (R&B/Funk) because its World Music category suggests a focused, culturally immersive album that matches my preference for depth and specialization.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music (specifically focused regional/cultural explorations like British Isles music) over broadly popular mainstream genres like R&B/Funk",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.8,
+      "evidence": "I chose 'Face the Music' (World Music; Europe; British Isles; Britain) over 'Emergency' (R&B; Funk) because the former promises a niche, culturally deep exploration while the latter's genre is broadly popular and commercially significant, not guaranteeing the specialized experience I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "culturally specific, niche albums over broadly popular mainstream genres",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "I rejected 'Emergency' (R&B/Funk) in favor of 'Face the Music' (World Music; British Isles) because the former is associated with mainstream appeal while the latter offers specialized cultural depth. This was reinforced by rejecting 'Discovery' (Pop; Euro Pop) for similar mainstream commercial characteristics.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Album-Oriented Rock (AOR) and Classic Rock albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.85,
+      "evidence": "I chose 'Against the Wind' (Classic Rock; AOR) over 'Discovery' (Pop; Euro Pop; French Pop) because AOR emphasizes cohesive albums meant for deeper engagement and specialized listening, aligning with my preference for non-mainstream, album-focused experiences over broadly popular commercial genres. This preference was confirmed by choosing 'Homo Erraticus 5.1 Mi Media Book' (Classic Rock) over a hits compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop and Euro Pop genres",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "I rejected 'Discovery' (Pop; Euro Pop; French Pop) because its genres are inherently broad, commercially driven, and mainstream, lacking the niche cultural depth and specialized listening experience I prefer.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "specialized/deluxe album formats (e.g., media books, surround sound editions)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "I chose 'Homo Erraticus 5.1 Mi Media Book' over 'Heartwarming Gospel: 18 Greatest Hits' because the specialized '5.1 Mi Media Book' format indicates a deluxe, immersive edition that aligns with my preference for non-mainstream, album-focused listening experiences.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

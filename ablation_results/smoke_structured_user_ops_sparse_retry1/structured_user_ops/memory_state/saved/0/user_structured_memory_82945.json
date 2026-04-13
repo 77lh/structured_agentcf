@@ -1,0 +1,200 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Oldies",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.95,
+      "evidence": "After listening, I discovered my choice of 'Dr. Hook - Greatest Hooks' was wrong, indicating a dislike for this genre. Confirmed by rejecting 'Carry On' (Pop) AND by discovering my rejection of 'Time Of My Life' (Pop) was incorrect. Further confirmed by correctly rejecting 'Young Love' (Pop/Adult Alternative) in favor of raw East Coast hip-hop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal; Pop Metal",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for 'Amaryllis' and its genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Def Leppard (Pop categorization)",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.52,
+      "evidence": "After listening to 'Def Leppard' and discovering my choice was wrong, I found I dislike this particular pop-oriented presentation by a rock-associated artist.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Stone Sour (band)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.6000000000000001,
+      "evidence": "Correctly chose and enjoyed 'House of Gold & Bones Part One' by Stone Sour, confirming preference for their metal/alternative metal style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Blues Rock (guitar-centric)",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Double Dose' was wrong, indicating a dislike for raw, guitar-centric Blues Rock despite its technical musicianship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Raw East Coast Hip-Hop (lyrical depth, authentic energy)",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Young Love' (Pop/Adult Alternative) against raw East Coast hip-hop and choosing the latter, confirmed correct upon listening. The hip-hop album's prioritization of lyrical depth over mainstream pop accessibility, authentic gritty energy, and opposition to pop aligns with my established preferences and dislikes.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Oldies",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.95,
+      "evidence": "After listening, I discovered my choice of 'Dr. Hook - Greatest Hooks' was wrong, indicating a dislike for this genre. Confirmed by rejecting 'Carry On' (Pop) AND by discovering my rejection of 'Time Of My Life' (Pop) was incorrect. Further confirmed by correctly rejecting 'Young Love' (Pop/Adult Alternative) in favor of raw East Coast hip-hop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal; Pop Metal",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for 'Amaryllis' and its genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Def Leppard (Pop categorization)",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.52,
+      "evidence": "After listening to 'Def Leppard' and discovering my choice was wrong, I found I dislike this particular pop-oriented presentation by a rock-associated artist.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Stone Sour (band)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.6000000000000001,
+      "evidence": "Correctly chose and enjoyed 'House of Gold & Bones Part One' by Stone Sour, confirming preference for their metal/alternative metal style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Blues Rock (guitar-centric)",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Double Dose' was wrong, indicating a dislike for raw, guitar-centric Blues Rock despite its technical musicianship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Raw East Coast Hip-Hop (lyrical depth, authentic energy)",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Young Love' (Pop/Adult Alternative) against raw East Coast hip-hop and choosing the latter, confirmed correct upon listening. The hip-hop album's prioritization of lyrical depth over mainstream pop accessibility, authentic gritty energy, and opposition to pop aligns with my established preferences and dislikes.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Oldies",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.95,
+      "evidence": "After listening, I discovered my choice of 'Dr. Hook - Greatest Hooks' was wrong, indicating a dislike for this genre. Confirmed by rejecting 'Carry On' (Pop) AND by discovering my rejection of 'Time Of My Life' (Pop) was incorrect. Further confirmed by correctly rejecting 'Young Love' (Pop/Adult Alternative) in favor of raw East Coast hip-hop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal; Pop Metal",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for 'Amaryllis' and its genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Def Leppard (Pop categorization)",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.52,
+      "evidence": "After listening to 'Def Leppard' and discovering my choice was wrong, I found I dislike this particular pop-oriented presentation by a rock-associated artist.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Stone Sour (band)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.6000000000000001,
+      "evidence": "Correctly chose and enjoyed 'House of Gold & Bones Part One' by Stone Sour, confirming preference for their metal/alternative metal style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Blues Rock (guitar-centric)",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Double Dose' was wrong, indicating a dislike for raw, guitar-centric Blues Rock despite its technical musicianship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Raw East Coast Hip-Hop (lyrical depth, authentic energy)",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Young Love' (Pop/Adult Alternative) against raw East Coast hip-hop and choosing the latter, confirmed correct upon listening. The hip-hop album's prioritization of lyrical depth over mainstream pop accessibility, authentic gritty energy, and opposition to pop aligns with my established preferences and dislikes.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 12,
+  "memory_id_counter": 7,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

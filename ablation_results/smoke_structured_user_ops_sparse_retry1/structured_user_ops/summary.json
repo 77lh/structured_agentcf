@@ -1,0 +1,81 @@
+{
+  "experiment_name": "structured_user_ops",
+  "dataset": "CDs-100-user-sparse",
+  "memory_backend": "structured_user",
+  "reflection_update_mode": "structured_user_ops",
+  "enable_structured_retrieval": false,
+  "retrieval_topk": 3,
+  "enable_stage2_selection": false,
+  "stage2_topk": 2,
+  "stage2_scoring_mode": "heuristic",
+  "final_ranking_metrics": {
+    "recall@1": 0.15,
+    "recall@3": 0.47,
+    "recall@5": 0.66,
+    "recall@7": 0.81,
+    "recall@10": 0.99,
+    "ndcg@1": 0.15,
+    "ndcg@3": 0.3349,
+    "ndcg@5": 0.4132,
+    "ndcg@7": 0.4648,
+    "ndcg@10": 0.5185
+  },
+  "per_step_accuracy_before_optimization": [
+    0.558
+  ],
+  "per_step_accuracy_after_optimization": [
+    0.87
+  ],
+  "per_step_accuracy_by_round": {
+    "0": {
+      "before_optimization": 0.558,
+      "after_optimization": 0.87
+    }
+  },
+  "average_injected_memory_unit_count": 5.694545454545454,
+  "average_injected_memory_unit_count_by_phase": {
+    "train_forward": 4.544,
+    "overall": 5.694545454545454,
+    "train_after_optimization": 6.164,
+    "evaluation": 9.1
+  },
+  "average_prompt_length": 4198.1567885666245,
+  "average_prompt_length_by_phase": {
+    "train_forward": 2847.676,
+    "overall": 4198.1567885666245,
+    "train_user_reflection": 5304.733031674208,
+    "train_item_reflection": 6175.723981900453,
+    "train_user_reflection_true": 5799.240143369176,
+    "train_item_reflection_true": 3956.4032258064517,
+    "train_after_optimization": 3346.064,
+    "evaluation": 5277.03
+  },
+  "proposed_edit_count": 1586,
+  "accepted_edit_count": 1464,
+  "rejected_edit_count": 122,
+  "operation_distribution": {
+    "ADD": 811,
+    "MERGE": 1,
+    "REVISE": 413,
+    "DELETE": 0,
+    "DECAY": 239,
+    "UNKNOWN": 0
+  },
+  "operation_distribution_proposed": {
+    "ADD": 817,
+    "MERGE": 1,
+    "REVISE": 529,
+    "DELETE": 0,
+    "DECAY": 239,
+    "UNKNOWN": 0
+  },
+  "operation_distribution_rejected": {
+    "ADD": 6,
+    "MERGE": 0,
+    "REVISE": 116,
+    "DELETE": 0,
+    "DECAY": 0,
+    "UNKNOWN": 0
+  },
+  "record_idx": 0
+}

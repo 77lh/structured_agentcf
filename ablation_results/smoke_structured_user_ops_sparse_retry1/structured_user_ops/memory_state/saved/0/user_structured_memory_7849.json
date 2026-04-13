@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to '1962-1966' (The Beatles compilation), I discovered my choice was wrong, indicating I don't actually prefer this genre despite its historical significance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.35,
+      "evidence": "I rejected 'Christopher Cross' initially but discovered my choice was wrong, suggesting I might prefer this softer pop/adult contemporary style over classic rock/British invasion, but my recent choice of a vibrant Pop CD over R&B/Funk was also wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "R&B; Funk",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "After choosing a vibrant Pop CD over 'Rags To Rufus' (R&B/Funk) and discovering my choice was wrong, I likely have an affinity for R&B/Funk. This was confirmed when I correctly chose 'Greatest Hits' (R&B/Funk) over 'Reimagines Gershwin', and further reinforced when I chose Janis Joplin's music\u2014which shares R&B/soul influences\u2014over smoother AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Blues-influenced Hard Rock; Guitar-driven Rock",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "I correctly chose 'Led Zeppelin II' (blues-influenced hard rock) over 'Fuse' (Country), and this preference was reinforced when I correctly chose 'Janis Joplin Greatest Hits' (blues-soaked, soulful rock) over 'Streetlights'. Both choices confirm my appreciation for blues-influenced rock with R&B roots and passionate vocal delivery.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "I rejected 'Fuse' (Country) in favor of 'Led Zeppelin II', and this choice was confirmed correct after listening. This suggests Country music does not align with my musical preferences, particularly given my discovered leanings toward R&B/Funk and blues-influenced rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Orchestral Jazz; Adult Contemporary; Disney-style reinterpretations",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "I rejected 'Reimagines Gershwin' (orchestral jazz/adult contemporary with Disney association) in favor of 'Greatest Hits' (R&B/Funk), and this choice was confirmed correct after listening. This suggests sophisticated, orchestral reinterpretations do not align with my preferences for rhythm-driven genres like R&B/Funk.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Blues-soaked, Soulful Rock; Raw, Emotive Vocals",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "I correctly chose 'Janis Joplin Greatest Hits' (Classic Rock; AOR) over 'Streetlights' (Classic Rock; AOR) because Joplin's raw, blues-soaked, soulful rock with strong R&B and psychedelic influences aligns with my established affinity for R&B/Funk and blues-influenced hard rock. Her powerful, emotive vocals and rhythm-conscious sound match my demonstrated preferences.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to '1962-1966' (The Beatles compilation), I discovered my choice was wrong, indicating I don't actually prefer this genre despite its historical significance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.35,
+      "evidence": "I rejected 'Christopher Cross' initially but discovered my choice was wrong, suggesting I might prefer this softer pop/adult contemporary style over classic rock/British invasion, but my recent choice of a vibrant Pop CD over R&B/Funk was also wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "R&B; Funk",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "After choosing a vibrant Pop CD over 'Rags To Rufus' (R&B/Funk) and discovering my choice was wrong, I likely have an affinity for R&B/Funk. This was confirmed when I correctly chose 'Greatest Hits' (R&B/Funk) over 'Reimagines Gershwin', and further reinforced when I chose Janis Joplin's music\u2014which shares R&B/soul influences\u2014over smoother AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Blues-influenced Hard Rock; Guitar-driven Rock",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "I correctly chose 'Led Zeppelin II' (blues-influenced hard rock) over 'Fuse' (Country), and this preference was reinforced when I correctly chose 'Janis Joplin Greatest Hits' (blues-soaked, soulful rock) over 'Streetlights'. Both choices confirm my appreciation for blues-influenced rock with R&B roots and passionate vocal delivery.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "I rejected 'Fuse' (Country) in favor of 'Led Zeppelin II', and this choice was confirmed correct after listening. This suggests Country music does not align with my musical preferences, particularly given my discovered leanings toward R&B/Funk and blues-influenced rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Orchestral Jazz; Adult Contemporary; Disney-style reinterpretations",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "I rejected 'Reimagines Gershwin' (orchestral jazz/adult contemporary with Disney association) in favor of 'Greatest Hits' (R&B/Funk), and this choice was confirmed correct after listening. This suggests sophisticated, orchestral reinterpretations do not align with my preferences for rhythm-driven genres like R&B/Funk.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Blues-soaked, Soulful Rock; Raw, Emotive Vocals",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "I correctly chose 'Janis Joplin Greatest Hits' (Classic Rock; AOR) over 'Streetlights' (Classic Rock; AOR) because Joplin's raw, blues-soaked, soulful rock with strong R&B and psychedelic influences aligns with my established affinity for R&B/Funk and blues-influenced hard rock. Her powerful, emotive vocals and rhythm-conscious sound match my demonstrated preferences.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to '1962-1966' (The Beatles compilation), I discovered my choice was wrong, indicating I don't actually prefer this genre despite its historical significance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.35,
+      "evidence": "I rejected 'Christopher Cross' initially but discovered my choice was wrong, suggesting I might prefer this softer pop/adult contemporary style over classic rock/British invasion, but my recent choice of a vibrant Pop CD over R&B/Funk was also wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "R&B; Funk",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "After choosing a vibrant Pop CD over 'Rags To Rufus' (R&B/Funk) and discovering my choice was wrong, I likely have an affinity for R&B/Funk. This was confirmed when I correctly chose 'Greatest Hits' (R&B/Funk) over 'Reimagines Gershwin', and further reinforced when I chose Janis Joplin's music\u2014which shares R&B/soul influences\u2014over smoother AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Blues-influenced Hard Rock; Guitar-driven Rock",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "I correctly chose 'Led Zeppelin II' (blues-influenced hard rock) over 'Fuse' (Country), and this preference was reinforced when I correctly chose 'Janis Joplin Greatest Hits' (blues-soaked, soulful rock) over 'Streetlights'. Both choices confirm my appreciation for blues-influenced rock with R&B roots and passionate vocal delivery.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "I rejected 'Fuse' (Country) in favor of 'Led Zeppelin II', and this choice was confirmed correct after listening. This suggests Country music does not align with my musical preferences, particularly given my discovered leanings toward R&B/Funk and blues-influenced rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Orchestral Jazz; Adult Contemporary; Disney-style reinterpretations",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "I rejected 'Reimagines Gershwin' (orchestral jazz/adult contemporary with Disney association) in favor of 'Greatest Hits' (R&B/Funk), and this choice was confirmed correct after listening. This suggests sophisticated, orchestral reinterpretations do not align with my preferences for rhythm-driven genres like R&B/Funk.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Blues-soaked, Soulful Rock; Raw, Emotive Vocals",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "I correctly chose 'Janis Joplin Greatest Hits' (Classic Rock; AOR) over 'Streetlights' (Classic Rock; AOR) because Joplin's raw, blues-soaked, soulful rock with strong R&B and psychedelic influences aligns with my established affinity for R&B/Funk and blues-influenced hard rock. Her powerful, emotive vocals and rhythm-conscious sound match my demonstrated preferences.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 13,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

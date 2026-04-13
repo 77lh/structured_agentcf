@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "World Music compilations from Britain specifically",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "Selected 'Greatest Hits, Vol. 1' (World Music from Britain) over '70s Greatest Hits' (Pop) based on its description emphasizing curated quality and cultural richness, but found the actual listening experience disappointing. However, this disappointment appears specific to British World Music, not all World Music compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Greatest Hits compilations from rock/pop traditions",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "Rejected '70s Greatest Hits' initially due to lack of descriptive detail compared to the World Music option, but discovered it would have been the better choice after listening to both. Confirmed by selecting 'Tom Petty & The Heartbreakers: Greatest Hits' over 'Tapestry' and finding it provided a satisfying, engaging listen. However, this preference for greatest hits compilations from rock/pop traditions may not apply to all Classic Rock compilations, as demonstrated by the disappointing experience with '1970-1975: You Can Make Me Dance, Sing Or Anything...'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock/AOR albums with thematic cohesion",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.65,
+      "evidence": "Selected 'Hotel California' over 'Tapestry' based on its AOR designation suggesting curated artistry and cultural weight, but found the actual listening experience disappointing compared to expectations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop/Adult Contemporary albums with personal songwriting",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.45,
+      "evidence": "Rejected 'Tapestry' initially due to categorization resembling previous disappointing World Music choice, but discovered it would have been the better choice after listening to both 'Hotel California' and 'Tapestry'. However, this preference is conditional and may not apply when comparing against greatest hits compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "World Music compilations with detailed descriptions",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "After choosing 'Greatest Hits - Chapter One' over a World Music compilation based on past patterns, discovered the World Music compilation was actually better upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop/Vocal Pop greatest hits compilations",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "Chose 'Greatest Hits - Chapter One' (Pop; Vocal Pop) over a World Music compilation based on past patterns, but found the actual listening experience disappointing compared to the World Music option.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Greatest Hits compilations over singular studio albums when in comparison mode",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "Selected 'Tom Petty & The Heartbreakers: Greatest Hits' over 'Tapestry' based on revealed preference for proven hits compilations from rock/pop tradition, and confirmed this was the correct choice after listening to both. However, this preference for greatest hits compilations over singular studio albums is not absolute, as demonstrated by the disappointing experience with '1970-1975: You Can Make Me Dance, Sing Or Anything...' compared to 'Ripcord'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Today's Country albums",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.7,
+      "evidence": "Selected '1970-1975: You Can Make Me Dance, Sing Or Anything...' (Classic Rock compilation) over 'Ripcord' (Country; Today's Country) based on established genre preferences, but discovered after listening that 'Ripcord' provided a more satisfying experience than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Classic Rock compilations with vague time period descriptions",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.75,
+      "evidence": "Selected '1970-1975: You Can Make Me Dance, Sing Or Anything...' over 'Ripcord' based on its Classic Rock categorization and compilation format, but found the actual listening experience disappointing compared to the Country album, suggesting that not all Classic Rock compilations with descriptive time periods deliver satisfying experiences.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "World Music compilations from Britain specifically",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "Selected 'Greatest Hits, Vol. 1' (World Music from Britain) over '70s Greatest Hits' (Pop) based on its description emphasizing curated quality and cultural richness, but found the actual listening experience disappointing. However, this disappointment appears specific to British World Music, not all World Music compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Greatest Hits compilations from rock/pop traditions",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "Rejected '70s Greatest Hits' initially due to lack of descriptive detail compared to the World Music option, but discovered it would have been the better choice after listening to both. Confirmed by selecting 'Tom Petty & The Heartbreakers: Greatest Hits' over 'Tapestry' and finding it provided a satisfying, engaging listen. However, this preference for greatest hits compilations from rock/pop traditions may not apply to all Classic Rock compilations, as demonstrated by the disappointing experience with '1970-1975: You Can Make Me Dance, Sing Or Anything...'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock/AOR albums with thematic cohesion",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.65,
+      "evidence": "Selected 'Hotel California' over 'Tapestry' based on its AOR designation suggesting curated artistry and cultural weight, but found the actual listening experience disappointing compared to expectations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop/Adult Contemporary albums with personal songwriting",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.45,
+      "evidence": "Rejected 'Tapestry' initially due to categorization resembling previous disappointing World Music choice, but discovered it would have been the better choice after listening to both 'Hotel California' and 'Tapestry'. However, this preference is conditional and may not apply when comparing against greatest hits compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "World Music compilations with detailed descriptions",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "After choosing 'Greatest Hits - Chapter One' over a World Music compilation based on past patterns, discovered the World Music compilation was actually better upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop/Vocal Pop greatest hits compilations",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "Chose 'Greatest Hits - Chapter One' (Pop; Vocal Pop) over a World Music compilation based on past patterns, but found the actual listening experience disappointing compared to the World Music option.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Greatest Hits compilations over singular studio albums when in comparison mode",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "Selected 'Tom Petty & The Heartbreakers: Greatest Hits' over 'Tapestry' based on revealed preference for proven hits compilations from rock/pop tradition, and confirmed this was the correct choice after listening to both. However, this preference for greatest hits compilations over singular studio albums is not absolute, as demonstrated by the disappointing experience with '1970-1975: You Can Make Me Dance, Sing Or Anything...' compared to 'Ripcord'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Today's Country albums",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.7,
+      "evidence": "Selected '1970-1975: You Can Make Me Dance, Sing Or Anything...' (Classic Rock compilation) over 'Ripcord' (Country; Today's Country) based on established genre preferences, but discovered after listening that 'Ripcord' provided a more satisfying experience than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Classic Rock compilations with vague time period descriptions",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.75,
+      "evidence": "Selected '1970-1975: You Can Make Me Dance, Sing Or Anything...' over 'Ripcord' based on its Classic Rock categorization and compilation format, but found the actual listening experience disappointing compared to the Country album, suggesting that not all Classic Rock compilations with descriptive time periods deliver satisfying experiences.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "World Music compilations from Britain specifically",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "Selected 'Greatest Hits, Vol. 1' (World Music from Britain) over '70s Greatest Hits' (Pop) based on its description emphasizing curated quality and cultural richness, but found the actual listening experience disappointing. However, this disappointment appears specific to British World Music, not all World Music compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Greatest Hits compilations from rock/pop traditions",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "Rejected '70s Greatest Hits' initially due to lack of descriptive detail compared to the World Music option, but discovered it would have been the better choice after listening to both. Confirmed by selecting 'Tom Petty & The Heartbreakers: Greatest Hits' over 'Tapestry' and finding it provided a satisfying, engaging listen. However, this preference for greatest hits compilations from rock/pop traditions may not apply to all Classic Rock compilations, as demonstrated by the disappointing experience with '1970-1975: You Can Make Me Dance, Sing Or Anything...'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock/AOR albums with thematic cohesion",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.65,
+      "evidence": "Selected 'Hotel California' over 'Tapestry' based on its AOR designation suggesting curated artistry and cultural weight, but found the actual listening experience disappointing compared to expectations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop/Adult Contemporary albums with personal songwriting",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.45,
+      "evidence": "Rejected 'Tapestry' initially due to categorization resembling previous disappointing World Music choice, but discovered it would have been the better choice after listening to both 'Hotel California' and 'Tapestry'. However, this preference is conditional and may not apply when comparing against greatest hits compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "World Music compilations with detailed descriptions",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "After choosing 'Greatest Hits - Chapter One' over a World Music compilation based on past patterns, discovered the World Music compilation was actually better upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop/Vocal Pop greatest hits compilations",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "Chose 'Greatest Hits - Chapter One' (Pop; Vocal Pop) over a World Music compilation based on past patterns, but found the actual listening experience disappointing compared to the World Music option.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Greatest Hits compilations over singular studio albums when in comparison mode",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "Selected 'Tom Petty & The Heartbreakers: Greatest Hits' over 'Tapestry' based on revealed preference for proven hits compilations from rock/pop tradition, and confirmed this was the correct choice after listening to both. However, this preference for greatest hits compilations over singular studio albums is not absolute, as demonstrated by the disappointing experience with '1970-1975: You Can Make Me Dance, Sing Or Anything...' compared to 'Ripcord'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Today's Country albums",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.7,
+      "evidence": "Selected '1970-1975: You Can Make Me Dance, Sing Or Anything...' (Classic Rock compilation) over 'Ripcord' (Country; Today's Country) based on established genre preferences, but discovered after listening that 'Ripcord' provided a more satisfying experience than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Classic Rock compilations with vague time period descriptions",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.75,
+      "evidence": "Selected '1970-1975: You Can Make Me Dance, Sing Or Anything...' over 'Ripcord' based on its Classic Rock categorization and compilation format, but found the actual listening experience disappointing compared to the Country album, suggesting that not all Classic Rock compilations with descriptive time periods deliver satisfying experiences.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 17,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

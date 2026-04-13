@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Country music",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.24499999999999997,
+      "evidence": "After listening, I found 'Spring Break...Checkin' Out' less satisfying than expected, indicating a potential mismatch with the genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Dance & Electronic; Disco music",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.27999999999999997,
+      "evidence": "After listening, I found 'Shadow Dancing' more enjoyable than anticipated, suggesting a latent preference for this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "New Wave & Post-Punk music",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Powerslave' (categorized as Alternative Rock; New Wave & Post-Punk; New Wave), I found it less satisfying than expected, indicating a mismatch with these genres despite initial assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Oldies; Doo Wop music",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.9,
+      "evidence": "After listening to 'Greatest Hits, Vol. 02' and confirming my choice of 'Here At Last: The Bee Gees...Live', my preference for nostalgic pop styles (Pop; Oldies) is strongly established. This was further reinforced by choosing 'Valotte' (Pop) over an R&B album and confirming my preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Oldies; Baroque Pop music",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.95,
+      "evidence": "After listening to 'Here At Last: The Bee Gees...Live' (categorized as Pop; Oldies; Baroque Pop), I confirmed my choice was correct, strengthening my preference for nostalgic pop styles with sophisticated arrangements. This was further validated by choosing and enjoying 'Odessa' (also categorized as Pop; Oldies; Baroque Pop). Additionally, I chose 'Valotte' (categorized as Pop) over 'Here, My Dear' (R&B; Classic R&B) and confirmed my preference for nostalgic pop styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock; Psychedelic Rock music",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "I rejected 'Jimi Hendrix, Axis: Bold As Love' based on my previous dislike of 'Powerslave' and confirmed this genre mismatch aligns with my preferences against intense guitar-driven rock styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Baroque Pop music with orchestral arrangements and nostalgic tone",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.85,
+      "evidence": "After listening to 'Odessa' (categorized as Pop; Oldies; Baroque Pop) and confirming my choice was correct, I reinforced my preference for Baroque Pop's sophisticated, orchestral arrangements combined with nostalgic Oldies elements.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "experimental or niche Pop albums without clear nostalgic or Baroque elements",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "I rejected 'Dangerously Close' (described as a unified artistic statement in experimental/niche Pop) in favor of 'Odessa', confirming that experimental Pop without explicit Oldies or Baroque Pop components does not align with my established preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "1980s melodic pop with nostalgic undertones",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.75,
+      "evidence": "After choosing 'Valotte' (Julian Lennon's 1984 pop album) over 'Here, My Dear' (R&B) and confirming my choice was correct, I demonstrated a preference for 1980s melodic pop with nostalgic qualities that align with my established taste for accessible, nostalgic pop styles.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Country music",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.24499999999999997,
+      "evidence": "After listening, I found 'Spring Break...Checkin' Out' less satisfying than expected, indicating a potential mismatch with the genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Dance & Electronic; Disco music",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.27999999999999997,
+      "evidence": "After listening, I found 'Shadow Dancing' more enjoyable than anticipated, suggesting a latent preference for this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "New Wave & Post-Punk music",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Powerslave' (categorized as Alternative Rock; New Wave & Post-Punk; New Wave), I found it less satisfying than expected, indicating a mismatch with these genres despite initial assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Oldies; Doo Wop music",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.9,
+      "evidence": "After listening to 'Greatest Hits, Vol. 02' and confirming my choice of 'Here At Last: The Bee Gees...Live', my preference for nostalgic pop styles (Pop; Oldies) is strongly established. This was further reinforced by choosing 'Valotte' (Pop) over an R&B album and confirming my preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Oldies; Baroque Pop music",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.95,
+      "evidence": "After listening to 'Here At Last: The Bee Gees...Live' (categorized as Pop; Oldies; Baroque Pop), I confirmed my choice was correct, strengthening my preference for nostalgic pop styles with sophisticated arrangements. This was further validated by choosing and enjoying 'Odessa' (also categorized as Pop; Oldies; Baroque Pop). Additionally, I chose 'Valotte' (categorized as Pop) over 'Here, My Dear' (R&B; Classic R&B) and confirmed my preference for nostalgic pop styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock; Psychedelic Rock music",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "I rejected 'Jimi Hendrix, Axis: Bold As Love' based on my previous dislike of 'Powerslave' and confirmed this genre mismatch aligns with my preferences against intense guitar-driven rock styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Baroque Pop music with orchestral arrangements and nostalgic tone",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.85,
+      "evidence": "After listening to 'Odessa' (categorized as Pop; Oldies; Baroque Pop) and confirming my choice was correct, I reinforced my preference for Baroque Pop's sophisticated, orchestral arrangements combined with nostalgic Oldies elements.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "experimental or niche Pop albums without clear nostalgic or Baroque elements",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "I rejected 'Dangerously Close' (described as a unified artistic statement in experimental/niche Pop) in favor of 'Odessa', confirming that experimental Pop without explicit Oldies or Baroque Pop components does not align with my established preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "1980s melodic pop with nostalgic undertones",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.75,
+      "evidence": "After choosing 'Valotte' (Julian Lennon's 1984 pop album) over 'Here, My Dear' (R&B) and confirming my choice was correct, I demonstrated a preference for 1980s melodic pop with nostalgic qualities that align with my established taste for accessible, nostalgic pop styles.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Country music",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.24499999999999997,
+      "evidence": "After listening, I found 'Spring Break...Checkin' Out' less satisfying than expected, indicating a potential mismatch with the genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Dance & Electronic; Disco music",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.27999999999999997,
+      "evidence": "After listening, I found 'Shadow Dancing' more enjoyable than anticipated, suggesting a latent preference for this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "New Wave & Post-Punk music",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Powerslave' (categorized as Alternative Rock; New Wave & Post-Punk; New Wave), I found it less satisfying than expected, indicating a mismatch with these genres despite initial assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Oldies; Doo Wop music",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.9,
+      "evidence": "After listening to 'Greatest Hits, Vol. 02' and confirming my choice of 'Here At Last: The Bee Gees...Live', my preference for nostalgic pop styles (Pop; Oldies) is strongly established. This was further reinforced by choosing 'Valotte' (Pop) over an R&B album and confirming my preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Oldies; Baroque Pop music",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.95,
+      "evidence": "After listening to 'Here At Last: The Bee Gees...Live' (categorized as Pop; Oldies; Baroque Pop), I confirmed my choice was correct, strengthening my preference for nostalgic pop styles with sophisticated arrangements. This was further validated by choosing and enjoying 'Odessa' (also categorized as Pop; Oldies; Baroque Pop). Additionally, I chose 'Valotte' (categorized as Pop) over 'Here, My Dear' (R&B; Classic R&B) and confirmed my preference for nostalgic pop styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock; Psychedelic Rock music",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "I rejected 'Jimi Hendrix, Axis: Bold As Love' based on my previous dislike of 'Powerslave' and confirmed this genre mismatch aligns with my preferences against intense guitar-driven rock styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Baroque Pop music with orchestral arrangements and nostalgic tone",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.85,
+      "evidence": "After listening to 'Odessa' (categorized as Pop; Oldies; Baroque Pop) and confirming my choice was correct, I reinforced my preference for Baroque Pop's sophisticated, orchestral arrangements combined with nostalgic Oldies elements.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "experimental or niche Pop albums without clear nostalgic or Baroque elements",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "I rejected 'Dangerously Close' (described as a unified artistic statement in experimental/niche Pop) in favor of 'Odessa', confirming that experimental Pop without explicit Oldies or Baroque Pop components does not align with my established preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "1980s melodic pop with nostalgic undertones",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.75,
+      "evidence": "After choosing 'Valotte' (Julian Lennon's 1984 pop album) over 'Here, My Dear' (R&B) and confirming my choice was correct, I demonstrated a preference for 1980s melodic pop with nostalgic qualities that align with my established taste for accessible, nostalgic pop styles.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 18,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

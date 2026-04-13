@@ -1,0 +1,146 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "My recent enjoyment of 'The Best of Canned Heat' solidifies my appreciation for foundational, direct, and riff-driven genres Electric Blues, which provide the raw energy and clear structures that are core to my taste",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent enjoyment of 'The Very Best of Canned Heat' solidifies my appreciation for foundational, direct, and riff-driven genres like Electric Blues, which provide the raw energy and clear structures that are core to my taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "This complements my established preference for the direct, modern aesthetic of Alternative Rock, New Wave, and Post-Punk, as well as my past enjoyment of definitive classic rock from bands like The Rolling Stones",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my established preference for the direct, modern aesthetic of Alternative Rock, New Wave, and Post-Punk, as well as my past enjoyment of definitive classic rock from bands like The Rolling Stones.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "continue to progressive and psychedelic rock for their complexity",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I continue to dislike progressive and psychedelic rock for their complexity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "generally disinclined toward R&B, Funk, and soul-influenced pop (as exemplified by Adele's '25'), finding them lacking the rock-derived energy seek",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I am generally disinclined toward R&B, Funk, and soul-influenced pop (as exemplified by Adele's '25'), finding them lacking the rock-derived energy I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "also have no interest in classical music focused on historical structural innovation",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also have no interest in classical music focused on historical structural innovation.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "My recent enjoyment of 'The Best of Canned Heat' solidifies my appreciation for foundational, direct, and riff-driven genres Electric Blues, which provide the raw energy and clear structures that are core to my taste",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent enjoyment of 'The Very Best of Canned Heat' solidifies my appreciation for foundational, direct, and riff-driven genres like Electric Blues, which provide the raw energy and clear structures that are core to my taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "This complements my established preference for the direct, modern aesthetic of Alternative Rock, New Wave, and Post-Punk, as well as my past enjoyment of definitive classic rock from bands like The Rolling Stones",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my established preference for the direct, modern aesthetic of Alternative Rock, New Wave, and Post-Punk, as well as my past enjoyment of definitive classic rock from bands like The Rolling Stones.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "continue to progressive and psychedelic rock for their complexity",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I continue to dislike progressive and psychedelic rock for their complexity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "generally disinclined toward R&B, Funk, and soul-influenced pop (as exemplified by Adele's '25'), finding them lacking the rock-derived energy seek",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I am generally disinclined toward R&B, Funk, and soul-influenced pop (as exemplified by Adele's '25'), finding them lacking the rock-derived energy I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "also have no interest in classical music focused on historical structural innovation",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also have no interest in classical music focused on historical structural innovation.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "My recent enjoyment of 'The Best of Canned Heat' solidifies my appreciation for foundational, direct, and riff-driven genres Electric Blues, which provide the raw energy and clear structures that are core to my taste",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent enjoyment of 'The Very Best of Canned Heat' solidifies my appreciation for foundational, direct, and riff-driven genres like Electric Blues, which provide the raw energy and clear structures that are core to my taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "This complements my established preference for the direct, modern aesthetic of Alternative Rock, New Wave, and Post-Punk, as well as my past enjoyment of definitive classic rock from bands like The Rolling Stones",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my established preference for the direct, modern aesthetic of Alternative Rock, New Wave, and Post-Punk, as well as my past enjoyment of definitive classic rock from bands like The Rolling Stones.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "continue to progressive and psychedelic rock for their complexity",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I continue to dislike progressive and psychedelic rock for their complexity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "generally disinclined toward R&B, Funk, and soul-influenced pop (as exemplified by Adele's '25'), finding them lacking the rock-derived energy seek",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I am generally disinclined toward R&B, Funk, and soul-influenced pop (as exemplified by Adele's '25'), finding them lacking the rock-derived energy I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "also have no interest in classical music focused on historical structural innovation",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also have no interest in classical music focused on historical structural innovation.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 23,
+  "last_raw_text": "My recent enjoyment of 'The Very Best of Canned Heat' solidifies my appreciation for foundational, direct, and riff-driven genres like Electric Blues, which provide the raw energy and clear structures that are core to my taste. This complements my established preference for the direct, modern aesthetic of Alternative Rock, New Wave, and Post-Punk, as well as my past enjoyment of definitive classic rock from bands like The Rolling Stones. I continue to dislike progressive and psychedelic rock for their complexity. I am generally disinclined toward R&B, Funk, and soul-influenced pop (as exemplified by Adele's '25'), finding them lacking the rock-derived energy I seek. I also have no interest in classical music focused on historical structural innovation."
+}

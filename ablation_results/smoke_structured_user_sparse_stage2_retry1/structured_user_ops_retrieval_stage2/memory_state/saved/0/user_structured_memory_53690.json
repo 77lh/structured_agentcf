@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "compilation albums",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.68,
+      "evidence": "After listening to 'Greatest Hits', I discovered my choice was wrong, and after rejecting a World Music compilation in favor of 'My Head Is An Animal' only to find that choice was also wrong, I have stronger evidence that I may not enjoy compilation albums as much as expected. I also chose 'Ultimate Santana' over 'The Essential Aerosmith' and confirmed my choice was correct, reinforcing my dislike for compilation albums. However, I just rejected 'Greatest Hits' (a compilation) in favor of a Country Rock studio album and found that choice wrong, which paradoxically suggests compilations might not be as universally disliked as I thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "pop music on CD",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "I rejected 'Native' initially but discovered my choice was wrong, indicating I may actually enjoy pop CDs more than I assumed based on genre stereotypes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music compilations",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "I rejected a celebrated, curated World Music compilation in favor of 'My Head Is An Animal', but discovered my choice was wrong, indicating I may actually enjoy such culturally rich, regionally-focused collections more than I assumed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Alternative Rock/Indie Rock studio albums",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.5599999999999999,
+      "evidence": "I chose 'My Head Is An Animal' (Alternative Rock/Indie Rock) over a World Music compilation, but discovered my choice was wrong, suggesting I may not enjoy this specific genre as much as I expected despite its potential pop sensibility.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Blues/Electric Blues compilations",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "I chose 'Ultimate Santana' (Blues/Electric Blues compilation) over 'The Essential Aerosmith' (Metal compilation) and confirmed my choice was correct, indicating I may enjoy blues compilations more than metal compilations, possibly due to their pop crossover appeal and stylistic diversity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Metal compilations",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.8,
+      "evidence": "I rejected 'The Essential Aerosmith' (Metal compilation) in favor of 'Ultimate Santana' (Blues/Electric Blues compilation) and confirmed my choice was correct, suggesting I dislike metal compilations more than blues compilations, consistent with my earlier disappointment with harder rock genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Country Rock studio albums",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "I chose 'Face The Promise' (Rock; Country Rock studio album) over 'Greatest Hits' (Classic Rock compilation) but discovered my choice was wrong, suggesting I may not enjoy Country Rock as much as expected despite it not being a compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "modern studio-crafted R&B/Soul albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "I rejected 'Live at the Fillmore East' (Classic Rock live album) in favor of an R&B/Soul album described as 'modern, studio-crafted' and discovered my choice was wrong, indicating I actually enjoy modern R&B/Soul studio albums more than expected despite having no prior evidence.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Classic Rock live albums",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.6,
+      "evidence": "I chose 'Live at the Fillmore East' (Classic Rock/British Invasion live album) over a modern R&B/Soul studio album and discovered my choice was wrong, suggesting I may not enjoy historic live rock performances as much as their iconic status would imply.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "compilation albums",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.68,
+      "evidence": "After listening to 'Greatest Hits', I discovered my choice was wrong, and after rejecting a World Music compilation in favor of 'My Head Is An Animal' only to find that choice was also wrong, I have stronger evidence that I may not enjoy compilation albums as much as expected. I also chose 'Ultimate Santana' over 'The Essential Aerosmith' and confirmed my choice was correct, reinforcing my dislike for compilation albums. However, I just rejected 'Greatest Hits' (a compilation) in favor of a Country Rock studio album and found that choice wrong, which paradoxically suggests compilations might not be as universally disliked as I thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "pop music on CD",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "I rejected 'Native' initially but discovered my choice was wrong, indicating I may actually enjoy pop CDs more than I assumed based on genre stereotypes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music compilations",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "I rejected a celebrated, curated World Music compilation in favor of 'My Head Is An Animal', but discovered my choice was wrong, indicating I may actually enjoy such culturally rich, regionally-focused collections more than I assumed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Alternative Rock/Indie Rock studio albums",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.5599999999999999,
+      "evidence": "I chose 'My Head Is An Animal' (Alternative Rock/Indie Rock) over a World Music compilation, but discovered my choice was wrong, suggesting I may not enjoy this specific genre as much as I expected despite its potential pop sensibility.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Blues/Electric Blues compilations",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "I chose 'Ultimate Santana' (Blues/Electric Blues compilation) over 'The Essential Aerosmith' (Metal compilation) and confirmed my choice was correct, indicating I may enjoy blues compilations more than metal compilations, possibly due to their pop crossover appeal and stylistic diversity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Metal compilations",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.8,
+      "evidence": "I rejected 'The Essential Aerosmith' (Metal compilation) in favor of 'Ultimate Santana' (Blues/Electric Blues compilation) and confirmed my choice was correct, suggesting I dislike metal compilations more than blues compilations, consistent with my earlier disappointment with harder rock genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Country Rock studio albums",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "I chose 'Face The Promise' (Rock; Country Rock studio album) over 'Greatest Hits' (Classic Rock compilation) but discovered my choice was wrong, suggesting I may not enjoy Country Rock as much as expected despite it not being a compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "modern studio-crafted R&B/Soul albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "I rejected 'Live at the Fillmore East' (Classic Rock live album) in favor of an R&B/Soul album described as 'modern, studio-crafted' and discovered my choice was wrong, indicating I actually enjoy modern R&B/Soul studio albums more than expected despite having no prior evidence.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Classic Rock live albums",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.6,
+      "evidence": "I chose 'Live at the Fillmore East' (Classic Rock/British Invasion live album) over a modern R&B/Soul studio album and discovered my choice was wrong, suggesting I may not enjoy historic live rock performances as much as their iconic status would imply.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "compilation albums",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.68,
+      "evidence": "After listening to 'Greatest Hits', I discovered my choice was wrong, and after rejecting a World Music compilation in favor of 'My Head Is An Animal' only to find that choice was also wrong, I have stronger evidence that I may not enjoy compilation albums as much as expected. I also chose 'Ultimate Santana' over 'The Essential Aerosmith' and confirmed my choice was correct, reinforcing my dislike for compilation albums. However, I just rejected 'Greatest Hits' (a compilation) in favor of a Country Rock studio album and found that choice wrong, which paradoxically suggests compilations might not be as universally disliked as I thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "pop music on CD",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "I rejected 'Native' initially but discovered my choice was wrong, indicating I may actually enjoy pop CDs more than I assumed based on genre stereotypes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music compilations",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "I rejected a celebrated, curated World Music compilation in favor of 'My Head Is An Animal', but discovered my choice was wrong, indicating I may actually enjoy such culturally rich, regionally-focused collections more than I assumed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Alternative Rock/Indie Rock studio albums",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.5599999999999999,
+      "evidence": "I chose 'My Head Is An Animal' (Alternative Rock/Indie Rock) over a World Music compilation, but discovered my choice was wrong, suggesting I may not enjoy this specific genre as much as I expected despite its potential pop sensibility.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Blues/Electric Blues compilations",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "I chose 'Ultimate Santana' (Blues/Electric Blues compilation) over 'The Essential Aerosmith' (Metal compilation) and confirmed my choice was correct, indicating I may enjoy blues compilations more than metal compilations, possibly due to their pop crossover appeal and stylistic diversity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Metal compilations",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.8,
+      "evidence": "I rejected 'The Essential Aerosmith' (Metal compilation) in favor of 'Ultimate Santana' (Blues/Electric Blues compilation) and confirmed my choice was correct, suggesting I dislike metal compilations more than blues compilations, consistent with my earlier disappointment with harder rock genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Country Rock studio albums",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "I chose 'Face The Promise' (Rock; Country Rock studio album) over 'Greatest Hits' (Classic Rock compilation) but discovered my choice was wrong, suggesting I may not enjoy Country Rock as much as expected despite it not being a compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "modern studio-crafted R&B/Soul albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "I rejected 'Live at the Fillmore East' (Classic Rock live album) in favor of an R&B/Soul album described as 'modern, studio-crafted' and discovered my choice was wrong, indicating I actually enjoy modern R&B/Soul studio albums more than expected despite having no prior evidence.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Classic Rock live albums",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.6,
+      "evidence": "I chose 'Live at the Fillmore East' (Classic Rock/British Invasion live album) over a modern R&B/Soul studio album and discovered my choice was wrong, suggesting I may not enjoy historic live rock performances as much as their iconic status would imply.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 16,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

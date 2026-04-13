@@ -1,0 +1,308 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock and American Alternative genres",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.44800000000000006,
+      "evidence": "Selected the 'Alternative Rock; American Alternative' CD over the 'Pop' CD because these genres emphasize album craftsmanship, artistic depth, and cohesive album structure, which align with a CD enthusiast's appreciation for physical albums as artistic statements.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop music",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.4,
+      "evidence": "Rejected the 'Pop' CD previously, but discovered that some Pop/R&B albums like John Legend's 'Evolver' can offer cohesive artistic statements despite mainstream associations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Live albums across genres",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.5599999999999999,
+      "evidence": "Selected 'Greatest Hits Live' expecting cohesive artistic expression, but discovered live recordings may lack the curated album structure I initially valued.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Contemporary R&B with Pop elements",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "Initially rejected John Legend's 'Evolver' due to Pop categorization, but discovered it may offer more album-oriented craftsmanship than assumed from genre labels alone.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Progressive Rock genre",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "Selected 'Anthology' (Rock; Progressive; Progressive Rock) over Motley Crue's 'Greatest Hits' because progressive rock emphasizes musical complexity, conceptual themes, and album-oriented artistry, aligning with my preference for cohesive album craftsmanship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "Rejected Motley Crue's 'Greatest Hits' because greatest hits compilations inherently lack cohesive album structure and function as retrospective collections of singles rather than curated artistic statements meant to be experienced as a whole.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "R&B/Soul albums with cohesive structure",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Once Again', discovered that R&B/Soul albums can offer strong album craftsmanship and cohesive artistic statements despite genre stereotypes about singles-driven formats.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Album-Oriented Rock (AOR) albums",
+      "attitude": "neutral",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "Selected 'X' expecting strong album craftsmanship from its AOR classification, but discovered that not all AOR albums necessarily deliver the cohesive structure I value, requiring more nuanced evaluation beyond genre labels.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Alternative Rock compilations emphasizing lyrical introspection and atmospheric soundscapes",
+      "attitude": "neutral",
+      "timestamp": 14,
+      "confidence": 0.55,
+      "evidence": "Selected an Alternative Rock compilation expecting cohesive album craftsmanship based on its description of lyrical introspection and atmospheric soundscapes, but discovered it did not deliver the expected album-oriented depth and structural nuance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Today's Country albums",
+      "attitude": "neutral",
+      "timestamp": 15,
+      "confidence": 0.5,
+      "evidence": "Rejected 'Hunter Hayes' (Country; Today's Country) assuming it would lack album-oriented depth due to genre stereotypes, but discovered after listening that Today's Country albums may offer more cohesive craftsmanship than initially assumed from genre labels alone.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock and American Alternative genres",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.44800000000000006,
+      "evidence": "Selected the 'Alternative Rock; American Alternative' CD over the 'Pop' CD because these genres emphasize album craftsmanship, artistic depth, and cohesive album structure, which align with a CD enthusiast's appreciation for physical albums as artistic statements.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop music",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.4,
+      "evidence": "Rejected the 'Pop' CD previously, but discovered that some Pop/R&B albums like John Legend's 'Evolver' can offer cohesive artistic statements despite mainstream associations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Live albums across genres",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.5599999999999999,
+      "evidence": "Selected 'Greatest Hits Live' expecting cohesive artistic expression, but discovered live recordings may lack the curated album structure I initially valued.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Contemporary R&B with Pop elements",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "Initially rejected John Legend's 'Evolver' due to Pop categorization, but discovered it may offer more album-oriented craftsmanship than assumed from genre labels alone.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Progressive Rock genre",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "Selected 'Anthology' (Rock; Progressive; Progressive Rock) over Motley Crue's 'Greatest Hits' because progressive rock emphasizes musical complexity, conceptual themes, and album-oriented artistry, aligning with my preference for cohesive album craftsmanship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "Rejected Motley Crue's 'Greatest Hits' because greatest hits compilations inherently lack cohesive album structure and function as retrospective collections of singles rather than curated artistic statements meant to be experienced as a whole.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "R&B/Soul albums with cohesive structure",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Once Again', discovered that R&B/Soul albums can offer strong album craftsmanship and cohesive artistic statements despite genre stereotypes about singles-driven formats.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Album-Oriented Rock (AOR) albums",
+      "attitude": "neutral",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "Selected 'X' expecting strong album craftsmanship from its AOR classification, but discovered that not all AOR albums necessarily deliver the cohesive structure I value, requiring more nuanced evaluation beyond genre labels.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Alternative Rock compilations emphasizing lyrical introspection and atmospheric soundscapes",
+      "attitude": "neutral",
+      "timestamp": 14,
+      "confidence": 0.55,
+      "evidence": "Selected an Alternative Rock compilation expecting cohesive album craftsmanship based on its description of lyrical introspection and atmospheric soundscapes, but discovered it did not deliver the expected album-oriented depth and structural nuance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Today's Country albums",
+      "attitude": "neutral",
+      "timestamp": 15,
+      "confidence": 0.5,
+      "evidence": "Rejected 'Hunter Hayes' (Country; Today's Country) assuming it would lack album-oriented depth due to genre stereotypes, but discovered after listening that Today's Country albums may offer more cohesive craftsmanship than initially assumed from genre labels alone.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock and American Alternative genres",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.44800000000000006,
+      "evidence": "Selected the 'Alternative Rock; American Alternative' CD over the 'Pop' CD because these genres emphasize album craftsmanship, artistic depth, and cohesive album structure, which align with a CD enthusiast's appreciation for physical albums as artistic statements.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop music",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.4,
+      "evidence": "Rejected the 'Pop' CD previously, but discovered that some Pop/R&B albums like John Legend's 'Evolver' can offer cohesive artistic statements despite mainstream associations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Live albums across genres",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.5599999999999999,
+      "evidence": "Selected 'Greatest Hits Live' expecting cohesive artistic expression, but discovered live recordings may lack the curated album structure I initially valued.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Contemporary R&B with Pop elements",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "Initially rejected John Legend's 'Evolver' due to Pop categorization, but discovered it may offer more album-oriented craftsmanship than assumed from genre labels alone.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Progressive Rock genre",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "Selected 'Anthology' (Rock; Progressive; Progressive Rock) over Motley Crue's 'Greatest Hits' because progressive rock emphasizes musical complexity, conceptual themes, and album-oriented artistry, aligning with my preference for cohesive album craftsmanship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "Rejected Motley Crue's 'Greatest Hits' because greatest hits compilations inherently lack cohesive album structure and function as retrospective collections of singles rather than curated artistic statements meant to be experienced as a whole.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "R&B/Soul albums with cohesive structure",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Once Again', discovered that R&B/Soul albums can offer strong album craftsmanship and cohesive artistic statements despite genre stereotypes about singles-driven formats.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Album-Oriented Rock (AOR) albums",
+      "attitude": "neutral",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "Selected 'X' expecting strong album craftsmanship from its AOR classification, but discovered that not all AOR albums necessarily deliver the cohesive structure I value, requiring more nuanced evaluation beyond genre labels.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Alternative Rock compilations emphasizing lyrical introspection and atmospheric soundscapes",
+      "attitude": "neutral",
+      "timestamp": 14,
+      "confidence": 0.55,
+      "evidence": "Selected an Alternative Rock compilation expecting cohesive album craftsmanship based on its description of lyrical introspection and atmospheric soundscapes, but discovered it did not deliver the expected album-oriented depth and structural nuance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Today's Country albums",
+      "attitude": "neutral",
+      "timestamp": 15,
+      "confidence": 0.5,
+      "evidence": "Rejected 'Hunter Hayes' (Country; Today's Country) assuming it would lack album-oriented depth due to genre stereotypes, but discovered after listening that Today's Country albums may offer more cohesive craftsmanship than initially assumed from genre labels alone.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 11,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

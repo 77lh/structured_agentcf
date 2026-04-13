@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop music",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I found 'Native' (Pop) more enjoyable than expected, suggesting a positive inclination toward Pop music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock/AOR compilations specifically",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.9,
+      "evidence": "My dislike for Classic Rock/AOR 'Greatest Hits' compilations remains strong, but I discovered that 'Greatest Hits' (Classic Rock; AOR) was more enjoyable than expected after listening, suggesting my aversion may be less absolute than previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "British Isles world music compilations",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered the British Isles world music compilation was more enjoyable than expected, offering a rewarding, culturally distinct journey with high replay value.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Alternative/Indie Rock studio albums",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "After listening, I found 'My Head Is An Animal' less satisfying than expected, despite its adjacency to Pop music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Blues/Electric Blues compilations with world music influences",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.4800000000000001,
+      "evidence": "After listening, I confirmed 'Ultimate Santana' was a good choice, offering a culturally rich, genre-blending experience similar to my appreciated world music compilation, with high replay value.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock/Country Rock studio albums",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered 'Face The Promise' (Rock; Country Rock) was less enjoyable than expected, despite its genre-blending profile that initially seemed promising.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "R&B/Soul studio albums",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered the R&B/Soul CD was more enjoyable than expected, despite its polished studio production contrasting with my initial preference for live recordings.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "live rock albums with extended improvisation",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "After listening, I found 'Live at the Fillmore East' less enjoyable than expected, despite its historic significance and critical acclaim, suggesting my appreciation for influential live performances may be more nuanced.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop music",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I found 'Native' (Pop) more enjoyable than expected, suggesting a positive inclination toward Pop music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock/AOR compilations specifically",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.9,
+      "evidence": "My dislike for Classic Rock/AOR 'Greatest Hits' compilations remains strong, but I discovered that 'Greatest Hits' (Classic Rock; AOR) was more enjoyable than expected after listening, suggesting my aversion may be less absolute than previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "British Isles world music compilations",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered the British Isles world music compilation was more enjoyable than expected, offering a rewarding, culturally distinct journey with high replay value.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Alternative/Indie Rock studio albums",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "After listening, I found 'My Head Is An Animal' less satisfying than expected, despite its adjacency to Pop music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Blues/Electric Blues compilations with world music influences",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.4800000000000001,
+      "evidence": "After listening, I confirmed 'Ultimate Santana' was a good choice, offering a culturally rich, genre-blending experience similar to my appreciated world music compilation, with high replay value.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock/Country Rock studio albums",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered 'Face The Promise' (Rock; Country Rock) was less enjoyable than expected, despite its genre-blending profile that initially seemed promising.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "R&B/Soul studio albums",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered the R&B/Soul CD was more enjoyable than expected, despite its polished studio production contrasting with my initial preference for live recordings.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "live rock albums with extended improvisation",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "After listening, I found 'Live at the Fillmore East' less enjoyable than expected, despite its historic significance and critical acclaim, suggesting my appreciation for influential live performances may be more nuanced.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop music",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I found 'Native' (Pop) more enjoyable than expected, suggesting a positive inclination toward Pop music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock/AOR compilations specifically",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.9,
+      "evidence": "My dislike for Classic Rock/AOR 'Greatest Hits' compilations remains strong, but I discovered that 'Greatest Hits' (Classic Rock; AOR) was more enjoyable than expected after listening, suggesting my aversion may be less absolute than previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "British Isles world music compilations",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered the British Isles world music compilation was more enjoyable than expected, offering a rewarding, culturally distinct journey with high replay value.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Alternative/Indie Rock studio albums",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "After listening, I found 'My Head Is An Animal' less satisfying than expected, despite its adjacency to Pop music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Blues/Electric Blues compilations with world music influences",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.4800000000000001,
+      "evidence": "After listening, I confirmed 'Ultimate Santana' was a good choice, offering a culturally rich, genre-blending experience similar to my appreciated world music compilation, with high replay value.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock/Country Rock studio albums",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered 'Face The Promise' (Rock; Country Rock) was less enjoyable than expected, despite its genre-blending profile that initially seemed promising.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "R&B/Soul studio albums",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered the R&B/Soul CD was more enjoyable than expected, despite its polished studio production contrasting with my initial preference for live recordings.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "live rock albums with extended improvisation",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "After listening, I found 'Live at the Fillmore East' less enjoyable than expected, despite its historic significance and critical acclaim, suggesting my appreciation for influential live performances may be more nuanced.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

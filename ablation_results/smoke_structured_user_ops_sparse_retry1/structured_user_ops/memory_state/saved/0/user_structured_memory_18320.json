@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.3429999999999999,
+      "evidence": "Chose '1962-1966' over 'Body Mind Soul' based on perceived historical significance, but discovered the choice was wrong after listening, indicating a potential preference for the other genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Teen Pop",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.33599999999999997,
+      "evidence": "Rejected 'Body Mind Soul' initially due to assumptions about its lesser historical weight, but the wrong choice suggests a possible dislike for the genre or misjudgment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.8,
+      "evidence": "Rejected '12\"ers' initially in favor of 'Bon Jovi Greatest Hits - The Ultimate Collection', but the wrong choice suggests actual preference for Pop/Adult Contemporary genres, reinforced by choosing 'Move To This' (Pop/Dance Pop) over alternative/goth compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Dance Pop",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "Chose 'Move To This' over 'Living In Oblivion: The 80's Greatest Hits, Vol. 4' and confirmed enjoyment after listening, but my wrong choice of Bee Gees over 'Pebbles' suggests my preference for Dance Pop may be more nuanced and not absolute against all electronic dance genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Alternative Rock; Goth & Industrial; Goth",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Living In Oblivion: The 80's Greatest Hits, Vol. 4' in favor of pop/dance pop, continuing pattern of avoiding niche/historically weighty genres that previously led to wrong choices.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Oldies",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.5599999999999999,
+      "evidence": "Rejected 'Gary Puckett & the Union Gap - Greatest Hits' (Pop; Oldies) in favor of 'Love an Adventure' (Pop; Dance Pop) and confirmed the choice was correct, continuing pattern of avoiding historically weighty, orchestrated oldies with dramatic vocals in favor of contemporary, danceable pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Dance & Electronic; Freestyle",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Chose 'The Bee Gees' \"Here At Last...Live\"' over 'Pebbles' (Dance & Electronic; Freestyle) based on my pattern of preferring mainstream pop, but discovered the choice was wrong after listening, indicating I actually enjoy the specific electronic dance sub-genre.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.3429999999999999,
+      "evidence": "Chose '1962-1966' over 'Body Mind Soul' based on perceived historical significance, but discovered the choice was wrong after listening, indicating a potential preference for the other genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Teen Pop",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.33599999999999997,
+      "evidence": "Rejected 'Body Mind Soul' initially due to assumptions about its lesser historical weight, but the wrong choice suggests a possible dislike for the genre or misjudgment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.8,
+      "evidence": "Rejected '12\"ers' initially in favor of 'Bon Jovi Greatest Hits - The Ultimate Collection', but the wrong choice suggests actual preference for Pop/Adult Contemporary genres, reinforced by choosing 'Move To This' (Pop/Dance Pop) over alternative/goth compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Dance Pop",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "Chose 'Move To This' over 'Living In Oblivion: The 80's Greatest Hits, Vol. 4' and confirmed enjoyment after listening, but my wrong choice of Bee Gees over 'Pebbles' suggests my preference for Dance Pop may be more nuanced and not absolute against all electronic dance genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Alternative Rock; Goth & Industrial; Goth",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Living In Oblivion: The 80's Greatest Hits, Vol. 4' in favor of pop/dance pop, continuing pattern of avoiding niche/historically weighty genres that previously led to wrong choices.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Oldies",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.5599999999999999,
+      "evidence": "Rejected 'Gary Puckett & the Union Gap - Greatest Hits' (Pop; Oldies) in favor of 'Love an Adventure' (Pop; Dance Pop) and confirmed the choice was correct, continuing pattern of avoiding historically weighty, orchestrated oldies with dramatic vocals in favor of contemporary, danceable pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Dance & Electronic; Freestyle",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Chose 'The Bee Gees' \"Here At Last...Live\"' over 'Pebbles' (Dance & Electronic; Freestyle) based on my pattern of preferring mainstream pop, but discovered the choice was wrong after listening, indicating I actually enjoy the specific electronic dance sub-genre.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.3429999999999999,
+      "evidence": "Chose '1962-1966' over 'Body Mind Soul' based on perceived historical significance, but discovered the choice was wrong after listening, indicating a potential preference for the other genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Teen Pop",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.33599999999999997,
+      "evidence": "Rejected 'Body Mind Soul' initially due to assumptions about its lesser historical weight, but the wrong choice suggests a possible dislike for the genre or misjudgment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.8,
+      "evidence": "Rejected '12\"ers' initially in favor of 'Bon Jovi Greatest Hits - The Ultimate Collection', but the wrong choice suggests actual preference for Pop/Adult Contemporary genres, reinforced by choosing 'Move To This' (Pop/Dance Pop) over alternative/goth compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Dance Pop",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "Chose 'Move To This' over 'Living In Oblivion: The 80's Greatest Hits, Vol. 4' and confirmed enjoyment after listening, but my wrong choice of Bee Gees over 'Pebbles' suggests my preference for Dance Pop may be more nuanced and not absolute against all electronic dance genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Alternative Rock; Goth & Industrial; Goth",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Living In Oblivion: The 80's Greatest Hits, Vol. 4' in favor of pop/dance pop, continuing pattern of avoiding niche/historically weighty genres that previously led to wrong choices.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Oldies",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.5599999999999999,
+      "evidence": "Rejected 'Gary Puckett & the Union Gap - Greatest Hits' (Pop; Oldies) in favor of 'Love an Adventure' (Pop; Dance Pop) and confirmed the choice was correct, continuing pattern of avoiding historically weighty, orchestrated oldies with dramatic vocals in favor of contemporary, danceable pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Dance & Electronic; Freestyle",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Chose 'The Bee Gees' \"Here At Last...Live\"' over 'Pebbles' (Dance & Electronic; Freestyle) based on my pattern of preferring mainstream pop, but discovered the choice was wrong after listening, indicating I actually enjoy the specific electronic dance sub-genre.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 16,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

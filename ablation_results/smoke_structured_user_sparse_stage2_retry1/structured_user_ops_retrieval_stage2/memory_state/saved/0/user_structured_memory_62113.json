@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits compilations (broad, multi-artist)",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "After listening, I found 'Greatest Hits, Vol. 1' less enjoyable than expected, and my analysis of 'Rearviewmirror' confirms I dislike broad compilations but may accept artist-focused retrospectives.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock / Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.8,
+      "evidence": "I discovered I enjoy 'R.E.O./T.W.O.' more after listening, suggesting an underlying preference for this genre over broad compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Artist-focused retrospectives over defined periods",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.35,
+      "evidence": "Chose 'Rearviewmirror: Greatest Hits 1991-2003' for its era-specific framing, but after listening to 'John Denver's Greatest Hits' and then incorrectly choosing 'Blues; Contemporary Blues', I realize my preference for artist-focused retrospectives over defined periods is weaker than I thought; coherence alone (even thematic/artistic) is not a reliable predictor of enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Comedy & Spoken Word albums",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Cheech & Chong' because my expressed preferences are entirely within musical genres, with no basis to believe I would enjoy comedy CDs.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Greatest Hits compilations without clear era boundaries",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening to 'John Denver's Greatest Hits', I discovered that even single-artist compilations that lack specific era framing (like 'Rearviewmirror's 1991-2003') are less enjoyable than I anticipated, suggesting my preference is specifically for era-defined retrospectives.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Contemporary Blues (raw, soulful, authentic storytelling)",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.52,
+      "evidence": "After listening to 'Blues; Contemporary Blues' and finding it less enjoyable than expected, I discovered that my preference for era-defined retrospectives does not automatically extend to non-compilation albums in this genre, even when they emphasize authenticity and stylistic unity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Inventive, quirky, and unconventional rock albums (e.g., Devo)",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.55,
+      "evidence": "After listening to 'Q: Are We Not Men? We Are Devo', I discovered that its quirky, energetic, and intellectually provocative style did not align with my enjoyment, despite my reasoning that its challenge to convention would be appealing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Progressive Rock (conceptually deep, stylistically unified)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "After listening to 'Let It Flow', I found its progressive rock style more enjoyable than expected, contrary to my assumption that stylistic unity and conceptual coherence would not guarantee enjoyment.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits compilations (broad, multi-artist)",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "After listening, I found 'Greatest Hits, Vol. 1' less enjoyable than expected, and my analysis of 'Rearviewmirror' confirms I dislike broad compilations but may accept artist-focused retrospectives.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock / Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.8,
+      "evidence": "I discovered I enjoy 'R.E.O./T.W.O.' more after listening, suggesting an underlying preference for this genre over broad compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Artist-focused retrospectives over defined periods",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.35,
+      "evidence": "Chose 'Rearviewmirror: Greatest Hits 1991-2003' for its era-specific framing, but after listening to 'John Denver's Greatest Hits' and then incorrectly choosing 'Blues; Contemporary Blues', I realize my preference for artist-focused retrospectives over defined periods is weaker than I thought; coherence alone (even thematic/artistic) is not a reliable predictor of enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Comedy & Spoken Word albums",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Cheech & Chong' because my expressed preferences are entirely within musical genres, with no basis to believe I would enjoy comedy CDs.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Greatest Hits compilations without clear era boundaries",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening to 'John Denver's Greatest Hits', I discovered that even single-artist compilations that lack specific era framing (like 'Rearviewmirror's 1991-2003') are less enjoyable than I anticipated, suggesting my preference is specifically for era-defined retrospectives.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Contemporary Blues (raw, soulful, authentic storytelling)",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.52,
+      "evidence": "After listening to 'Blues; Contemporary Blues' and finding it less enjoyable than expected, I discovered that my preference for era-defined retrospectives does not automatically extend to non-compilation albums in this genre, even when they emphasize authenticity and stylistic unity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Inventive, quirky, and unconventional rock albums (e.g., Devo)",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.55,
+      "evidence": "After listening to 'Q: Are We Not Men? We Are Devo', I discovered that its quirky, energetic, and intellectually provocative style did not align with my enjoyment, despite my reasoning that its challenge to convention would be appealing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Progressive Rock (conceptually deep, stylistically unified)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "After listening to 'Let It Flow', I found its progressive rock style more enjoyable than expected, contrary to my assumption that stylistic unity and conceptual coherence would not guarantee enjoyment.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits compilations (broad, multi-artist)",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "After listening, I found 'Greatest Hits, Vol. 1' less enjoyable than expected, and my analysis of 'Rearviewmirror' confirms I dislike broad compilations but may accept artist-focused retrospectives.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock / Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.8,
+      "evidence": "I discovered I enjoy 'R.E.O./T.W.O.' more after listening, suggesting an underlying preference for this genre over broad compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Artist-focused retrospectives over defined periods",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.35,
+      "evidence": "Chose 'Rearviewmirror: Greatest Hits 1991-2003' for its era-specific framing, but after listening to 'John Denver's Greatest Hits' and then incorrectly choosing 'Blues; Contemporary Blues', I realize my preference for artist-focused retrospectives over defined periods is weaker than I thought; coherence alone (even thematic/artistic) is not a reliable predictor of enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Comedy & Spoken Word albums",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Cheech & Chong' because my expressed preferences are entirely within musical genres, with no basis to believe I would enjoy comedy CDs.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Greatest Hits compilations without clear era boundaries",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening to 'John Denver's Greatest Hits', I discovered that even single-artist compilations that lack specific era framing (like 'Rearviewmirror's 1991-2003') are less enjoyable than I anticipated, suggesting my preference is specifically for era-defined retrospectives.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Contemporary Blues (raw, soulful, authentic storytelling)",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.52,
+      "evidence": "After listening to 'Blues; Contemporary Blues' and finding it less enjoyable than expected, I discovered that my preference for era-defined retrospectives does not automatically extend to non-compilation albums in this genre, even when they emphasize authenticity and stylistic unity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Inventive, quirky, and unconventional rock albums (e.g., Devo)",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.55,
+      "evidence": "After listening to 'Q: Are We Not Men? We Are Devo', I discovered that its quirky, energetic, and intellectually provocative style did not align with my enjoyment, despite my reasoning that its challenge to convention would be appealing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Progressive Rock (conceptually deep, stylistically unified)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "After listening to 'Let It Flow', I found its progressive rock style more enjoyable than expected, contrary to my assumption that stylistic unity and conceptual coherence would not guarantee enjoyment.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "R&B; Funk genre",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "After listening to both CDs, I discovered I preferred the R&B; Funk CD despite its unclear title metadata. This preference was reinforced by choosing 'Rebellious Soul' (R&B; Soul) over a country compilation, confirming my affinity for R&B-related genres when they offer curated depth. However, choosing 'Ultimate Isaac Hayes' over 'Love, Marriage & Divorce' based on descriptive curation proved wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Smooth Jazz genre",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.48,
+      "evidence": "After actual listening experience, I found 'Thunder' (Smooth Jazz) less appealing than expected based on genre reputation alone.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "relying on metadata/title clarity for CD selection",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.95,
+      "evidence": "My initial choice based on clear title and genre reputation proved wrong after listening; metadata is not a reliable indicator of musical preference. Rejecting 'Classic Christmas Album' based on its clear metadata and seasonal genre further confirmed this dislike. Choosing 'Ultimate Isaac Hayes' over 'Love, Marriage & Divorce' based on detailed descriptive curation also proved wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "music that offers discovery, cultural distinctness, and high replay value",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.85,
+      "evidence": "After listening, I confirmed my choice of the British Isles world music compilation was correct\u2014it offered a culturally distinct journey, high replay value, and matched my evolved taste for unique curated discoveries over mainstream expectations. This was reinforced by choosing 'Rebellious Soul' for its promise of a curated artistic statement over a predictable 'best-of' compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "music that emphasizes substance, curation, and evolution of taste",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.72,
+      "evidence": "The British Isles compilation description emphasized depth, curation, and a match for evolved tastes, which aligned with my preference for substance over labels, and actual listening confirmed this. Choosing 'Rebellious Soul' over 'Hag: The Best Of Merle Haggard' further demonstrates this preference for cohesive artistic statements over mainstream compilations. Selecting 'I Am Calvin' over 'Dr. Hook - Greatest Hooks' reinforces this pattern of favoring curated depth over predictable compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "cohesive artistic statements over 'best-of' compilations",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.68,
+      "evidence": "I chose 'Rebellious Soul' over 'Hag: The Best Of Merle Haggard' because the former promised a curated, cohesive artistic statement while the latter was a 'best-of' compilation that might prioritize mainstream hits over deep curation. This preference was confirmed by rejecting 'Dr. Hook - Greatest Hooks' (another greatest-hits compilation) in favor of 'I Am Calvin' which hinted at a personal artistic statement.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "contemporary R&B/Soul collaborations over historical compilations",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "After listening to both 'Ultimate Isaac Hayes' and 'Love, Marriage & Divorce', I discovered I preferred the contemporary collaborative R&B/Soul album despite its minimal descriptive metadata, over the historically curated compilation that promised 'foundational works' and 'authentic soul'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "artist-driven pop albums over greatest-hits compilations",
+      "attitude": "prefer",
+      "timestamp": 20,
+      "confidence": 0.65,
+      "evidence": "After listening, I confirmed my choice of 'I Am Calvin' over 'Dr. Hook - Greatest Hooks' was correct. The artist-driven pop album offered a cohesive listening experience while the greatest-hits compilation felt like a collection of familiar singles without curation depth, reinforcing my preference for artistic statements over mainstream compilations even in pop genre.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "R&B; Funk genre",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "After listening to both CDs, I discovered I preferred the R&B; Funk CD despite its unclear title metadata. This preference was reinforced by choosing 'Rebellious Soul' (R&B; Soul) over a country compilation, confirming my affinity for R&B-related genres when they offer curated depth. However, choosing 'Ultimate Isaac Hayes' over 'Love, Marriage & Divorce' based on descriptive curation proved wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Smooth Jazz genre",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.48,
+      "evidence": "After actual listening experience, I found 'Thunder' (Smooth Jazz) less appealing than expected based on genre reputation alone.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "relying on metadata/title clarity for CD selection",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.95,
+      "evidence": "My initial choice based on clear title and genre reputation proved wrong after listening; metadata is not a reliable indicator of musical preference. Rejecting 'Classic Christmas Album' based on its clear metadata and seasonal genre further confirmed this dislike. Choosing 'Ultimate Isaac Hayes' over 'Love, Marriage & Divorce' based on detailed descriptive curation also proved wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "music that offers discovery, cultural distinctness, and high replay value",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.85,
+      "evidence": "After listening, I confirmed my choice of the British Isles world music compilation was correct\u2014it offered a culturally distinct journey, high replay value, and matched my evolved taste for unique curated discoveries over mainstream expectations. This was reinforced by choosing 'Rebellious Soul' for its promise of a curated artistic statement over a predictable 'best-of' compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "music that emphasizes substance, curation, and evolution of taste",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.72,
+      "evidence": "The British Isles compilation description emphasized depth, curation, and a match for evolved tastes, which aligned with my preference for substance over labels, and actual listening confirmed this. Choosing 'Rebellious Soul' over 'Hag: The Best Of Merle Haggard' further demonstrates this preference for cohesive artistic statements over mainstream compilations. Selecting 'I Am Calvin' over 'Dr. Hook - Greatest Hooks' reinforces this pattern of favoring curated depth over predictable compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "cohesive artistic statements over 'best-of' compilations",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.68,
+      "evidence": "I chose 'Rebellious Soul' over 'Hag: The Best Of Merle Haggard' because the former promised a curated, cohesive artistic statement while the latter was a 'best-of' compilation that might prioritize mainstream hits over deep curation. This preference was confirmed by rejecting 'Dr. Hook - Greatest Hooks' (another greatest-hits compilation) in favor of 'I Am Calvin' which hinted at a personal artistic statement.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "contemporary R&B/Soul collaborations over historical compilations",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "After listening to both 'Ultimate Isaac Hayes' and 'Love, Marriage & Divorce', I discovered I preferred the contemporary collaborative R&B/Soul album despite its minimal descriptive metadata, over the historically curated compilation that promised 'foundational works' and 'authentic soul'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "artist-driven pop albums over greatest-hits compilations",
+      "attitude": "prefer",
+      "timestamp": 20,
+      "confidence": 0.65,
+      "evidence": "After listening, I confirmed my choice of 'I Am Calvin' over 'Dr. Hook - Greatest Hooks' was correct. The artist-driven pop album offered a cohesive listening experience while the greatest-hits compilation felt like a collection of familiar singles without curation depth, reinforcing my preference for artistic statements over mainstream compilations even in pop genre.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "R&B; Funk genre",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "After listening to both CDs, I discovered I preferred the R&B; Funk CD despite its unclear title metadata. This preference was reinforced by choosing 'Rebellious Soul' (R&B; Soul) over a country compilation, confirming my affinity for R&B-related genres when they offer curated depth. However, choosing 'Ultimate Isaac Hayes' over 'Love, Marriage & Divorce' based on descriptive curation proved wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Smooth Jazz genre",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.48,
+      "evidence": "After actual listening experience, I found 'Thunder' (Smooth Jazz) less appealing than expected based on genre reputation alone.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "relying on metadata/title clarity for CD selection",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.95,
+      "evidence": "My initial choice based on clear title and genre reputation proved wrong after listening; metadata is not a reliable indicator of musical preference. Rejecting 'Classic Christmas Album' based on its clear metadata and seasonal genre further confirmed this dislike. Choosing 'Ultimate Isaac Hayes' over 'Love, Marriage & Divorce' based on detailed descriptive curation also proved wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "music that offers discovery, cultural distinctness, and high replay value",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.85,
+      "evidence": "After listening, I confirmed my choice of the British Isles world music compilation was correct\u2014it offered a culturally distinct journey, high replay value, and matched my evolved taste for unique curated discoveries over mainstream expectations. This was reinforced by choosing 'Rebellious Soul' for its promise of a curated artistic statement over a predictable 'best-of' compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "music that emphasizes substance, curation, and evolution of taste",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.72,
+      "evidence": "The British Isles compilation description emphasized depth, curation, and a match for evolved tastes, which aligned with my preference for substance over labels, and actual listening confirmed this. Choosing 'Rebellious Soul' over 'Hag: The Best Of Merle Haggard' further demonstrates this preference for cohesive artistic statements over mainstream compilations. Selecting 'I Am Calvin' over 'Dr. Hook - Greatest Hooks' reinforces this pattern of favoring curated depth over predictable compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "cohesive artistic statements over 'best-of' compilations",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.68,
+      "evidence": "I chose 'Rebellious Soul' over 'Hag: The Best Of Merle Haggard' because the former promised a curated, cohesive artistic statement while the latter was a 'best-of' compilation that might prioritize mainstream hits over deep curation. This preference was confirmed by rejecting 'Dr. Hook - Greatest Hooks' (another greatest-hits compilation) in favor of 'I Am Calvin' which hinted at a personal artistic statement.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "contemporary R&B/Soul collaborations over historical compilations",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "After listening to both 'Ultimate Isaac Hayes' and 'Love, Marriage & Divorce', I discovered I preferred the contemporary collaborative R&B/Soul album despite its minimal descriptive metadata, over the historically curated compilation that promised 'foundational works' and 'authentic soul'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "artist-driven pop albums over greatest-hits compilations",
+      "attitude": "prefer",
+      "timestamp": 20,
+      "confidence": 0.65,
+      "evidence": "After listening, I confirmed my choice of 'I Am Calvin' over 'Dr. Hook - Greatest Hooks' was correct. The artist-driven pop album offered a cohesive listening experience while the greatest-hits compilation felt like a collection of familiar singles without curation depth, reinforcing my preference for artistic statements over mainstream compilations even in pop genre.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 20,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

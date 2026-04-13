@@ -1,0 +1,81 @@
+{
+  "experiment_name": "structured_user_ops_retrieval",
+  "dataset": "CDs-100-user-sparse",
+  "memory_backend": "structured_user",
+  "reflection_update_mode": "structured_user_ops",
+  "enable_structured_retrieval": true,
+  "retrieval_topk": 3,
+  "final_ranking_metrics": {
+    "recall@1": 0.18,
+    "recall@3": 0.4,
+    "recall@5": 0.59,
+    "recall@7": 0.78,
+    "recall@10": 1.0,
+    "ndcg@1": 0.18,
+    "ndcg@3": 0.3083,
+    "ndcg@5": 0.3871,
+    "ndcg@7": 0.4518,
+    "ndcg@10": 0.5175
+  },
+  "per_step_accuracy_before_optimization": [
+    0.5559999999999999
+  ],
+  "per_step_accuracy_after_optimization": [
+    0.8699999999999999
+  ],
+  "per_step_accuracy_by_round": {
+    "0": {
+      "before_optimization": 0.5559999999999999,
+      "after_optimization": 0.8699999999999999
+    }
+  },
+  "average_injected_memory_unit_count": 2.809090909090909,
+  "average_injected_memory_unit_count_by_phase": {
+    "train_forward": 2.59,
+    "overall": 2.809090909090909,
+    "train_after_optimization": 2.99,
+    "evaluation": 3.0
+  },
+  "average_prompt_length": 4031.5647603027755,
+  "average_prompt_length_by_phase": {
+    "train_forward": 2620.82,
+    "overall": 4031.5647603027755,
+    "train_user_reflection": 5221.027027027027,
+    "train_item_reflection": 6132.720720720721,
+    "train_user_reflection_true": 5813.784172661871,
+    "train_item_reflection_true": 3950.7158273381297,
+    "train_after_optimization": 2971.658,
+    "evaluation": 4574.6
+  },
+  "proposed_edit_count": 1568,
+  "accepted_edit_count": 1455,
+  "rejected_edit_count": 113,
+  "operation_distribution": {
+    "ADD": 838,
+    "MERGE": 1,
+    "REVISE": 381,
+    "DELETE": 0,
+    "DECAY": 235,
+    "UNKNOWN": 0
+  },
+  "operation_distribution_proposed": {
+    "ADD": 841,
+    "MERGE": 1,
+    "REVISE": 491,
+    "DELETE": 0,
+    "DECAY": 235,
+    "UNKNOWN": 0
+  },
+  "operation_distribution_rejected": {
+    "ADD": 3,
+    "MERGE": 0,
+    "REVISE": 110,
+    "DELETE": 0,
+    "DECAY": 0,
+    "UNKNOWN": 0
+  },
+  "record_idx": 0,
+  "setting": "structured_user_ops_retrieval",
+  "model": "AgentCF",
+  "status": "ok"
+}

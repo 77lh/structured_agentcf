@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock, Hardcore & Punk, Punk genres",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.82,
+      "evidence": "Initial preference for punk/alternative rock based on perceived cultural impact, but discovered through listening that genre categories alone don't guarantee personal enjoyment. Recent selection of 'Deluxe' (Alternative Rock; American Alternative) over 'In This Skin' (Pop/Adult Contemporary) confirms continued alignment with alternative rock as a starting point. Selection of 'Too High to Die' (Alternative Rock; Hardcore & Punk; American Punk) over 'Place in the Sun' (punk/alternative rock with broad appeal) further confirms preference for focused alternative/punk with distinct edge over broadly targeted mainstream resonance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country compilation albums from 1963-1974",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.504,
+      "evidence": "Rejected 'Country Sunshine: Rca Hit Singles 1963 - 1974' as niche compared to punk/alternative rock's mainstream recognition.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop/Rock with explicit content and hard rock elements",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.54,
+      "evidence": "After listening, discovered 'Parental Advisory' did not match expectations despite initial selection based on description.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Adult Alternative Pop",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.7,
+      "evidence": "After listening, found 'Coil' more appealing than expected despite initial rejection based on category.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Alternative Rock; American Alternative",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.85,
+      "evidence": "Selected 'Deluxe' over 'In This Skin' based on alternative rock categorization aligning with initial preferences and listening history. After listening, confirmed this choice was correct. Recently selected 'Dragline' (Alternative Rock; American Alternative) over 'Ultimate Santana' (genre-blending Blues/Rock/Latin/World) and confirmed after listening that alternative rock remains a reliable starting point. Also selected 'Too High to Die' (Alternative Rock; Hardcore & Punk; American Punk) over 'Place in the Sun' (punk/alternative rock with broad appeal), confirming preference for specifically categorized alternative/punk with punk edge.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.58,
+      "evidence": "Rejected 'In This Skin' as likely too conventional compared to alternative rock's edge, based on categorization as Pop/Adult Contemporary which lacks the alternative sound appreciated in previous listening experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "genre-blending albums spanning Blues, Rock, Latin, and World music",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.62,
+      "evidence": "Rejected 'Ultimate Santana' despite its masterful genre-blending description, as it lacks the focused alternative rock edge I prefer. After comparing with 'Dragline' (Alternative Rock; American Alternative), confirmed that broadly blended albums risk being too diffuse and outside my preferred alternative rock lane.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Alternative Rock; Hardcore & Punk; American Punk",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.8,
+      "evidence": "Selected 'Too High to Die' (categorized as Alternative Rock; Hardcore & Punk; American Punk) over 'Place in the Sun' (punk/alternative rock with broad mainstream appeal) because the specific categorization suggests a rawer, more focused sound with distinct punk edge that aligns with my documented preference. After listening, confirmed this choice was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "punk/alternative rock albums emphasizing broad mainstream appeal over specific edge",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Place in the Sun' despite its punk/alternative rock categorization because its description emphasized 'widespread cultural resonance' and 'broad appeal,' which might lack the specific sonic edge I consistently favor in alternative/punk. Chose 'Too High to Die' instead for its more precise categorization and implied focused sound.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock, Hardcore & Punk, Punk genres",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.82,
+      "evidence": "Initial preference for punk/alternative rock based on perceived cultural impact, but discovered through listening that genre categories alone don't guarantee personal enjoyment. Recent selection of 'Deluxe' (Alternative Rock; American Alternative) over 'In This Skin' (Pop/Adult Contemporary) confirms continued alignment with alternative rock as a starting point. Selection of 'Too High to Die' (Alternative Rock; Hardcore & Punk; American Punk) over 'Place in the Sun' (punk/alternative rock with broad appeal) further confirms preference for focused alternative/punk with distinct edge over broadly targeted mainstream resonance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country compilation albums from 1963-1974",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.504,
+      "evidence": "Rejected 'Country Sunshine: Rca Hit Singles 1963 - 1974' as niche compared to punk/alternative rock's mainstream recognition.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop/Rock with explicit content and hard rock elements",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.54,
+      "evidence": "After listening, discovered 'Parental Advisory' did not match expectations despite initial selection based on description.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Adult Alternative Pop",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.7,
+      "evidence": "After listening, found 'Coil' more appealing than expected despite initial rejection based on category.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Alternative Rock; American Alternative",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.85,
+      "evidence": "Selected 'Deluxe' over 'In This Skin' based on alternative rock categorization aligning with initial preferences and listening history. After listening, confirmed this choice was correct. Recently selected 'Dragline' (Alternative Rock; American Alternative) over 'Ultimate Santana' (genre-blending Blues/Rock/Latin/World) and confirmed after listening that alternative rock remains a reliable starting point. Also selected 'Too High to Die' (Alternative Rock; Hardcore & Punk; American Punk) over 'Place in the Sun' (punk/alternative rock with broad appeal), confirming preference for specifically categorized alternative/punk with punk edge.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.58,
+      "evidence": "Rejected 'In This Skin' as likely too conventional compared to alternative rock's edge, based on categorization as Pop/Adult Contemporary which lacks the alternative sound appreciated in previous listening experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "genre-blending albums spanning Blues, Rock, Latin, and World music",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.62,
+      "evidence": "Rejected 'Ultimate Santana' despite its masterful genre-blending description, as it lacks the focused alternative rock edge I prefer. After comparing with 'Dragline' (Alternative Rock; American Alternative), confirmed that broadly blended albums risk being too diffuse and outside my preferred alternative rock lane.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Alternative Rock; Hardcore & Punk; American Punk",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.8,
+      "evidence": "Selected 'Too High to Die' (categorized as Alternative Rock; Hardcore & Punk; American Punk) over 'Place in the Sun' (punk/alternative rock with broad mainstream appeal) because the specific categorization suggests a rawer, more focused sound with distinct punk edge that aligns with my documented preference. After listening, confirmed this choice was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "punk/alternative rock albums emphasizing broad mainstream appeal over specific edge",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Place in the Sun' despite its punk/alternative rock categorization because its description emphasized 'widespread cultural resonance' and 'broad appeal,' which might lack the specific sonic edge I consistently favor in alternative/punk. Chose 'Too High to Die' instead for its more precise categorization and implied focused sound.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock, Hardcore & Punk, Punk genres",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.82,
+      "evidence": "Initial preference for punk/alternative rock based on perceived cultural impact, but discovered through listening that genre categories alone don't guarantee personal enjoyment. Recent selection of 'Deluxe' (Alternative Rock; American Alternative) over 'In This Skin' (Pop/Adult Contemporary) confirms continued alignment with alternative rock as a starting point. Selection of 'Too High to Die' (Alternative Rock; Hardcore & Punk; American Punk) over 'Place in the Sun' (punk/alternative rock with broad appeal) further confirms preference for focused alternative/punk with distinct edge over broadly targeted mainstream resonance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country compilation albums from 1963-1974",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.504,
+      "evidence": "Rejected 'Country Sunshine: Rca Hit Singles 1963 - 1974' as niche compared to punk/alternative rock's mainstream recognition.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop/Rock with explicit content and hard rock elements",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.54,
+      "evidence": "After listening, discovered 'Parental Advisory' did not match expectations despite initial selection based on description.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Adult Alternative Pop",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.7,
+      "evidence": "After listening, found 'Coil' more appealing than expected despite initial rejection based on category.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Alternative Rock; American Alternative",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.85,
+      "evidence": "Selected 'Deluxe' over 'In This Skin' based on alternative rock categorization aligning with initial preferences and listening history. After listening, confirmed this choice was correct. Recently selected 'Dragline' (Alternative Rock; American Alternative) over 'Ultimate Santana' (genre-blending Blues/Rock/Latin/World) and confirmed after listening that alternative rock remains a reliable starting point. Also selected 'Too High to Die' (Alternative Rock; Hardcore & Punk; American Punk) over 'Place in the Sun' (punk/alternative rock with broad appeal), confirming preference for specifically categorized alternative/punk with punk edge.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.58,
+      "evidence": "Rejected 'In This Skin' as likely too conventional compared to alternative rock's edge, based on categorization as Pop/Adult Contemporary which lacks the alternative sound appreciated in previous listening experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "genre-blending albums spanning Blues, Rock, Latin, and World music",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.62,
+      "evidence": "Rejected 'Ultimate Santana' despite its masterful genre-blending description, as it lacks the focused alternative rock edge I prefer. After comparing with 'Dragline' (Alternative Rock; American Alternative), confirmed that broadly blended albums risk being too diffuse and outside my preferred alternative rock lane.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Alternative Rock; Hardcore & Punk; American Punk",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.8,
+      "evidence": "Selected 'Too High to Die' (categorized as Alternative Rock; Hardcore & Punk; American Punk) over 'Place in the Sun' (punk/alternative rock with broad mainstream appeal) because the specific categorization suggests a rawer, more focused sound with distinct punk edge that aligns with my documented preference. After listening, confirmed this choice was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "punk/alternative rock albums emphasizing broad mainstream appeal over specific edge",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Place in the Sun' despite its punk/alternative rock categorization because its description emphasized 'widespread cultural resonance' and 'broad appeal,' which might lack the specific sonic edge I consistently favor in alternative/punk. Chose 'Too High to Die' instead for its more precise categorization and implied focused sound.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 18,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

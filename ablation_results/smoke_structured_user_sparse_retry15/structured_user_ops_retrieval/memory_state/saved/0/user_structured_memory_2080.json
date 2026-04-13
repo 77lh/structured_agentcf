@@ -1,0 +1,200 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "choosing music based solely on mainstream appeal or compilation albums",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "After listening to 'If I Could Turn Back Time: Cher's Greatest Hits', I discovered my initial choice based on mainstream appeal was wrong, and I confirmed this preference when selecting 'Bobby Darin The Hit Singles Collection' over a live pop album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "curated collections of classic hits with vocal artistry and timeless songwriting",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.35,
+      "evidence": "While I previously preferred curated collections of classic hits with vocal artistry, my enjoyment of the 'Outlander' soundtrack and 'Traveller' suggests my preferences are broader than just vocal-focused music and greatest hits compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "music with strong vocal performances and emotional resonance",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.3840000000000001,
+      "evidence": "Selected 'Bobby Darin The Hit Singles Collection' over 'Live at the Bass Performance Hall' because it offers classic hits with vocal artistry, aligning with my enjoyment of vocal-driven music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "soundtrack albums with atmospheric and instrumental qualities",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After listening to both 'Just Whitney' and 'Outlander - The Series - Season One SoundTrack Collection', I discovered I enjoyed the soundtrack more despite initially rejecting it based on my vocal-focused preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "blues music with strong vocal performances",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.55,
+      "evidence": "After listening to both 'Ladies & Gentlemen: The Best of George Michael' and 'Fire Red Moon', I discovered I enjoyed the blues album more despite initially rejecting it based on my vocal-focused compilation preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "country music with strong songwriting and authentic performances",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "After listening to both 'Bon Jovi Greatest Hits - The Ultimate Collection' and 'Traveller', I discovered I enjoyed the country album more despite initially rejecting it based on my vocal-focused compilation preferences.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "choosing music based solely on mainstream appeal or compilation albums",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "After listening to 'If I Could Turn Back Time: Cher's Greatest Hits', I discovered my initial choice based on mainstream appeal was wrong, and I confirmed this preference when selecting 'Bobby Darin The Hit Singles Collection' over a live pop album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "curated collections of classic hits with vocal artistry and timeless songwriting",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.35,
+      "evidence": "While I previously preferred curated collections of classic hits with vocal artistry, my enjoyment of the 'Outlander' soundtrack and 'Traveller' suggests my preferences are broader than just vocal-focused music and greatest hits compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "music with strong vocal performances and emotional resonance",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.3840000000000001,
+      "evidence": "Selected 'Bobby Darin The Hit Singles Collection' over 'Live at the Bass Performance Hall' because it offers classic hits with vocal artistry, aligning with my enjoyment of vocal-driven music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "soundtrack albums with atmospheric and instrumental qualities",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After listening to both 'Just Whitney' and 'Outlander - The Series - Season One SoundTrack Collection', I discovered I enjoyed the soundtrack more despite initially rejecting it based on my vocal-focused preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "blues music with strong vocal performances",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.55,
+      "evidence": "After listening to both 'Ladies & Gentlemen: The Best of George Michael' and 'Fire Red Moon', I discovered I enjoyed the blues album more despite initially rejecting it based on my vocal-focused compilation preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "country music with strong songwriting and authentic performances",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "After listening to both 'Bon Jovi Greatest Hits - The Ultimate Collection' and 'Traveller', I discovered I enjoyed the country album more despite initially rejecting it based on my vocal-focused compilation preferences.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "choosing music based solely on mainstream appeal or compilation albums",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "After listening to 'If I Could Turn Back Time: Cher's Greatest Hits', I discovered my initial choice based on mainstream appeal was wrong, and I confirmed this preference when selecting 'Bobby Darin The Hit Singles Collection' over a live pop album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "curated collections of classic hits with vocal artistry and timeless songwriting",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.35,
+      "evidence": "While I previously preferred curated collections of classic hits with vocal artistry, my enjoyment of the 'Outlander' soundtrack and 'Traveller' suggests my preferences are broader than just vocal-focused music and greatest hits compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "music with strong vocal performances and emotional resonance",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.3840000000000001,
+      "evidence": "Selected 'Bobby Darin The Hit Singles Collection' over 'Live at the Bass Performance Hall' because it offers classic hits with vocal artistry, aligning with my enjoyment of vocal-driven music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "soundtrack albums with atmospheric and instrumental qualities",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After listening to both 'Just Whitney' and 'Outlander - The Series - Season One SoundTrack Collection', I discovered I enjoyed the soundtrack more despite initially rejecting it based on my vocal-focused preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "blues music with strong vocal performances",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.55,
+      "evidence": "After listening to both 'Ladies & Gentlemen: The Best of George Michael' and 'Fire Red Moon', I discovered I enjoyed the blues album more despite initially rejecting it based on my vocal-focused compilation preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "country music with strong songwriting and authentic performances",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "After listening to both 'Bon Jovi Greatest Hits - The Ultimate Collection' and 'Traveller', I discovered I enjoyed the country album more despite initially rejecting it based on my vocal-focused compilation preferences.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 7,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

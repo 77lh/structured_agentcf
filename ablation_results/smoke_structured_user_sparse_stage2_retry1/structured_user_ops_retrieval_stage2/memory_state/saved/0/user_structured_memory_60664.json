@@ -1,0 +1,308 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I discovered my choice of 'Give It Up' was wrong, indicating I do not prefer this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my rejection of Taylor Swift's 'Fearless' was wrong, indicating I prefer this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music; Europe; British Isles; Britain",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my rejection of 'Greatest Hits' (British world music) was wrong, indicating I prefer this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Compilation albums that capture genre evolution and cultural impact",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.95,
+      "evidence": "Selected 'Hot Rocks' over 'Your Songs,' 'The Definitive Collection' over 'Legend of a Band - The Story of the Moody Blues VHS,' and 'She's So Unusual' over 'Hung Up,' consistently preferring compilation albums (or albums that function as compilations) that capture genre evolution and cultural impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "The Rolling Stones; Classic Rock compilations",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.8,
+      "evidence": "Confirmed correct choice after listening to 'Hot Rocks', appreciating its iconic status and historical significance in rock music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Genre-spanning, influential works that define musical movements",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.9,
+      "evidence": "Pattern from previous experiences: initially rejected but came to appreciate 'Greatest Hits' (British world music) and Taylor Swift's 'Fearless', then selected 'Hot Rocks' for similar transformative qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Comprehensive hits compilations that define genres or eras",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.9,
+      "evidence": "Selected 'The Definitive Collection' over 'Legend of a Band - The Story of the Moody Blues VHS' and 'She's So Unusual' over 'Hung Up,' confirming both choices align with my pattern of preferring comprehensive collections of hits that capture genre-defining moments, whether formal compilations or albums that function as such.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Documentary-style VHS formats over pure music compilations",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Legend of a Band - The Story of the Moody Blues VHS' because it focuses on narrative/documentary format rather than curated hits, which does not match my preference for direct transformative listening experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Cyndi Lauper; New Wave & Post-Punk; New Wave",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "Selected 'She's So Unusual' over 'Hung Up' and confirmed correct after listening, appreciating its landmark debut album status containing multiple iconic, genre-defining singles that offer a direct, transformative listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Debut albums that function as de facto hits compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.8,
+      "evidence": "Chose 'She's So Unusual' because it contains multiple iconic singles like 'Girls Just Want to Have Fun' and 'Time After Time,' functioning as a comprehensive collection of hits that captures a key moment in music history.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I discovered my choice of 'Give It Up' was wrong, indicating I do not prefer this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my rejection of Taylor Swift's 'Fearless' was wrong, indicating I prefer this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music; Europe; British Isles; Britain",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my rejection of 'Greatest Hits' (British world music) was wrong, indicating I prefer this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Compilation albums that capture genre evolution and cultural impact",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.95,
+      "evidence": "Selected 'Hot Rocks' over 'Your Songs,' 'The Definitive Collection' over 'Legend of a Band - The Story of the Moody Blues VHS,' and 'She's So Unusual' over 'Hung Up,' consistently preferring compilation albums (or albums that function as compilations) that capture genre evolution and cultural impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "The Rolling Stones; Classic Rock compilations",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.8,
+      "evidence": "Confirmed correct choice after listening to 'Hot Rocks', appreciating its iconic status and historical significance in rock music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Genre-spanning, influential works that define musical movements",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.9,
+      "evidence": "Pattern from previous experiences: initially rejected but came to appreciate 'Greatest Hits' (British world music) and Taylor Swift's 'Fearless', then selected 'Hot Rocks' for similar transformative qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Comprehensive hits compilations that define genres or eras",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.9,
+      "evidence": "Selected 'The Definitive Collection' over 'Legend of a Band - The Story of the Moody Blues VHS' and 'She's So Unusual' over 'Hung Up,' confirming both choices align with my pattern of preferring comprehensive collections of hits that capture genre-defining moments, whether formal compilations or albums that function as such.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Documentary-style VHS formats over pure music compilations",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Legend of a Band - The Story of the Moody Blues VHS' because it focuses on narrative/documentary format rather than curated hits, which does not match my preference for direct transformative listening experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Cyndi Lauper; New Wave & Post-Punk; New Wave",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "Selected 'She's So Unusual' over 'Hung Up' and confirmed correct after listening, appreciating its landmark debut album status containing multiple iconic, genre-defining singles that offer a direct, transformative listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Debut albums that function as de facto hits compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.8,
+      "evidence": "Chose 'She's So Unusual' because it contains multiple iconic singles like 'Girls Just Want to Have Fun' and 'Time After Time,' functioning as a comprehensive collection of hits that captures a key moment in music history.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I discovered my choice of 'Give It Up' was wrong, indicating I do not prefer this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my rejection of Taylor Swift's 'Fearless' was wrong, indicating I prefer this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music; Europe; British Isles; Britain",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my rejection of 'Greatest Hits' (British world music) was wrong, indicating I prefer this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Compilation albums that capture genre evolution and cultural impact",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.95,
+      "evidence": "Selected 'Hot Rocks' over 'Your Songs,' 'The Definitive Collection' over 'Legend of a Band - The Story of the Moody Blues VHS,' and 'She's So Unusual' over 'Hung Up,' consistently preferring compilation albums (or albums that function as compilations) that capture genre evolution and cultural impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "The Rolling Stones; Classic Rock compilations",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.8,
+      "evidence": "Confirmed correct choice after listening to 'Hot Rocks', appreciating its iconic status and historical significance in rock music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Genre-spanning, influential works that define musical movements",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.9,
+      "evidence": "Pattern from previous experiences: initially rejected but came to appreciate 'Greatest Hits' (British world music) and Taylor Swift's 'Fearless', then selected 'Hot Rocks' for similar transformative qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Comprehensive hits compilations that define genres or eras",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.9,
+      "evidence": "Selected 'The Definitive Collection' over 'Legend of a Band - The Story of the Moody Blues VHS' and 'She's So Unusual' over 'Hung Up,' confirming both choices align with my pattern of preferring comprehensive collections of hits that capture genre-defining moments, whether formal compilations or albums that function as such.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Documentary-style VHS formats over pure music compilations",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Legend of a Band - The Story of the Moody Blues VHS' because it focuses on narrative/documentary format rather than curated hits, which does not match my preference for direct transformative listening experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Cyndi Lauper; New Wave & Post-Punk; New Wave",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "Selected 'She's So Unusual' over 'Hung Up' and confirmed correct after listening, appreciating its landmark debut album status containing multiple iconic, genre-defining singles that offer a direct, transformative listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Debut albums that function as de facto hits compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.8,
+      "evidence": "Chose 'She's So Unusual' because it contains multiple iconic singles like 'Girls Just Want to Have Fun' and 'Time After Time,' functioning as a comprehensive collection of hits that captures a key moment in music history.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 11,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,173 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Oldies genre",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.405,
+      "evidence": "After choosing 'Double Dose' over 'Time Of My Life' (explicitly categorized as Pop) and discovering my choice was wrong, my dislike for Pop may be less consistent than previously thought, especially when compared to certain rock subgenres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal; Pop Metal genre",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.45,
+      "evidence": "After listening to both CDs, I found 'Amaryllis' more enjoyable than expected, suggesting an appreciation for Metal/Pop Metal genres despite my initial assumptions. After choosing 'House of Gold & Bones Part One' (Metal; Alternative Metal) over a Pop CD and confirming my choice was correct, my preference for Metal genres appears more reliable when the categorization is clear. However, after incorrectly assuming that raw, complex hip-hop would align with my Metal preferences, my confidence in extrapolating Metal-like qualities to other genres is reduced.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "genre categorization reliability",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.48,
+      "evidence": "After choosing 'Def Leppard' (categorized as Pop but actually Pop Metal) over an ambiguous Pop CD and discovering my choice was wrong, I learned that genre labels alone are unreliable predictors of my enjoyment, especially when artist information is incomplete or misleading.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Blues Rock genre",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.6,
+      "evidence": "After choosing 'Double Dose' (Blues Rock) over 'Time Of My Life' (Pop) and discovering my choice was wrong, I learned that my appreciation for guitar-driven, complex music does not extend to Blues Rock despite its raw, guitar-centric qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "East Coast hip-hop with raw, aggressive, complex features",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.55,
+      "evidence": "After choosing a raw, lyrically complex East Coast hip-hop album over 'Young Love' (Pop; Adult Alternative) and discovering my choice was wrong, I learned that my appreciation for intensity and complexity in Metal does not extend to hip-hop, even when it shares similar descriptive attributes like rawness, confrontation, and high-energy rhythms.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Oldies genre",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.405,
+      "evidence": "After choosing 'Double Dose' over 'Time Of My Life' (explicitly categorized as Pop) and discovering my choice was wrong, my dislike for Pop may be less consistent than previously thought, especially when compared to certain rock subgenres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal; Pop Metal genre",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.45,
+      "evidence": "After listening to both CDs, I found 'Amaryllis' more enjoyable than expected, suggesting an appreciation for Metal/Pop Metal genres despite my initial assumptions. After choosing 'House of Gold & Bones Part One' (Metal; Alternative Metal) over a Pop CD and confirming my choice was correct, my preference for Metal genres appears more reliable when the categorization is clear. However, after incorrectly assuming that raw, complex hip-hop would align with my Metal preferences, my confidence in extrapolating Metal-like qualities to other genres is reduced.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "genre categorization reliability",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.48,
+      "evidence": "After choosing 'Def Leppard' (categorized as Pop but actually Pop Metal) over an ambiguous Pop CD and discovering my choice was wrong, I learned that genre labels alone are unreliable predictors of my enjoyment, especially when artist information is incomplete or misleading.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Blues Rock genre",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.6,
+      "evidence": "After choosing 'Double Dose' (Blues Rock) over 'Time Of My Life' (Pop) and discovering my choice was wrong, I learned that my appreciation for guitar-driven, complex music does not extend to Blues Rock despite its raw, guitar-centric qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "East Coast hip-hop with raw, aggressive, complex features",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.55,
+      "evidence": "After choosing a raw, lyrically complex East Coast hip-hop album over 'Young Love' (Pop; Adult Alternative) and discovering my choice was wrong, I learned that my appreciation for intensity and complexity in Metal does not extend to hip-hop, even when it shares similar descriptive attributes like rawness, confrontation, and high-energy rhythms.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Oldies genre",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.405,
+      "evidence": "After choosing 'Double Dose' over 'Time Of My Life' (explicitly categorized as Pop) and discovering my choice was wrong, my dislike for Pop may be less consistent than previously thought, especially when compared to certain rock subgenres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal; Pop Metal genre",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.45,
+      "evidence": "After listening to both CDs, I found 'Amaryllis' more enjoyable than expected, suggesting an appreciation for Metal/Pop Metal genres despite my initial assumptions. After choosing 'House of Gold & Bones Part One' (Metal; Alternative Metal) over a Pop CD and confirming my choice was correct, my preference for Metal genres appears more reliable when the categorization is clear. However, after incorrectly assuming that raw, complex hip-hop would align with my Metal preferences, my confidence in extrapolating Metal-like qualities to other genres is reduced.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "genre categorization reliability",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.48,
+      "evidence": "After choosing 'Def Leppard' (categorized as Pop but actually Pop Metal) over an ambiguous Pop CD and discovering my choice was wrong, I learned that genre labels alone are unreliable predictors of my enjoyment, especially when artist information is incomplete or misleading.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Blues Rock genre",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.6,
+      "evidence": "After choosing 'Double Dose' (Blues Rock) over 'Time Of My Life' (Pop) and discovering my choice was wrong, I learned that my appreciation for guitar-driven, complex music does not extend to Blues Rock despite its raw, guitar-centric qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "East Coast hip-hop with raw, aggressive, complex features",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.55,
+      "evidence": "After choosing a raw, lyrically complex East Coast hip-hop album over 'Young Love' (Pop; Adult Alternative) and discovering my choice was wrong, I learned that my appreciation for intensity and complexity in Metal does not extend to hip-hop, even when it shares similar descriptive attributes like rawness, confrontation, and high-energy rhythms.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 6,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

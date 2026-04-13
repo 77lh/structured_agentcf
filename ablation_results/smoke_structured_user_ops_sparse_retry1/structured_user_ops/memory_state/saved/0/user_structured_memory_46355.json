@@ -1,0 +1,200 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock/American Alternative music",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.105,
+      "evidence": "My recent experience with 'No Code' suggested my preference for alternative rock may not be as strong as initially thought, and after choosing 'Jagged Little Pill' over 'Live at the Fillmore East', I confirmed a shift away from pure alternative/classic rock toward more vocal-driven, melodic pop/alternative blends. This was reinforced by choosing 'Pagan Folk' (Pop) over a Classic Rock and AOR compilation, further confirming my movement away from guitar-driven instrumental rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classical symphonies",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.48,
+      "evidence": "The actual listening experience with 'Haydn: Symphonies 40-54' revealed I don't enjoy classical symphonies as much as I expected based on their reputation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Broadway & Vocalists; Musicals",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Phantom of the Opera' and 'No Code', I discovered I preferred the Broadway musical CD despite initially choosing the alternative rock one based on past assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop/Adult Alternative music with strong vocals and melodic hooks",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.9,
+      "evidence": "After comparing 'Live at the Fillmore East' (classic rock/AOR) and 'Jagged Little Pill' (pop/adult alternative), I selected and enjoyed 'Jagged Little Pill', aligning with my earlier preference for Broadway's vocal expressiveness and melodic structure over instrumental rock jams. This preference was confirmed when I chose 'Pagan Folk' (Pop) over a Classic Rock and AOR compilation, and again when I chose 'The Monsanto Years' (Pop) over '20th Century Masters: The Best of the 60s' (Classic/Psychedelic Rock), further solidifying my taste for vocal-driven, melodic pop music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop music with folk influences",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "After comparing a Classic Rock and AOR compilation with 'Pagan Folk' (categorized as Pop), I selected and enjoyed 'Pagan Folk', confirming my preference for pop music with vocal-driven melodies over guitar-driven instrumental rock, even when the pop music incorporates folk elements.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock and AOR (Album-Oriented Rock)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "When presented with a choice between a Classic Rock and AOR compilation and 'Pagan Folk' (Pop), I rejected the Classic Rock option, confirming my shift away from guitar-driven, instrumental-focused rock genres toward vocal-centric pop music. This was reinforced by rejecting '20th Century Masters: The Best of the 60s' (Classic/Psychedelic Rock compilation) in favor of 'The Monsanto Years' (Pop).",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock/American Alternative music",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.105,
+      "evidence": "My recent experience with 'No Code' suggested my preference for alternative rock may not be as strong as initially thought, and after choosing 'Jagged Little Pill' over 'Live at the Fillmore East', I confirmed a shift away from pure alternative/classic rock toward more vocal-driven, melodic pop/alternative blends. This was reinforced by choosing 'Pagan Folk' (Pop) over a Classic Rock and AOR compilation, further confirming my movement away from guitar-driven instrumental rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classical symphonies",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.48,
+      "evidence": "The actual listening experience with 'Haydn: Symphonies 40-54' revealed I don't enjoy classical symphonies as much as I expected based on their reputation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Broadway & Vocalists; Musicals",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Phantom of the Opera' and 'No Code', I discovered I preferred the Broadway musical CD despite initially choosing the alternative rock one based on past assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop/Adult Alternative music with strong vocals and melodic hooks",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.9,
+      "evidence": "After comparing 'Live at the Fillmore East' (classic rock/AOR) and 'Jagged Little Pill' (pop/adult alternative), I selected and enjoyed 'Jagged Little Pill', aligning with my earlier preference for Broadway's vocal expressiveness and melodic structure over instrumental rock jams. This preference was confirmed when I chose 'Pagan Folk' (Pop) over a Classic Rock and AOR compilation, and again when I chose 'The Monsanto Years' (Pop) over '20th Century Masters: The Best of the 60s' (Classic/Psychedelic Rock), further solidifying my taste for vocal-driven, melodic pop music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop music with folk influences",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "After comparing a Classic Rock and AOR compilation with 'Pagan Folk' (categorized as Pop), I selected and enjoyed 'Pagan Folk', confirming my preference for pop music with vocal-driven melodies over guitar-driven instrumental rock, even when the pop music incorporates folk elements.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock and AOR (Album-Oriented Rock)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "When presented with a choice between a Classic Rock and AOR compilation and 'Pagan Folk' (Pop), I rejected the Classic Rock option, confirming my shift away from guitar-driven, instrumental-focused rock genres toward vocal-centric pop music. This was reinforced by rejecting '20th Century Masters: The Best of the 60s' (Classic/Psychedelic Rock compilation) in favor of 'The Monsanto Years' (Pop).",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock/American Alternative music",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.105,
+      "evidence": "My recent experience with 'No Code' suggested my preference for alternative rock may not be as strong as initially thought, and after choosing 'Jagged Little Pill' over 'Live at the Fillmore East', I confirmed a shift away from pure alternative/classic rock toward more vocal-driven, melodic pop/alternative blends. This was reinforced by choosing 'Pagan Folk' (Pop) over a Classic Rock and AOR compilation, further confirming my movement away from guitar-driven instrumental rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classical symphonies",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.48,
+      "evidence": "The actual listening experience with 'Haydn: Symphonies 40-54' revealed I don't enjoy classical symphonies as much as I expected based on their reputation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Broadway & Vocalists; Musicals",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Phantom of the Opera' and 'No Code', I discovered I preferred the Broadway musical CD despite initially choosing the alternative rock one based on past assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop/Adult Alternative music with strong vocals and melodic hooks",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.9,
+      "evidence": "After comparing 'Live at the Fillmore East' (classic rock/AOR) and 'Jagged Little Pill' (pop/adult alternative), I selected and enjoyed 'Jagged Little Pill', aligning with my earlier preference for Broadway's vocal expressiveness and melodic structure over instrumental rock jams. This preference was confirmed when I chose 'Pagan Folk' (Pop) over a Classic Rock and AOR compilation, and again when I chose 'The Monsanto Years' (Pop) over '20th Century Masters: The Best of the 60s' (Classic/Psychedelic Rock), further solidifying my taste for vocal-driven, melodic pop music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop music with folk influences",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "After comparing a Classic Rock and AOR compilation with 'Pagan Folk' (categorized as Pop), I selected and enjoyed 'Pagan Folk', confirming my preference for pop music with vocal-driven melodies over guitar-driven instrumental rock, even when the pop music incorporates folk elements.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock and AOR (Album-Oriented Rock)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "When presented with a choice between a Classic Rock and AOR compilation and 'Pagan Folk' (Pop), I rejected the Classic Rock option, confirming my shift away from guitar-driven, instrumental-focused rock genres toward vocal-centric pop music. This was reinforced by rejecting '20th Century Masters: The Best of the 60s' (Classic/Psychedelic Rock compilation) in favor of 'The Monsanto Years' (Pop).",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 7,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

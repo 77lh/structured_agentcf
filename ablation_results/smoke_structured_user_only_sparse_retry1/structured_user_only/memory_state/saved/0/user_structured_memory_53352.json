@@ -1,0 +1,146 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My recent enjoyment of 'Too High to Die' solidifies my core affinity for the raw, guitar-driven intensity of American Punk and Hardcore, which perfectly complements my established preference for culturally resonant Alternative Rock and the sophisticated craft of Adult Alternative",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent enjoyment of 'Too High to Die' solidifies my core affinity for the raw, guitar-driven intensity of American Punk and Hardcore, which perfectly complements my established preference for culturally resonant Alternative Rock and the sophisticated craft of Adult Alternative.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "This reinforces my longstanding appreciation for artists with a distinct artistic edge",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This reinforces my longstanding appreciation for artists with a distinct artistic edge.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "specifically compilation albums, whether they are collections of polished cross-genre hits, smoother Adult Contemporary sounds, or classic country nostalgia",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I specifically dislike compilation albums, whether they are collections of polished cross-genre hits, smoother Adult Contemporary sounds, or classic country nostalgia.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "also maintain a disinterest in music that lacks organic intensity, such as modern minimalist pop with abstract digital aesthetics and overly polished Pop productions",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also maintain a disinterest in music that lacks organic intensity, such as modern minimalist pop with abstract digital aesthetics and overly polished Pop productions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "Any album presented primarily as a contrast to genres , rather than on its own substantive and original merits, fails to capture my interest",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Any album presented primarily as a contrast to genres I dislike, rather than on its own substantive and original merits, fails to capture my interest.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My recent enjoyment of 'Too High to Die' solidifies my core affinity for the raw, guitar-driven intensity of American Punk and Hardcore, which perfectly complements my established preference for culturally resonant Alternative Rock and the sophisticated craft of Adult Alternative",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent enjoyment of 'Too High to Die' solidifies my core affinity for the raw, guitar-driven intensity of American Punk and Hardcore, which perfectly complements my established preference for culturally resonant Alternative Rock and the sophisticated craft of Adult Alternative.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "This reinforces my longstanding appreciation for artists with a distinct artistic edge",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This reinforces my longstanding appreciation for artists with a distinct artistic edge.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "specifically compilation albums, whether they are collections of polished cross-genre hits, smoother Adult Contemporary sounds, or classic country nostalgia",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I specifically dislike compilation albums, whether they are collections of polished cross-genre hits, smoother Adult Contemporary sounds, or classic country nostalgia.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "also maintain a disinterest in music that lacks organic intensity, such as modern minimalist pop with abstract digital aesthetics and overly polished Pop productions",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also maintain a disinterest in music that lacks organic intensity, such as modern minimalist pop with abstract digital aesthetics and overly polished Pop productions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "Any album presented primarily as a contrast to genres , rather than on its own substantive and original merits, fails to capture my interest",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Any album presented primarily as a contrast to genres I dislike, rather than on its own substantive and original merits, fails to capture my interest.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My recent enjoyment of 'Too High to Die' solidifies my core affinity for the raw, guitar-driven intensity of American Punk and Hardcore, which perfectly complements my established preference for culturally resonant Alternative Rock and the sophisticated craft of Adult Alternative",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent enjoyment of 'Too High to Die' solidifies my core affinity for the raw, guitar-driven intensity of American Punk and Hardcore, which perfectly complements my established preference for culturally resonant Alternative Rock and the sophisticated craft of Adult Alternative.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "This reinforces my longstanding appreciation for artists with a distinct artistic edge",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This reinforces my longstanding appreciation for artists with a distinct artistic edge.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "specifically compilation albums, whether they are collections of polished cross-genre hits, smoother Adult Contemporary sounds, or classic country nostalgia",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I specifically dislike compilation albums, whether they are collections of polished cross-genre hits, smoother Adult Contemporary sounds, or classic country nostalgia.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "also maintain a disinterest in music that lacks organic intensity, such as modern minimalist pop with abstract digital aesthetics and overly polished Pop productions",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also maintain a disinterest in music that lacks organic intensity, such as modern minimalist pop with abstract digital aesthetics and overly polished Pop productions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "Any album presented primarily as a contrast to genres , rather than on its own substantive and original merits, fails to capture my interest",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Any album presented primarily as a contrast to genres I dislike, rather than on its own substantive and original merits, fails to capture my interest.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 20,
+  "last_raw_text": "My recent enjoyment of 'Too High to Die' solidifies my core affinity for the raw, guitar-driven intensity of American Punk and Hardcore, which perfectly complements my established preference for culturally resonant Alternative Rock and the sophisticated craft of Adult Alternative. This reinforces my longstanding appreciation for artists with a distinct artistic edge. I specifically dislike compilation albums, whether they are collections of polished cross-genre hits, smoother Adult Contemporary sounds, or classic country nostalgia. I also maintain a disinterest in music that lacks organic intensity, such as modern minimalist pop with abstract digital aesthetics and overly polished Pop productions. Any album presented primarily as a contrast to genres I dislike, rather than on its own substantive and original merits, fails to capture my interest."
+}

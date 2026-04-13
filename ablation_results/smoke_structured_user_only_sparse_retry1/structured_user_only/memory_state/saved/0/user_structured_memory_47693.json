@@ -1,0 +1,119 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My recent listening has solidified my appreciation for meticulously produced, celebratory compilations, as exemplified by 'Sounds of Summer: Best of The Beach Boys'",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has solidified my appreciation for meticulously produced, celebratory compilations, as exemplified by 'Sounds of Summer: Very Best of The Beach Boys'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "drawn to its polished, baroque-pop soundscape, characterized by lush harmonies, rhythmic engagement, and broad, joyful accessibility",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I am drawn to its polished, baroque-pop soundscape, characterized by lush harmonies, rhythmic engagement, and broad, joyful accessibility.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "This complements my established fondness for high-energy dance music and deep, culturally specific World Music, all united by a demand for a distinctive and engaging production identity",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my established fondness for high-energy dance music and deep, culturally specific World Music, all united by a demand for a distinctive and engaging production identity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "consistently raw, guitar-driven rock that prioritizes lyrical introspection or a stripped-down aesthetic over immediate rhythmic appeal and sonic polish, as found in albums like 'Backspacer'",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I consistently dislike raw, guitar-driven rock that prioritizes lyrical introspection or a stripped-down aesthetic over immediate rhythmic appeal and sonic polish, as found in albums like 'Backspacer'.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My recent listening has solidified my appreciation for meticulously produced, celebratory compilations, as exemplified by 'Sounds of Summer: Best of The Beach Boys'",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has solidified my appreciation for meticulously produced, celebratory compilations, as exemplified by 'Sounds of Summer: Very Best of The Beach Boys'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "drawn to its polished, baroque-pop soundscape, characterized by lush harmonies, rhythmic engagement, and broad, joyful accessibility",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I am drawn to its polished, baroque-pop soundscape, characterized by lush harmonies, rhythmic engagement, and broad, joyful accessibility.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "This complements my established fondness for high-energy dance music and deep, culturally specific World Music, all united by a demand for a distinctive and engaging production identity",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my established fondness for high-energy dance music and deep, culturally specific World Music, all united by a demand for a distinctive and engaging production identity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "consistently raw, guitar-driven rock that prioritizes lyrical introspection or a stripped-down aesthetic over immediate rhythmic appeal and sonic polish, as found in albums like 'Backspacer'",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I consistently dislike raw, guitar-driven rock that prioritizes lyrical introspection or a stripped-down aesthetic over immediate rhythmic appeal and sonic polish, as found in albums like 'Backspacer'.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My recent listening has solidified my appreciation for meticulously produced, celebratory compilations, as exemplified by 'Sounds of Summer: Best of The Beach Boys'",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has solidified my appreciation for meticulously produced, celebratory compilations, as exemplified by 'Sounds of Summer: Very Best of The Beach Boys'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "drawn to its polished, baroque-pop soundscape, characterized by lush harmonies, rhythmic engagement, and broad, joyful accessibility",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I am drawn to its polished, baroque-pop soundscape, characterized by lush harmonies, rhythmic engagement, and broad, joyful accessibility.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "This complements my established fondness for high-energy dance music and deep, culturally specific World Music, all united by a demand for a distinctive and engaging production identity",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my established fondness for high-energy dance music and deep, culturally specific World Music, all united by a demand for a distinctive and engaging production identity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "consistently raw, guitar-driven rock that prioritizes lyrical introspection or a stripped-down aesthetic over immediate rhythmic appeal and sonic polish, as found in albums like 'Backspacer'",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I consistently dislike raw, guitar-driven rock that prioritizes lyrical introspection or a stripped-down aesthetic over immediate rhythmic appeal and sonic polish, as found in albums like 'Backspacer'.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 21,
+  "last_raw_text": "My recent listening has solidified my appreciation for meticulously produced, celebratory compilations, as exemplified by 'Sounds of Summer: Very Best of The Beach Boys'. I am drawn to its polished, baroque-pop soundscape, characterized by lush harmonies, rhythmic engagement, and broad, joyful accessibility. This complements my established fondness for high-energy dance music and deep, culturally specific World Music, all united by a demand for a distinctive and engaging production identity. I consistently dislike raw, guitar-driven rock that prioritizes lyrical introspection or a stripped-down aesthetic over immediate rhythmic appeal and sonic polish, as found in albums like 'Backspacer'."
+}

@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock / Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "Selected 'One Night Only' over raw East Coast hip-hop, citing Classic Rock's broad accessibility, melodic structures, and alignment with holistic CD listening experience. However, after choosing 'Pieces Of Eight' over 'Face The Promise' based on Classic Rock preference, discovered the choice was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "raw, explicit, aggressive hip-hop",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.75,
+      "evidence": "Rejected the East Coast hip-hop album due to its polarizing elements (explicit content, confrontational style) and niche appeal, preferring more universally accessible genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "cohesive album structures over compilations",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "Rejected 'The Best of Cranberries' compilation in favor of 'Peachtree Road' due to preference for unified album experiences crafted for continuous listening rather than collections of hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "non-confrontational thematic content",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "Expressed preference against political conflict and personal anguish themes in alternative music when choosing 'Peachtree Road' over 'The Best of Cranberries', and confirmed this by selecting 'I Am Not Afraid Of You And I Will Beat Your Ass' for its playful tone over potentially introspective folk-rock. However, incorrectly assumed Country Rock would contain personal anguish themes when rejecting 'Face The Promise'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop / Adult Contemporary music",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.7,
+      "evidence": "Selected 'A Thousand Different Ways' over ambient electronic 'Play', citing Pop/Adult Contemporary's broad accessibility, melodic emphasis, and avoidance of niche or confrontational styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "ambient/experimental electronic music",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.5850000000000001,
+      "evidence": "Rejected 'Play' due to its atmospheric, niche appeal and specialized focus on texture over broad melodic/lyrical relatability, which conflicts with preference for universally accessible genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Alternative Rock with melodic, accessible qualities",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "Selected 'I Am Not Afraid Of You And I Will Beat Your Ass' over ambiguous folk-rock album, citing its eclectic mix of melodic pop-rock, catchy hooks, and energetic guitar-driven tracks that balance experimentation with strong melodic structures.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "playful, non-angst-driven alternative music",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "Chose Yo La Tengo album despite alternative categorization because its tone is more playful and varied rather than centered on political conflict or personal anguish, aligning with preference for universal accessibility.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Country Rock / Americana",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "After choosing 'Pieces Of Eight' over 'Face The Promise' based on assumptions about Country Rock themes, discovered 'Face The Promise' was actually more enjoyable, indicating appreciation for Country Rock's narrative storytelling and melodic accessibility.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock / Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "Selected 'One Night Only' over raw East Coast hip-hop, citing Classic Rock's broad accessibility, melodic structures, and alignment with holistic CD listening experience. However, after choosing 'Pieces Of Eight' over 'Face The Promise' based on Classic Rock preference, discovered the choice was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "raw, explicit, aggressive hip-hop",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.75,
+      "evidence": "Rejected the East Coast hip-hop album due to its polarizing elements (explicit content, confrontational style) and niche appeal, preferring more universally accessible genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "cohesive album structures over compilations",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "Rejected 'The Best of Cranberries' compilation in favor of 'Peachtree Road' due to preference for unified album experiences crafted for continuous listening rather than collections of hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "non-confrontational thematic content",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "Expressed preference against political conflict and personal anguish themes in alternative music when choosing 'Peachtree Road' over 'The Best of Cranberries', and confirmed this by selecting 'I Am Not Afraid Of You And I Will Beat Your Ass' for its playful tone over potentially introspective folk-rock. However, incorrectly assumed Country Rock would contain personal anguish themes when rejecting 'Face The Promise'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop / Adult Contemporary music",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.7,
+      "evidence": "Selected 'A Thousand Different Ways' over ambient electronic 'Play', citing Pop/Adult Contemporary's broad accessibility, melodic emphasis, and avoidance of niche or confrontational styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "ambient/experimental electronic music",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.5850000000000001,
+      "evidence": "Rejected 'Play' due to its atmospheric, niche appeal and specialized focus on texture over broad melodic/lyrical relatability, which conflicts with preference for universally accessible genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Alternative Rock with melodic, accessible qualities",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "Selected 'I Am Not Afraid Of You And I Will Beat Your Ass' over ambiguous folk-rock album, citing its eclectic mix of melodic pop-rock, catchy hooks, and energetic guitar-driven tracks that balance experimentation with strong melodic structures.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "playful, non-angst-driven alternative music",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "Chose Yo La Tengo album despite alternative categorization because its tone is more playful and varied rather than centered on political conflict or personal anguish, aligning with preference for universal accessibility.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Country Rock / Americana",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "After choosing 'Pieces Of Eight' over 'Face The Promise' based on assumptions about Country Rock themes, discovered 'Face The Promise' was actually more enjoyable, indicating appreciation for Country Rock's narrative storytelling and melodic accessibility.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock / Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "Selected 'One Night Only' over raw East Coast hip-hop, citing Classic Rock's broad accessibility, melodic structures, and alignment with holistic CD listening experience. However, after choosing 'Pieces Of Eight' over 'Face The Promise' based on Classic Rock preference, discovered the choice was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "raw, explicit, aggressive hip-hop",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.75,
+      "evidence": "Rejected the East Coast hip-hop album due to its polarizing elements (explicit content, confrontational style) and niche appeal, preferring more universally accessible genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "cohesive album structures over compilations",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "Rejected 'The Best of Cranberries' compilation in favor of 'Peachtree Road' due to preference for unified album experiences crafted for continuous listening rather than collections of hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "non-confrontational thematic content",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "Expressed preference against political conflict and personal anguish themes in alternative music when choosing 'Peachtree Road' over 'The Best of Cranberries', and confirmed this by selecting 'I Am Not Afraid Of You And I Will Beat Your Ass' for its playful tone over potentially introspective folk-rock. However, incorrectly assumed Country Rock would contain personal anguish themes when rejecting 'Face The Promise'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop / Adult Contemporary music",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.7,
+      "evidence": "Selected 'A Thousand Different Ways' over ambient electronic 'Play', citing Pop/Adult Contemporary's broad accessibility, melodic emphasis, and avoidance of niche or confrontational styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "ambient/experimental electronic music",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.5850000000000001,
+      "evidence": "Rejected 'Play' due to its atmospheric, niche appeal and specialized focus on texture over broad melodic/lyrical relatability, which conflicts with preference for universally accessible genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Alternative Rock with melodic, accessible qualities",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "Selected 'I Am Not Afraid Of You And I Will Beat Your Ass' over ambiguous folk-rock album, citing its eclectic mix of melodic pop-rock, catchy hooks, and energetic guitar-driven tracks that balance experimentation with strong melodic structures.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "playful, non-angst-driven alternative music",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "Chose Yo La Tengo album despite alternative categorization because its tone is more playful and varied rather than centered on political conflict or personal anguish, aligning with preference for universal accessibility.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Country Rock / Americana",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "After choosing 'Pieces Of Eight' over 'Face The Promise' based on assumptions about Country Rock themes, discovered 'Face The Promise' was actually more enjoyable, indicating appreciation for Country Rock's narrative storytelling and melodic accessibility.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

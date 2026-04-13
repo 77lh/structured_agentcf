@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Rock music, especially theatrical/progressive rock",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.765,
+      "evidence": "Selected 'Bat Out Of Hell III: The Monster Is Loose' over folk music, citing its mainstream appeal and recognition in popular music history.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Mainstream, commercially successful music",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.9,
+      "evidence": "Consistently chosen music with broader mainstream appeal and higher general recognition when genre unspecified, as demonstrated by selecting 'Hi Infidelity' for its commercial success and 'NOW That's What I Call The '80s' for its proven mainstream impact through compilation of era-defining hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "The 'Bat Out of Hell' series by Jim Steinman and Meat Loaf",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.9,
+      "evidence": "Specifically selected this album, noting it's one of the best-selling series with theatrical, epic rock sound.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "REO Speedwagon's 'Hi Infidelity' album",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "Selected 'Hi Infidelity' over ambiguous 'X' due to its massive mainstream success, #1 Billboard 200 status, 10+ million sales, and hit singles like 'Keep On Loving You' - aligning with preference for high recognition and commercial impact in classic rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "NOW That's What I Call compilation series",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.88,
+      "evidence": "Selected 'NOW That's What I Call The '80s' over a pop compilation because the NOW series represents proven mainstream success with high recognition, aligning with preference for commercially impactful music with broad appeal. Confirmed by choosing 'NOW Classic Rock' over metal/pop metal album 'The Dark' due to NOW series' guaranteed mainstream appeal and hit compilation format.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "1980s Alternative Rock/New Wave compilations",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.78,
+      "evidence": "Chose 'NOW That's What I Call The '80s' specifically for its genre content (Alternative Rock; New Wave & Post-Punk) which dominated 1980s mainstream charts with iconic, recognizable hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "NOW Classic Rock compilation series",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.83,
+      "evidence": "Chose 'NOW Classic Rock' over 'The Dark' (Metal; Pop Metal) because the NOW series compilation of classic rock hits guarantees broad mainstream appeal, high recognition, and proven commercial impact - directly aligning with documented preference for commercially successful music with wide recognition.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Classic rock compilations over specific metal albums",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.7200000000000001,
+      "evidence": "Selected 'NOW Classic Rock' over 'The Dark' (Metal; Pop Metal) because classic rock compilations provide guaranteed mainstream recognition and commercial success, while specific metal albums (even pop metal) may target more niche audiences and lack the same level of broad appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Progressive rock albums over historic live improvisational albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Selected 'Phoenix' (Progressive Rock) over 'Live at the Fillmore East' because progressive rock as a genre includes commercially successful acts with mainstream recognition, while historic live improvisational albums cater to more specialized audiences and lack the broad commercial appeal I consistently favor.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Rock music, especially theatrical/progressive rock",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.765,
+      "evidence": "Selected 'Bat Out Of Hell III: The Monster Is Loose' over folk music, citing its mainstream appeal and recognition in popular music history.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Mainstream, commercially successful music",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.9,
+      "evidence": "Consistently chosen music with broader mainstream appeal and higher general recognition when genre unspecified, as demonstrated by selecting 'Hi Infidelity' for its commercial success and 'NOW That's What I Call The '80s' for its proven mainstream impact through compilation of era-defining hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "The 'Bat Out of Hell' series by Jim Steinman and Meat Loaf",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.9,
+      "evidence": "Specifically selected this album, noting it's one of the best-selling series with theatrical, epic rock sound.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "REO Speedwagon's 'Hi Infidelity' album",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "Selected 'Hi Infidelity' over ambiguous 'X' due to its massive mainstream success, #1 Billboard 200 status, 10+ million sales, and hit singles like 'Keep On Loving You' - aligning with preference for high recognition and commercial impact in classic rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "NOW That's What I Call compilation series",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.88,
+      "evidence": "Selected 'NOW That's What I Call The '80s' over a pop compilation because the NOW series represents proven mainstream success with high recognition, aligning with preference for commercially impactful music with broad appeal. Confirmed by choosing 'NOW Classic Rock' over metal/pop metal album 'The Dark' due to NOW series' guaranteed mainstream appeal and hit compilation format.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "1980s Alternative Rock/New Wave compilations",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.78,
+      "evidence": "Chose 'NOW That's What I Call The '80s' specifically for its genre content (Alternative Rock; New Wave & Post-Punk) which dominated 1980s mainstream charts with iconic, recognizable hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "NOW Classic Rock compilation series",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.83,
+      "evidence": "Chose 'NOW Classic Rock' over 'The Dark' (Metal; Pop Metal) because the NOW series compilation of classic rock hits guarantees broad mainstream appeal, high recognition, and proven commercial impact - directly aligning with documented preference for commercially successful music with wide recognition.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Classic rock compilations over specific metal albums",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.7200000000000001,
+      "evidence": "Selected 'NOW Classic Rock' over 'The Dark' (Metal; Pop Metal) because classic rock compilations provide guaranteed mainstream recognition and commercial success, while specific metal albums (even pop metal) may target more niche audiences and lack the same level of broad appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Progressive rock albums over historic live improvisational albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Selected 'Phoenix' (Progressive Rock) over 'Live at the Fillmore East' because progressive rock as a genre includes commercially successful acts with mainstream recognition, while historic live improvisational albums cater to more specialized audiences and lack the broad commercial appeal I consistently favor.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Rock music, especially theatrical/progressive rock",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.765,
+      "evidence": "Selected 'Bat Out Of Hell III: The Monster Is Loose' over folk music, citing its mainstream appeal and recognition in popular music history.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Mainstream, commercially successful music",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.9,
+      "evidence": "Consistently chosen music with broader mainstream appeal and higher general recognition when genre unspecified, as demonstrated by selecting 'Hi Infidelity' for its commercial success and 'NOW That's What I Call The '80s' for its proven mainstream impact through compilation of era-defining hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "The 'Bat Out of Hell' series by Jim Steinman and Meat Loaf",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.9,
+      "evidence": "Specifically selected this album, noting it's one of the best-selling series with theatrical, epic rock sound.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "REO Speedwagon's 'Hi Infidelity' album",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "Selected 'Hi Infidelity' over ambiguous 'X' due to its massive mainstream success, #1 Billboard 200 status, 10+ million sales, and hit singles like 'Keep On Loving You' - aligning with preference for high recognition and commercial impact in classic rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "NOW That's What I Call compilation series",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.88,
+      "evidence": "Selected 'NOW That's What I Call The '80s' over a pop compilation because the NOW series represents proven mainstream success with high recognition, aligning with preference for commercially impactful music with broad appeal. Confirmed by choosing 'NOW Classic Rock' over metal/pop metal album 'The Dark' due to NOW series' guaranteed mainstream appeal and hit compilation format.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "1980s Alternative Rock/New Wave compilations",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.78,
+      "evidence": "Chose 'NOW That's What I Call The '80s' specifically for its genre content (Alternative Rock; New Wave & Post-Punk) which dominated 1980s mainstream charts with iconic, recognizable hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "NOW Classic Rock compilation series",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.83,
+      "evidence": "Chose 'NOW Classic Rock' over 'The Dark' (Metal; Pop Metal) because the NOW series compilation of classic rock hits guarantees broad mainstream appeal, high recognition, and proven commercial impact - directly aligning with documented preference for commercially successful music with wide recognition.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Classic rock compilations over specific metal albums",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.7200000000000001,
+      "evidence": "Selected 'NOW Classic Rock' over 'The Dark' (Metal; Pop Metal) because classic rock compilations provide guaranteed mainstream recognition and commercial success, while specific metal albums (even pop metal) may target more niche audiences and lack the same level of broad appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Progressive rock albums over historic live improvisational albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Selected 'Phoenix' (Progressive Rock) over 'Live at the Fillmore East' because progressive rock as a genre includes commercially successful acts with mainstream recognition, while historic live improvisational albums cater to more specialized audiences and lack the broad commercial appeal I consistently favor.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

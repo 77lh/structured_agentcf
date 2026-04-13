@@ -1,0 +1,29 @@
+{
+  "seed": 2024,
+  "reproducibility": true,
+  "memory_backend": "structured_user",
+  "reflection_update_mode": "text",
+  "enable_structured_retrieval": false,
+  "enable_experiment_logging": true,
+  "experiment_name": "structured_user_only",
+  "experiment_output_dir": "D:\\AgentCF-main\\ablation_results\\smoke_structured_user_only_sparse_retry1\\structured_user_only",
+  "record_path": "D:\\AgentCF-main\\ablation_results\\smoke_structured_user_only_sparse_retry1\\structured_user_only\\records",
+  "memory_snapshot_root": "D:\\AgentCF-main\\ablation_results\\smoke_structured_user_only_sparse_retry1\\structured_user_only\\memory_state",
+  "data_path": "D:\\AgentCF-main\\agentcf\\dataset",
+  "llm_model": "deepseek-chat",
+  "chat_llm_model": "deepseek-chat",
+  "epochs": 1,
+  "all_update_rounds": 1,
+  "train_batch_size": 20,
+  "eval_batch_size": 50,
+  "max_his_len": 10,
+  "MAX_ITEM_LIST_LENGTH": 10,
+  "shuffle": false,
+  "api_batch": 5,
+  "chat_api_batch": 5,
+  "llm_temperature": 0,
+  "llm_temperature_test": 0,
+  "api_key_list": [
+    "sk-485745502e9245358d245ed5a28b53ea"
+  ]
+}

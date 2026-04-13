@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Oldies; Girl Groups compilations",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "Selected 'The Ultimate Collection' over 'I Got Your Love Remixes' because classic pop/oldies compilations offer broad appeal, but discovered Pop genre alone doesn't guarantee preferred listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Dance & Electronic; Disco remix albums",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.75,
+      "evidence": "Rejected 'I Got Your Love Remixes' as remix albums are more niche and less accessible compared to classic compilations for general listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk artist-specific compilations",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Rejected 'The Best of Talking Heads' and 'Rhapsody In White' as both are artist-specific/stylistically distinct compilations appealing to particular tastes rather than universal audience, less aligned with general classic listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR) compilations",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.8,
+      "evidence": "Selected 'The Best That I Could Do 1978-1988' over 'Country Sunshine: RCA Hit Singles 1963-1974' because Classic Rock/AOR compilations offer broad, mainstream appeal and fit the general classic listening experience I favor.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Country; Nashville Sound historical compilations",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.5599999999999999,
+      "evidence": "Rejected 'Country Sunshine: RCA Hit Singles 1963-1974' as it is tailored to specific genre audience (classic country enthusiasts), making it more analogous to artist-specific or stylistically distinct compilations I previously dismissed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "World Music; Europe; Continental Europe compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.6000000000000001,
+      "evidence": "After listening, discovered '1982-1992' offered enjoyable classic listening experience despite initial assumption it would be too niche.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Adult Alternative artist compilations",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Selected 'The Best of Cranberries' over 'Rhapsody In White' because widely recognized band compilations with mainstream pop-rock/alternative appeal offer cohesive, accessible listening experience that resonates with general audience.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Oldies; Girl Groups compilations",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "Selected 'The Ultimate Collection' over 'I Got Your Love Remixes' because classic pop/oldies compilations offer broad appeal, but discovered Pop genre alone doesn't guarantee preferred listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Dance & Electronic; Disco remix albums",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.75,
+      "evidence": "Rejected 'I Got Your Love Remixes' as remix albums are more niche and less accessible compared to classic compilations for general listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk artist-specific compilations",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Rejected 'The Best of Talking Heads' and 'Rhapsody In White' as both are artist-specific/stylistically distinct compilations appealing to particular tastes rather than universal audience, less aligned with general classic listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR) compilations",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.8,
+      "evidence": "Selected 'The Best That I Could Do 1978-1988' over 'Country Sunshine: RCA Hit Singles 1963-1974' because Classic Rock/AOR compilations offer broad, mainstream appeal and fit the general classic listening experience I favor.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Country; Nashville Sound historical compilations",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.5599999999999999,
+      "evidence": "Rejected 'Country Sunshine: RCA Hit Singles 1963-1974' as it is tailored to specific genre audience (classic country enthusiasts), making it more analogous to artist-specific or stylistically distinct compilations I previously dismissed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "World Music; Europe; Continental Europe compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.6000000000000001,
+      "evidence": "After listening, discovered '1982-1992' offered enjoyable classic listening experience despite initial assumption it would be too niche.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Adult Alternative artist compilations",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Selected 'The Best of Cranberries' over 'Rhapsody In White' because widely recognized band compilations with mainstream pop-rock/alternative appeal offer cohesive, accessible listening experience that resonates with general audience.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Oldies; Girl Groups compilations",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "Selected 'The Ultimate Collection' over 'I Got Your Love Remixes' because classic pop/oldies compilations offer broad appeal, but discovered Pop genre alone doesn't guarantee preferred listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Dance & Electronic; Disco remix albums",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.75,
+      "evidence": "Rejected 'I Got Your Love Remixes' as remix albums are more niche and less accessible compared to classic compilations for general listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk artist-specific compilations",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Rejected 'The Best of Talking Heads' and 'Rhapsody In White' as both are artist-specific/stylistically distinct compilations appealing to particular tastes rather than universal audience, less aligned with general classic listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR) compilations",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.8,
+      "evidence": "Selected 'The Best That I Could Do 1978-1988' over 'Country Sunshine: RCA Hit Singles 1963-1974' because Classic Rock/AOR compilations offer broad, mainstream appeal and fit the general classic listening experience I favor.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Country; Nashville Sound historical compilations",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.5599999999999999,
+      "evidence": "Rejected 'Country Sunshine: RCA Hit Singles 1963-1974' as it is tailored to specific genre audience (classic country enthusiasts), making it more analogous to artist-specific or stylistically distinct compilations I previously dismissed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "World Music; Europe; Continental Europe compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.6000000000000001,
+      "evidence": "After listening, discovered '1982-1992' offered enjoyable classic listening experience despite initial assumption it would be too niche.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Adult Alternative artist compilations",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Selected 'The Best of Cranberries' over 'Rhapsody In White' because widely recognized band compilations with mainstream pop-rock/alternative appeal offer cohesive, accessible listening experience that resonates with general audience.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 13,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

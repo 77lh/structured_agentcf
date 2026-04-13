@@ -1,0 +1,81 @@
+{
+  "experiment_name": "baseline_text",
+  "dataset": "CDs-100-user-sparse",
+  "memory_backend": "text",
+  "reflection_update_mode": "text",
+  "enable_structured_retrieval": false,
+  "retrieval_topk": 3,
+  "enable_stage2_selection": false,
+  "stage2_topk": 2,
+  "stage2_scoring_mode": "heuristic",
+  "final_ranking_metrics": {
+    "recall@1": 0.22,
+    "recall@3": 0.5,
+    "recall@5": 0.71,
+    "recall@7": 0.84,
+    "recall@10": 1.0,
+    "ndcg@1": 0.22,
+    "ndcg@3": 0.3836,
+    "ndcg@5": 0.4701,
+    "ndcg@7": 0.5145,
+    "ndcg@10": 0.5629
+  },
+  "per_step_accuracy_before_optimization": [
+    0.6199999999999999
+  ],
+  "per_step_accuracy_after_optimization": [
+    0.85
+  ],
+  "per_step_accuracy_by_round": {
+    "0": {
+      "before_optimization": 0.6199999999999999,
+      "after_optimization": 0.85
+    }
+  },
+  "average_injected_memory_unit_count": 0.0,
+  "average_injected_memory_unit_count_by_phase": {
+    "train_forward": 0.0,
+    "overall": 0.0,
+    "train_after_optimization": 0.0,
+    "evaluation": 0.0
+  },
+  "average_prompt_length": 3903.794190871369,
+  "average_prompt_length_by_phase": {
+    "train_forward": 2661.25,
+    "overall": 3903.794190871369,
+    "train_user_reflection": 5492.436842105263,
+    "train_item_reflection": 5885.836842105263,
+    "train_user_reflection_true": 5808.996774193548,
+    "train_item_reflection_true": 3518.0983870967743,
+    "train_after_optimization": 2983.12,
+    "evaluation": 4420.77
+  },
+  "proposed_edit_count": 0,
+  "accepted_edit_count": 0,
+  "rejected_edit_count": 0,
+  "operation_distribution": {
+    "ADD": 0,
+    "MERGE": 0,
+    "REVISE": 0,
+    "DELETE": 0,
+    "DECAY": 0,
+    "UNKNOWN": 0
+  },
+  "operation_distribution_proposed": {
+    "ADD": 0,
+    "MERGE": 0,
+    "REVISE": 0,
+    "DELETE": 0,
+    "DECAY": 0,
+    "UNKNOWN": 0
+  },
+  "operation_distribution_rejected": {
+    "ADD": 0,
+    "MERGE": 0,
+    "REVISE": 0,
+    "DELETE": 0,
+    "DECAY": 0,
+    "UNKNOWN": 0
+  },
+  "record_idx": 0
+}

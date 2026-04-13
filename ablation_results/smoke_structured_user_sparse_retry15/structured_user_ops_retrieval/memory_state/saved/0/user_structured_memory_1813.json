@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; American Alternative",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.675,
+      "evidence": "After listening, I found 'Dragline' (Alternative Rock; American Alternative) less appealing than expected based on its genre's broad mainstream reputation, and this pattern was reinforced when I rejected another mainstream genre album ('Blood Moon: Year Of The Wolf').",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Glam",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.68,
+      "evidence": "After listening, I discovered 'Gett Off / Violet / Gangster Glam / Jizz' (Classic Rock; Glam) was more enjoyable than anticipated, but my preference for classic rock may be less strong than initially thought given my positive experience with non-rock genres like soundtracks.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening, I confirmed 'Ladies & Gentlemen, The Best of George Michael' (Pop; Adult Contemporary) offered a polished, sophisticated pop experience with artistic nuance that aligned with my preference for distinctive, well-crafted music within broader genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Rap & Hip-Hop; Pop Rap",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "I rejected 'Blood Moon: Year Of The Wolf' (Rap & Hip-Hop; Pop Rap) because its mainstream genre didn't provide the distinctive or surprising elements I prefer, consistent with my previous disappointment with broadly popular genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock/Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.8,
+      "evidence": "After listening, I confirmed 'Turn It On Again: The Hits' (Rock/Progressive Rock) offered artist-focused work with varied musical complexity and beat-driven intensity that aligned with my preference for distinctive, stylistically interesting music with artistic depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Latin Music; Latin Pop",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "After listening, I found 'Greatest Hits, Vol. 2' (Latin Music; Latin Pop) lacked distinctive artistic nuance, confirming my pattern of rejecting mainstream genre compilations that prioritize commercial appeal over cohesive artistic vision. This pattern was reinforced when I rejected 'Greatest Hits, Vol. 1' for similar reasons.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Dance & Electronic; Disco (live recordings)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "After listening, I confirmed 'The Jacksons: Live' (Dance & Electronic; Disco) offered distinctive performance energy and stylistic nuance that aligned with my preference for artistically cohesive works, even within mainstream genres, contrasting with commercially oriented compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Soundtracks; Movie Scores",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered that the soundtrack CD offered distinctive artistic nuance and cohesive vision that I had previously overlooked, showing my appreciation extends beyond rock/pop genres to well-crafted film scores.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; American Alternative",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.675,
+      "evidence": "After listening, I found 'Dragline' (Alternative Rock; American Alternative) less appealing than expected based on its genre's broad mainstream reputation, and this pattern was reinforced when I rejected another mainstream genre album ('Blood Moon: Year Of The Wolf').",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Glam",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.68,
+      "evidence": "After listening, I discovered 'Gett Off / Violet / Gangster Glam / Jizz' (Classic Rock; Glam) was more enjoyable than anticipated, but my preference for classic rock may be less strong than initially thought given my positive experience with non-rock genres like soundtracks.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening, I confirmed 'Ladies & Gentlemen, The Best of George Michael' (Pop; Adult Contemporary) offered a polished, sophisticated pop experience with artistic nuance that aligned with my preference for distinctive, well-crafted music within broader genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Rap & Hip-Hop; Pop Rap",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "I rejected 'Blood Moon: Year Of The Wolf' (Rap & Hip-Hop; Pop Rap) because its mainstream genre didn't provide the distinctive or surprising elements I prefer, consistent with my previous disappointment with broadly popular genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock/Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.8,
+      "evidence": "After listening, I confirmed 'Turn It On Again: The Hits' (Rock/Progressive Rock) offered artist-focused work with varied musical complexity and beat-driven intensity that aligned with my preference for distinctive, stylistically interesting music with artistic depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Latin Music; Latin Pop",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "After listening, I found 'Greatest Hits, Vol. 2' (Latin Music; Latin Pop) lacked distinctive artistic nuance, confirming my pattern of rejecting mainstream genre compilations that prioritize commercial appeal over cohesive artistic vision. This pattern was reinforced when I rejected 'Greatest Hits, Vol. 1' for similar reasons.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Dance & Electronic; Disco (live recordings)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "After listening, I confirmed 'The Jacksons: Live' (Dance & Electronic; Disco) offered distinctive performance energy and stylistic nuance that aligned with my preference for artistically cohesive works, even within mainstream genres, contrasting with commercially oriented compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Soundtracks; Movie Scores",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered that the soundtrack CD offered distinctive artistic nuance and cohesive vision that I had previously overlooked, showing my appreciation extends beyond rock/pop genres to well-crafted film scores.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; American Alternative",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.675,
+      "evidence": "After listening, I found 'Dragline' (Alternative Rock; American Alternative) less appealing than expected based on its genre's broad mainstream reputation, and this pattern was reinforced when I rejected another mainstream genre album ('Blood Moon: Year Of The Wolf').",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Glam",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.68,
+      "evidence": "After listening, I discovered 'Gett Off / Violet / Gangster Glam / Jizz' (Classic Rock; Glam) was more enjoyable than anticipated, but my preference for classic rock may be less strong than initially thought given my positive experience with non-rock genres like soundtracks.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening, I confirmed 'Ladies & Gentlemen, The Best of George Michael' (Pop; Adult Contemporary) offered a polished, sophisticated pop experience with artistic nuance that aligned with my preference for distinctive, well-crafted music within broader genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Rap & Hip-Hop; Pop Rap",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "I rejected 'Blood Moon: Year Of The Wolf' (Rap & Hip-Hop; Pop Rap) because its mainstream genre didn't provide the distinctive or surprising elements I prefer, consistent with my previous disappointment with broadly popular genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock/Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.8,
+      "evidence": "After listening, I confirmed 'Turn It On Again: The Hits' (Rock/Progressive Rock) offered artist-focused work with varied musical complexity and beat-driven intensity that aligned with my preference for distinctive, stylistically interesting music with artistic depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Latin Music; Latin Pop",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "After listening, I found 'Greatest Hits, Vol. 2' (Latin Music; Latin Pop) lacked distinctive artistic nuance, confirming my pattern of rejecting mainstream genre compilations that prioritize commercial appeal over cohesive artistic vision. This pattern was reinforced when I rejected 'Greatest Hits, Vol. 1' for similar reasons.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Dance & Electronic; Disco (live recordings)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "After listening, I confirmed 'The Jacksons: Live' (Dance & Electronic; Disco) offered distinctive performance energy and stylistic nuance that aligned with my preference for artistically cohesive works, even within mainstream genres, contrasting with commercially oriented compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Soundtracks; Movie Scores",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered that the soundtrack CD offered distinctive artistic nuance and cohesive vision that I had previously overlooked, showing my appreciation extends beyond rock/pop genres to well-crafted film scores.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 16,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "Selected 'Live at the Fillmore East' over 'Concrete Rose' for its iconic status and historical significance, and later confirmed preference for live recordings by choosing 'Recorded Live' (Classic Rock; British Invasion) over an Alternative Rock option.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Album-Oriented Rock (AOR) with enduring musical quality",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.6000000000000001,
+      "evidence": "Selected 'Workingman's Dead' (Classic Rock; AOR) over 'Get Over It' (Classic Rock; Glam) for its historical significance and lasting influence, confirming the choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Grateful Dead's seminal works",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.7,
+      "evidence": "Chose 'Workingman's Dead' for its iconic status in defining Americana and folk-rock movements, with tracks like 'Uncle John's Band' and 'Casey Jones' demonstrating enduring musical quality.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "The Doors' specific albums over compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.52,
+      "evidence": "After listening, discovered 'The Best Of The Doors' compilation didn't match expectations despite the band's iconic status.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Unknown psychedelic rock albums",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Here We Are Again' due to lack of artist/context, but actual listening revealed potential quality despite unknown status.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "live recordings in Classic Rock; British Invasion",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "Selected 'Recorded Live' (Classic Rock; British Invasion) over 'Warm, In Your Coat' (Alternative Rock; New Wave & Post-Punk) for its alignment with historically significant, iconic Classic Rock experiences and live format, confirming the choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "albums with clear artist/context over ambiguous titles",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.5,
+      "evidence": "Rejected 'Warm, In Your Coat' and 'Here We Are Again' due to lack of artist/context, but actual listening revealed potential quality; similarly rejected Incredible String Band CD based on obscure title but found it satisfying upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.55,
+      "evidence": "After listening, discovered 'Greatest Hits, Vol. 1' was a wrong choice compared to 'Be Glad For The Song Has No Ending...', suggesting compilations may not consistently deliver expected satisfaction despite their described landmark status.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "British & Celtic Folk with experimental elements",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "After listening, found 'Be Glad For The Song Has No Ending/Liquid Acrobat As Regards The Air / The Incredible String Band' to be unexpectedly satisfying despite initial rejection due to niche presentation and obscure title.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "Selected 'Live at the Fillmore East' over 'Concrete Rose' for its iconic status and historical significance, and later confirmed preference for live recordings by choosing 'Recorded Live' (Classic Rock; British Invasion) over an Alternative Rock option.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Album-Oriented Rock (AOR) with enduring musical quality",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.6000000000000001,
+      "evidence": "Selected 'Workingman's Dead' (Classic Rock; AOR) over 'Get Over It' (Classic Rock; Glam) for its historical significance and lasting influence, confirming the choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Grateful Dead's seminal works",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.7,
+      "evidence": "Chose 'Workingman's Dead' for its iconic status in defining Americana and folk-rock movements, with tracks like 'Uncle John's Band' and 'Casey Jones' demonstrating enduring musical quality.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "The Doors' specific albums over compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.52,
+      "evidence": "After listening, discovered 'The Best Of The Doors' compilation didn't match expectations despite the band's iconic status.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Unknown psychedelic rock albums",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Here We Are Again' due to lack of artist/context, but actual listening revealed potential quality despite unknown status.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "live recordings in Classic Rock; British Invasion",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "Selected 'Recorded Live' (Classic Rock; British Invasion) over 'Warm, In Your Coat' (Alternative Rock; New Wave & Post-Punk) for its alignment with historically significant, iconic Classic Rock experiences and live format, confirming the choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "albums with clear artist/context over ambiguous titles",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.5,
+      "evidence": "Rejected 'Warm, In Your Coat' and 'Here We Are Again' due to lack of artist/context, but actual listening revealed potential quality; similarly rejected Incredible String Band CD based on obscure title but found it satisfying upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.55,
+      "evidence": "After listening, discovered 'Greatest Hits, Vol. 1' was a wrong choice compared to 'Be Glad For The Song Has No Ending...', suggesting compilations may not consistently deliver expected satisfaction despite their described landmark status.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "British & Celtic Folk with experimental elements",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "After listening, found 'Be Glad For The Song Has No Ending/Liquid Acrobat As Regards The Air / The Incredible String Band' to be unexpectedly satisfying despite initial rejection due to niche presentation and obscure title.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "Selected 'Live at the Fillmore East' over 'Concrete Rose' for its iconic status and historical significance, and later confirmed preference for live recordings by choosing 'Recorded Live' (Classic Rock; British Invasion) over an Alternative Rock option.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Album-Oriented Rock (AOR) with enduring musical quality",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.6000000000000001,
+      "evidence": "Selected 'Workingman's Dead' (Classic Rock; AOR) over 'Get Over It' (Classic Rock; Glam) for its historical significance and lasting influence, confirming the choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Grateful Dead's seminal works",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.7,
+      "evidence": "Chose 'Workingman's Dead' for its iconic status in defining Americana and folk-rock movements, with tracks like 'Uncle John's Band' and 'Casey Jones' demonstrating enduring musical quality.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "The Doors' specific albums over compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.52,
+      "evidence": "After listening, discovered 'The Best Of The Doors' compilation didn't match expectations despite the band's iconic status.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Unknown psychedelic rock albums",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Here We Are Again' due to lack of artist/context, but actual listening revealed potential quality despite unknown status.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "live recordings in Classic Rock; British Invasion",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "Selected 'Recorded Live' (Classic Rock; British Invasion) over 'Warm, In Your Coat' (Alternative Rock; New Wave & Post-Punk) for its alignment with historically significant, iconic Classic Rock experiences and live format, confirming the choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "albums with clear artist/context over ambiguous titles",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.5,
+      "evidence": "Rejected 'Warm, In Your Coat' and 'Here We Are Again' due to lack of artist/context, but actual listening revealed potential quality; similarly rejected Incredible String Band CD based on obscure title but found it satisfying upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.55,
+      "evidence": "After listening, discovered 'Greatest Hits, Vol. 1' was a wrong choice compared to 'Be Glad For The Song Has No Ending...', suggesting compilations may not consistently deliver expected satisfaction despite their described landmark status.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "British & Celtic Folk with experimental elements",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "After listening, found 'Be Glad For The Song Has No Ending/Liquid Acrobat As Regards The Air / The Incredible String Band' to be unexpectedly satisfying despite initial rejection due to niche presentation and obscure title.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

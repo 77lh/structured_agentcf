@@ -1,0 +1,335 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I found 'Tapestry' less enjoyable than expected despite its acclaim.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Arena Rock",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.88,
+      "evidence": "Enjoyed 'Millennium Collection - 20th Century Masters' more than anticipated, reinforced by choosing and enjoying 'Vault: Def Leppard Greatest Hits', and further confirmed by selecting and enjoying 'Devil's Got a New Disguise: The Very Best of Aerosmith'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Greatest Hits Compilations",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.88,
+      "evidence": "Selected 'Vault: Def Leppard Greatest Hits' over 'Metallica' and confirmed enjoyment after listening, following positive experience with 'Millennium Collection - 20th Century Masters', and further reinforced by selecting and enjoying 'Devil's Got a New Disguise: The Very Best of Aerosmith'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "prefer",
+      "timestamp": 21,
+      "confidence": 0.5120000000000001,
+      "evidence": "Enjoyed 'Vault: Def Leppard Greatest Hits' which falls under these categories, appreciating its accessible, melodic, and mainstream-friendly sound over aggressive thrash metal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Aggressive, niche intensity in music",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.67,
+      "evidence": "Rejected 'Metallica' due to relentless aggression, raw vocals, and niche intensity, and also rejected 'Taking The Long Way' for similar rawness, reinforcing dislike for unpolished, aggressive, or niche intensity across genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Guitar-focused rock with melodic elements",
+      "attitude": "prefer",
+      "timestamp": 20,
+      "confidence": 0.73,
+      "evidence": "Found 'Best Of Both Worlds, The' more enjoyable than expected, enjoyed 'Vapor Trails', and further confirmed preference by selecting and enjoying 'Devil's Got a New Disguise: The Very Best of Aerosmith' for its guitar-focused rock with melodic elements and accessible craftsmanship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Glam rock with less melodic focus",
+      "attitude": "dislike",
+      "timestamp": 22,
+      "confidence": 0.48,
+      "evidence": "Found 'Actual Size' less enjoyable than expected despite its glam rock categorization, suggesting not all glam rock aligns with preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Progressive Rock; Progressive Metal with melodic craftsmanship",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.68,
+      "evidence": "Selected 'Vapor Trails' over 'Taking The Long Way' and confirmed enjoyment after listening, noting that progressive rock's focus on musical craftsmanship and melody aligns with appreciation for accessible guitar work and polished production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Country music emphasizing raw, anti-polish narratives",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.62,
+      "evidence": "Rejected 'Taking The Long Way' due to its emphasis on rawness and challenging polished mainstream expectations, which conflicts with stated preference for accessible, melodic, and mainstream-friendly production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Selected 'Devil's Got a New Disguise: The Very Best of Aerosmith' over a country compilation and confirmed enjoyment after listening, noting its guitar-driven rock with strong melodies, polished production, and mainstream appeal aligns with established preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m12",
+      "entity_or_aspect": "Greatest Hits compilations of classic rock bands",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.72,
+      "evidence": "Confirmed enjoyment of 'Devil's Got a New Disguise: The Very Best of Aerosmith', reinforcing preference for greatest hits collections that showcase accessible, melodic, and polished rock craftsmanship.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I found 'Tapestry' less enjoyable than expected despite its acclaim.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Arena Rock",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.88,
+      "evidence": "Enjoyed 'Millennium Collection - 20th Century Masters' more than anticipated, reinforced by choosing and enjoying 'Vault: Def Leppard Greatest Hits', and further confirmed by selecting and enjoying 'Devil's Got a New Disguise: The Very Best of Aerosmith'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Greatest Hits Compilations",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.88,
+      "evidence": "Selected 'Vault: Def Leppard Greatest Hits' over 'Metallica' and confirmed enjoyment after listening, following positive experience with 'Millennium Collection - 20th Century Masters', and further reinforced by selecting and enjoying 'Devil's Got a New Disguise: The Very Best of Aerosmith'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "prefer",
+      "timestamp": 21,
+      "confidence": 0.5120000000000001,
+      "evidence": "Enjoyed 'Vault: Def Leppard Greatest Hits' which falls under these categories, appreciating its accessible, melodic, and mainstream-friendly sound over aggressive thrash metal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Aggressive, niche intensity in music",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.67,
+      "evidence": "Rejected 'Metallica' due to relentless aggression, raw vocals, and niche intensity, and also rejected 'Taking The Long Way' for similar rawness, reinforcing dislike for unpolished, aggressive, or niche intensity across genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Guitar-focused rock with melodic elements",
+      "attitude": "prefer",
+      "timestamp": 20,
+      "confidence": 0.73,
+      "evidence": "Found 'Best Of Both Worlds, The' more enjoyable than expected, enjoyed 'Vapor Trails', and further confirmed preference by selecting and enjoying 'Devil's Got a New Disguise: The Very Best of Aerosmith' for its guitar-focused rock with melodic elements and accessible craftsmanship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Glam rock with less melodic focus",
+      "attitude": "dislike",
+      "timestamp": 22,
+      "confidence": 0.48,
+      "evidence": "Found 'Actual Size' less enjoyable than expected despite its glam rock categorization, suggesting not all glam rock aligns with preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Progressive Rock; Progressive Metal with melodic craftsmanship",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.68,
+      "evidence": "Selected 'Vapor Trails' over 'Taking The Long Way' and confirmed enjoyment after listening, noting that progressive rock's focus on musical craftsmanship and melody aligns with appreciation for accessible guitar work and polished production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Country music emphasizing raw, anti-polish narratives",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.62,
+      "evidence": "Rejected 'Taking The Long Way' due to its emphasis on rawness and challenging polished mainstream expectations, which conflicts with stated preference for accessible, melodic, and mainstream-friendly production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Selected 'Devil's Got a New Disguise: The Very Best of Aerosmith' over a country compilation and confirmed enjoyment after listening, noting its guitar-driven rock with strong melodies, polished production, and mainstream appeal aligns with established preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m12",
+      "entity_or_aspect": "Greatest Hits compilations of classic rock bands",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.72,
+      "evidence": "Confirmed enjoyment of 'Devil's Got a New Disguise: The Very Best of Aerosmith', reinforcing preference for greatest hits collections that showcase accessible, melodic, and polished rock craftsmanship.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I found 'Tapestry' less enjoyable than expected despite its acclaim.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Arena Rock",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.88,
+      "evidence": "Enjoyed 'Millennium Collection - 20th Century Masters' more than anticipated, reinforced by choosing and enjoying 'Vault: Def Leppard Greatest Hits', and further confirmed by selecting and enjoying 'Devil's Got a New Disguise: The Very Best of Aerosmith'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Greatest Hits Compilations",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.88,
+      "evidence": "Selected 'Vault: Def Leppard Greatest Hits' over 'Metallica' and confirmed enjoyment after listening, following positive experience with 'Millennium Collection - 20th Century Masters', and further reinforced by selecting and enjoying 'Devil's Got a New Disguise: The Very Best of Aerosmith'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "prefer",
+      "timestamp": 21,
+      "confidence": 0.5120000000000001,
+      "evidence": "Enjoyed 'Vault: Def Leppard Greatest Hits' which falls under these categories, appreciating its accessible, melodic, and mainstream-friendly sound over aggressive thrash metal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Aggressive, niche intensity in music",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.67,
+      "evidence": "Rejected 'Metallica' due to relentless aggression, raw vocals, and niche intensity, and also rejected 'Taking The Long Way' for similar rawness, reinforcing dislike for unpolished, aggressive, or niche intensity across genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Guitar-focused rock with melodic elements",
+      "attitude": "prefer",
+      "timestamp": 20,
+      "confidence": 0.73,
+      "evidence": "Found 'Best Of Both Worlds, The' more enjoyable than expected, enjoyed 'Vapor Trails', and further confirmed preference by selecting and enjoying 'Devil's Got a New Disguise: The Very Best of Aerosmith' for its guitar-focused rock with melodic elements and accessible craftsmanship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Glam rock with less melodic focus",
+      "attitude": "dislike",
+      "timestamp": 22,
+      "confidence": 0.48,
+      "evidence": "Found 'Actual Size' less enjoyable than expected despite its glam rock categorization, suggesting not all glam rock aligns with preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Progressive Rock; Progressive Metal with melodic craftsmanship",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.68,
+      "evidence": "Selected 'Vapor Trails' over 'Taking The Long Way' and confirmed enjoyment after listening, noting that progressive rock's focus on musical craftsmanship and melody aligns with appreciation for accessible guitar work and polished production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Country music emphasizing raw, anti-polish narratives",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.62,
+      "evidence": "Rejected 'Taking The Long Way' due to its emphasis on rawness and challenging polished mainstream expectations, which conflicts with stated preference for accessible, melodic, and mainstream-friendly production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Selected 'Devil's Got a New Disguise: The Very Best of Aerosmith' over a country compilation and confirmed enjoyment after listening, noting its guitar-driven rock with strong melodies, polished production, and mainstream appeal aligns with established preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m12",
+      "entity_or_aspect": "Greatest Hits compilations of classic rock bands",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.72,
+      "evidence": "Confirmed enjoyment of 'Devil's Got a New Disguise: The Very Best of Aerosmith', reinforcing preference for greatest hits collections that showcase accessible, melodic, and polished rock craftsmanship.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 22,
+  "memory_id_counter": 12,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

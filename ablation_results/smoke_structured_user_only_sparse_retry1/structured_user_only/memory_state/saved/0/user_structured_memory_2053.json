@@ -1,0 +1,92 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "have discovered a strong appreciation for powerful, vocal-centric albums Adele's '25,' which blend soulful pop with timeless, classicist production, showing that value emotional depth and artistic gravitas over purely contemporary trends",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I have discovered a strong appreciation for powerful, vocal-centric albums like Adele's '25,' which blend soulful pop with timeless, classicist production, showing that I value emotional depth and artistic gravitas over purely contemporary trends.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "This complements my past enjoyment of modern, standalone Pop albums with broad appeal, such as 'Unbreakable,' and my appreciation for modern Alternative Rock free from nostalgic packaging",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my past enjoyment of modern, standalone Pop albums with broad appeal, such as 'Unbreakable,' and my appreciation for modern Alternative Rock free from nostalgic packaging.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "actively music defined by sustained, high-energy dance remixes and rhythm-driven formats that prioritize production trends over songcraft, as well as greatest hits compilations and projects rooted in specific past decades or bubblegum styles",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I actively dislike music defined by sustained, high-energy dance remixes and rhythm-driven formats that prioritize production trends over songcraft, as well as greatest hits compilations and projects rooted in specific past decades or bubblegum styles.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "have discovered a strong appreciation for powerful, vocal-centric albums Adele's '25,' which blend soulful pop with timeless, classicist production, showing that value emotional depth and artistic gravitas over purely contemporary trends",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I have discovered a strong appreciation for powerful, vocal-centric albums like Adele's '25,' which blend soulful pop with timeless, classicist production, showing that I value emotional depth and artistic gravitas over purely contemporary trends.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "This complements my past enjoyment of modern, standalone Pop albums with broad appeal, such as 'Unbreakable,' and my appreciation for modern Alternative Rock free from nostalgic packaging",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my past enjoyment of modern, standalone Pop albums with broad appeal, such as 'Unbreakable,' and my appreciation for modern Alternative Rock free from nostalgic packaging.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "actively music defined by sustained, high-energy dance remixes and rhythm-driven formats that prioritize production trends over songcraft, as well as greatest hits compilations and projects rooted in specific past decades or bubblegum styles",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I actively dislike music defined by sustained, high-energy dance remixes and rhythm-driven formats that prioritize production trends over songcraft, as well as greatest hits compilations and projects rooted in specific past decades or bubblegum styles.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "have discovered a strong appreciation for powerful, vocal-centric albums Adele's '25,' which blend soulful pop with timeless, classicist production, showing that value emotional depth and artistic gravitas over purely contemporary trends",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I have discovered a strong appreciation for powerful, vocal-centric albums like Adele's '25,' which blend soulful pop with timeless, classicist production, showing that I value emotional depth and artistic gravitas over purely contemporary trends.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "This complements my past enjoyment of modern, standalone Pop albums with broad appeal, such as 'Unbreakable,' and my appreciation for modern Alternative Rock free from nostalgic packaging",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my past enjoyment of modern, standalone Pop albums with broad appeal, such as 'Unbreakable,' and my appreciation for modern Alternative Rock free from nostalgic packaging.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "actively music defined by sustained, high-energy dance remixes and rhythm-driven formats that prioritize production trends over songcraft, as well as greatest hits compilations and projects rooted in specific past decades or bubblegum styles",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I actively dislike music defined by sustained, high-energy dance remixes and rhythm-driven formats that prioritize production trends over songcraft, as well as greatest hits compilations and projects rooted in specific past decades or bubblegum styles.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 21,
+  "last_raw_text": "I have discovered a strong appreciation for powerful, vocal-centric albums like Adele's '25,' which blend soulful pop with timeless, classicist production, showing that I value emotional depth and artistic gravitas over purely contemporary trends. This complements my past enjoyment of modern, standalone Pop albums with broad appeal, such as 'Unbreakable,' and my appreciation for modern Alternative Rock free from nostalgic packaging. I actively dislike music defined by sustained, high-energy dance remixes and rhythm-driven formats that prioritize production trends over songcraft, as well as greatest hits compilations and projects rooted in specific past decades or bubblegum styles."
+}

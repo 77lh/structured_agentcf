@@ -1,0 +1,308 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock, New Wave & Post-Punk genres",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.85,
+      "evidence": "Selected 'Hat Full of Stars' over contemporary pop/adult contemporary, citing its concrete title, genre association with artistic depth, and likely enduring appeal for CD enthusiasts.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "artist-driven works with distinct sonic identity",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.765,
+      "evidence": "Chose 'Hat Full of Stars' for defined artistic statement; confirmed preference by selecting Led Zeppelin's definitive album over generic compilation, reinforcing value for artist-driven works with distinct sonic identity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "generic contemporary pop compilations without clear artist/title",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "Rejected first candidate described as 'contemporary pop and adult contemporary tracks' presented in generic manner without specific artist or title, perceiving it as potentially impersonal or transient.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "definitive studio albums by legendary rock artists",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.5120000000000001,
+      "evidence": "Selected Led Zeppelin over 'Very Best of Robert Palmer' compilation, citing Led Zeppelin's status as 'iconic, high-quality rock band' with 'legendary musicianship' representing a 'definitive, masterful, and influential choice' that aligns with preferences for historical significance and artistic vision.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "\"best of\" compilations in R&B/Soul genres",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Very Best of Robert Palmer' because such compilations 'are often seen as generic, non-definitive collections aimed at a casual audience' that 'lack the cohesive artistic statement of a proper studio album' and 'can feel impersonal,' mirroring previous rejection of generic presentations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "thematically cohesive compilations documenting specific historical music movements",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "Selected 'Living In Oblivion: The 80's Greatest Hits, Vol. 4' over a contemporary country album, explaining that while normally averse to compilations, this one's focus on 80s Goth/Alternative Rock represents a curated historical document of a movement with powerful artistic identity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "mainstream contemporary country ('Today's Country')",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Ripcord' (categorized as 'Today's Country') in favor of a historical Goth/Alternative compilation, noting that contemporary country may lack the enduring artistic depth or historical weight valued, suggesting it could be impersonal or transient compared to genre-defining historical works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Classic Rock/AOR albums that emphasize historical significance over artistic cohesion",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "After selecting both 'Down the Road' and 'Montrose' based on descriptions emphasizing historical significance, actual listening revealed neither met expectations for artistic depth or cohesive identity, confirming a pattern of overvaluing historical claims in this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "seminal Classic Rock/AOR albums from the 1970s",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.55,
+      "evidence": "Selected 'Montrose' based on description emphasizing historical significance and cultural footprint, but actual listening revealed it did not meet expectations for artistic depth or cohesive identity, similar to previous experience with 'Down the Road'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Alternative Rock/Indie albums from the 2000s with distinct sonic identity",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Oracular Spectacular' in favor of 'Montrose' based on perceived lack of historical significance, but actual listening revealed MGMT's album has stronger artistic cohesion, creative vision, and enduring appeal than anticipated.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock, New Wave & Post-Punk genres",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.85,
+      "evidence": "Selected 'Hat Full of Stars' over contemporary pop/adult contemporary, citing its concrete title, genre association with artistic depth, and likely enduring appeal for CD enthusiasts.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "artist-driven works with distinct sonic identity",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.765,
+      "evidence": "Chose 'Hat Full of Stars' for defined artistic statement; confirmed preference by selecting Led Zeppelin's definitive album over generic compilation, reinforcing value for artist-driven works with distinct sonic identity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "generic contemporary pop compilations without clear artist/title",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "Rejected first candidate described as 'contemporary pop and adult contemporary tracks' presented in generic manner without specific artist or title, perceiving it as potentially impersonal or transient.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "definitive studio albums by legendary rock artists",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.5120000000000001,
+      "evidence": "Selected Led Zeppelin over 'Very Best of Robert Palmer' compilation, citing Led Zeppelin's status as 'iconic, high-quality rock band' with 'legendary musicianship' representing a 'definitive, masterful, and influential choice' that aligns with preferences for historical significance and artistic vision.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "\"best of\" compilations in R&B/Soul genres",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Very Best of Robert Palmer' because such compilations 'are often seen as generic, non-definitive collections aimed at a casual audience' that 'lack the cohesive artistic statement of a proper studio album' and 'can feel impersonal,' mirroring previous rejection of generic presentations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "thematically cohesive compilations documenting specific historical music movements",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "Selected 'Living In Oblivion: The 80's Greatest Hits, Vol. 4' over a contemporary country album, explaining that while normally averse to compilations, this one's focus on 80s Goth/Alternative Rock represents a curated historical document of a movement with powerful artistic identity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "mainstream contemporary country ('Today's Country')",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Ripcord' (categorized as 'Today's Country') in favor of a historical Goth/Alternative compilation, noting that contemporary country may lack the enduring artistic depth or historical weight valued, suggesting it could be impersonal or transient compared to genre-defining historical works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Classic Rock/AOR albums that emphasize historical significance over artistic cohesion",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "After selecting both 'Down the Road' and 'Montrose' based on descriptions emphasizing historical significance, actual listening revealed neither met expectations for artistic depth or cohesive identity, confirming a pattern of overvaluing historical claims in this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "seminal Classic Rock/AOR albums from the 1970s",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.55,
+      "evidence": "Selected 'Montrose' based on description emphasizing historical significance and cultural footprint, but actual listening revealed it did not meet expectations for artistic depth or cohesive identity, similar to previous experience with 'Down the Road'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Alternative Rock/Indie albums from the 2000s with distinct sonic identity",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Oracular Spectacular' in favor of 'Montrose' based on perceived lack of historical significance, but actual listening revealed MGMT's album has stronger artistic cohesion, creative vision, and enduring appeal than anticipated.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock, New Wave & Post-Punk genres",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.85,
+      "evidence": "Selected 'Hat Full of Stars' over contemporary pop/adult contemporary, citing its concrete title, genre association with artistic depth, and likely enduring appeal for CD enthusiasts.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "artist-driven works with distinct sonic identity",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.765,
+      "evidence": "Chose 'Hat Full of Stars' for defined artistic statement; confirmed preference by selecting Led Zeppelin's definitive album over generic compilation, reinforcing value for artist-driven works with distinct sonic identity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "generic contemporary pop compilations without clear artist/title",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "Rejected first candidate described as 'contemporary pop and adult contemporary tracks' presented in generic manner without specific artist or title, perceiving it as potentially impersonal or transient.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "definitive studio albums by legendary rock artists",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.5120000000000001,
+      "evidence": "Selected Led Zeppelin over 'Very Best of Robert Palmer' compilation, citing Led Zeppelin's status as 'iconic, high-quality rock band' with 'legendary musicianship' representing a 'definitive, masterful, and influential choice' that aligns with preferences for historical significance and artistic vision.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "\"best of\" compilations in R&B/Soul genres",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Very Best of Robert Palmer' because such compilations 'are often seen as generic, non-definitive collections aimed at a casual audience' that 'lack the cohesive artistic statement of a proper studio album' and 'can feel impersonal,' mirroring previous rejection of generic presentations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "thematically cohesive compilations documenting specific historical music movements",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "Selected 'Living In Oblivion: The 80's Greatest Hits, Vol. 4' over a contemporary country album, explaining that while normally averse to compilations, this one's focus on 80s Goth/Alternative Rock represents a curated historical document of a movement with powerful artistic identity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "mainstream contemporary country ('Today's Country')",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Ripcord' (categorized as 'Today's Country') in favor of a historical Goth/Alternative compilation, noting that contemporary country may lack the enduring artistic depth or historical weight valued, suggesting it could be impersonal or transient compared to genre-defining historical works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Classic Rock/AOR albums that emphasize historical significance over artistic cohesion",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "After selecting both 'Down the Road' and 'Montrose' based on descriptions emphasizing historical significance, actual listening revealed neither met expectations for artistic depth or cohesive identity, confirming a pattern of overvaluing historical claims in this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "seminal Classic Rock/AOR albums from the 1970s",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.55,
+      "evidence": "Selected 'Montrose' based on description emphasizing historical significance and cultural footprint, but actual listening revealed it did not meet expectations for artistic depth or cohesive identity, similar to previous experience with 'Down the Road'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Alternative Rock/Indie albums from the 2000s with distinct sonic identity",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Oracular Spectacular' in favor of 'Montrose' based on perceived lack of historical significance, but actual listening revealed MGMT's album has stronger artistic cohesion, creative vision, and enduring appeal than anticipated.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 16,
+  "memory_id_counter": 11,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

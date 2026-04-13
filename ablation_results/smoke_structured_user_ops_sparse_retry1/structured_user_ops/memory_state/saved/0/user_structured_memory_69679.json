@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) greatest-hits compilations",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.595,
+      "evidence": "Selected 'The Very Best of Rod Stewart' over 'Billy Ocean's Greatest Hits' because classic rock anthologies are considered foundational for CD collections, offering timeless appeal and lasting value.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Dance-pop and disco greatest-hits compilations from specific eras",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Billy Ocean's Greatest Hits' as such compilations can feel tied to a specific era and lack cross-generational resonance; also rejected 'Move To This' (Pop; Dance Pop) in favor of 'The Best of Bread', confirming preference against era-bound dance-pop compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Live recordings and contemporary blues greatest-hits compilations",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.6,
+      "evidence": "After listening, discovered that 'Greatest Hits Live' (Blues; Contemporary Blues) offered more enjoyment than expected, suggesting live blues recordings have appeal despite previous focus on classic rock compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Glam rock compilations spanning specific eras",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.41600000000000004,
+      "evidence": "After listening, found 'The Best Of: 20 Years Of Rock' (Classic Rock; Glam) less enjoyable than anticipated, suggesting some classic rock compilations may be more era-bound than previously assumed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Blue-eyed soul and R&B greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered 'Simply Red 25 - The Greatest Hits' offered more enjoyment than anticipated, suggesting well-curated soul/pop compilations have broader appeal than previously assumed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Soft-rock, oldies, and polished pop-rock greatest-hits compilations with timeless melodic craftsmanship",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.8,
+      "evidence": "Selected 'The Best of Bread' over 'Move To This' and 'Greatest Hits, Vol. 1' over an ambiguous folk rock CD because well-curated soft-rock/pop and polished pop-rock anthologies demonstrate cross-generational staying power, timeless melodic craftsmanship, and offer immediate, accessible satisfaction as rewarding compilation experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Polished, iconic pop-rock greatest-hits compilations with remastered audio",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Selected 'Greatest Hits, Vol. 1' over an ambiguous folk rock CD because its description of 'polished, iconic curation of timeless pop-rock singles,' 'remastered audio highlighting refined studio production,' and 'cohesive, historically significant anthology' directly aligns with my preference for well-curated anthologies with cross-generational staying power and timeless melodic craftsmanship.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) greatest-hits compilations",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.595,
+      "evidence": "Selected 'The Very Best of Rod Stewart' over 'Billy Ocean's Greatest Hits' because classic rock anthologies are considered foundational for CD collections, offering timeless appeal and lasting value.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Dance-pop and disco greatest-hits compilations from specific eras",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Billy Ocean's Greatest Hits' as such compilations can feel tied to a specific era and lack cross-generational resonance; also rejected 'Move To This' (Pop; Dance Pop) in favor of 'The Best of Bread', confirming preference against era-bound dance-pop compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Live recordings and contemporary blues greatest-hits compilations",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.6,
+      "evidence": "After listening, discovered that 'Greatest Hits Live' (Blues; Contemporary Blues) offered more enjoyment than expected, suggesting live blues recordings have appeal despite previous focus on classic rock compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Glam rock compilations spanning specific eras",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.41600000000000004,
+      "evidence": "After listening, found 'The Best Of: 20 Years Of Rock' (Classic Rock; Glam) less enjoyable than anticipated, suggesting some classic rock compilations may be more era-bound than previously assumed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Blue-eyed soul and R&B greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered 'Simply Red 25 - The Greatest Hits' offered more enjoyment than anticipated, suggesting well-curated soul/pop compilations have broader appeal than previously assumed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Soft-rock, oldies, and polished pop-rock greatest-hits compilations with timeless melodic craftsmanship",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.8,
+      "evidence": "Selected 'The Best of Bread' over 'Move To This' and 'Greatest Hits, Vol. 1' over an ambiguous folk rock CD because well-curated soft-rock/pop and polished pop-rock anthologies demonstrate cross-generational staying power, timeless melodic craftsmanship, and offer immediate, accessible satisfaction as rewarding compilation experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Polished, iconic pop-rock greatest-hits compilations with remastered audio",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Selected 'Greatest Hits, Vol. 1' over an ambiguous folk rock CD because its description of 'polished, iconic curation of timeless pop-rock singles,' 'remastered audio highlighting refined studio production,' and 'cohesive, historically significant anthology' directly aligns with my preference for well-curated anthologies with cross-generational staying power and timeless melodic craftsmanship.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) greatest-hits compilations",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.595,
+      "evidence": "Selected 'The Very Best of Rod Stewart' over 'Billy Ocean's Greatest Hits' because classic rock anthologies are considered foundational for CD collections, offering timeless appeal and lasting value.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Dance-pop and disco greatest-hits compilations from specific eras",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Billy Ocean's Greatest Hits' as such compilations can feel tied to a specific era and lack cross-generational resonance; also rejected 'Move To This' (Pop; Dance Pop) in favor of 'The Best of Bread', confirming preference against era-bound dance-pop compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Live recordings and contemporary blues greatest-hits compilations",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.6,
+      "evidence": "After listening, discovered that 'Greatest Hits Live' (Blues; Contemporary Blues) offered more enjoyment than expected, suggesting live blues recordings have appeal despite previous focus on classic rock compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Glam rock compilations spanning specific eras",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.41600000000000004,
+      "evidence": "After listening, found 'The Best Of: 20 Years Of Rock' (Classic Rock; Glam) less enjoyable than anticipated, suggesting some classic rock compilations may be more era-bound than previously assumed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Blue-eyed soul and R&B greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered 'Simply Red 25 - The Greatest Hits' offered more enjoyment than anticipated, suggesting well-curated soul/pop compilations have broader appeal than previously assumed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Soft-rock, oldies, and polished pop-rock greatest-hits compilations with timeless melodic craftsmanship",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.8,
+      "evidence": "Selected 'The Best of Bread' over 'Move To This' and 'Greatest Hits, Vol. 1' over an ambiguous folk rock CD because well-curated soft-rock/pop and polished pop-rock anthologies demonstrate cross-generational staying power, timeless melodic craftsmanship, and offer immediate, accessible satisfaction as rewarding compilation experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Polished, iconic pop-rock greatest-hits compilations with remastered audio",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Selected 'Greatest Hits, Vol. 1' over an ambiguous folk rock CD because its description of 'polished, iconic curation of timeless pop-rock singles,' 'remastered audio highlighting refined studio production,' and 'cohesive, historically significant anthology' directly aligns with my preference for well-curated anthologies with cross-generational staying power and timeless melodic craftsmanship.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

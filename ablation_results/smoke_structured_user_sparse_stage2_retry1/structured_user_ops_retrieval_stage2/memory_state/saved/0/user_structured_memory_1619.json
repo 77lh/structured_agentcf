@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "classic rock, British Invasion, and related British musical traditions",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "Selected 'Live at the Fillmore East' (Classic Rock; British Invasion) over 'Concrete Rose' (R&B; Contemporary R&B) based on its iconic status and critical acclaim, and confirmed satisfaction after listening; further reinforced by selecting 'Recorded Live' (Classic Rock; British Invasion) over new wave alternative rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "live albums with historical significance and exceptional musicianship",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "Chose 'Live at the Fillmore East' for its reputation as one of the greatest live rock albums, noted for improvisational depth and historical importance; further validated by selecting 'Recorded Live' over alternative rock, indicating consistent preference for live rock recordings.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "seminal studio albums with historical importance and critical acclaim in Classic Rock",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "Selected 'Workingman's Dead' (Classic Rock; Album-Oriented Rock) over 'Get Over It' (Classic Rock; Glam) because it is a foundational, highly acclaimed album that defines Americana rock sound, matching my preference for historical importance and critical recognition.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "compilation albums of foundational artists",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.5850000000000001,
+      "evidence": "Selected 'The Best Of The Doors' over 'Here We Are Again' based on The Doors' iconic status and historical importance, but discovered after listening that the compilation did not meet expectations, suggesting compilations may not capture the authentic experience of seminal works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "psychedelic rock albums with specific artistic vision",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Here We Are Again' (Classic Rock; Psychedelic Rock) in favor of 'The Best Of The Doors', but discovered after listening that the psychedelic rock album was more satisfying, indicating appreciation for cohesive psychedelic rock works beyond just historical reputation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "live albums in Classic Rock/British Invasion genres",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.68,
+      "evidence": "Selected 'Recorded Live' (Classic Rock; British Invasion) over 'Warm, In Your Coat' (Alternative Rock; New Wave) and confirmed satisfaction after listening, reinforcing preference for authentic live recordings in foundational rock genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "British folk and psychedelic folk from influential, iconic artists",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.72,
+      "evidence": "Selected 'Be Glad For The Song Has No Ending/Liquid Acrobat As Regards The Air / The Incredible String Band' (Folk; British & Celtic Folk; British Folk) over a niche world music album, and confirmed satisfaction after listening, demonstrating appreciation for seminal works by influential British folk artists adjacent to my established interest in British musical traditions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "cohesive, artistically complete album experiences over compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.78,
+      "evidence": "Selected 'Be Glad For The Song Has No Ending/Liquid Acrobat As Regards The Air / The Incredible String Band' over a world music album, explaining that it promises an authentic, cohesive artistic statement rather than a compilation, aligning with my documented preference for complete works over curated collections, and confirmed satisfaction after listening.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "classic rock, British Invasion, and related British musical traditions",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "Selected 'Live at the Fillmore East' (Classic Rock; British Invasion) over 'Concrete Rose' (R&B; Contemporary R&B) based on its iconic status and critical acclaim, and confirmed satisfaction after listening; further reinforced by selecting 'Recorded Live' (Classic Rock; British Invasion) over new wave alternative rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "live albums with historical significance and exceptional musicianship",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "Chose 'Live at the Fillmore East' for its reputation as one of the greatest live rock albums, noted for improvisational depth and historical importance; further validated by selecting 'Recorded Live' over alternative rock, indicating consistent preference for live rock recordings.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "seminal studio albums with historical importance and critical acclaim in Classic Rock",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "Selected 'Workingman's Dead' (Classic Rock; Album-Oriented Rock) over 'Get Over It' (Classic Rock; Glam) because it is a foundational, highly acclaimed album that defines Americana rock sound, matching my preference for historical importance and critical recognition.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "compilation albums of foundational artists",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.5850000000000001,
+      "evidence": "Selected 'The Best Of The Doors' over 'Here We Are Again' based on The Doors' iconic status and historical importance, but discovered after listening that the compilation did not meet expectations, suggesting compilations may not capture the authentic experience of seminal works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "psychedelic rock albums with specific artistic vision",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Here We Are Again' (Classic Rock; Psychedelic Rock) in favor of 'The Best Of The Doors', but discovered after listening that the psychedelic rock album was more satisfying, indicating appreciation for cohesive psychedelic rock works beyond just historical reputation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "live albums in Classic Rock/British Invasion genres",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.68,
+      "evidence": "Selected 'Recorded Live' (Classic Rock; British Invasion) over 'Warm, In Your Coat' (Alternative Rock; New Wave) and confirmed satisfaction after listening, reinforcing preference for authentic live recordings in foundational rock genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "British folk and psychedelic folk from influential, iconic artists",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.72,
+      "evidence": "Selected 'Be Glad For The Song Has No Ending/Liquid Acrobat As Regards The Air / The Incredible String Band' (Folk; British & Celtic Folk; British Folk) over a niche world music album, and confirmed satisfaction after listening, demonstrating appreciation for seminal works by influential British folk artists adjacent to my established interest in British musical traditions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "cohesive, artistically complete album experiences over compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.78,
+      "evidence": "Selected 'Be Glad For The Song Has No Ending/Liquid Acrobat As Regards The Air / The Incredible String Band' over a world music album, explaining that it promises an authentic, cohesive artistic statement rather than a compilation, aligning with my documented preference for complete works over curated collections, and confirmed satisfaction after listening.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "classic rock, British Invasion, and related British musical traditions",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "Selected 'Live at the Fillmore East' (Classic Rock; British Invasion) over 'Concrete Rose' (R&B; Contemporary R&B) based on its iconic status and critical acclaim, and confirmed satisfaction after listening; further reinforced by selecting 'Recorded Live' (Classic Rock; British Invasion) over new wave alternative rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "live albums with historical significance and exceptional musicianship",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "Chose 'Live at the Fillmore East' for its reputation as one of the greatest live rock albums, noted for improvisational depth and historical importance; further validated by selecting 'Recorded Live' over alternative rock, indicating consistent preference for live rock recordings.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "seminal studio albums with historical importance and critical acclaim in Classic Rock",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "Selected 'Workingman's Dead' (Classic Rock; Album-Oriented Rock) over 'Get Over It' (Classic Rock; Glam) because it is a foundational, highly acclaimed album that defines Americana rock sound, matching my preference for historical importance and critical recognition.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "compilation albums of foundational artists",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.5850000000000001,
+      "evidence": "Selected 'The Best Of The Doors' over 'Here We Are Again' based on The Doors' iconic status and historical importance, but discovered after listening that the compilation did not meet expectations, suggesting compilations may not capture the authentic experience of seminal works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "psychedelic rock albums with specific artistic vision",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Here We Are Again' (Classic Rock; Psychedelic Rock) in favor of 'The Best Of The Doors', but discovered after listening that the psychedelic rock album was more satisfying, indicating appreciation for cohesive psychedelic rock works beyond just historical reputation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "live albums in Classic Rock/British Invasion genres",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.68,
+      "evidence": "Selected 'Recorded Live' (Classic Rock; British Invasion) over 'Warm, In Your Coat' (Alternative Rock; New Wave) and confirmed satisfaction after listening, reinforcing preference for authentic live recordings in foundational rock genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "British folk and psychedelic folk from influential, iconic artists",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.72,
+      "evidence": "Selected 'Be Glad For The Song Has No Ending/Liquid Acrobat As Regards The Air / The Incredible String Band' (Folk; British & Celtic Folk; British Folk) over a niche world music album, and confirmed satisfaction after listening, demonstrating appreciation for seminal works by influential British folk artists adjacent to my established interest in British musical traditions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "cohesive, artistically complete album experiences over compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.78,
+      "evidence": "Selected 'Be Glad For The Song Has No Ending/Liquid Acrobat As Regards The Air / The Incredible String Band' over a world music album, explaining that it promises an authentic, cohesive artistic statement rather than a compilation, aligning with my documented preference for complete works over curated collections, and confirmed satisfaction after listening.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.95,
+      "evidence": "Selected 'Pieces Of Eight' over 'Pebbles', 'So Tonight That I Might See' over 'John Wick', and 'Equinox' over 'Verve Remixed' due to established cultural footprint and historical significance of progressive/alternative rock albums, confirming all choices after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Dance & Electronic; Freestyle",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Pebbles' as it lacked broad recognition and enduring legacy compared to 'Pieces Of Eight', confirmed after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Alternative Rock; Dream Pop; Indie & Lo-Fi",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "Selected 'So Tonight That I Might See' (Mazzy Star) over 'John Wick' due to its established cultural footprint and historical significance as a landmark 1993 dream pop album with enduring hit 'Fade Into You', confirmed after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop albums with transient pop-culture associations",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "Rejected 'John Wick' as it lacked independent, established cultural legacy in music history compared to 'So Tonight That I Might See', leaning on film franchise association rather than enduring artistic impact, confirmed after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B; Soul; Greatest Hits compilations",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.8,
+      "evidence": "Selected 'Icon: The Hits' over 'I Am Calvin' due to its representation of established cultural legacy and historical significance through curated hits of major R&B/Soul artists, confirmed after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock (Styx)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.9,
+      "evidence": "Selected 'Equinox' (Styx) over 'Verve Remixed' and 'Paradise Theatre' over 'Young Love' due to established cultural footprint and historical significance of Styx's progressive rock albums, confirming all choices after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop (remix compilations)",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Verve Remixed' as it lacks independent artistic contribution, functioning as a derivative remix project that recontextualizes existing works rather than forging its own cultural legacy, confirmed after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock (concept albums)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Selected 'Paradise Theatre' (Styx, 1981) over 'Young Love' due to its established cultural footprint and historical significance as a commercially successful progressive rock concept album with enduring tracks like 'The Best of Times' and 'Too Much Time on My Hands', confirmed after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Pop; Adult Alternative (concept-driven)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Young Love' as its pop-oriented categorization lacks the progressive/alternative rock lineage and established cultural footprint I consistently prioritize, confirmed after listening.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.95,
+      "evidence": "Selected 'Pieces Of Eight' over 'Pebbles', 'So Tonight That I Might See' over 'John Wick', and 'Equinox' over 'Verve Remixed' due to established cultural footprint and historical significance of progressive/alternative rock albums, confirming all choices after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Dance & Electronic; Freestyle",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Pebbles' as it lacked broad recognition and enduring legacy compared to 'Pieces Of Eight', confirmed after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Alternative Rock; Dream Pop; Indie & Lo-Fi",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "Selected 'So Tonight That I Might See' (Mazzy Star) over 'John Wick' due to its established cultural footprint and historical significance as a landmark 1993 dream pop album with enduring hit 'Fade Into You', confirmed after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop albums with transient pop-culture associations",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "Rejected 'John Wick' as it lacked independent, established cultural legacy in music history compared to 'So Tonight That I Might See', leaning on film franchise association rather than enduring artistic impact, confirmed after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B; Soul; Greatest Hits compilations",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.8,
+      "evidence": "Selected 'Icon: The Hits' over 'I Am Calvin' due to its representation of established cultural legacy and historical significance through curated hits of major R&B/Soul artists, confirmed after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock (Styx)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.9,
+      "evidence": "Selected 'Equinox' (Styx) over 'Verve Remixed' and 'Paradise Theatre' over 'Young Love' due to established cultural footprint and historical significance of Styx's progressive rock albums, confirming all choices after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop (remix compilations)",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Verve Remixed' as it lacks independent artistic contribution, functioning as a derivative remix project that recontextualizes existing works rather than forging its own cultural legacy, confirmed after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock (concept albums)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Selected 'Paradise Theatre' (Styx, 1981) over 'Young Love' due to its established cultural footprint and historical significance as a commercially successful progressive rock concept album with enduring tracks like 'The Best of Times' and 'Too Much Time on My Hands', confirmed after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Pop; Adult Alternative (concept-driven)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Young Love' as its pop-oriented categorization lacks the progressive/alternative rock lineage and established cultural footprint I consistently prioritize, confirmed after listening.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.95,
+      "evidence": "Selected 'Pieces Of Eight' over 'Pebbles', 'So Tonight That I Might See' over 'John Wick', and 'Equinox' over 'Verve Remixed' due to established cultural footprint and historical significance of progressive/alternative rock albums, confirming all choices after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Dance & Electronic; Freestyle",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Pebbles' as it lacked broad recognition and enduring legacy compared to 'Pieces Of Eight', confirmed after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Alternative Rock; Dream Pop; Indie & Lo-Fi",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "Selected 'So Tonight That I Might See' (Mazzy Star) over 'John Wick' due to its established cultural footprint and historical significance as a landmark 1993 dream pop album with enduring hit 'Fade Into You', confirmed after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop albums with transient pop-culture associations",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "Rejected 'John Wick' as it lacked independent, established cultural legacy in music history compared to 'So Tonight That I Might See', leaning on film franchise association rather than enduring artistic impact, confirmed after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B; Soul; Greatest Hits compilations",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.8,
+      "evidence": "Selected 'Icon: The Hits' over 'I Am Calvin' due to its representation of established cultural legacy and historical significance through curated hits of major R&B/Soul artists, confirmed after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock (Styx)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.9,
+      "evidence": "Selected 'Equinox' (Styx) over 'Verve Remixed' and 'Paradise Theatre' over 'Young Love' due to established cultural footprint and historical significance of Styx's progressive rock albums, confirming all choices after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop (remix compilations)",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Verve Remixed' as it lacks independent artistic contribution, functioning as a derivative remix project that recontextualizes existing works rather than forging its own cultural legacy, confirmed after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock (concept albums)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Selected 'Paradise Theatre' (Styx, 1981) over 'Young Love' due to its established cultural footprint and historical significance as a commercially successful progressive rock concept album with enduring tracks like 'The Best of Times' and 'Too Much Time on My Hands', confirmed after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Pop; Adult Alternative (concept-driven)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Young Love' as its pop-oriented categorization lacks the progressive/alternative rock lineage and established cultural footprint I consistently prioritize, confirmed after listening.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 13,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

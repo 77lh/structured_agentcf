@@ -1,0 +1,200 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.99,
+      "evidence": "Selected 'Greatest Hits, Vol. 1' over a generic Pop CD because it offers broad appeal, high replay value, and a curated selection of popular tracks, which aligns with enjoying a diverse and memorable CD collection. Confirmed by choosing 'Greatest Hits' (Classic Rock/AOR) over 'Motley Crue, Greatest Hits' due to clearer genre alignment and reliability. Reinforced by selecting 'Styx: Greatest Hits' over 'Craig Morgan, Greatest Hits' because it ensures a curated selection of popular tracks with high replay value and broad classic rock appeal. Further confirmed by choosing 'No End In Sight: The Very Best Of Foreigner' over a progressive rock album because it is an explicit 'Very Best Of' compilation offering a curated selection of proven popular tracks. Recently reinforced by selecting 'Best of Kansas' over 'Songs in the Attic' because 'Best of Kansas' is explicitly a greatest-hits compilation promising definitive, culturally impactful hits, while 'Songs in the Attic' is a live album not focused on curated popular tracks.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "CDs with clear highlights or popular track compilations",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.95,
+      "evidence": "Rejected 'Von Den Elben' due to lack of information on whether it is a greatest-hits album, indicating a preference for CDs that assure a varied, highlights-focused listening experience. Reinforced by rejecting 'Motley Crue, Greatest Hits' when its genre labeling ('Blues; Acoustic Blues') created uncertainty about whether it contained original hits. Further reinforced by rejecting a progressive rock album in favor of 'No End In Sight: The Very Best Of Foreigner' because the former was presented as a standard studio album rather than a greatest-hits compilation, lacking the assurance of a curated selection of popular tracks. Recently reinforced by rejecting 'Songs in the Attic' (a live album) in favor of 'Best of Kansas' (a greatest-hits compilation) because the live album lacks the assurance of a highlights-focused listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "CDs with clear and consistent genre labeling that matches the expected hits",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.9,
+      "evidence": "Rejected 'Motley Crue, Greatest Hits' despite its title because its listed category ('Blues; Acoustic Blues') was inconsistent with the band's known style, raising doubts about whether it offered the original, popular hits expected from a greatest-hits compilation. Reinforced by rejecting 'Craig Morgan, Greatest Hits' because the inclusion of 'Pop' and 'Rock & Pop - General' in its detailed descriptors introduced genre ambiguity that could suggest a crossover or diluted focus, potentially affecting the authenticity of the expected hits. Further reinforced by preferring 'No End In Sight: The Very Best Of Foreigner' with its clear 'Classic Rock; Album-Oriented Rock (AOR)' category that aligns perfectly with the band's known style and signals authenticity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Greatest Hits compilations with broad cross-genre appeal",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "Selected 'Styx: Greatest Hits' over 'Craig Morgan, Greatest Hits' because Styx's greatest hits have broad classic rock appeal and are memorable, fitting well within a diverse collection focused on highlights, whereas Craig Morgan's greatest hits may appeal more narrowly to contemporary country fans, offering less broad, cross-genre appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Greatest Hits compilations from well-known Classic Rock/AOR bands",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Chose 'No End In Sight: The Very Best Of Foreigner' over a progressive rock album because Foreigner is a well-known band with definitive popular hits, and this 'Very Best Of' compilation promises a curated selection of them within the clear 'Classic Rock; Album-Oriented Rock (AOR)' genre, ensuring the broad appeal, high replay value, and reliable, authentic hits I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Greatest Hits compilations that emphasize guitar-centric classic rock with progressive structures",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.85,
+      "evidence": "Selected 'Best of Kansas' over 'Songs in the Attic' because 'Best of Kansas' delivers definitive, culturally impactful hits with a high-quality, guitar-centric listening experience and progressive rock structures, specifically appealing to fans of harder classic rock sounds who typically reject softer pop and oldies melodies.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.99,
+      "evidence": "Selected 'Greatest Hits, Vol. 1' over a generic Pop CD because it offers broad appeal, high replay value, and a curated selection of popular tracks, which aligns with enjoying a diverse and memorable CD collection. Confirmed by choosing 'Greatest Hits' (Classic Rock/AOR) over 'Motley Crue, Greatest Hits' due to clearer genre alignment and reliability. Reinforced by selecting 'Styx: Greatest Hits' over 'Craig Morgan, Greatest Hits' because it ensures a curated selection of popular tracks with high replay value and broad classic rock appeal. Further confirmed by choosing 'No End In Sight: The Very Best Of Foreigner' over a progressive rock album because it is an explicit 'Very Best Of' compilation offering a curated selection of proven popular tracks. Recently reinforced by selecting 'Best of Kansas' over 'Songs in the Attic' because 'Best of Kansas' is explicitly a greatest-hits compilation promising definitive, culturally impactful hits, while 'Songs in the Attic' is a live album not focused on curated popular tracks.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "CDs with clear highlights or popular track compilations",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.95,
+      "evidence": "Rejected 'Von Den Elben' due to lack of information on whether it is a greatest-hits album, indicating a preference for CDs that assure a varied, highlights-focused listening experience. Reinforced by rejecting 'Motley Crue, Greatest Hits' when its genre labeling ('Blues; Acoustic Blues') created uncertainty about whether it contained original hits. Further reinforced by rejecting a progressive rock album in favor of 'No End In Sight: The Very Best Of Foreigner' because the former was presented as a standard studio album rather than a greatest-hits compilation, lacking the assurance of a curated selection of popular tracks. Recently reinforced by rejecting 'Songs in the Attic' (a live album) in favor of 'Best of Kansas' (a greatest-hits compilation) because the live album lacks the assurance of a highlights-focused listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "CDs with clear and consistent genre labeling that matches the expected hits",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.9,
+      "evidence": "Rejected 'Motley Crue, Greatest Hits' despite its title because its listed category ('Blues; Acoustic Blues') was inconsistent with the band's known style, raising doubts about whether it offered the original, popular hits expected from a greatest-hits compilation. Reinforced by rejecting 'Craig Morgan, Greatest Hits' because the inclusion of 'Pop' and 'Rock & Pop - General' in its detailed descriptors introduced genre ambiguity that could suggest a crossover or diluted focus, potentially affecting the authenticity of the expected hits. Further reinforced by preferring 'No End In Sight: The Very Best Of Foreigner' with its clear 'Classic Rock; Album-Oriented Rock (AOR)' category that aligns perfectly with the band's known style and signals authenticity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Greatest Hits compilations with broad cross-genre appeal",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "Selected 'Styx: Greatest Hits' over 'Craig Morgan, Greatest Hits' because Styx's greatest hits have broad classic rock appeal and are memorable, fitting well within a diverse collection focused on highlights, whereas Craig Morgan's greatest hits may appeal more narrowly to contemporary country fans, offering less broad, cross-genre appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Greatest Hits compilations from well-known Classic Rock/AOR bands",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Chose 'No End In Sight: The Very Best Of Foreigner' over a progressive rock album because Foreigner is a well-known band with definitive popular hits, and this 'Very Best Of' compilation promises a curated selection of them within the clear 'Classic Rock; Album-Oriented Rock (AOR)' genre, ensuring the broad appeal, high replay value, and reliable, authentic hits I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Greatest Hits compilations that emphasize guitar-centric classic rock with progressive structures",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.85,
+      "evidence": "Selected 'Best of Kansas' over 'Songs in the Attic' because 'Best of Kansas' delivers definitive, culturally impactful hits with a high-quality, guitar-centric listening experience and progressive rock structures, specifically appealing to fans of harder classic rock sounds who typically reject softer pop and oldies melodies.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.99,
+      "evidence": "Selected 'Greatest Hits, Vol. 1' over a generic Pop CD because it offers broad appeal, high replay value, and a curated selection of popular tracks, which aligns with enjoying a diverse and memorable CD collection. Confirmed by choosing 'Greatest Hits' (Classic Rock/AOR) over 'Motley Crue, Greatest Hits' due to clearer genre alignment and reliability. Reinforced by selecting 'Styx: Greatest Hits' over 'Craig Morgan, Greatest Hits' because it ensures a curated selection of popular tracks with high replay value and broad classic rock appeal. Further confirmed by choosing 'No End In Sight: The Very Best Of Foreigner' over a progressive rock album because it is an explicit 'Very Best Of' compilation offering a curated selection of proven popular tracks. Recently reinforced by selecting 'Best of Kansas' over 'Songs in the Attic' because 'Best of Kansas' is explicitly a greatest-hits compilation promising definitive, culturally impactful hits, while 'Songs in the Attic' is a live album not focused on curated popular tracks.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "CDs with clear highlights or popular track compilations",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.95,
+      "evidence": "Rejected 'Von Den Elben' due to lack of information on whether it is a greatest-hits album, indicating a preference for CDs that assure a varied, highlights-focused listening experience. Reinforced by rejecting 'Motley Crue, Greatest Hits' when its genre labeling ('Blues; Acoustic Blues') created uncertainty about whether it contained original hits. Further reinforced by rejecting a progressive rock album in favor of 'No End In Sight: The Very Best Of Foreigner' because the former was presented as a standard studio album rather than a greatest-hits compilation, lacking the assurance of a curated selection of popular tracks. Recently reinforced by rejecting 'Songs in the Attic' (a live album) in favor of 'Best of Kansas' (a greatest-hits compilation) because the live album lacks the assurance of a highlights-focused listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "CDs with clear and consistent genre labeling that matches the expected hits",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.9,
+      "evidence": "Rejected 'Motley Crue, Greatest Hits' despite its title because its listed category ('Blues; Acoustic Blues') was inconsistent with the band's known style, raising doubts about whether it offered the original, popular hits expected from a greatest-hits compilation. Reinforced by rejecting 'Craig Morgan, Greatest Hits' because the inclusion of 'Pop' and 'Rock & Pop - General' in its detailed descriptors introduced genre ambiguity that could suggest a crossover or diluted focus, potentially affecting the authenticity of the expected hits. Further reinforced by preferring 'No End In Sight: The Very Best Of Foreigner' with its clear 'Classic Rock; Album-Oriented Rock (AOR)' category that aligns perfectly with the band's known style and signals authenticity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Greatest Hits compilations with broad cross-genre appeal",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "Selected 'Styx: Greatest Hits' over 'Craig Morgan, Greatest Hits' because Styx's greatest hits have broad classic rock appeal and are memorable, fitting well within a diverse collection focused on highlights, whereas Craig Morgan's greatest hits may appeal more narrowly to contemporary country fans, offering less broad, cross-genre appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Greatest Hits compilations from well-known Classic Rock/AOR bands",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Chose 'No End In Sight: The Very Best Of Foreigner' over a progressive rock album because Foreigner is a well-known band with definitive popular hits, and this 'Very Best Of' compilation promises a curated selection of them within the clear 'Classic Rock; Album-Oriented Rock (AOR)' genre, ensuring the broad appeal, high replay value, and reliable, authentic hits I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Greatest Hits compilations that emphasize guitar-centric classic rock with progressive structures",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.85,
+      "evidence": "Selected 'Best of Kansas' over 'Songs in the Attic' because 'Best of Kansas' delivers definitive, culturally impactful hits with a high-quality, guitar-centric listening experience and progressive rock structures, specifically appealing to fans of harder classic rock sounds who typically reject softer pop and oldies melodies.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 16,
+  "memory_id_counter": 7,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

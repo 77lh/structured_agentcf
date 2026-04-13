@@ -1,0 +1,146 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "My recent listening has revealed a strong new preference for modern, high-energy rock albums that deliver visceral impact through polished, straightforward songwriting, driving rhythms, and vibrant, direct production, as exemplified by The Black Keys' 'El Camino'",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has revealed a strong new preference for modern, high-energy rock albums that deliver visceral impact through polished, straightforward songwriting, driving rhythms, and vibrant, direct production, as exemplified by The Black Keys' 'El Camino'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "This complements my longstanding taste for landmark, cohesive studio albums within Classic Rock and AOR that offer a unified thematic journey with pioneering guitar work and raw power",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my longstanding taste for landmark, cohesive studio albums within Classic Rock and AOR that offer a unified thematic journey with pioneering guitar work and raw power.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "value high-production studio statements and passionate instrumental expression",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I value high-production studio statements and passionate instrumental expression.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "strongly compilation albums and greatest hits collections for their lack of cohesive artistic vision",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I strongly dislike compilation albums and greatest hits collections for their lack of cohesive artistic vision.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "also continue to purely electronic productions and have little captivation for traditional Classical or Chamber Music, favoring modern songcraft",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also continue to avoid purely electronic productions and have little captivation for traditional Classical or Chamber Music, favoring modern songcraft.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "My recent listening has revealed a strong new preference for modern, high-energy rock albums that deliver visceral impact through polished, straightforward songwriting, driving rhythms, and vibrant, direct production, as exemplified by The Black Keys' 'El Camino'",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has revealed a strong new preference for modern, high-energy rock albums that deliver visceral impact through polished, straightforward songwriting, driving rhythms, and vibrant, direct production, as exemplified by The Black Keys' 'El Camino'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "This complements my longstanding taste for landmark, cohesive studio albums within Classic Rock and AOR that offer a unified thematic journey with pioneering guitar work and raw power",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my longstanding taste for landmark, cohesive studio albums within Classic Rock and AOR that offer a unified thematic journey with pioneering guitar work and raw power.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "value high-production studio statements and passionate instrumental expression",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I value high-production studio statements and passionate instrumental expression.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "strongly compilation albums and greatest hits collections for their lack of cohesive artistic vision",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I strongly dislike compilation albums and greatest hits collections for their lack of cohesive artistic vision.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "also continue to purely electronic productions and have little captivation for traditional Classical or Chamber Music, favoring modern songcraft",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also continue to avoid purely electronic productions and have little captivation for traditional Classical or Chamber Music, favoring modern songcraft.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "My recent listening has revealed a strong new preference for modern, high-energy rock albums that deliver visceral impact through polished, straightforward songwriting, driving rhythms, and vibrant, direct production, as exemplified by The Black Keys' 'El Camino'",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has revealed a strong new preference for modern, high-energy rock albums that deliver visceral impact through polished, straightforward songwriting, driving rhythms, and vibrant, direct production, as exemplified by The Black Keys' 'El Camino'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "This complements my longstanding taste for landmark, cohesive studio albums within Classic Rock and AOR that offer a unified thematic journey with pioneering guitar work and raw power",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my longstanding taste for landmark, cohesive studio albums within Classic Rock and AOR that offer a unified thematic journey with pioneering guitar work and raw power.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "value high-production studio statements and passionate instrumental expression",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I value high-production studio statements and passionate instrumental expression.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "strongly compilation albums and greatest hits collections for their lack of cohesive artistic vision",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I strongly dislike compilation albums and greatest hits collections for their lack of cohesive artistic vision.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "also continue to purely electronic productions and have little captivation for traditional Classical or Chamber Music, favoring modern songcraft",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also continue to avoid purely electronic productions and have little captivation for traditional Classical or Chamber Music, favoring modern songcraft.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 24,
+  "last_raw_text": "My recent listening has revealed a strong new preference for modern, high-energy rock albums that deliver visceral impact through polished, straightforward songwriting, driving rhythms, and vibrant, direct production, as exemplified by The Black Keys' 'El Camino'. This complements my longstanding taste for landmark, cohesive studio albums within Classic Rock and AOR that offer a unified thematic journey with pioneering guitar work and raw power. I value high-production studio statements and passionate instrumental expression. I strongly dislike compilation albums and greatest hits collections for their lack of cohesive artistic vision. I also continue to avoid purely electronic productions and have little captivation for traditional Classical or Chamber Music, favoring modern songcraft."
+}

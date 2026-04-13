@@ -1,0 +1,119 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "have a newfound appreciation for focused compilations from definitive synth-driven New Wave and Alternative Rock artists, such as Howard Jones, whose work delivers anthemic quality through strong melodic hooks, driving rhythms, and expansive, atmospheric production",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I have a newfound appreciation for focused compilations from definitive synth-driven New Wave and Alternative Rock artists, such as Howard Jones, whose work delivers anthemic quality through strong melodic hooks, driving rhythms, and expansive, atmospheric production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "This complements my established enjoyment of compilations from guitar-driven classic rock bands Bon Jovi and Kansas, as well as definitive alternative and post-punk acts U2",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my established enjoyment of compilations from guitar-driven classic rock bands like Bon Jovi and Kansas, as well as definitive alternative and post-punk acts like U2.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "broad, era-spanning mainstream compilations that dilute the focused aesthetic seek by including sonically one-dimensional pop or foundational rock tracks lacking dynamic songcraft",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I dislike broad, era-spanning mainstream compilations that dilute the focused aesthetic I seek by including sonically one-dimensional pop or foundational rock tracks lacking dynamic songcraft.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "also continue to vocal-centric show tunes, Broadway standards, and purely electronic dance music",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also continue to avoid vocal-centric show tunes, Broadway standards, and purely electronic dance music.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "have a newfound appreciation for focused compilations from definitive synth-driven New Wave and Alternative Rock artists, such as Howard Jones, whose work delivers anthemic quality through strong melodic hooks, driving rhythms, and expansive, atmospheric production",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I have a newfound appreciation for focused compilations from definitive synth-driven New Wave and Alternative Rock artists, such as Howard Jones, whose work delivers anthemic quality through strong melodic hooks, driving rhythms, and expansive, atmospheric production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "This complements my established enjoyment of compilations from guitar-driven classic rock bands Bon Jovi and Kansas, as well as definitive alternative and post-punk acts U2",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my established enjoyment of compilations from guitar-driven classic rock bands like Bon Jovi and Kansas, as well as definitive alternative and post-punk acts like U2.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "broad, era-spanning mainstream compilations that dilute the focused aesthetic seek by including sonically one-dimensional pop or foundational rock tracks lacking dynamic songcraft",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I dislike broad, era-spanning mainstream compilations that dilute the focused aesthetic I seek by including sonically one-dimensional pop or foundational rock tracks lacking dynamic songcraft.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "also continue to vocal-centric show tunes, Broadway standards, and purely electronic dance music",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also continue to avoid vocal-centric show tunes, Broadway standards, and purely electronic dance music.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "have a newfound appreciation for focused compilations from definitive synth-driven New Wave and Alternative Rock artists, such as Howard Jones, whose work delivers anthemic quality through strong melodic hooks, driving rhythms, and expansive, atmospheric production",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I have a newfound appreciation for focused compilations from definitive synth-driven New Wave and Alternative Rock artists, such as Howard Jones, whose work delivers anthemic quality through strong melodic hooks, driving rhythms, and expansive, atmospheric production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "This complements my established enjoyment of compilations from guitar-driven classic rock bands Bon Jovi and Kansas, as well as definitive alternative and post-punk acts U2",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my established enjoyment of compilations from guitar-driven classic rock bands like Bon Jovi and Kansas, as well as definitive alternative and post-punk acts like U2.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "broad, era-spanning mainstream compilations that dilute the focused aesthetic seek by including sonically one-dimensional pop or foundational rock tracks lacking dynamic songcraft",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I dislike broad, era-spanning mainstream compilations that dilute the focused aesthetic I seek by including sonically one-dimensional pop or foundational rock tracks lacking dynamic songcraft.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "also continue to vocal-centric show tunes, Broadway standards, and purely electronic dance music",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also continue to avoid vocal-centric show tunes, Broadway standards, and purely electronic dance music.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 19,
+  "last_raw_text": "I have a newfound appreciation for focused compilations from definitive synth-driven New Wave and Alternative Rock artists, such as Howard Jones, whose work delivers anthemic quality through strong melodic hooks, driving rhythms, and expansive, atmospheric production. This complements my established enjoyment of compilations from guitar-driven classic rock bands like Bon Jovi and Kansas, as well as definitive alternative and post-punk acts like U2. I dislike broad, era-spanning mainstream compilations that dilute the focused aesthetic I seek by including sonically one-dimensional pop or foundational rock tracks lacking dynamic songcraft. I also continue to avoid vocal-centric show tunes, Broadway standards, and purely electronic dance music."
+}

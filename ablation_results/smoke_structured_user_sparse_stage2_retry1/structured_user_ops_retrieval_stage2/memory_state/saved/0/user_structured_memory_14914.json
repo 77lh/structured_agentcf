@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'The Very Best of the Eagles' was wrong, indicating a dislike for this genre despite its general popularity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for the style of 'Back to Broadway' over the Eagles compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Folk; Contemporary Folk",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.85,
+      "evidence": "After listening, I confirmed my choice of 'The Very Best of Linda Ronstadt' was correct, appreciating its vocal-focused, melodic storytelling which aligns with my preference for vocal-centric styles. This preference was further confirmed by my correct choice of 'God Shuffled His Feet'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Comedy & Spoken Word; Spoken Word",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.4,
+      "evidence": "After listening, I confirmed rejecting 'American IV: The Man Comes Around' was correct, but my wrong choice of 'Thunder' suggests my dislike for minimalist aesthetics may not be consistent across genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Dance & Electronic; Ambient",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered my choice of 'Thunder' over 'Play' was wrong, indicating I actually enjoy ambient electronic music despite its minimalist aesthetic.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Jazz; Smooth Jazz",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.55,
+      "evidence": "After listening, I discovered my choice of 'Thunder' was wrong, indicating smooth jazz's melodic instrumentation doesn't appeal to me as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Adult Alternative; Singer-Songwriter",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "After listening, I confirmed my choice of 'God Shuffled His Feet' was correct, appreciating its distinctive baritone vocals, lyrical storytelling, and melodic folk-pop sound. However, my wrong choice of 'Falling Into You' suggests my preference for vocal-centric music has specific boundaries regarding theatricality.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop; Adult Contemporary; Vocal Pop",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered my choice of 'Falling Into You' was wrong, indicating that dramatic, theatrical vocal styles in pop/adult contemporary do not appeal to me despite my general preference for vocal-centric music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Rock; Rockabilly; Oldies & Retro",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered rejecting 'Baja Sessions' was wrong, indicating I enjoy rockabilly/retro rock's vocal-driven, rhythmic energy more than expected, despite its different production style from my usual preferences.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'The Very Best of the Eagles' was wrong, indicating a dislike for this genre despite its general popularity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for the style of 'Back to Broadway' over the Eagles compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Folk; Contemporary Folk",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.85,
+      "evidence": "After listening, I confirmed my choice of 'The Very Best of Linda Ronstadt' was correct, appreciating its vocal-focused, melodic storytelling which aligns with my preference for vocal-centric styles. This preference was further confirmed by my correct choice of 'God Shuffled His Feet'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Comedy & Spoken Word; Spoken Word",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.4,
+      "evidence": "After listening, I confirmed rejecting 'American IV: The Man Comes Around' was correct, but my wrong choice of 'Thunder' suggests my dislike for minimalist aesthetics may not be consistent across genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Dance & Electronic; Ambient",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered my choice of 'Thunder' over 'Play' was wrong, indicating I actually enjoy ambient electronic music despite its minimalist aesthetic.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Jazz; Smooth Jazz",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.55,
+      "evidence": "After listening, I discovered my choice of 'Thunder' was wrong, indicating smooth jazz's melodic instrumentation doesn't appeal to me as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Adult Alternative; Singer-Songwriter",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "After listening, I confirmed my choice of 'God Shuffled His Feet' was correct, appreciating its distinctive baritone vocals, lyrical storytelling, and melodic folk-pop sound. However, my wrong choice of 'Falling Into You' suggests my preference for vocal-centric music has specific boundaries regarding theatricality.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop; Adult Contemporary; Vocal Pop",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered my choice of 'Falling Into You' was wrong, indicating that dramatic, theatrical vocal styles in pop/adult contemporary do not appeal to me despite my general preference for vocal-centric music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Rock; Rockabilly; Oldies & Retro",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered rejecting 'Baja Sessions' was wrong, indicating I enjoy rockabilly/retro rock's vocal-driven, rhythmic energy more than expected, despite its different production style from my usual preferences.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'The Very Best of the Eagles' was wrong, indicating a dislike for this genre despite its general popularity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for the style of 'Back to Broadway' over the Eagles compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Folk; Contemporary Folk",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.85,
+      "evidence": "After listening, I confirmed my choice of 'The Very Best of Linda Ronstadt' was correct, appreciating its vocal-focused, melodic storytelling which aligns with my preference for vocal-centric styles. This preference was further confirmed by my correct choice of 'God Shuffled His Feet'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Comedy & Spoken Word; Spoken Word",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.4,
+      "evidence": "After listening, I confirmed rejecting 'American IV: The Man Comes Around' was correct, but my wrong choice of 'Thunder' suggests my dislike for minimalist aesthetics may not be consistent across genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Dance & Electronic; Ambient",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered my choice of 'Thunder' over 'Play' was wrong, indicating I actually enjoy ambient electronic music despite its minimalist aesthetic.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Jazz; Smooth Jazz",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.55,
+      "evidence": "After listening, I discovered my choice of 'Thunder' was wrong, indicating smooth jazz's melodic instrumentation doesn't appeal to me as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Adult Alternative; Singer-Songwriter",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "After listening, I confirmed my choice of 'God Shuffled His Feet' was correct, appreciating its distinctive baritone vocals, lyrical storytelling, and melodic folk-pop sound. However, my wrong choice of 'Falling Into You' suggests my preference for vocal-centric music has specific boundaries regarding theatricality.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop; Adult Contemporary; Vocal Pop",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered my choice of 'Falling Into You' was wrong, indicating that dramatic, theatrical vocal styles in pop/adult contemporary do not appeal to me despite my general preference for vocal-centric music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Rock; Rockabilly; Oldies & Retro",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered rejecting 'Baja Sessions' was wrong, indicating I enjoy rockabilly/retro rock's vocal-driven, rhythmic energy more than expected, despite its different production style from my usual preferences.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

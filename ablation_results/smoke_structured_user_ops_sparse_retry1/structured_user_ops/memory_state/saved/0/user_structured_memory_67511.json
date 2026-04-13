@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered that 'Greatest Hits' (Classic Rock/AOR) did not align with my enjoyment as expected, and further experience with Pop ('The Union') reinforced my dislike for polished, radio-oriented production styles common to both genres. Recent rejection of 'Golden Age of Rock 'n' Roll' (Pop/Vocal Pop) confirms this dislike.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "British World Music and related acoustic/traditional genres",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "After listening, I found that 'Greatest Hits, Vol. 1' (British World Music) was more enjoyable than anticipated, and subsequent enjoyment of Folk music ('The Greatest Hits - Don McLean') confirms my preference for acoustic, storytelling genres over mainstream commercial styles. However, my incorrect prediction about 'Wanted! The Outlaws' suggests my understanding of what constitutes 'acoustic, storytelling' music may be narrower than I thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Folk music (especially acoustic, storytelling styles)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.675,
+      "evidence": "After listening to 'The Greatest Hits - Don McLean' (Folk), I confirmed it shares acoustic, narrative qualities with my enjoyed British World Music, making it preferable to Pop which felt closer to disliked Classic Rock/AOR styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "raw, guitar-centric Blues Rock with extensive improvisation",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.504,
+      "evidence": "After listening to 'Double Dose' (Blues Rock), I discovered that its electric guitar improvisation and technical musicianship did not align with my enjoyment as expected, despite initially thinking it might be closer to authentic musicianship than polished Pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Disco/Dance & Electronic (as less objectionable alternative to disliked genres)",
+      "attitude": "neutral",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After comparing 'Golden Age of Rock 'n' Roll' (Pop/Vocal Pop) and 'Millennium Collection - 20th Century Masters' (Dance & Electronic/Disco), I selected the Disco collection as it represents a different musical branch less aligned with the polished, radio-oriented Pop and Classic Rock/AOR styles I dislike, focusing instead on rhythm and danceability.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Country/Nashville Sound (polished production style)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Wanted! The Outlaws 1976-1996 20th Anniversary' (Country/Classic Country/Nashville Sound), I discovered it did not align with my enjoyment as expected. Despite the 'Outlaw' branding, the production still exhibited polished, orchestrated qualities similar to the radio-oriented styles I dislike in Pop and Classic Rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Easy Listening/Pop (orchestrated, accessible styles)",
+      "attitude": "neutral",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "After rejecting 'Liberace: The Ultimate Entertainer' based on assumptions about polished production, but discovering my actual choice was wrong, I recognize I may have misjudged this genre. While I still generally dislike polished commercial styles, I cannot confidently extend that dislike to all Easy Listening without direct listening experience.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered that 'Greatest Hits' (Classic Rock/AOR) did not align with my enjoyment as expected, and further experience with Pop ('The Union') reinforced my dislike for polished, radio-oriented production styles common to both genres. Recent rejection of 'Golden Age of Rock 'n' Roll' (Pop/Vocal Pop) confirms this dislike.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "British World Music and related acoustic/traditional genres",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "After listening, I found that 'Greatest Hits, Vol. 1' (British World Music) was more enjoyable than anticipated, and subsequent enjoyment of Folk music ('The Greatest Hits - Don McLean') confirms my preference for acoustic, storytelling genres over mainstream commercial styles. However, my incorrect prediction about 'Wanted! The Outlaws' suggests my understanding of what constitutes 'acoustic, storytelling' music may be narrower than I thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Folk music (especially acoustic, storytelling styles)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.675,
+      "evidence": "After listening to 'The Greatest Hits - Don McLean' (Folk), I confirmed it shares acoustic, narrative qualities with my enjoyed British World Music, making it preferable to Pop which felt closer to disliked Classic Rock/AOR styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "raw, guitar-centric Blues Rock with extensive improvisation",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.504,
+      "evidence": "After listening to 'Double Dose' (Blues Rock), I discovered that its electric guitar improvisation and technical musicianship did not align with my enjoyment as expected, despite initially thinking it might be closer to authentic musicianship than polished Pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Disco/Dance & Electronic (as less objectionable alternative to disliked genres)",
+      "attitude": "neutral",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After comparing 'Golden Age of Rock 'n' Roll' (Pop/Vocal Pop) and 'Millennium Collection - 20th Century Masters' (Dance & Electronic/Disco), I selected the Disco collection as it represents a different musical branch less aligned with the polished, radio-oriented Pop and Classic Rock/AOR styles I dislike, focusing instead on rhythm and danceability.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Country/Nashville Sound (polished production style)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Wanted! The Outlaws 1976-1996 20th Anniversary' (Country/Classic Country/Nashville Sound), I discovered it did not align with my enjoyment as expected. Despite the 'Outlaw' branding, the production still exhibited polished, orchestrated qualities similar to the radio-oriented styles I dislike in Pop and Classic Rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Easy Listening/Pop (orchestrated, accessible styles)",
+      "attitude": "neutral",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "After rejecting 'Liberace: The Ultimate Entertainer' based on assumptions about polished production, but discovering my actual choice was wrong, I recognize I may have misjudged this genre. While I still generally dislike polished commercial styles, I cannot confidently extend that dislike to all Easy Listening without direct listening experience.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered that 'Greatest Hits' (Classic Rock/AOR) did not align with my enjoyment as expected, and further experience with Pop ('The Union') reinforced my dislike for polished, radio-oriented production styles common to both genres. Recent rejection of 'Golden Age of Rock 'n' Roll' (Pop/Vocal Pop) confirms this dislike.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "British World Music and related acoustic/traditional genres",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "After listening, I found that 'Greatest Hits, Vol. 1' (British World Music) was more enjoyable than anticipated, and subsequent enjoyment of Folk music ('The Greatest Hits - Don McLean') confirms my preference for acoustic, storytelling genres over mainstream commercial styles. However, my incorrect prediction about 'Wanted! The Outlaws' suggests my understanding of what constitutes 'acoustic, storytelling' music may be narrower than I thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Folk music (especially acoustic, storytelling styles)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.675,
+      "evidence": "After listening to 'The Greatest Hits - Don McLean' (Folk), I confirmed it shares acoustic, narrative qualities with my enjoyed British World Music, making it preferable to Pop which felt closer to disliked Classic Rock/AOR styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "raw, guitar-centric Blues Rock with extensive improvisation",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.504,
+      "evidence": "After listening to 'Double Dose' (Blues Rock), I discovered that its electric guitar improvisation and technical musicianship did not align with my enjoyment as expected, despite initially thinking it might be closer to authentic musicianship than polished Pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Disco/Dance & Electronic (as less objectionable alternative to disliked genres)",
+      "attitude": "neutral",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After comparing 'Golden Age of Rock 'n' Roll' (Pop/Vocal Pop) and 'Millennium Collection - 20th Century Masters' (Dance & Electronic/Disco), I selected the Disco collection as it represents a different musical branch less aligned with the polished, radio-oriented Pop and Classic Rock/AOR styles I dislike, focusing instead on rhythm and danceability.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Country/Nashville Sound (polished production style)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Wanted! The Outlaws 1976-1996 20th Anniversary' (Country/Classic Country/Nashville Sound), I discovered it did not align with my enjoyment as expected. Despite the 'Outlaw' branding, the production still exhibited polished, orchestrated qualities similar to the radio-oriented styles I dislike in Pop and Classic Rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Easy Listening/Pop (orchestrated, accessible styles)",
+      "attitude": "neutral",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "After rejecting 'Liberace: The Ultimate Entertainer' based on assumptions about polished production, but discovering my actual choice was wrong, I recognize I may have misjudged this genre. While I still generally dislike polished commercial styles, I cannot confidently extend that dislike to all Easy Listening without direct listening experience.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 16,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

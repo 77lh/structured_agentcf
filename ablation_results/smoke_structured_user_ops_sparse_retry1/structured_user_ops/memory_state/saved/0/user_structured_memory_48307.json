@@ -1,0 +1,308 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 5,
+      "confidence": 0.95,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Queen (band)",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.9,
+      "evidence": "Selected 'Queen - Greatest Hits 1' over a World Music compilation, confirming enjoyment after listening. Appreciated their iconic status, musical innovation, and cross-generational appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Greatest Hits compilations by iconic rock bands",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.85,
+      "evidence": "Chose Queen's greatest hits for its 'historically significant and enjoyable tracks' and 'guaranteed memorability,' which provided reliable satisfaction.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Rock and Progressive Rock music",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.39199999999999996,
+      "evidence": "Selected a rock/progressive rock CD over a world music option, citing the genre's 'broad cross-generational appeal' and 'musical innovation' as key factors.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Otis Redding",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "Selected 'The Very Best of Otis Redding' over Bill Withers' compilation, confirming enjoyment after listening. Appreciated his iconic status in soul music, musical innovation in Southern Soul, and cross-generational appeal through enduring hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Soul and R&B music with historical significance",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.45499999999999996,
+      "evidence": "Selected 'The Best of Four Tops' over a World Music compilation based on stated preferences for iconic soul music, but discovered the choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "World Music (broad, including British Isles and Caribbean)",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.85,
+      "evidence": "Multiple discoveries: wrong choice with Four Tops vs. World Music/Britain, wrong choice with R&B/Funk vs. Caribbean Christmas music, and now rejection of aggressive metal in favor of indie rock with global/folk influences, indicating strong preference for diverse, culturally-rooted sounds over many mainstream Western genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Four Tops/Motown compilations",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "Selected 'The Best of Four Tops' based on stated preferences but discovered the choice was wrong after listening, indicating this specific compilation or artist doesn't align with actual taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Caribbean & Cuban Christmas music",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "After choosing an R&B/Funk CD over 'The Complete Columbia Christmas Recordings' (World Music; Caribbean & Cuba) and discovering the choice was wrong, this indicates an actual preference for Caribbean & Cuban Christmas music over some R&B/Funk selections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Alternative Rock/Indie Rock (melodic, atmospheric, folk-tinged)",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "Selected 'My Head Is An Animal' over 'House of Gold & Bones Part One' (Metal), confirming enjoyment after listening. The melodic innovation, atmospheric production, and accessible, culturally-influenced sound aligns with my evolved preference for broadly appealing, innovative music that bridges genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Music with cross-generational appeal and accessible innovation",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.8,
+      "evidence": "Consistent preference across choices: selected Queen for cross-generational appeal, Otis Redding for enduring hits, and now 'My Head Is An Animal' for its melodic innovation without aggressive anti-mainstream stance.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 5,
+      "confidence": 0.95,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Queen (band)",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.9,
+      "evidence": "Selected 'Queen - Greatest Hits 1' over a World Music compilation, confirming enjoyment after listening. Appreciated their iconic status, musical innovation, and cross-generational appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Greatest Hits compilations by iconic rock bands",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.85,
+      "evidence": "Chose Queen's greatest hits for its 'historically significant and enjoyable tracks' and 'guaranteed memorability,' which provided reliable satisfaction.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Rock and Progressive Rock music",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.39199999999999996,
+      "evidence": "Selected a rock/progressive rock CD over a world music option, citing the genre's 'broad cross-generational appeal' and 'musical innovation' as key factors.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Otis Redding",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "Selected 'The Very Best of Otis Redding' over Bill Withers' compilation, confirming enjoyment after listening. Appreciated his iconic status in soul music, musical innovation in Southern Soul, and cross-generational appeal through enduring hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Soul and R&B music with historical significance",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.45499999999999996,
+      "evidence": "Selected 'The Best of Four Tops' over a World Music compilation based on stated preferences for iconic soul music, but discovered the choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "World Music (broad, including British Isles and Caribbean)",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.85,
+      "evidence": "Multiple discoveries: wrong choice with Four Tops vs. World Music/Britain, wrong choice with R&B/Funk vs. Caribbean Christmas music, and now rejection of aggressive metal in favor of indie rock with global/folk influences, indicating strong preference for diverse, culturally-rooted sounds over many mainstream Western genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Four Tops/Motown compilations",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "Selected 'The Best of Four Tops' based on stated preferences but discovered the choice was wrong after listening, indicating this specific compilation or artist doesn't align with actual taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Caribbean & Cuban Christmas music",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "After choosing an R&B/Funk CD over 'The Complete Columbia Christmas Recordings' (World Music; Caribbean & Cuba) and discovering the choice was wrong, this indicates an actual preference for Caribbean & Cuban Christmas music over some R&B/Funk selections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Alternative Rock/Indie Rock (melodic, atmospheric, folk-tinged)",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "Selected 'My Head Is An Animal' over 'House of Gold & Bones Part One' (Metal), confirming enjoyment after listening. The melodic innovation, atmospheric production, and accessible, culturally-influenced sound aligns with my evolved preference for broadly appealing, innovative music that bridges genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Music with cross-generational appeal and accessible innovation",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.8,
+      "evidence": "Consistent preference across choices: selected Queen for cross-generational appeal, Otis Redding for enduring hits, and now 'My Head Is An Animal' for its melodic innovation without aggressive anti-mainstream stance.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 5,
+      "confidence": 0.95,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Queen (band)",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.9,
+      "evidence": "Selected 'Queen - Greatest Hits 1' over a World Music compilation, confirming enjoyment after listening. Appreciated their iconic status, musical innovation, and cross-generational appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Greatest Hits compilations by iconic rock bands",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.85,
+      "evidence": "Chose Queen's greatest hits for its 'historically significant and enjoyable tracks' and 'guaranteed memorability,' which provided reliable satisfaction.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Rock and Progressive Rock music",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.39199999999999996,
+      "evidence": "Selected a rock/progressive rock CD over a world music option, citing the genre's 'broad cross-generational appeal' and 'musical innovation' as key factors.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Otis Redding",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "Selected 'The Very Best of Otis Redding' over Bill Withers' compilation, confirming enjoyment after listening. Appreciated his iconic status in soul music, musical innovation in Southern Soul, and cross-generational appeal through enduring hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Soul and R&B music with historical significance",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.45499999999999996,
+      "evidence": "Selected 'The Best of Four Tops' over a World Music compilation based on stated preferences for iconic soul music, but discovered the choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "World Music (broad, including British Isles and Caribbean)",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.85,
+      "evidence": "Multiple discoveries: wrong choice with Four Tops vs. World Music/Britain, wrong choice with R&B/Funk vs. Caribbean Christmas music, and now rejection of aggressive metal in favor of indie rock with global/folk influences, indicating strong preference for diverse, culturally-rooted sounds over many mainstream Western genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Four Tops/Motown compilations",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "Selected 'The Best of Four Tops' based on stated preferences but discovered the choice was wrong after listening, indicating this specific compilation or artist doesn't align with actual taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Caribbean & Cuban Christmas music",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "After choosing an R&B/Funk CD over 'The Complete Columbia Christmas Recordings' (World Music; Caribbean & Cuba) and discovering the choice was wrong, this indicates an actual preference for Caribbean & Cuban Christmas music over some R&B/Funk selections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Alternative Rock/Indie Rock (melodic, atmospheric, folk-tinged)",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "Selected 'My Head Is An Animal' over 'House of Gold & Bones Part One' (Metal), confirming enjoyment after listening. The melodic innovation, atmospheric production, and accessible, culturally-influenced sound aligns with my evolved preference for broadly appealing, innovative music that bridges genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Music with cross-generational appeal and accessible innovation",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.8,
+      "evidence": "Consistent preference across choices: selected Queen for cross-generational appeal, Otis Redding for enduring hits, and now 'My Head Is An Animal' for its melodic innovation without aggressive anti-mainstream stance.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 18,
+  "memory_id_counter": 11,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

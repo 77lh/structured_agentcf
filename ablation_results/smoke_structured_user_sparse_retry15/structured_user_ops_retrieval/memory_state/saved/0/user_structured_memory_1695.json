@@ -1,0 +1,308 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "The Beatles' music",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.9,
+      "evidence": "Chose 'The Beatles Yesterday and Today' over Adele's '25' because of its historical significance, cultural impact, and enduring appeal in a CD collection context.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "historically significant or iconic albums",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.78,
+      "evidence": "Selected The Beatles compilation for its legendary status and richer significance in music history over a contemporary successful album; this preference for historically significant works was reinforced by choosing country compilation '35 Biggest Hits' over mainstream pop and classic rock compilation '1970-1975' over straightforward pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "compilation albums from influential artists",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7200000000000001,
+      "evidence": "Preferred 'The Beatles Yesterday and Today' which represents a mix of pop, rock, and early psychedelic influences from their mid-60s period.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "soul/R&B music with historical significance",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.68,
+      "evidence": "Chose 'Lean on Me: The Best of Bill Withers' over Metallica's 'Metallica' for its profound historical significance in soul music, timeless songcraft, and closer aesthetic alignment with melodic, impactful music; similar reasoning led to selecting country compilation over pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Bill Withers' music",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.7,
+      "evidence": "Selected 'Lean on Me: The Best of Bill Withers' for its foundational role in soul music history, cultural impact, and enduring appeal that aligns with preferences for historically significant works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "classical symphonic works by pivotal composers",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Haydn: Symphonies 40-54', discovered appreciation for direct presentation of classical repertoire despite initially rejecting it for lacking reinterpretation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "jazz-infused reinterpretations of classical compositions",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "Found 'Reimagines Gershwin' less appealing than expected despite its conceptual engagement with historical musical traditions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "country music compilations with historical storytelling",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Chose '35 Biggest Hits' over 'Greatest Hits - History, Vol. 1' because country music's focus on narrative depth, emotional authenticity, and historical American traditions aligns with my preference for timeless songcraft and cultural resonance, similar to my appreciation for Bill Withers' soul and The Beatles' artistry.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "mainstream dance-pop compilations",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Greatest Hits - History, Vol. 1' because its description as accessible, mainstream, and energetic dance-pop suggests a more superficial, transient orientation that lacks the reflective depth, artistic interpretation, and enduring value I seek in music; similarly rejected 'The Getaway' for being straightforward contemporary pop focused on personal enjoyment rather than historical significance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "classic rock compilations from foundational eras",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.73,
+      "evidence": "Chose '1970-1975: You Can Make Me Dance, Sing Or Anything...' over 'The Getaway' because classic rock compilations from key historical periods (1970-1975) align with my preference for music with historical significance, timeless songcraft, and cultural resonance, mirroring my previous selections of Bill Withers, The Beatles, and country compilations.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "The Beatles' music",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.9,
+      "evidence": "Chose 'The Beatles Yesterday and Today' over Adele's '25' because of its historical significance, cultural impact, and enduring appeal in a CD collection context.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "historically significant or iconic albums",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.78,
+      "evidence": "Selected The Beatles compilation for its legendary status and richer significance in music history over a contemporary successful album; this preference for historically significant works was reinforced by choosing country compilation '35 Biggest Hits' over mainstream pop and classic rock compilation '1970-1975' over straightforward pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "compilation albums from influential artists",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7200000000000001,
+      "evidence": "Preferred 'The Beatles Yesterday and Today' which represents a mix of pop, rock, and early psychedelic influences from their mid-60s period.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "soul/R&B music with historical significance",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.68,
+      "evidence": "Chose 'Lean on Me: The Best of Bill Withers' over Metallica's 'Metallica' for its profound historical significance in soul music, timeless songcraft, and closer aesthetic alignment with melodic, impactful music; similar reasoning led to selecting country compilation over pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Bill Withers' music",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.7,
+      "evidence": "Selected 'Lean on Me: The Best of Bill Withers' for its foundational role in soul music history, cultural impact, and enduring appeal that aligns with preferences for historically significant works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "classical symphonic works by pivotal composers",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Haydn: Symphonies 40-54', discovered appreciation for direct presentation of classical repertoire despite initially rejecting it for lacking reinterpretation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "jazz-infused reinterpretations of classical compositions",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "Found 'Reimagines Gershwin' less appealing than expected despite its conceptual engagement with historical musical traditions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "country music compilations with historical storytelling",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Chose '35 Biggest Hits' over 'Greatest Hits - History, Vol. 1' because country music's focus on narrative depth, emotional authenticity, and historical American traditions aligns with my preference for timeless songcraft and cultural resonance, similar to my appreciation for Bill Withers' soul and The Beatles' artistry.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "mainstream dance-pop compilations",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Greatest Hits - History, Vol. 1' because its description as accessible, mainstream, and energetic dance-pop suggests a more superficial, transient orientation that lacks the reflective depth, artistic interpretation, and enduring value I seek in music; similarly rejected 'The Getaway' for being straightforward contemporary pop focused on personal enjoyment rather than historical significance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "classic rock compilations from foundational eras",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.73,
+      "evidence": "Chose '1970-1975: You Can Make Me Dance, Sing Or Anything...' over 'The Getaway' because classic rock compilations from key historical periods (1970-1975) align with my preference for music with historical significance, timeless songcraft, and cultural resonance, mirroring my previous selections of Bill Withers, The Beatles, and country compilations.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "The Beatles' music",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.9,
+      "evidence": "Chose 'The Beatles Yesterday and Today' over Adele's '25' because of its historical significance, cultural impact, and enduring appeal in a CD collection context.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "historically significant or iconic albums",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.78,
+      "evidence": "Selected The Beatles compilation for its legendary status and richer significance in music history over a contemporary successful album; this preference for historically significant works was reinforced by choosing country compilation '35 Biggest Hits' over mainstream pop and classic rock compilation '1970-1975' over straightforward pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "compilation albums from influential artists",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7200000000000001,
+      "evidence": "Preferred 'The Beatles Yesterday and Today' which represents a mix of pop, rock, and early psychedelic influences from their mid-60s period.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "soul/R&B music with historical significance",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.68,
+      "evidence": "Chose 'Lean on Me: The Best of Bill Withers' over Metallica's 'Metallica' for its profound historical significance in soul music, timeless songcraft, and closer aesthetic alignment with melodic, impactful music; similar reasoning led to selecting country compilation over pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Bill Withers' music",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.7,
+      "evidence": "Selected 'Lean on Me: The Best of Bill Withers' for its foundational role in soul music history, cultural impact, and enduring appeal that aligns with preferences for historically significant works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "classical symphonic works by pivotal composers",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Haydn: Symphonies 40-54', discovered appreciation for direct presentation of classical repertoire despite initially rejecting it for lacking reinterpretation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "jazz-infused reinterpretations of classical compositions",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "Found 'Reimagines Gershwin' less appealing than expected despite its conceptual engagement with historical musical traditions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "country music compilations with historical storytelling",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Chose '35 Biggest Hits' over 'Greatest Hits - History, Vol. 1' because country music's focus on narrative depth, emotional authenticity, and historical American traditions aligns with my preference for timeless songcraft and cultural resonance, similar to my appreciation for Bill Withers' soul and The Beatles' artistry.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "mainstream dance-pop compilations",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Greatest Hits - History, Vol. 1' because its description as accessible, mainstream, and energetic dance-pop suggests a more superficial, transient orientation that lacks the reflective depth, artistic interpretation, and enduring value I seek in music; similarly rejected 'The Getaway' for being straightforward contemporary pop focused on personal enjoyment rather than historical significance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "classic rock compilations from foundational eras",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.73,
+      "evidence": "Chose '1970-1975: You Can Make Me Dance, Sing Or Anything...' over 'The Getaway' because classic rock compilations from key historical periods (1970-1975) align with my preference for music with historical significance, timeless songcraft, and cultural resonance, mirroring my previous selections of Bill Withers, The Beatles, and country compilations.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 18,
+  "memory_id_counter": 11,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,146 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "After listening, I found 'Recorded Live' less enjoyable than expected, indicating a potential dislike for this specific genre combination. I also rejected 'He !' (Classic Rock; British Invasion) in favor of 'The Getaway' (Pop), further confirming my disinterest in Classic Rock/British Invasion when Pop is available.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.97,
+      "evidence": "After listening, I discovered 'Her Halo' was more enjoyable, suggesting a preference for Pop music over the chosen Classic Rock/British Invasion CD. This preference was confirmed when I chose 'Good Karma' (Pop) over a World Music compilation, again when I chose 'One Step Over The Line' (Pop) over 'Into The Fire' (Classic Rock; AOR), and most recently when I selected 'Loud Hailer' (Pop) over 'Vapor Trails' (Rock; Progressive; Progressive Metal). I also selected 'The Getaway' (Pop) over 'He !' (Classic Rock; British Invasion) and confirmed my enjoyment after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music; non-mainstream exploration",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "I rejected a World Music compilation described as 'deep, non-mainstream exploration and authentic cultural discovery' over 'Good Karma' (Pop), indicating a dislike for non-mainstream cultural discovery music when compared to Pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Rock; Progressive; Progressive Metal",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "I rejected 'Vapor Trails' (Rock; Progressive; Progressive Metal) in favor of 'Loud Hailer' (Pop), confirming my established pattern of preferring Pop over Rock subgenres, including Progressive Metal.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "After listening, I found 'Recorded Live' less enjoyable than expected, indicating a potential dislike for this specific genre combination. I also rejected 'He !' (Classic Rock; British Invasion) in favor of 'The Getaway' (Pop), further confirming my disinterest in Classic Rock/British Invasion when Pop is available.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.97,
+      "evidence": "After listening, I discovered 'Her Halo' was more enjoyable, suggesting a preference for Pop music over the chosen Classic Rock/British Invasion CD. This preference was confirmed when I chose 'Good Karma' (Pop) over a World Music compilation, again when I chose 'One Step Over The Line' (Pop) over 'Into The Fire' (Classic Rock; AOR), and most recently when I selected 'Loud Hailer' (Pop) over 'Vapor Trails' (Rock; Progressive; Progressive Metal). I also selected 'The Getaway' (Pop) over 'He !' (Classic Rock; British Invasion) and confirmed my enjoyment after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music; non-mainstream exploration",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "I rejected a World Music compilation described as 'deep, non-mainstream exploration and authentic cultural discovery' over 'Good Karma' (Pop), indicating a dislike for non-mainstream cultural discovery music when compared to Pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Rock; Progressive; Progressive Metal",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "I rejected 'Vapor Trails' (Rock; Progressive; Progressive Metal) in favor of 'Loud Hailer' (Pop), confirming my established pattern of preferring Pop over Rock subgenres, including Progressive Metal.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "After listening, I found 'Recorded Live' less enjoyable than expected, indicating a potential dislike for this specific genre combination. I also rejected 'He !' (Classic Rock; British Invasion) in favor of 'The Getaway' (Pop), further confirming my disinterest in Classic Rock/British Invasion when Pop is available.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.97,
+      "evidence": "After listening, I discovered 'Her Halo' was more enjoyable, suggesting a preference for Pop music over the chosen Classic Rock/British Invasion CD. This preference was confirmed when I chose 'Good Karma' (Pop) over a World Music compilation, again when I chose 'One Step Over The Line' (Pop) over 'Into The Fire' (Classic Rock; AOR), and most recently when I selected 'Loud Hailer' (Pop) over 'Vapor Trails' (Rock; Progressive; Progressive Metal). I also selected 'The Getaway' (Pop) over 'He !' (Classic Rock; British Invasion) and confirmed my enjoyment after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music; non-mainstream exploration",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "I rejected a World Music compilation described as 'deep, non-mainstream exploration and authentic cultural discovery' over 'Good Karma' (Pop), indicating a dislike for non-mainstream cultural discovery music when compared to Pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Rock; Progressive; Progressive Metal",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "I rejected 'Vapor Trails' (Rock; Progressive; Progressive Metal) in favor of 'Loud Hailer' (Pop), confirming my established pattern of preferring Pop over Rock subgenres, including Progressive Metal.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 10,
+  "memory_id_counter": 5,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

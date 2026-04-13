@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Dance & Electronic; Disco",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Shadow Dancing' (Dance & Electronic; Disco) and finding my choice was wrong, I discovered I don't enjoy this genre as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Alternative Rock; American Alternative",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "After listening to both CDs, I found I preferred the Alternative Rock; American Alternative CD despite its unclear title, indicating a preference for this genre. However, my recent choice of 'Rattle & Hum' (Alternative Rock; New Wave & Post-Punk; Post-Punk) over 'The Best Of 1980-1990' (same genre) was wrong, suggesting my preference for Alternative Rock may be more nuanced than previously thought. After selecting 'No Code' (Alternative Rock) over 'Albedo 0.39' (Rock; Progressive; Electronic) and confirming my choice was correct, my preference for Alternative Rock is reinforced. After choosing 'Rearviewmirror' (Pop/Adult Alternative) over 'Ultimate Santana' and confirming my choice was correct, my preference for Alternative Rock and related subgenres is further strengthened.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.6,
+      "evidence": "After listening to 'Hope & Glory' (Classic Rock; Album-Oriented Rock (AOR)) and finding my choice was wrong, I discovered I don't enjoy this genre as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Metal; Pop Metal",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.6,
+      "evidence": "After listening to the Metal; Pop Metal CD and finding my initial rejection was wrong, I discovered I enjoy this genre more than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; Post-Punk compilation albums",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After choosing 'Rattle & Hum' over 'The Best Of 1980-1990' and finding my choice was wrong, I discovered I enjoy compilation albums in the Alternative Rock; New Wave & Post-Punk; Post-Punk genre more than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Alternative Rock",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "After selecting 'No Code' (Alternative Rock) over 'Albedo 0.39' (Rock; Progressive; Electronic) and confirming my choice was correct, I have reinforced my preference for Alternative Rock as a genre. After choosing 'Rearviewmirror' (Pop/Adult Alternative) over 'Ultimate Santana' and confirming my choice was correct, my preference for Alternative Rock is further validated and strengthened.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Alternative Rock compilation albums with artist-focused content",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "After choosing 'Rearviewmirror' (Pearl Jam compilation in Pop/Adult Alternative) over 'Ultimate Santana' and confirming my choice was correct, I discovered I particularly enjoy Alternative Rock compilation albums that focus on a specific artist's body of work rather than genre-blending collections.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Dance & Electronic; Disco",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Shadow Dancing' (Dance & Electronic; Disco) and finding my choice was wrong, I discovered I don't enjoy this genre as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Alternative Rock; American Alternative",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "After listening to both CDs, I found I preferred the Alternative Rock; American Alternative CD despite its unclear title, indicating a preference for this genre. However, my recent choice of 'Rattle & Hum' (Alternative Rock; New Wave & Post-Punk; Post-Punk) over 'The Best Of 1980-1990' (same genre) was wrong, suggesting my preference for Alternative Rock may be more nuanced than previously thought. After selecting 'No Code' (Alternative Rock) over 'Albedo 0.39' (Rock; Progressive; Electronic) and confirming my choice was correct, my preference for Alternative Rock is reinforced. After choosing 'Rearviewmirror' (Pop/Adult Alternative) over 'Ultimate Santana' and confirming my choice was correct, my preference for Alternative Rock and related subgenres is further strengthened.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.6,
+      "evidence": "After listening to 'Hope & Glory' (Classic Rock; Album-Oriented Rock (AOR)) and finding my choice was wrong, I discovered I don't enjoy this genre as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Metal; Pop Metal",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.6,
+      "evidence": "After listening to the Metal; Pop Metal CD and finding my initial rejection was wrong, I discovered I enjoy this genre more than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; Post-Punk compilation albums",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After choosing 'Rattle & Hum' over 'The Best Of 1980-1990' and finding my choice was wrong, I discovered I enjoy compilation albums in the Alternative Rock; New Wave & Post-Punk; Post-Punk genre more than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Alternative Rock",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "After selecting 'No Code' (Alternative Rock) over 'Albedo 0.39' (Rock; Progressive; Electronic) and confirming my choice was correct, I have reinforced my preference for Alternative Rock as a genre. After choosing 'Rearviewmirror' (Pop/Adult Alternative) over 'Ultimate Santana' and confirming my choice was correct, my preference for Alternative Rock is further validated and strengthened.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Alternative Rock compilation albums with artist-focused content",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "After choosing 'Rearviewmirror' (Pearl Jam compilation in Pop/Adult Alternative) over 'Ultimate Santana' and confirming my choice was correct, I discovered I particularly enjoy Alternative Rock compilation albums that focus on a specific artist's body of work rather than genre-blending collections.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Dance & Electronic; Disco",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Shadow Dancing' (Dance & Electronic; Disco) and finding my choice was wrong, I discovered I don't enjoy this genre as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Alternative Rock; American Alternative",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "After listening to both CDs, I found I preferred the Alternative Rock; American Alternative CD despite its unclear title, indicating a preference for this genre. However, my recent choice of 'Rattle & Hum' (Alternative Rock; New Wave & Post-Punk; Post-Punk) over 'The Best Of 1980-1990' (same genre) was wrong, suggesting my preference for Alternative Rock may be more nuanced than previously thought. After selecting 'No Code' (Alternative Rock) over 'Albedo 0.39' (Rock; Progressive; Electronic) and confirming my choice was correct, my preference for Alternative Rock is reinforced. After choosing 'Rearviewmirror' (Pop/Adult Alternative) over 'Ultimate Santana' and confirming my choice was correct, my preference for Alternative Rock and related subgenres is further strengthened.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.6,
+      "evidence": "After listening to 'Hope & Glory' (Classic Rock; Album-Oriented Rock (AOR)) and finding my choice was wrong, I discovered I don't enjoy this genre as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Metal; Pop Metal",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.6,
+      "evidence": "After listening to the Metal; Pop Metal CD and finding my initial rejection was wrong, I discovered I enjoy this genre more than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; Post-Punk compilation albums",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After choosing 'Rattle & Hum' over 'The Best Of 1980-1990' and finding my choice was wrong, I discovered I enjoy compilation albums in the Alternative Rock; New Wave & Post-Punk; Post-Punk genre more than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Alternative Rock",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "After selecting 'No Code' (Alternative Rock) over 'Albedo 0.39' (Rock; Progressive; Electronic) and confirming my choice was correct, I have reinforced my preference for Alternative Rock as a genre. After choosing 'Rearviewmirror' (Pop/Adult Alternative) over 'Ultimate Santana' and confirming my choice was correct, my preference for Alternative Rock is further validated and strengthened.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Alternative Rock compilation albums with artist-focused content",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "After choosing 'Rearviewmirror' (Pearl Jam compilation in Pop/Adult Alternative) over 'Ultimate Santana' and confirming my choice was correct, I discovered I particularly enjoy Alternative Rock compilation albums that focus on a specific artist's body of work rather than genre-blending collections.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 12,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

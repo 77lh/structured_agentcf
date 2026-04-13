@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion (The Beatles)",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.9,
+      "evidence": "Selected 'Magical Mystery Tour' over a soundtrack based on its iconic status and broader acclaim, confirming a preference for influential rock music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Soundtracks; Movie Scores",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.36000000000000004,
+      "evidence": "Rejected 'Blue Velvet Soundtrack' in favor of a classic rock album, but discovered after listening to 'Pi' that some soundtracks may be enjoyable as standalone listening experiences. Additionally, incorrectly rejected 'Dead Presidents: Music From The Motion Picture' (R&B/Funk soundtrack) in favor of pop compilation, suggesting soundtracks may have more appeal than previously assumed. This pattern extends to incorrectly rejecting niche world music albums based on assumptions about accessibility.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Southern Rock",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.6,
+      "evidence": "Selected 'Goodies' based on its 'Classic Rock; Southern Rock' classification but discovered after listening that Southern Rock may not align with my preferences despite the Classic Rock association.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Dance Pop compilations",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.5599999999999999,
+      "evidence": "Selected 'Greatest Hits - History, Vol. 1' (Pop/Dance Pop) over R&B/Funk soundtrack based on assumptions about iconic status and cultural footprint, but discovered after listening that this pop compilation did not align with preferences despite its 'greatest hits' branding.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B; Funk",
+      "attitude": "neutral",
+      "timestamp": 8,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Dead Presidents: Music From The Motion Picture' (R&B/Funk) in favor of pop compilation, but discovered after listening that the choice was wrong, suggesting R&B/Funk may have more appeal than assumed, though not yet confirmed as a preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Nashville Sound; Country narrative songwriting",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "Selected 'Van Lear Rose' over niche world music album based on assumptions about narrative songwriting and melodic clarity, but discovered after listening that the Nashville Sound country style did not align with preferences despite its craftsmanship claims.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "World music; niche cultural discovery albums",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "Rejected a niche world music album in favor of 'Van Lear Rose' based on assumptions about lacking immediate hit satisfaction, but discovered after listening that immersive, artistically cohesive world music albums can provide satisfying listening experiences despite not having mainstream melodic accessibility. Additionally, incorrectly rejected 'The Platinum Collection: Greatest Hits I II and III' (World Music; British Isles) in favor of a live rock concert, but discovered after listening that this world music greatest hits compilation was enjoyable and aligned with preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "World Music; British Isles; Britain greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "Incorrectly rejected 'The Platinum Collection: Greatest Hits I II and III' based on assumptions about niche world music accessibility, but discovered after listening that this British Isles world music compilation provided satisfying listening despite initial hesitation about its regional focus.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion (The Beatles)",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.9,
+      "evidence": "Selected 'Magical Mystery Tour' over a soundtrack based on its iconic status and broader acclaim, confirming a preference for influential rock music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Soundtracks; Movie Scores",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.36000000000000004,
+      "evidence": "Rejected 'Blue Velvet Soundtrack' in favor of a classic rock album, but discovered after listening to 'Pi' that some soundtracks may be enjoyable as standalone listening experiences. Additionally, incorrectly rejected 'Dead Presidents: Music From The Motion Picture' (R&B/Funk soundtrack) in favor of pop compilation, suggesting soundtracks may have more appeal than previously assumed. This pattern extends to incorrectly rejecting niche world music albums based on assumptions about accessibility.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Southern Rock",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.6,
+      "evidence": "Selected 'Goodies' based on its 'Classic Rock; Southern Rock' classification but discovered after listening that Southern Rock may not align with my preferences despite the Classic Rock association.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Dance Pop compilations",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.5599999999999999,
+      "evidence": "Selected 'Greatest Hits - History, Vol. 1' (Pop/Dance Pop) over R&B/Funk soundtrack based on assumptions about iconic status and cultural footprint, but discovered after listening that this pop compilation did not align with preferences despite its 'greatest hits' branding.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B; Funk",
+      "attitude": "neutral",
+      "timestamp": 8,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Dead Presidents: Music From The Motion Picture' (R&B/Funk) in favor of pop compilation, but discovered after listening that the choice was wrong, suggesting R&B/Funk may have more appeal than assumed, though not yet confirmed as a preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Nashville Sound; Country narrative songwriting",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "Selected 'Van Lear Rose' over niche world music album based on assumptions about narrative songwriting and melodic clarity, but discovered after listening that the Nashville Sound country style did not align with preferences despite its craftsmanship claims.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "World music; niche cultural discovery albums",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "Rejected a niche world music album in favor of 'Van Lear Rose' based on assumptions about lacking immediate hit satisfaction, but discovered after listening that immersive, artistically cohesive world music albums can provide satisfying listening experiences despite not having mainstream melodic accessibility. Additionally, incorrectly rejected 'The Platinum Collection: Greatest Hits I II and III' (World Music; British Isles) in favor of a live rock concert, but discovered after listening that this world music greatest hits compilation was enjoyable and aligned with preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "World Music; British Isles; Britain greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "Incorrectly rejected 'The Platinum Collection: Greatest Hits I II and III' based on assumptions about niche world music accessibility, but discovered after listening that this British Isles world music compilation provided satisfying listening despite initial hesitation about its regional focus.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion (The Beatles)",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.9,
+      "evidence": "Selected 'Magical Mystery Tour' over a soundtrack based on its iconic status and broader acclaim, confirming a preference for influential rock music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Soundtracks; Movie Scores",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.36000000000000004,
+      "evidence": "Rejected 'Blue Velvet Soundtrack' in favor of a classic rock album, but discovered after listening to 'Pi' that some soundtracks may be enjoyable as standalone listening experiences. Additionally, incorrectly rejected 'Dead Presidents: Music From The Motion Picture' (R&B/Funk soundtrack) in favor of pop compilation, suggesting soundtracks may have more appeal than previously assumed. This pattern extends to incorrectly rejecting niche world music albums based on assumptions about accessibility.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Southern Rock",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.6,
+      "evidence": "Selected 'Goodies' based on its 'Classic Rock; Southern Rock' classification but discovered after listening that Southern Rock may not align with my preferences despite the Classic Rock association.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Dance Pop compilations",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.5599999999999999,
+      "evidence": "Selected 'Greatest Hits - History, Vol. 1' (Pop/Dance Pop) over R&B/Funk soundtrack based on assumptions about iconic status and cultural footprint, but discovered after listening that this pop compilation did not align with preferences despite its 'greatest hits' branding.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B; Funk",
+      "attitude": "neutral",
+      "timestamp": 8,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Dead Presidents: Music From The Motion Picture' (R&B/Funk) in favor of pop compilation, but discovered after listening that the choice was wrong, suggesting R&B/Funk may have more appeal than assumed, though not yet confirmed as a preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Nashville Sound; Country narrative songwriting",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "Selected 'Van Lear Rose' over niche world music album based on assumptions about narrative songwriting and melodic clarity, but discovered after listening that the Nashville Sound country style did not align with preferences despite its craftsmanship claims.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "World music; niche cultural discovery albums",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "Rejected a niche world music album in favor of 'Van Lear Rose' based on assumptions about lacking immediate hit satisfaction, but discovered after listening that immersive, artistically cohesive world music albums can provide satisfying listening experiences despite not having mainstream melodic accessibility. Additionally, incorrectly rejected 'The Platinum Collection: Greatest Hits I II and III' (World Music; British Isles) in favor of a live rock concert, but discovered after listening that this world music greatest hits compilation was enjoyable and aligned with preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "World Music; British Isles; Britain greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "Incorrectly rejected 'The Platinum Collection: Greatest Hits I II and III' based on assumptions about niche world music accessibility, but discovered after listening that this British Isles world music compilation provided satisfying listening despite initial hesitation about its regional focus.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

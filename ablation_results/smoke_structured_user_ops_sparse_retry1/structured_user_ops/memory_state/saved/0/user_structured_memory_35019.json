@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "R&B; Soul; Blue-Eyed Soul",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered I did not enjoy 'Diva' as expected based on its broad genre appeal, and this pattern was reinforced when I rejected Neil Young's broadly appealing 'After The Gold Rush' in favor of niche metal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Alternative Rock; Goth & Industrial; Industrial; Alt Industrial",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.7200000000000001,
+      "evidence": "After listening, I discovered I enjoyed 'Night Electric Night' more than anticipated despite its niche genres, and this preference for niche over broad appeal was confirmed when I chose and enjoyed 'Flyleaf' over Neil Young's classic, and further reinforced by choosing 'Hedwig And The Angry Inch' over a broad 'Greatest Hits' compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Metal; Alternative Metal",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "After listening, I confirmed that choosing 'Flyleaf' over Neil Young's 'After The Gold Rush' was correct, as its niche metal genres provided unexpected enjoyment similar to my experience with 'Night Electric Night'. This pattern extends to preferring niche rock musicals over broad compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music; North America; Native American",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After choosing 'Heart Of The Wind' over 'Michael Jackson's This Is It' based on my preference for niche genres, I discovered I did not enjoy the Native American world music as expected, indicating this specific niche does not align with my tastes despite its non-mainstream nature.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Dance Pop (Michael Jackson)",
+      "attitude": "like",
+      "timestamp": 13,
+      "confidence": 0.48,
+      "evidence": "After rejecting 'Michael Jackson's This Is It' in favor of the niche 'Heart Of The Wind', I discovered I actually enjoyed the Michael Jackson pop/dance pop more than expected, indicating that some broadly appealing mainstream music can be enjoyable despite my previous pattern of preferring niche genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Broadway & Vocalists; Musicals (Rock Musical, Cult/Niche)",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.5599999999999999,
+      "evidence": "After comparing 'Greatest Hits, Vol. 1' (broad, timeless appeal compilation) with 'Hedwig And The Angry Inch: Original Cast Recording' (niche rock musical), I chose and confirmed enjoyment of the latter, reinforcing my pattern of preferring specific, cult/niche artistic works over broadly appealing, cross-generational compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Greatest Hits/Broad Compilations",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "I rejected 'Greatest Hits, Vol. 1' (described as having broad, timeless appeal, universal recognition, and being a definitive, influential collection) in favor of a niche rock musical cast recording, confirming my dislike for broadly appealing, cross-generational hits packages despite their genre orientation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Progressive Rock; Live Albums (Complex, Thematic)",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "After choosing 'Caught Live +5' over 'The Rising Tied' based on its description as immersive, narrative-driven progressive rock, I discovered I did not enjoy it as expected, indicating that complex progressive rock live albums may not align with my tastes despite their niche and thematic depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Metal; Pop Metal (Mainstream-oriented)",
+      "attitude": "like",
+      "timestamp": 15,
+      "confidence": 0.55,
+      "evidence": "After rejecting 'The Rising Tied' in favor of 'Caught Live +5', I discovered I actually enjoyed the pop-metal sound more than anticipated, indicating that some mainstream-oriented metal can be enjoyable despite my previous pattern of preferring niche genres.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "R&B; Soul; Blue-Eyed Soul",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered I did not enjoy 'Diva' as expected based on its broad genre appeal, and this pattern was reinforced when I rejected Neil Young's broadly appealing 'After The Gold Rush' in favor of niche metal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Alternative Rock; Goth & Industrial; Industrial; Alt Industrial",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.7200000000000001,
+      "evidence": "After listening, I discovered I enjoyed 'Night Electric Night' more than anticipated despite its niche genres, and this preference for niche over broad appeal was confirmed when I chose and enjoyed 'Flyleaf' over Neil Young's classic, and further reinforced by choosing 'Hedwig And The Angry Inch' over a broad 'Greatest Hits' compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Metal; Alternative Metal",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "After listening, I confirmed that choosing 'Flyleaf' over Neil Young's 'After The Gold Rush' was correct, as its niche metal genres provided unexpected enjoyment similar to my experience with 'Night Electric Night'. This pattern extends to preferring niche rock musicals over broad compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music; North America; Native American",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After choosing 'Heart Of The Wind' over 'Michael Jackson's This Is It' based on my preference for niche genres, I discovered I did not enjoy the Native American world music as expected, indicating this specific niche does not align with my tastes despite its non-mainstream nature.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Dance Pop (Michael Jackson)",
+      "attitude": "like",
+      "timestamp": 13,
+      "confidence": 0.48,
+      "evidence": "After rejecting 'Michael Jackson's This Is It' in favor of the niche 'Heart Of The Wind', I discovered I actually enjoyed the Michael Jackson pop/dance pop more than expected, indicating that some broadly appealing mainstream music can be enjoyable despite my previous pattern of preferring niche genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Broadway & Vocalists; Musicals (Rock Musical, Cult/Niche)",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.5599999999999999,
+      "evidence": "After comparing 'Greatest Hits, Vol. 1' (broad, timeless appeal compilation) with 'Hedwig And The Angry Inch: Original Cast Recording' (niche rock musical), I chose and confirmed enjoyment of the latter, reinforcing my pattern of preferring specific, cult/niche artistic works over broadly appealing, cross-generational compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Greatest Hits/Broad Compilations",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "I rejected 'Greatest Hits, Vol. 1' (described as having broad, timeless appeal, universal recognition, and being a definitive, influential collection) in favor of a niche rock musical cast recording, confirming my dislike for broadly appealing, cross-generational hits packages despite their genre orientation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Progressive Rock; Live Albums (Complex, Thematic)",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "After choosing 'Caught Live +5' over 'The Rising Tied' based on its description as immersive, narrative-driven progressive rock, I discovered I did not enjoy it as expected, indicating that complex progressive rock live albums may not align with my tastes despite their niche and thematic depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Metal; Pop Metal (Mainstream-oriented)",
+      "attitude": "like",
+      "timestamp": 15,
+      "confidence": 0.55,
+      "evidence": "After rejecting 'The Rising Tied' in favor of 'Caught Live +5', I discovered I actually enjoyed the pop-metal sound more than anticipated, indicating that some mainstream-oriented metal can be enjoyable despite my previous pattern of preferring niche genres.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "R&B; Soul; Blue-Eyed Soul",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered I did not enjoy 'Diva' as expected based on its broad genre appeal, and this pattern was reinforced when I rejected Neil Young's broadly appealing 'After The Gold Rush' in favor of niche metal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Alternative Rock; Goth & Industrial; Industrial; Alt Industrial",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.7200000000000001,
+      "evidence": "After listening, I discovered I enjoyed 'Night Electric Night' more than anticipated despite its niche genres, and this preference for niche over broad appeal was confirmed when I chose and enjoyed 'Flyleaf' over Neil Young's classic, and further reinforced by choosing 'Hedwig And The Angry Inch' over a broad 'Greatest Hits' compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Metal; Alternative Metal",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "After listening, I confirmed that choosing 'Flyleaf' over Neil Young's 'After The Gold Rush' was correct, as its niche metal genres provided unexpected enjoyment similar to my experience with 'Night Electric Night'. This pattern extends to preferring niche rock musicals over broad compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music; North America; Native American",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After choosing 'Heart Of The Wind' over 'Michael Jackson's This Is It' based on my preference for niche genres, I discovered I did not enjoy the Native American world music as expected, indicating this specific niche does not align with my tastes despite its non-mainstream nature.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Dance Pop (Michael Jackson)",
+      "attitude": "like",
+      "timestamp": 13,
+      "confidence": 0.48,
+      "evidence": "After rejecting 'Michael Jackson's This Is It' in favor of the niche 'Heart Of The Wind', I discovered I actually enjoyed the Michael Jackson pop/dance pop more than expected, indicating that some broadly appealing mainstream music can be enjoyable despite my previous pattern of preferring niche genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Broadway & Vocalists; Musicals (Rock Musical, Cult/Niche)",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.5599999999999999,
+      "evidence": "After comparing 'Greatest Hits, Vol. 1' (broad, timeless appeal compilation) with 'Hedwig And The Angry Inch: Original Cast Recording' (niche rock musical), I chose and confirmed enjoyment of the latter, reinforcing my pattern of preferring specific, cult/niche artistic works over broadly appealing, cross-generational compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Greatest Hits/Broad Compilations",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "I rejected 'Greatest Hits, Vol. 1' (described as having broad, timeless appeal, universal recognition, and being a definitive, influential collection) in favor of a niche rock musical cast recording, confirming my dislike for broadly appealing, cross-generational hits packages despite their genre orientation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Progressive Rock; Live Albums (Complex, Thematic)",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "After choosing 'Caught Live +5' over 'The Rising Tied' based on its description as immersive, narrative-driven progressive rock, I discovered I did not enjoy it as expected, indicating that complex progressive rock live albums may not align with my tastes despite their niche and thematic depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Metal; Pop Metal (Mainstream-oriented)",
+      "attitude": "like",
+      "timestamp": 15,
+      "confidence": 0.55,
+      "evidence": "After rejecting 'The Rising Tied' in favor of 'Caught Live +5', I discovered I actually enjoyed the pop-metal sound more than anticipated, indicating that some mainstream-oriented metal can be enjoyable despite my previous pattern of preferring niche genres.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 17,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

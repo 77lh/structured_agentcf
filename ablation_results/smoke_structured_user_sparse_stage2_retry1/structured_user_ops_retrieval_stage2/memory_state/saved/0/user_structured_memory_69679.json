@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) genres, but not necessarily Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.36000000000000004,
+      "evidence": "Selected 'The Very Best of Rod Stewart' over 'Billy Ocean's Greatest Hits' based on broader acclaim, legacy, and timeless influence, but later found 'The Wall' (Progressive Rock) less satisfying than expected despite similar reasoning.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "compilations or greatest hits albums from legendary artists with enduring appeal",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.504,
+      "evidence": "Chose Rod Stewart's compilation for historical significance and well-rounded collection, and confirmed preference by selecting 'The Best of Bread' for its enduring legacy and melodic sincerity over contemporary dance-pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "live recordings and authentic performances",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.5249999999999999,
+      "evidence": "After listening, discovered that 'Greatest Hits Live' (Blues; Contemporary Blues) was more satisfying than expected, indicating appreciation for live energy and authentic performances despite initial preference for studio compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Blues and Contemporary Blues genres",
+      "attitude": "like",
+      "timestamp": 5,
+      "confidence": 0.7,
+      "evidence": "Found unexpected enjoyment in 'Greatest Hits Live' despite initial rejection based on genre, suggesting broader musical appreciation beyond Classic Rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B/Soul greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "After listening, discovered that 'Simply Red 25 - The Greatest Hits' was more satisfying than 'The Wall' despite initial rejection based on genre preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "polished pop compilations with strong vocal performances OR melodic sincerity and timeless craftsmanship",
+      "attitude": "like",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "Found unexpected enjoyment in 'Simply Red 25 - The Greatest Hits' despite initial preference for raw performances, and selected 'The Best of Bread' over dance-pop, suggesting appreciation for well-crafted pop with emotional resonance over purely accessible production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "soft melodic pop with singer-songwriter authenticity and enduring legacy",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.68,
+      "evidence": "Selected 'The Best of Bread' over 'Move To This' because Bread's polished, emotionally resonant studio recordings with timeless influence better matched my appreciation for authentic artistic expression and lasting legacy.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "cohesive, expertly curated greatest hits compilations with reliable listening satisfaction",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.6,
+      "evidence": "Selected 'Greatest Hits, Vol. 1' over a Folk Rock CD based on its description of cohesive curation and reliable satisfaction, but found the actual listening experience disappointing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Folk Rock genre",
+      "attitude": "like",
+      "timestamp": 18,
+      "confidence": 0.55,
+      "evidence": "Rejected a Folk Rock CD based on incomplete information, but discovered after listening that the rejected CD was more satisfying than the chosen 'Greatest Hits, Vol. 1'.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) genres, but not necessarily Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.36000000000000004,
+      "evidence": "Selected 'The Very Best of Rod Stewart' over 'Billy Ocean's Greatest Hits' based on broader acclaim, legacy, and timeless influence, but later found 'The Wall' (Progressive Rock) less satisfying than expected despite similar reasoning.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "compilations or greatest hits albums from legendary artists with enduring appeal",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.504,
+      "evidence": "Chose Rod Stewart's compilation for historical significance and well-rounded collection, and confirmed preference by selecting 'The Best of Bread' for its enduring legacy and melodic sincerity over contemporary dance-pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "live recordings and authentic performances",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.5249999999999999,
+      "evidence": "After listening, discovered that 'Greatest Hits Live' (Blues; Contemporary Blues) was more satisfying than expected, indicating appreciation for live energy and authentic performances despite initial preference for studio compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Blues and Contemporary Blues genres",
+      "attitude": "like",
+      "timestamp": 5,
+      "confidence": 0.7,
+      "evidence": "Found unexpected enjoyment in 'Greatest Hits Live' despite initial rejection based on genre, suggesting broader musical appreciation beyond Classic Rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B/Soul greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "After listening, discovered that 'Simply Red 25 - The Greatest Hits' was more satisfying than 'The Wall' despite initial rejection based on genre preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "polished pop compilations with strong vocal performances OR melodic sincerity and timeless craftsmanship",
+      "attitude": "like",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "Found unexpected enjoyment in 'Simply Red 25 - The Greatest Hits' despite initial preference for raw performances, and selected 'The Best of Bread' over dance-pop, suggesting appreciation for well-crafted pop with emotional resonance over purely accessible production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "soft melodic pop with singer-songwriter authenticity and enduring legacy",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.68,
+      "evidence": "Selected 'The Best of Bread' over 'Move To This' because Bread's polished, emotionally resonant studio recordings with timeless influence better matched my appreciation for authentic artistic expression and lasting legacy.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "cohesive, expertly curated greatest hits compilations with reliable listening satisfaction",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.6,
+      "evidence": "Selected 'Greatest Hits, Vol. 1' over a Folk Rock CD based on its description of cohesive curation and reliable satisfaction, but found the actual listening experience disappointing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Folk Rock genre",
+      "attitude": "like",
+      "timestamp": 18,
+      "confidence": 0.55,
+      "evidence": "Rejected a Folk Rock CD based on incomplete information, but discovered after listening that the rejected CD was more satisfying than the chosen 'Greatest Hits, Vol. 1'.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) genres, but not necessarily Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.36000000000000004,
+      "evidence": "Selected 'The Very Best of Rod Stewart' over 'Billy Ocean's Greatest Hits' based on broader acclaim, legacy, and timeless influence, but later found 'The Wall' (Progressive Rock) less satisfying than expected despite similar reasoning.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "compilations or greatest hits albums from legendary artists with enduring appeal",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.504,
+      "evidence": "Chose Rod Stewart's compilation for historical significance and well-rounded collection, and confirmed preference by selecting 'The Best of Bread' for its enduring legacy and melodic sincerity over contemporary dance-pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "live recordings and authentic performances",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.5249999999999999,
+      "evidence": "After listening, discovered that 'Greatest Hits Live' (Blues; Contemporary Blues) was more satisfying than expected, indicating appreciation for live energy and authentic performances despite initial preference for studio compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Blues and Contemporary Blues genres",
+      "attitude": "like",
+      "timestamp": 5,
+      "confidence": 0.7,
+      "evidence": "Found unexpected enjoyment in 'Greatest Hits Live' despite initial rejection based on genre, suggesting broader musical appreciation beyond Classic Rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B/Soul greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "After listening, discovered that 'Simply Red 25 - The Greatest Hits' was more satisfying than 'The Wall' despite initial rejection based on genre preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "polished pop compilations with strong vocal performances OR melodic sincerity and timeless craftsmanship",
+      "attitude": "like",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "Found unexpected enjoyment in 'Simply Red 25 - The Greatest Hits' despite initial preference for raw performances, and selected 'The Best of Bread' over dance-pop, suggesting appreciation for well-crafted pop with emotional resonance over purely accessible production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "soft melodic pop with singer-songwriter authenticity and enduring legacy",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.68,
+      "evidence": "Selected 'The Best of Bread' over 'Move To This' because Bread's polished, emotionally resonant studio recordings with timeless influence better matched my appreciation for authentic artistic expression and lasting legacy.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "cohesive, expertly curated greatest hits compilations with reliable listening satisfaction",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.6,
+      "evidence": "Selected 'Greatest Hits, Vol. 1' over a Folk Rock CD based on its description of cohesive curation and reliable satisfaction, but found the actual listening experience disappointing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Folk Rock genre",
+      "attitude": "like",
+      "timestamp": 18,
+      "confidence": 0.55,
+      "evidence": "Rejected a Folk Rock CD based on incomplete information, but discovered after listening that the rejected CD was more satisfying than the chosen 'Greatest Hits, Vol. 1'.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 18,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

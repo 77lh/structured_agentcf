@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "polished, melodic pop ballads (adult contemporary)",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.35,
+      "evidence": "Chose 'Patience' for its immediate melodic appeal and mainstream recognition, and this preference was validated upon listening. However, recent selection of 'The Best of Bread' (similar polished melodic pop) over blues was invalidated upon listening, suggesting my preference for this style is less strong than previously indicated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "specialized compilation albums AND monumental rock albums lacking personal appeal",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "Rejected 'More Today Than Yesterday' for being specialized/less accessible (confirmed), AND selected 'Led Zeppelin II' for historical significance but found it unappealing upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "comprehensive career-spanning collections of artists with distinctive orchestral pop/R&B sound",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.576,
+      "evidence": "Selected the first CD (career-spanning collection from a distinctive vocal group with signature orchestral pop sound) over 'Smiling Faces: The Best Of Undisputed Truth', and this choice was validated upon listening. Also selected 'Here Comes...Shorty Long: The Complete Motown Stereo Masters' over 'Diva' for being a comprehensive Motown collection with orchestral pop-soul sound, validated upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "monumental, historically significant rock albums with era-defining impact",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "Selected 'Led Zeppelin II' for its historical significance and foundational impact, but this choice was invalidated upon actual listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "focused genre offerings in R&B/Soul/Southern Soul",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Mr. Big Stuff' as too specialized, but actual listening revealed a preference for this focused genre work over the monumental rock album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "complete Motown collections with signature orchestral pop-soul production",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.544,
+      "evidence": "Selected 'Here Comes...Shorty Long: The Complete Motown Stereo Masters' over 'Diva' because it represents the quintessential Motown sound with lush strings, horns, and vocal harmonies, and this preference was validated upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "blues/contemporary blues with emotional resonance and guitar-driven instrumentation",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "After selecting 'The Best of Bread' over 'Mojo Priest' based on my documented preference for polished orchestral pop, actual listening revealed I preferred the blues album, indicating an unacknowledged affinity for raw, guitar-driven blues with emotional depth.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "polished, melodic pop ballads (adult contemporary)",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.35,
+      "evidence": "Chose 'Patience' for its immediate melodic appeal and mainstream recognition, and this preference was validated upon listening. However, recent selection of 'The Best of Bread' (similar polished melodic pop) over blues was invalidated upon listening, suggesting my preference for this style is less strong than previously indicated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "specialized compilation albums AND monumental rock albums lacking personal appeal",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "Rejected 'More Today Than Yesterday' for being specialized/less accessible (confirmed), AND selected 'Led Zeppelin II' for historical significance but found it unappealing upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "comprehensive career-spanning collections of artists with distinctive orchestral pop/R&B sound",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.576,
+      "evidence": "Selected the first CD (career-spanning collection from a distinctive vocal group with signature orchestral pop sound) over 'Smiling Faces: The Best Of Undisputed Truth', and this choice was validated upon listening. Also selected 'Here Comes...Shorty Long: The Complete Motown Stereo Masters' over 'Diva' for being a comprehensive Motown collection with orchestral pop-soul sound, validated upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "monumental, historically significant rock albums with era-defining impact",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "Selected 'Led Zeppelin II' for its historical significance and foundational impact, but this choice was invalidated upon actual listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "focused genre offerings in R&B/Soul/Southern Soul",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Mr. Big Stuff' as too specialized, but actual listening revealed a preference for this focused genre work over the monumental rock album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "complete Motown collections with signature orchestral pop-soul production",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.544,
+      "evidence": "Selected 'Here Comes...Shorty Long: The Complete Motown Stereo Masters' over 'Diva' because it represents the quintessential Motown sound with lush strings, horns, and vocal harmonies, and this preference was validated upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "blues/contemporary blues with emotional resonance and guitar-driven instrumentation",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "After selecting 'The Best of Bread' over 'Mojo Priest' based on my documented preference for polished orchestral pop, actual listening revealed I preferred the blues album, indicating an unacknowledged affinity for raw, guitar-driven blues with emotional depth.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "polished, melodic pop ballads (adult contemporary)",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.35,
+      "evidence": "Chose 'Patience' for its immediate melodic appeal and mainstream recognition, and this preference was validated upon listening. However, recent selection of 'The Best of Bread' (similar polished melodic pop) over blues was invalidated upon listening, suggesting my preference for this style is less strong than previously indicated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "specialized compilation albums AND monumental rock albums lacking personal appeal",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "Rejected 'More Today Than Yesterday' for being specialized/less accessible (confirmed), AND selected 'Led Zeppelin II' for historical significance but found it unappealing upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "comprehensive career-spanning collections of artists with distinctive orchestral pop/R&B sound",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.576,
+      "evidence": "Selected the first CD (career-spanning collection from a distinctive vocal group with signature orchestral pop sound) over 'Smiling Faces: The Best Of Undisputed Truth', and this choice was validated upon listening. Also selected 'Here Comes...Shorty Long: The Complete Motown Stereo Masters' over 'Diva' for being a comprehensive Motown collection with orchestral pop-soul sound, validated upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "monumental, historically significant rock albums with era-defining impact",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "Selected 'Led Zeppelin II' for its historical significance and foundational impact, but this choice was invalidated upon actual listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "focused genre offerings in R&B/Soul/Southern Soul",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Mr. Big Stuff' as too specialized, but actual listening revealed a preference for this focused genre work over the monumental rock album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "complete Motown collections with signature orchestral pop-soul production",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.544,
+      "evidence": "Selected 'Here Comes...Shorty Long: The Complete Motown Stereo Masters' over 'Diva' because it represents the quintessential Motown sound with lush strings, horns, and vocal harmonies, and this preference was validated upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "blues/contemporary blues with emotional resonance and guitar-driven instrumentation",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "After selecting 'The Best of Bread' over 'Mojo Priest' based on my documented preference for polished orchestral pop, actual listening revealed I preferred the blues album, indicating an unacknowledged affinity for raw, guitar-driven blues with emotional depth.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 16,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

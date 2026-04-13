@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) genres",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.31849999999999995,
+      "evidence": "Selected 'The Best of Rick Springfield' over 'Phantom of the Opera' based on broader mainstream appeal, but recent experience shows multi-artist compilations may be equally satisfying as single-artist ones.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Broadway musical soundtracks",
+      "attitude": "neutral",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Phantom of the Opera' not due to dislike but because it has more niche appeal compared to mainstream rock compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Remastered editions of classic rock albums",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.6000000000000001,
+      "evidence": "Selected 'Destroyer/Remastered' noting that 'The remastered edition also suggests a classic, enduring quality that aligns with common listening habits for rock enthusiasts'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "single-artist compilations over multi-artist compilations",
+      "attitude": "neutral",
+      "timestamp": 5,
+      "confidence": 0.6,
+      "evidence": "After listening, discovered that 'Vault: Def Leppard Greatest Hits' did not provide a better experience than the multi-artist 'Greatest Hits' compilation, despite previous reasoning about artistic continuity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country music (Today's Country)",
+      "attitude": "like",
+      "timestamp": 9,
+      "confidence": 0.55,
+      "evidence": "After listening to 'Home' (Country; Today's Country), discovered enjoyment despite previous genre-focused reasoning that led to rejecting it in favor of 'America - The Complete Greatest Hits'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Genre exploration beyond classic rock",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "Enjoyment of country music and ambient electronic music demonstrates significantly broader musical exploration beyond classic rock than previously recognized.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "live recordings of iconic rock artists",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "Selected Eric Clapton live CD based on preferences for classic rock and live experience, and actual listening confirmed enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Ambient electronic music",
+      "attitude": "like",
+      "timestamp": 12,
+      "confidence": 0.5,
+      "evidence": "After listening to 'The Girl With The Dragon Tattoo', discovered unexpected enjoyment despite initial rejection based on genre assumptions.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) genres",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.31849999999999995,
+      "evidence": "Selected 'The Best of Rick Springfield' over 'Phantom of the Opera' based on broader mainstream appeal, but recent experience shows multi-artist compilations may be equally satisfying as single-artist ones.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Broadway musical soundtracks",
+      "attitude": "neutral",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Phantom of the Opera' not due to dislike but because it has more niche appeal compared to mainstream rock compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Remastered editions of classic rock albums",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.6000000000000001,
+      "evidence": "Selected 'Destroyer/Remastered' noting that 'The remastered edition also suggests a classic, enduring quality that aligns with common listening habits for rock enthusiasts'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "single-artist compilations over multi-artist compilations",
+      "attitude": "neutral",
+      "timestamp": 5,
+      "confidence": 0.6,
+      "evidence": "After listening, discovered that 'Vault: Def Leppard Greatest Hits' did not provide a better experience than the multi-artist 'Greatest Hits' compilation, despite previous reasoning about artistic continuity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country music (Today's Country)",
+      "attitude": "like",
+      "timestamp": 9,
+      "confidence": 0.55,
+      "evidence": "After listening to 'Home' (Country; Today's Country), discovered enjoyment despite previous genre-focused reasoning that led to rejecting it in favor of 'America - The Complete Greatest Hits'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Genre exploration beyond classic rock",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "Enjoyment of country music and ambient electronic music demonstrates significantly broader musical exploration beyond classic rock than previously recognized.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "live recordings of iconic rock artists",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "Selected Eric Clapton live CD based on preferences for classic rock and live experience, and actual listening confirmed enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Ambient electronic music",
+      "attitude": "like",
+      "timestamp": 12,
+      "confidence": 0.5,
+      "evidence": "After listening to 'The Girl With The Dragon Tattoo', discovered unexpected enjoyment despite initial rejection based on genre assumptions.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) genres",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.31849999999999995,
+      "evidence": "Selected 'The Best of Rick Springfield' over 'Phantom of the Opera' based on broader mainstream appeal, but recent experience shows multi-artist compilations may be equally satisfying as single-artist ones.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Broadway musical soundtracks",
+      "attitude": "neutral",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Phantom of the Opera' not due to dislike but because it has more niche appeal compared to mainstream rock compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Remastered editions of classic rock albums",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.6000000000000001,
+      "evidence": "Selected 'Destroyer/Remastered' noting that 'The remastered edition also suggests a classic, enduring quality that aligns with common listening habits for rock enthusiasts'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "single-artist compilations over multi-artist compilations",
+      "attitude": "neutral",
+      "timestamp": 5,
+      "confidence": 0.6,
+      "evidence": "After listening, discovered that 'Vault: Def Leppard Greatest Hits' did not provide a better experience than the multi-artist 'Greatest Hits' compilation, despite previous reasoning about artistic continuity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country music (Today's Country)",
+      "attitude": "like",
+      "timestamp": 9,
+      "confidence": 0.55,
+      "evidence": "After listening to 'Home' (Country; Today's Country), discovered enjoyment despite previous genre-focused reasoning that led to rejecting it in favor of 'America - The Complete Greatest Hits'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Genre exploration beyond classic rock",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "Enjoyment of country music and ambient electronic music demonstrates significantly broader musical exploration beyond classic rock than previously recognized.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "live recordings of iconic rock artists",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "Selected Eric Clapton live CD based on preferences for classic rock and live experience, and actual listening confirmed enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Ambient electronic music",
+      "attitude": "like",
+      "timestamp": 12,
+      "confidence": 0.5,
+      "evidence": "After listening to 'The Girl With The Dragon Tattoo', discovered unexpected enjoyment despite initial rejection based on genre assumptions.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

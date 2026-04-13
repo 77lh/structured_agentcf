@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'The Very Best of the Eagles' and comparing it with 'Back to Broadway', I discovered my initial choice was wrong, indicating a preference against Classic Rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop; Folk-Pop",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.35,
+      "evidence": "Original evidence plus: Further confirmed preference for melodic, vocal-driven music through selecting Linda Ronstadt's folk-pop compilation over spoken word, showing extension of pop preference to include folk-influenced pop styles. However, after selecting '100 Hits 60's' (Pop; Oldies) over 'God Shuffled His Feet' (Pop; Adult Alternative) based on my stated preference for Pop/Oldies/Traditional Pop, I discovered my choice was wrong, indicating my preference for this category may be less strong than previously thought. Additionally, after rejecting 'Baja Sessions' (Rock; Oldies & Retro; Rockabilly) in favor of a cohesive pop opus with soaring vocals and intimate balladry, I discovered my choice was wrong, further indicating my preference for straightforward Oldies/Retro styles is weaker than anticipated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Folk; Contemporary Folk; Folk-Pop",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.52,
+      "evidence": "After comparing 'The Very Best of Linda Ronstadt' (Folk/Contemporary Folk) with 'American IV: The Man Comes Around' (Spoken Word), I selected Linda Ronstadt and confirmed my choice was correct, indicating enjoyment of folk-influenced pop music that bridges Pop/Rock/Folk styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Spoken Word; Comedy & Spoken Word",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.6,
+      "evidence": "Rejected 'American IV: The Man Comes Around' (Spoken Word) in favor of Linda Ronstadt's music, as spoken word/narrative format is unrelated to my expressed preference for melodic, vocal-driven music like Pop/Oldies/Traditional Pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Smooth Jazz; Jazz",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.55,
+      "evidence": "After selecting 'Thunder' (Jazz; Smooth Jazz) over 'Play' (Dance & Electronic; Ambient) based on my preference for melodic, vocal-driven music, I discovered my choice was wrong, indicating Smooth Jazz does not align with my tastes despite its melodic characteristics.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Ambient; Dance & Electronic",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.5,
+      "evidence": "After rejecting 'Play' (Dance & Electronic; Ambient) in favor of 'Thunder' (Jazz; Smooth Jazz) based on my documented preferences, I discovered my choice was wrong, suggesting I may enjoy Ambient electronic music more than expected despite its lack of strong vocal focus.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Adult Alternative",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.44000000000000006,
+      "evidence": "After selecting '100 Hits 60's' (Pop; Oldies) over 'God Shuffled His Feet' (Pop; Adult Alternative) based on my documented preference for Pop/Oldies/Traditional Pop, I discovered my choice was wrong, indicating I may enjoy Adult Alternative pop more than expected despite its potential divergence from straightforward vintage pop sounds.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Rock; Oldies & Retro; Rockabilly",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.5,
+      "evidence": "After rejecting 'Baja Sessions' (Rock; Oldies & Retro; Rockabilly) in favor of a cohesive pop opus with soaring vocals and intimate balladry based on my documented preferences for vocal-driven pop, I discovered my choice was wrong, indicating I may enjoy Rock/Oldies & Retro/Rockabilly styles more than expected despite their potential divergence from my stated focus on intimate balladry and refined production.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'The Very Best of the Eagles' and comparing it with 'Back to Broadway', I discovered my initial choice was wrong, indicating a preference against Classic Rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop; Folk-Pop",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.35,
+      "evidence": "Original evidence plus: Further confirmed preference for melodic, vocal-driven music through selecting Linda Ronstadt's folk-pop compilation over spoken word, showing extension of pop preference to include folk-influenced pop styles. However, after selecting '100 Hits 60's' (Pop; Oldies) over 'God Shuffled His Feet' (Pop; Adult Alternative) based on my stated preference for Pop/Oldies/Traditional Pop, I discovered my choice was wrong, indicating my preference for this category may be less strong than previously thought. Additionally, after rejecting 'Baja Sessions' (Rock; Oldies & Retro; Rockabilly) in favor of a cohesive pop opus with soaring vocals and intimate balladry, I discovered my choice was wrong, further indicating my preference for straightforward Oldies/Retro styles is weaker than anticipated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Folk; Contemporary Folk; Folk-Pop",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.52,
+      "evidence": "After comparing 'The Very Best of Linda Ronstadt' (Folk/Contemporary Folk) with 'American IV: The Man Comes Around' (Spoken Word), I selected Linda Ronstadt and confirmed my choice was correct, indicating enjoyment of folk-influenced pop music that bridges Pop/Rock/Folk styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Spoken Word; Comedy & Spoken Word",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.6,
+      "evidence": "Rejected 'American IV: The Man Comes Around' (Spoken Word) in favor of Linda Ronstadt's music, as spoken word/narrative format is unrelated to my expressed preference for melodic, vocal-driven music like Pop/Oldies/Traditional Pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Smooth Jazz; Jazz",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.55,
+      "evidence": "After selecting 'Thunder' (Jazz; Smooth Jazz) over 'Play' (Dance & Electronic; Ambient) based on my preference for melodic, vocal-driven music, I discovered my choice was wrong, indicating Smooth Jazz does not align with my tastes despite its melodic characteristics.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Ambient; Dance & Electronic",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.5,
+      "evidence": "After rejecting 'Play' (Dance & Electronic; Ambient) in favor of 'Thunder' (Jazz; Smooth Jazz) based on my documented preferences, I discovered my choice was wrong, suggesting I may enjoy Ambient electronic music more than expected despite its lack of strong vocal focus.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Adult Alternative",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.44000000000000006,
+      "evidence": "After selecting '100 Hits 60's' (Pop; Oldies) over 'God Shuffled His Feet' (Pop; Adult Alternative) based on my documented preference for Pop/Oldies/Traditional Pop, I discovered my choice was wrong, indicating I may enjoy Adult Alternative pop more than expected despite its potential divergence from straightforward vintage pop sounds.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Rock; Oldies & Retro; Rockabilly",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.5,
+      "evidence": "After rejecting 'Baja Sessions' (Rock; Oldies & Retro; Rockabilly) in favor of a cohesive pop opus with soaring vocals and intimate balladry based on my documented preferences for vocal-driven pop, I discovered my choice was wrong, indicating I may enjoy Rock/Oldies & Retro/Rockabilly styles more than expected despite their potential divergence from my stated focus on intimate balladry and refined production.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'The Very Best of the Eagles' and comparing it with 'Back to Broadway', I discovered my initial choice was wrong, indicating a preference against Classic Rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop; Folk-Pop",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.35,
+      "evidence": "Original evidence plus: Further confirmed preference for melodic, vocal-driven music through selecting Linda Ronstadt's folk-pop compilation over spoken word, showing extension of pop preference to include folk-influenced pop styles. However, after selecting '100 Hits 60's' (Pop; Oldies) over 'God Shuffled His Feet' (Pop; Adult Alternative) based on my stated preference for Pop/Oldies/Traditional Pop, I discovered my choice was wrong, indicating my preference for this category may be less strong than previously thought. Additionally, after rejecting 'Baja Sessions' (Rock; Oldies & Retro; Rockabilly) in favor of a cohesive pop opus with soaring vocals and intimate balladry, I discovered my choice was wrong, further indicating my preference for straightforward Oldies/Retro styles is weaker than anticipated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Folk; Contemporary Folk; Folk-Pop",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.52,
+      "evidence": "After comparing 'The Very Best of Linda Ronstadt' (Folk/Contemporary Folk) with 'American IV: The Man Comes Around' (Spoken Word), I selected Linda Ronstadt and confirmed my choice was correct, indicating enjoyment of folk-influenced pop music that bridges Pop/Rock/Folk styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Spoken Word; Comedy & Spoken Word",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.6,
+      "evidence": "Rejected 'American IV: The Man Comes Around' (Spoken Word) in favor of Linda Ronstadt's music, as spoken word/narrative format is unrelated to my expressed preference for melodic, vocal-driven music like Pop/Oldies/Traditional Pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Smooth Jazz; Jazz",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.55,
+      "evidence": "After selecting 'Thunder' (Jazz; Smooth Jazz) over 'Play' (Dance & Electronic; Ambient) based on my preference for melodic, vocal-driven music, I discovered my choice was wrong, indicating Smooth Jazz does not align with my tastes despite its melodic characteristics.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Ambient; Dance & Electronic",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.5,
+      "evidence": "After rejecting 'Play' (Dance & Electronic; Ambient) in favor of 'Thunder' (Jazz; Smooth Jazz) based on my documented preferences, I discovered my choice was wrong, suggesting I may enjoy Ambient electronic music more than expected despite its lack of strong vocal focus.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Adult Alternative",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.44000000000000006,
+      "evidence": "After selecting '100 Hits 60's' (Pop; Oldies) over 'God Shuffled His Feet' (Pop; Adult Alternative) based on my documented preference for Pop/Oldies/Traditional Pop, I discovered my choice was wrong, indicating I may enjoy Adult Alternative pop more than expected despite its potential divergence from straightforward vintage pop sounds.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Rock; Oldies & Retro; Rockabilly",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.5,
+      "evidence": "After rejecting 'Baja Sessions' (Rock; Oldies & Retro; Rockabilly) in favor of a cohesive pop opus with soaring vocals and intimate balladry based on my documented preferences for vocal-driven pop, I discovered my choice was wrong, indicating I may enjoy Rock/Oldies & Retro/Rockabilly styles more than expected despite their potential divergence from my stated focus on intimate balladry and refined production.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

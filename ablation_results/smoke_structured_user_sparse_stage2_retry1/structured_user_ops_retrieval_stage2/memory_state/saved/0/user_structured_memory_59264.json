@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Country; Classic Country; Nashville Sound",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I discovered my choice of 'Inspirational Favorites' was wrong, indicating a dislike for its genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal; Alternative Metal",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for 'Soundgarden - Badmotorfinger' and its genre. Confirmed by choosing 'Superunknown' (also by Soundgarden, alternative metal) over 'Face the Music'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Soundgarden",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.8,
+      "evidence": "Chose 'Superunknown' (by Soundgarden) over 'Face the Music' because it matches my preference for alternative metal, confirming enjoyment of Soundgarden's work.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "Chose a landmark progressive rock album over 'Firehouse' because it offers cohesive, innovative suites and a deeply rewarding album-oriented experience, matching my preference for artistic depth over compilation-style listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "cohesive album-oriented works",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.95,
+      "evidence": "Consistently chose cohesive studio albums ('Superunknown', 'Badmotorfinger', progressive rock album, 'Axis: Bold As Love') over compilations ('Face the Music', 'Greatest Hits'), and rejected 'Hi Infidelity' due to its hit-single-focused framing despite being a studio album. This confirms strong preference for complete, immersive listening experiences driven by singular artistic vision over albums valued primarily for radio singles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Jimi Hendrix",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Chose 'Axis: Bold As Love' over a 'Greatest Hits' compilation and also over 'Hi Infidelity' (a hit-focused studio album) because it is a cohesive studio album with a singular artistic vision, aligning with my preference for complete, immersive listening experiences over compilation-style or hit-driven albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Psychedelic Rock",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "Chose 'Axis: Bold As Love' (a psychedelic rock album) over a compilation, reinforcing my preference for cohesive album-oriented works in rock genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Jimi Hendrix Experience",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "Chose 'Axis: Bold As Love' over 'Hi Infidelity' because it is a seminal cohesive studio album with unified sound and artistic vision, confirming enjoyment of The Jimi Hendrix Experience's album-oriented work.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "album-oriented rock (AOR) with cohesive artistic vision",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Hi Infidelity' despite its Classic Rock/AOR label because its description emphasized hit singles and radio success over cohesive artistry, while choosing 'Axis: Bold As Love' confirms preference for AOR/rock albums that prioritize artistic vision over commercial compilation-style presentation.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Country; Classic Country; Nashville Sound",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I discovered my choice of 'Inspirational Favorites' was wrong, indicating a dislike for its genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal; Alternative Metal",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for 'Soundgarden - Badmotorfinger' and its genre. Confirmed by choosing 'Superunknown' (also by Soundgarden, alternative metal) over 'Face the Music'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Soundgarden",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.8,
+      "evidence": "Chose 'Superunknown' (by Soundgarden) over 'Face the Music' because it matches my preference for alternative metal, confirming enjoyment of Soundgarden's work.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "Chose a landmark progressive rock album over 'Firehouse' because it offers cohesive, innovative suites and a deeply rewarding album-oriented experience, matching my preference for artistic depth over compilation-style listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "cohesive album-oriented works",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.95,
+      "evidence": "Consistently chose cohesive studio albums ('Superunknown', 'Badmotorfinger', progressive rock album, 'Axis: Bold As Love') over compilations ('Face the Music', 'Greatest Hits'), and rejected 'Hi Infidelity' due to its hit-single-focused framing despite being a studio album. This confirms strong preference for complete, immersive listening experiences driven by singular artistic vision over albums valued primarily for radio singles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Jimi Hendrix",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Chose 'Axis: Bold As Love' over a 'Greatest Hits' compilation and also over 'Hi Infidelity' (a hit-focused studio album) because it is a cohesive studio album with a singular artistic vision, aligning with my preference for complete, immersive listening experiences over compilation-style or hit-driven albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Psychedelic Rock",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "Chose 'Axis: Bold As Love' (a psychedelic rock album) over a compilation, reinforcing my preference for cohesive album-oriented works in rock genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Jimi Hendrix Experience",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "Chose 'Axis: Bold As Love' over 'Hi Infidelity' because it is a seminal cohesive studio album with unified sound and artistic vision, confirming enjoyment of The Jimi Hendrix Experience's album-oriented work.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "album-oriented rock (AOR) with cohesive artistic vision",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Hi Infidelity' despite its Classic Rock/AOR label because its description emphasized hit singles and radio success over cohesive artistry, while choosing 'Axis: Bold As Love' confirms preference for AOR/rock albums that prioritize artistic vision over commercial compilation-style presentation.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Country; Classic Country; Nashville Sound",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I discovered my choice of 'Inspirational Favorites' was wrong, indicating a dislike for its genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal; Alternative Metal",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for 'Soundgarden - Badmotorfinger' and its genre. Confirmed by choosing 'Superunknown' (also by Soundgarden, alternative metal) over 'Face the Music'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Soundgarden",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.8,
+      "evidence": "Chose 'Superunknown' (by Soundgarden) over 'Face the Music' because it matches my preference for alternative metal, confirming enjoyment of Soundgarden's work.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "Chose a landmark progressive rock album over 'Firehouse' because it offers cohesive, innovative suites and a deeply rewarding album-oriented experience, matching my preference for artistic depth over compilation-style listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "cohesive album-oriented works",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.95,
+      "evidence": "Consistently chose cohesive studio albums ('Superunknown', 'Badmotorfinger', progressive rock album, 'Axis: Bold As Love') over compilations ('Face the Music', 'Greatest Hits'), and rejected 'Hi Infidelity' due to its hit-single-focused framing despite being a studio album. This confirms strong preference for complete, immersive listening experiences driven by singular artistic vision over albums valued primarily for radio singles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Jimi Hendrix",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Chose 'Axis: Bold As Love' over a 'Greatest Hits' compilation and also over 'Hi Infidelity' (a hit-focused studio album) because it is a cohesive studio album with a singular artistic vision, aligning with my preference for complete, immersive listening experiences over compilation-style or hit-driven albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Psychedelic Rock",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "Chose 'Axis: Bold As Love' (a psychedelic rock album) over a compilation, reinforcing my preference for cohesive album-oriented works in rock genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Jimi Hendrix Experience",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "Chose 'Axis: Bold As Love' over 'Hi Infidelity' because it is a seminal cohesive studio album with unified sound and artistic vision, confirming enjoyment of The Jimi Hendrix Experience's album-oriented work.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "album-oriented rock (AOR) with cohesive artistic vision",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Hi Infidelity' despite its Classic Rock/AOR label because its description emphasized hit singles and radio success over cohesive artistry, while choosing 'Axis: Bold As Love' confirms preference for AOR/rock albums that prioritize artistic vision over commercial compilation-style presentation.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

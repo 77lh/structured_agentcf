@@ -1,0 +1,200 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.3,
+      "evidence": "My initial rejection of Classic Rock/AOR was based on limited experience. My correct choices of progressive rock and new wave over pop genres suggest I appreciate distinctive, non-mainstream rock styles more than traditional rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.44799999999999995,
+      "evidence": "After listening, I discovered my choice was wrong, implying I likely prefer the Taylor Swift 'Fearless' CD, which is in the Country/Today's Country genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music; Europe; British Isles; Britain",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.384,
+      "evidence": "After comparing 'Greatest Hits Volumes 1 & 2' (Classic Rock/AOR) and 'Greatest Hits' (World Music/British), I selected and enjoyed 'Greatest Hits', confirming a preference for it over Classic Rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "After selecting 'The Definitive Collection' (Pop/Oldies/Traditional Pop) over progressive rock based on previous patterns, I confirmed my choice was wrong, strengthening my dislike for this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Legend of a Band - The Story of the Moody Blues VHS' (Progressive Rock) and 'The Definitive Collection' (Pop/Oldies/Traditional Pop), I selected the progressive rock CD and confirmed my choice was correct upon listening. This pattern extends to other non-mainstream rock genres like New Wave.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Alternative; New Wave & Post-Punk; New Wave",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "After comparing 'She's So Unusual' (Alternative Rock; New Wave & Post-Punk; New Wave) and 'Hung Up' (Pop; Adult Contemporary), I selected 'She's So Unusual' and confirmed my choice was correct upon listening.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.3,
+      "evidence": "My initial rejection of Classic Rock/AOR was based on limited experience. My correct choices of progressive rock and new wave over pop genres suggest I appreciate distinctive, non-mainstream rock styles more than traditional rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.44799999999999995,
+      "evidence": "After listening, I discovered my choice was wrong, implying I likely prefer the Taylor Swift 'Fearless' CD, which is in the Country/Today's Country genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music; Europe; British Isles; Britain",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.384,
+      "evidence": "After comparing 'Greatest Hits Volumes 1 & 2' (Classic Rock/AOR) and 'Greatest Hits' (World Music/British), I selected and enjoyed 'Greatest Hits', confirming a preference for it over Classic Rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "After selecting 'The Definitive Collection' (Pop/Oldies/Traditional Pop) over progressive rock based on previous patterns, I confirmed my choice was wrong, strengthening my dislike for this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Legend of a Band - The Story of the Moody Blues VHS' (Progressive Rock) and 'The Definitive Collection' (Pop/Oldies/Traditional Pop), I selected the progressive rock CD and confirmed my choice was correct upon listening. This pattern extends to other non-mainstream rock genres like New Wave.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Alternative; New Wave & Post-Punk; New Wave",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "After comparing 'She's So Unusual' (Alternative Rock; New Wave & Post-Punk; New Wave) and 'Hung Up' (Pop; Adult Contemporary), I selected 'She's So Unusual' and confirmed my choice was correct upon listening.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.3,
+      "evidence": "My initial rejection of Classic Rock/AOR was based on limited experience. My correct choices of progressive rock and new wave over pop genres suggest I appreciate distinctive, non-mainstream rock styles more than traditional rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.44799999999999995,
+      "evidence": "After listening, I discovered my choice was wrong, implying I likely prefer the Taylor Swift 'Fearless' CD, which is in the Country/Today's Country genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music; Europe; British Isles; Britain",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.384,
+      "evidence": "After comparing 'Greatest Hits Volumes 1 & 2' (Classic Rock/AOR) and 'Greatest Hits' (World Music/British), I selected and enjoyed 'Greatest Hits', confirming a preference for it over Classic Rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "After selecting 'The Definitive Collection' (Pop/Oldies/Traditional Pop) over progressive rock based on previous patterns, I confirmed my choice was wrong, strengthening my dislike for this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Legend of a Band - The Story of the Moody Blues VHS' (Progressive Rock) and 'The Definitive Collection' (Pop/Oldies/Traditional Pop), I selected the progressive rock CD and confirmed my choice was correct upon listening. This pattern extends to other non-mainstream rock genres like New Wave.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Alternative; New Wave & Post-Punk; New Wave",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "After comparing 'She's So Unusual' (Alternative Rock; New Wave & Post-Punk; New Wave) and 'Hung Up' (Pop; Adult Contemporary), I selected 'She's So Unusual' and confirmed my choice was correct upon listening.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 17,
+  "memory_id_counter": 7,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

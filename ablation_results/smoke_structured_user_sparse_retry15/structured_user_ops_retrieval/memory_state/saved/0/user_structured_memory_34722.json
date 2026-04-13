@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "I enjoy listening to CDs very much, but my enjoyment depends on genre preferences I didn't previously articulate.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Adult Alternative genre",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "Chose 'God Shuffled His Feet' (Pop; Adult Alternative) over a Rock/Guitar Gods CD but discovered the choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rock; Rock Guitarists; Guitar Gods genre",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Rejected a Rock/Guitar Gods CD in favor of 'God Shuffled His Feet' but discovered the choice was wrong after listening. Then, after choosing '1982-1992' (World Music; Europe; Continental Europe) over 'Van Halen' (Rock; Rock Guitarists; Guitar Gods), discovered that choice was also wrong. Now, after choosing a Progressive Rock compilation over a Metal/Pop Metal album, discovered that choice was wrong too, strengthening my preference for guitar-driven rock genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music; Europe; Continental Europe genre",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.45499999999999996,
+      "evidence": "Chose '1982-1992' (World Music; Europe; Continental Europe) over 'Van Halen' (Rock; Rock Guitarists; Guitar Gods) but discovered the choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Album-Oriented Rock (AOR) with strong guitar work",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "Chose 'Vault: Def Leppard Greatest Hits' (single-artist compilation from guitar-centric AOR band) over 'Songs in the Attic' (piano-driven classic rock) and confirmed satisfaction, noting its 'strong artistic continuity and stylistic cohesion' and immersive guitar-driven experience. However, this preference does not extend to all guitar-driven compilations, as I later preferred a 60s pop classics compilation over one.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "60s pop classics compilations",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "Chose '20th Century Masters: The Millennium Collection - The Best of the 60s, Volume 1' over a guitar-driven classic rock compilation and discovered the choice was correct after listening, despite initial reasoning against it.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "timeless, comprehensive overview compilations with broad appeal",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.5599999999999999,
+      "evidence": "Selected and enjoyed '20th Century Masters: The Millennium Collection - The Best of the 60s, Volume 1' described as offering 'timeless and comprehensive overview' with 'enduring hits' and 'broad, nostalgic appeal,' despite initially reasoning against it based on guitar-driven preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Progressive Rock compilations",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "Chose 'Turn It On Again: The Hits' (Progressive Rock compilation) over 'Bon Jovi: This Left Feels Right - Live' (Metal; Pop Metal) but discovered the choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Metal; Pop Metal genre",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Bon Jovi: This Left Feels Right - Live' (Metal; Pop Metal) in favor of a Progressive Rock compilation but discovered the choice was wrong after listening.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "I enjoy listening to CDs very much, but my enjoyment depends on genre preferences I didn't previously articulate.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Adult Alternative genre",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "Chose 'God Shuffled His Feet' (Pop; Adult Alternative) over a Rock/Guitar Gods CD but discovered the choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rock; Rock Guitarists; Guitar Gods genre",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Rejected a Rock/Guitar Gods CD in favor of 'God Shuffled His Feet' but discovered the choice was wrong after listening. Then, after choosing '1982-1992' (World Music; Europe; Continental Europe) over 'Van Halen' (Rock; Rock Guitarists; Guitar Gods), discovered that choice was also wrong. Now, after choosing a Progressive Rock compilation over a Metal/Pop Metal album, discovered that choice was wrong too, strengthening my preference for guitar-driven rock genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music; Europe; Continental Europe genre",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.45499999999999996,
+      "evidence": "Chose '1982-1992' (World Music; Europe; Continental Europe) over 'Van Halen' (Rock; Rock Guitarists; Guitar Gods) but discovered the choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Album-Oriented Rock (AOR) with strong guitar work",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "Chose 'Vault: Def Leppard Greatest Hits' (single-artist compilation from guitar-centric AOR band) over 'Songs in the Attic' (piano-driven classic rock) and confirmed satisfaction, noting its 'strong artistic continuity and stylistic cohesion' and immersive guitar-driven experience. However, this preference does not extend to all guitar-driven compilations, as I later preferred a 60s pop classics compilation over one.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "60s pop classics compilations",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "Chose '20th Century Masters: The Millennium Collection - The Best of the 60s, Volume 1' over a guitar-driven classic rock compilation and discovered the choice was correct after listening, despite initial reasoning against it.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "timeless, comprehensive overview compilations with broad appeal",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.5599999999999999,
+      "evidence": "Selected and enjoyed '20th Century Masters: The Millennium Collection - The Best of the 60s, Volume 1' described as offering 'timeless and comprehensive overview' with 'enduring hits' and 'broad, nostalgic appeal,' despite initially reasoning against it based on guitar-driven preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Progressive Rock compilations",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "Chose 'Turn It On Again: The Hits' (Progressive Rock compilation) over 'Bon Jovi: This Left Feels Right - Live' (Metal; Pop Metal) but discovered the choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Metal; Pop Metal genre",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Bon Jovi: This Left Feels Right - Live' (Metal; Pop Metal) in favor of a Progressive Rock compilation but discovered the choice was wrong after listening.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "I enjoy listening to CDs very much, but my enjoyment depends on genre preferences I didn't previously articulate.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Adult Alternative genre",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "Chose 'God Shuffled His Feet' (Pop; Adult Alternative) over a Rock/Guitar Gods CD but discovered the choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rock; Rock Guitarists; Guitar Gods genre",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Rejected a Rock/Guitar Gods CD in favor of 'God Shuffled His Feet' but discovered the choice was wrong after listening. Then, after choosing '1982-1992' (World Music; Europe; Continental Europe) over 'Van Halen' (Rock; Rock Guitarists; Guitar Gods), discovered that choice was also wrong. Now, after choosing a Progressive Rock compilation over a Metal/Pop Metal album, discovered that choice was wrong too, strengthening my preference for guitar-driven rock genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music; Europe; Continental Europe genre",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.45499999999999996,
+      "evidence": "Chose '1982-1992' (World Music; Europe; Continental Europe) over 'Van Halen' (Rock; Rock Guitarists; Guitar Gods) but discovered the choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Album-Oriented Rock (AOR) with strong guitar work",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "Chose 'Vault: Def Leppard Greatest Hits' (single-artist compilation from guitar-centric AOR band) over 'Songs in the Attic' (piano-driven classic rock) and confirmed satisfaction, noting its 'strong artistic continuity and stylistic cohesion' and immersive guitar-driven experience. However, this preference does not extend to all guitar-driven compilations, as I later preferred a 60s pop classics compilation over one.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "60s pop classics compilations",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "Chose '20th Century Masters: The Millennium Collection - The Best of the 60s, Volume 1' over a guitar-driven classic rock compilation and discovered the choice was correct after listening, despite initial reasoning against it.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "timeless, comprehensive overview compilations with broad appeal",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.5599999999999999,
+      "evidence": "Selected and enjoyed '20th Century Masters: The Millennium Collection - The Best of the 60s, Volume 1' described as offering 'timeless and comprehensive overview' with 'enduring hits' and 'broad, nostalgic appeal,' despite initially reasoning against it based on guitar-driven preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Progressive Rock compilations",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "Chose 'Turn It On Again: The Hits' (Progressive Rock compilation) over 'Bon Jovi: This Left Feels Right - Live' (Metal; Pop Metal) but discovered the choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Metal; Pop Metal genre",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Bon Jovi: This Left Feels Right - Live' (Metal; Pop Metal) in favor of a Progressive Rock compilation but discovered the choice was wrong after listening.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 17,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

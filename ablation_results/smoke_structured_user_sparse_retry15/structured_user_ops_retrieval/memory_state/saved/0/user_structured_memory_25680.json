@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Previously selected 'James Gang - Greatest Hits' and 'The Drifters - All-Time Greatest Hits', but discovered greatest hits compilations are not an exclusive preference when other cohesive, substantive musical experiences are available. However, still selected 'Linda Ronstadt: Greatest Hits' over comedy album, and 'America - The Complete Greatest Hits' over contemporary pop, indicating greatest hits remain appealing when featuring classic, substantive tracks from respected artists with broad acclaim and high-value listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock/Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.5599999999999999,
+      "evidence": "Chose James Gang's classic rock greatest hits over Eric Clapton's blues album, finding it more universally appealing without stated genre preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Timeless/Oldies music",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Chose 'The Drifters - All-Time Greatest Hits' (Pop; Oldies; Doo Wop) over contemporary teen pop, indicating appreciation for classic, enduring tracks with universal appeal similar to classic rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music/Folk-Rock Fusion",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "After listening, discovered unexpected appreciation for the world music compilation's authentic, culturally distinct journey and substantive musical content, despite initial rejection based on perceived preference for familiar structures.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Cohesive Album Experiences",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "Found the world music compilation's curated folk-rock fusion rewarding, suggesting appreciation for cohesive musical journeys beyond just greatest hits collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Folk/Contemporary Folk (Linda Ronstadt)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "Selected 'Linda Ronstadt: Greatest Hits' over comedy album, appreciating her timeless vocal style, classic songs with enduring appeal, and authentic folk/roots influences that resonate with appreciation for substantive musical content and culturally distinct journeys.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Comedy/Spoken Word albums",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Big Bambu' comedy album because it lies outside demonstrated interest in meaningful musical experiences, with preferences centering on musical substance, authenticity, and either classic enduring tracks or culturally rich journeys rather than comedy.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Definitive Anthologies with Album-Oriented Depth",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.68,
+      "evidence": "Selected 'America - The Complete Greatest Hits' over contemporary pop, appreciating its definitive Classic Rock anthology status, broad acclaim, and representation of album-oriented depth that provides substantive musical content and high-value listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Contemporary Pop/Adult Contemporary",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Hung Up' (Pop; Adult Contemporary) despite its sophisticated songwriting and polished production, as its contemporary pop sensibility does not align with demonstrated preference for classic, time-tested works, substantive roots influences, and established artistic legacies.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Previously selected 'James Gang - Greatest Hits' and 'The Drifters - All-Time Greatest Hits', but discovered greatest hits compilations are not an exclusive preference when other cohesive, substantive musical experiences are available. However, still selected 'Linda Ronstadt: Greatest Hits' over comedy album, and 'America - The Complete Greatest Hits' over contemporary pop, indicating greatest hits remain appealing when featuring classic, substantive tracks from respected artists with broad acclaim and high-value listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock/Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.5599999999999999,
+      "evidence": "Chose James Gang's classic rock greatest hits over Eric Clapton's blues album, finding it more universally appealing without stated genre preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Timeless/Oldies music",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Chose 'The Drifters - All-Time Greatest Hits' (Pop; Oldies; Doo Wop) over contemporary teen pop, indicating appreciation for classic, enduring tracks with universal appeal similar to classic rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music/Folk-Rock Fusion",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "After listening, discovered unexpected appreciation for the world music compilation's authentic, culturally distinct journey and substantive musical content, despite initial rejection based on perceived preference for familiar structures.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Cohesive Album Experiences",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "Found the world music compilation's curated folk-rock fusion rewarding, suggesting appreciation for cohesive musical journeys beyond just greatest hits collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Folk/Contemporary Folk (Linda Ronstadt)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "Selected 'Linda Ronstadt: Greatest Hits' over comedy album, appreciating her timeless vocal style, classic songs with enduring appeal, and authentic folk/roots influences that resonate with appreciation for substantive musical content and culturally distinct journeys.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Comedy/Spoken Word albums",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Big Bambu' comedy album because it lies outside demonstrated interest in meaningful musical experiences, with preferences centering on musical substance, authenticity, and either classic enduring tracks or culturally rich journeys rather than comedy.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Definitive Anthologies with Album-Oriented Depth",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.68,
+      "evidence": "Selected 'America - The Complete Greatest Hits' over contemporary pop, appreciating its definitive Classic Rock anthology status, broad acclaim, and representation of album-oriented depth that provides substantive musical content and high-value listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Contemporary Pop/Adult Contemporary",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Hung Up' (Pop; Adult Contemporary) despite its sophisticated songwriting and polished production, as its contemporary pop sensibility does not align with demonstrated preference for classic, time-tested works, substantive roots influences, and established artistic legacies.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Previously selected 'James Gang - Greatest Hits' and 'The Drifters - All-Time Greatest Hits', but discovered greatest hits compilations are not an exclusive preference when other cohesive, substantive musical experiences are available. However, still selected 'Linda Ronstadt: Greatest Hits' over comedy album, and 'America - The Complete Greatest Hits' over contemporary pop, indicating greatest hits remain appealing when featuring classic, substantive tracks from respected artists with broad acclaim and high-value listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock/Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.5599999999999999,
+      "evidence": "Chose James Gang's classic rock greatest hits over Eric Clapton's blues album, finding it more universally appealing without stated genre preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Timeless/Oldies music",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Chose 'The Drifters - All-Time Greatest Hits' (Pop; Oldies; Doo Wop) over contemporary teen pop, indicating appreciation for classic, enduring tracks with universal appeal similar to classic rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music/Folk-Rock Fusion",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "After listening, discovered unexpected appreciation for the world music compilation's authentic, culturally distinct journey and substantive musical content, despite initial rejection based on perceived preference for familiar structures.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Cohesive Album Experiences",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "Found the world music compilation's curated folk-rock fusion rewarding, suggesting appreciation for cohesive musical journeys beyond just greatest hits collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Folk/Contemporary Folk (Linda Ronstadt)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "Selected 'Linda Ronstadt: Greatest Hits' over comedy album, appreciating her timeless vocal style, classic songs with enduring appeal, and authentic folk/roots influences that resonate with appreciation for substantive musical content and culturally distinct journeys.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Comedy/Spoken Word albums",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Big Bambu' comedy album because it lies outside demonstrated interest in meaningful musical experiences, with preferences centering on musical substance, authenticity, and either classic enduring tracks or culturally rich journeys rather than comedy.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Definitive Anthologies with Album-Oriented Depth",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.68,
+      "evidence": "Selected 'America - The Complete Greatest Hits' over contemporary pop, appreciating its definitive Classic Rock anthology status, broad acclaim, and representation of album-oriented depth that provides substantive musical content and high-value listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Contemporary Pop/Adult Contemporary",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Hung Up' (Pop; Adult Contemporary) despite its sophisticated songwriting and polished production, as its contemporary pop sensibility does not align with demonstrated preference for classic, time-tested works, substantive roots influences, and established artistic legacies.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) genres",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.3,
+      "evidence": "Preference for Classic Rock and AOR is highly conditional; genre labels alone are unreliable predictors of enjoyment. Recent experiences show that even when descriptions align with these genres (Def Leppard, America compilations), the actual listening experience can be unsatisfactory. Instead, factors like production quality, performance energy, and setlist curation matter more than genre classification.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Broadway musical soundtracks",
+      "attitude": "neutral",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Phantom of the Opera' not due to dislike but because its niche appeal may not resonate as widely without expressed interest in theatrical music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Remastered editions of classic rock albums",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "Selected 'Destroyer/Remastered' partly because the remastered edition suggests enhanced audio quality, which would likely improve the listening experience and reinforce enjoyment potential.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop music with anthemic or experimental elements",
+      "attitude": "neutral",
+      "timestamp": 8,
+      "confidence": 0.52,
+      "evidence": "Rejected 'A Head Full Of Dreams' not due to dislike of Pop, but because its anthemic pop-rock with experimental elements may not have the same enduring, radio-friendly appeal as classic rock/AOR, which aligns more closely with demonstrated preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Def Leppard's Greatest Hits compilations",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered that 'Vault: Def Leppard Greatest Hits' did not match expectations despite its description aligning with classic rock/AOR preferences; the actual listening experience was unsatisfactory compared to the generic 'Greatest Hits (Classic Rock; AOR)' compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "America's Greatest Hits compilations",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "After listening to 'America - The Complete Greatest Hits' despite its description as quintessential classic rock with cross-generational appeal, the actual listening experience was unsatisfactory, similar to the disappointing Def Leppard compilation experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Country music (Today's Country)",
+      "attitude": "neutral",
+      "timestamp": 11,
+      "confidence": 0.55,
+      "evidence": "Rejected 'Home' based on genre mismatch with demonstrated history, but since the chosen classic rock compilation was unsatisfactory, country music cannot be assumed to be disliked without listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Career-spanning live albums with exceptional production quality",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Selected and enjoyed a career-spanning live album over an electronic/ambient CD because it delivered energetic performances and retrospective setlists that provided a satisfying listening experience, confirming that well-produced live albums can transcend genre labels and offer engaging musical journeys.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Dance & Electronic; Ambient music",
+      "attitude": "neutral",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "Rejected 'The Girl With The Dragon Tattoo' not due to dislike of the genre, but because it fell completely outside any hinted preference in my history. No listening experience with this genre exists, so it remains an unknown entity rather than something actively disliked.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) genres",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.3,
+      "evidence": "Preference for Classic Rock and AOR is highly conditional; genre labels alone are unreliable predictors of enjoyment. Recent experiences show that even when descriptions align with these genres (Def Leppard, America compilations), the actual listening experience can be unsatisfactory. Instead, factors like production quality, performance energy, and setlist curation matter more than genre classification.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Broadway musical soundtracks",
+      "attitude": "neutral",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Phantom of the Opera' not due to dislike but because its niche appeal may not resonate as widely without expressed interest in theatrical music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Remastered editions of classic rock albums",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "Selected 'Destroyer/Remastered' partly because the remastered edition suggests enhanced audio quality, which would likely improve the listening experience and reinforce enjoyment potential.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop music with anthemic or experimental elements",
+      "attitude": "neutral",
+      "timestamp": 8,
+      "confidence": 0.52,
+      "evidence": "Rejected 'A Head Full Of Dreams' not due to dislike of Pop, but because its anthemic pop-rock with experimental elements may not have the same enduring, radio-friendly appeal as classic rock/AOR, which aligns more closely with demonstrated preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Def Leppard's Greatest Hits compilations",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered that 'Vault: Def Leppard Greatest Hits' did not match expectations despite its description aligning with classic rock/AOR preferences; the actual listening experience was unsatisfactory compared to the generic 'Greatest Hits (Classic Rock; AOR)' compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "America's Greatest Hits compilations",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "After listening to 'America - The Complete Greatest Hits' despite its description as quintessential classic rock with cross-generational appeal, the actual listening experience was unsatisfactory, similar to the disappointing Def Leppard compilation experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Country music (Today's Country)",
+      "attitude": "neutral",
+      "timestamp": 11,
+      "confidence": 0.55,
+      "evidence": "Rejected 'Home' based on genre mismatch with demonstrated history, but since the chosen classic rock compilation was unsatisfactory, country music cannot be assumed to be disliked without listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Career-spanning live albums with exceptional production quality",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Selected and enjoyed a career-spanning live album over an electronic/ambient CD because it delivered energetic performances and retrospective setlists that provided a satisfying listening experience, confirming that well-produced live albums can transcend genre labels and offer engaging musical journeys.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Dance & Electronic; Ambient music",
+      "attitude": "neutral",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "Rejected 'The Girl With The Dragon Tattoo' not due to dislike of the genre, but because it fell completely outside any hinted preference in my history. No listening experience with this genre exists, so it remains an unknown entity rather than something actively disliked.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) genres",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.3,
+      "evidence": "Preference for Classic Rock and AOR is highly conditional; genre labels alone are unreliable predictors of enjoyment. Recent experiences show that even when descriptions align with these genres (Def Leppard, America compilations), the actual listening experience can be unsatisfactory. Instead, factors like production quality, performance energy, and setlist curation matter more than genre classification.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Broadway musical soundtracks",
+      "attitude": "neutral",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Phantom of the Opera' not due to dislike but because its niche appeal may not resonate as widely without expressed interest in theatrical music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Remastered editions of classic rock albums",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "Selected 'Destroyer/Remastered' partly because the remastered edition suggests enhanced audio quality, which would likely improve the listening experience and reinforce enjoyment potential.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop music with anthemic or experimental elements",
+      "attitude": "neutral",
+      "timestamp": 8,
+      "confidence": 0.52,
+      "evidence": "Rejected 'A Head Full Of Dreams' not due to dislike of Pop, but because its anthemic pop-rock with experimental elements may not have the same enduring, radio-friendly appeal as classic rock/AOR, which aligns more closely with demonstrated preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Def Leppard's Greatest Hits compilations",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered that 'Vault: Def Leppard Greatest Hits' did not match expectations despite its description aligning with classic rock/AOR preferences; the actual listening experience was unsatisfactory compared to the generic 'Greatest Hits (Classic Rock; AOR)' compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "America's Greatest Hits compilations",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "After listening to 'America - The Complete Greatest Hits' despite its description as quintessential classic rock with cross-generational appeal, the actual listening experience was unsatisfactory, similar to the disappointing Def Leppard compilation experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Country music (Today's Country)",
+      "attitude": "neutral",
+      "timestamp": 11,
+      "confidence": 0.55,
+      "evidence": "Rejected 'Home' based on genre mismatch with demonstrated history, but since the chosen classic rock compilation was unsatisfactory, country music cannot be assumed to be disliked without listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Career-spanning live albums with exceptional production quality",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Selected and enjoyed a career-spanning live album over an electronic/ambient CD because it delivered energetic performances and retrospective setlists that provided a satisfying listening experience, confirming that well-produced live albums can transcend genre labels and offer engaging musical journeys.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Dance & Electronic; Ambient music",
+      "attitude": "neutral",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "Rejected 'The Girl With The Dragon Tattoo' not due to dislike of the genre, but because it fell completely outside any hinted preference in my history. No listening experience with this genre exists, so it remains an unknown entity rather than something actively disliked.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

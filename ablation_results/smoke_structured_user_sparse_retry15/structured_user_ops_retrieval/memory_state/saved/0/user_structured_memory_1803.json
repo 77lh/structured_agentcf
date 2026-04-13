@@ -1,0 +1,200 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "compilation albums",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "After listening to both, I discovered '5 Classic Albums' provided a more enjoyable experience than expected, and I selected 'The Complete Album 1970-1976' over a single-artist compilation, suggesting I appreciate curated collections across multiple albums and years. I also selected 'Hard Road: The Mark 1 Studio Recordings '1968-69'' (a curated historical collection spanning specific years) over a focused R&B artistic statement.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "pop music",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "The '5 Classic Albums' pop compilation was more engaging than anticipated, I confirmed my choice of 'Turner Overdrive' (categorized as Pop) over an AOR album was correct, and I selected 'The Complete Album 1970-1976' (categorized as Pop) over a Pearl Jam compilation, reinforcing my positive inclination toward pop music in CD format.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "album-oriented rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "The 'Find Your Own Way Home' AOR album was less satisfying than expected, I rejected 'Baptism' (categorized as Classic Rock; AOR), and I rejected 'R.E.O./T.W.O.' (definitive Classic Rock/AOR) in favor of a pop option, reinforcing my diminished enthusiasm for the Album-Oriented Rock subgenre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "alternative rock and punk genres",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.55,
+      "evidence": "I selected 'Something / Anything' (categorized as Alternative Rock; Hardcore & Punk; Proto Punk) over an AOR option and confirmed it was a correct choice, indicating a positive inclination toward these genres as they offered a fresher, more dynamic listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "explicit pop categorization over rock-associated compilations",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "I selected 'The Complete Album 1970-1976' (categorized as 'Pop') over 'Rearviewmirror' (Pop/Adult Alternative with artist-focused rock content), confirming my preference for unambiguous pop categorizations rather than rock-associated compilations, even when labeled with pop elements. I also selected 'Hard Road: The Mark 1 Studio Recordings '1968-69'' (categorized as 'Pop') over 'Rebellious Soul' (a curated R&B journey), reinforcing this preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "historical pop studio recordings compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "I selected 'Hard Road: The Mark 1 Studio Recordings '1968-69'' (categorized as Pop) over 'Rebellious Soul' (a curated R&B journey) and confirmed this choice was correct, showing preference for pop-categorized historical studio recordings collections.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "compilation albums",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "After listening to both, I discovered '5 Classic Albums' provided a more enjoyable experience than expected, and I selected 'The Complete Album 1970-1976' over a single-artist compilation, suggesting I appreciate curated collections across multiple albums and years. I also selected 'Hard Road: The Mark 1 Studio Recordings '1968-69'' (a curated historical collection spanning specific years) over a focused R&B artistic statement.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "pop music",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "The '5 Classic Albums' pop compilation was more engaging than anticipated, I confirmed my choice of 'Turner Overdrive' (categorized as Pop) over an AOR album was correct, and I selected 'The Complete Album 1970-1976' (categorized as Pop) over a Pearl Jam compilation, reinforcing my positive inclination toward pop music in CD format.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "album-oriented rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "The 'Find Your Own Way Home' AOR album was less satisfying than expected, I rejected 'Baptism' (categorized as Classic Rock; AOR), and I rejected 'R.E.O./T.W.O.' (definitive Classic Rock/AOR) in favor of a pop option, reinforcing my diminished enthusiasm for the Album-Oriented Rock subgenre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "alternative rock and punk genres",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.55,
+      "evidence": "I selected 'Something / Anything' (categorized as Alternative Rock; Hardcore & Punk; Proto Punk) over an AOR option and confirmed it was a correct choice, indicating a positive inclination toward these genres as they offered a fresher, more dynamic listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "explicit pop categorization over rock-associated compilations",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "I selected 'The Complete Album 1970-1976' (categorized as 'Pop') over 'Rearviewmirror' (Pop/Adult Alternative with artist-focused rock content), confirming my preference for unambiguous pop categorizations rather than rock-associated compilations, even when labeled with pop elements. I also selected 'Hard Road: The Mark 1 Studio Recordings '1968-69'' (categorized as 'Pop') over 'Rebellious Soul' (a curated R&B journey), reinforcing this preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "historical pop studio recordings compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "I selected 'Hard Road: The Mark 1 Studio Recordings '1968-69'' (categorized as Pop) over 'Rebellious Soul' (a curated R&B journey) and confirmed this choice was correct, showing preference for pop-categorized historical studio recordings collections.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "compilation albums",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "After listening to both, I discovered '5 Classic Albums' provided a more enjoyable experience than expected, and I selected 'The Complete Album 1970-1976' over a single-artist compilation, suggesting I appreciate curated collections across multiple albums and years. I also selected 'Hard Road: The Mark 1 Studio Recordings '1968-69'' (a curated historical collection spanning specific years) over a focused R&B artistic statement.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "pop music",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "The '5 Classic Albums' pop compilation was more engaging than anticipated, I confirmed my choice of 'Turner Overdrive' (categorized as Pop) over an AOR album was correct, and I selected 'The Complete Album 1970-1976' (categorized as Pop) over a Pearl Jam compilation, reinforcing my positive inclination toward pop music in CD format.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "album-oriented rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "The 'Find Your Own Way Home' AOR album was less satisfying than expected, I rejected 'Baptism' (categorized as Classic Rock; AOR), and I rejected 'R.E.O./T.W.O.' (definitive Classic Rock/AOR) in favor of a pop option, reinforcing my diminished enthusiasm for the Album-Oriented Rock subgenre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "alternative rock and punk genres",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.55,
+      "evidence": "I selected 'Something / Anything' (categorized as Alternative Rock; Hardcore & Punk; Proto Punk) over an AOR option and confirmed it was a correct choice, indicating a positive inclination toward these genres as they offered a fresher, more dynamic listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "explicit pop categorization over rock-associated compilations",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "I selected 'The Complete Album 1970-1976' (categorized as 'Pop') over 'Rearviewmirror' (Pop/Adult Alternative with artist-focused rock content), confirming my preference for unambiguous pop categorizations rather than rock-associated compilations, even when labeled with pop elements. I also selected 'Hard Road: The Mark 1 Studio Recordings '1968-69'' (categorized as 'Pop') over 'Rebellious Soul' (a curated R&B journey), reinforcing this preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "historical pop studio recordings compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "I selected 'Hard Road: The Mark 1 Studio Recordings '1968-69'' (categorized as Pop) over 'Rebellious Soul' (a curated R&B journey) and confirmed this choice was correct, showing preference for pop-categorized historical studio recordings collections.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 7,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

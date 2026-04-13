@@ -1,0 +1,92 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m15",
+      "entity_or_aspect": "My appreciation is firmly rooted in albums of profound historical significance and complex musicianship, particularly within progressive rock, which value for its intricate compositions, thematic cohesion, and enduring artistic weight, as exemplified by concept albums 'Paradise Theatre'",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My appreciation is firmly rooted in albums of profound historical significance and complex musicianship, particularly within progressive rock, which I value for its intricate compositions, thematic cohesion, and enduring artistic weight, as exemplified by concept albums like 'Paradise Theatre'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "This complements my longstanding respect for seminal works in other genres, R&B/Soul compilations, prized for their critical recognition and lasting legacy, as well as dream pop for its atmospheric depth",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my longstanding respect for seminal works in other genres, like R&B/Soul compilations, prized for their critical recognition and lasting legacy, as well as dream pop for its atmospheric depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "consistently projects that prioritize transient commercial appeal and modern accessibility over original artistic integrity, such as mainstream pop or adult alternative that lack substantial thematic depth and complex musicianship",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I consistently dislike projects that prioritize transient commercial appeal and modern accessibility over original artistic integrity, such as mainstream pop or adult alternative that lack substantial thematic depth and complex musicianship.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m15",
+      "entity_or_aspect": "My appreciation is firmly rooted in albums of profound historical significance and complex musicianship, particularly within progressive rock, which value for its intricate compositions, thematic cohesion, and enduring artistic weight, as exemplified by concept albums 'Paradise Theatre'",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My appreciation is firmly rooted in albums of profound historical significance and complex musicianship, particularly within progressive rock, which I value for its intricate compositions, thematic cohesion, and enduring artistic weight, as exemplified by concept albums like 'Paradise Theatre'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "This complements my longstanding respect for seminal works in other genres, R&B/Soul compilations, prized for their critical recognition and lasting legacy, as well as dream pop for its atmospheric depth",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my longstanding respect for seminal works in other genres, like R&B/Soul compilations, prized for their critical recognition and lasting legacy, as well as dream pop for its atmospheric depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "consistently projects that prioritize transient commercial appeal and modern accessibility over original artistic integrity, such as mainstream pop or adult alternative that lack substantial thematic depth and complex musicianship",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I consistently dislike projects that prioritize transient commercial appeal and modern accessibility over original artistic integrity, such as mainstream pop or adult alternative that lack substantial thematic depth and complex musicianship.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m15",
+      "entity_or_aspect": "My appreciation is firmly rooted in albums of profound historical significance and complex musicianship, particularly within progressive rock, which value for its intricate compositions, thematic cohesion, and enduring artistic weight, as exemplified by concept albums 'Paradise Theatre'",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My appreciation is firmly rooted in albums of profound historical significance and complex musicianship, particularly within progressive rock, which I value for its intricate compositions, thematic cohesion, and enduring artistic weight, as exemplified by concept albums like 'Paradise Theatre'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "This complements my longstanding respect for seminal works in other genres, R&B/Soul compilations, prized for their critical recognition and lasting legacy, as well as dream pop for its atmospheric depth",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my longstanding respect for seminal works in other genres, like R&B/Soul compilations, prized for their critical recognition and lasting legacy, as well as dream pop for its atmospheric depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "consistently projects that prioritize transient commercial appeal and modern accessibility over original artistic integrity, such as mainstream pop or adult alternative that lack substantial thematic depth and complex musicianship",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I consistently dislike projects that prioritize transient commercial appeal and modern accessibility over original artistic integrity, such as mainstream pop or adult alternative that lack substantial thematic depth and complex musicianship.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 17,
+  "last_raw_text": "My appreciation is firmly rooted in albums of profound historical significance and complex musicianship, particularly within progressive rock, which I value for its intricate compositions, thematic cohesion, and enduring artistic weight, as exemplified by concept albums like 'Paradise Theatre'. This complements my longstanding respect for seminal works in other genres, like R&B/Soul compilations, prized for their critical recognition and lasting legacy, as well as dream pop for its atmospheric depth. I consistently dislike projects that prioritize transient commercial appeal and modern accessibility over original artistic integrity, such as mainstream pop or adult alternative that lack substantial thematic depth and complex musicianship."
+}

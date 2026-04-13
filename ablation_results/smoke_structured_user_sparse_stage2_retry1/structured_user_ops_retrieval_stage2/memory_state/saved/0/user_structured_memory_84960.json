@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "classic rock albums",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.78,
+      "evidence": "Selected 'Journey - Departure' over a world music compilation, selected 'Frontiers' (Classic Rock; AOR) over 'Wasting Light' (Pop; Adult Alternative), and now selected 'Street Talk' (Classic Rock; AOR) over Barbra Streisand's traditional pop album, reinforcing preference for classic rock's musical complexity, iconic status, and enduring appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "cohesive listening experiences tied to specific artistic identity",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.82,
+      "evidence": "Chose studio album 'Departure' over compilation, but selected 'Vault: Def Leppard Greatest Hits' because it delivers a 'focused, hit-driven experience' from a single iconic rock act with clear artistic identity, functioning as a curated portrait of a specific era.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Journey (band) - classic rock era albums",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "Selected 'Journey - Departure' previously, and now selected 'Frontiers' over 'Wasting Light', confirming preference for Journey's classic rock era albums that provide cohesive listening experiences with musical complexity and iconic status.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "album descriptions as decision factor",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.5599999999999999,
+      "evidence": "Selected 'Together Through Life' based on its detailed description matching my stated preferences, but discovered it was a wrong choice after listening, indicating I over-relied on descriptive language rather than actual album content/artist.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Album-Oriented Rock (AOR) within classic rock",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.73,
+      "evidence": "Selected 'Frontiers' (categorized as Classic Rock; Album-Oriented Rock) over 'Wasting Light', and now selected 'Street Talk' (Classic Rock; AOR) over traditional pop, indicating preference for the AOR subgenre's cohesive album experience within classic rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "genre alignment over persuasive descriptions",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "Selected 'Street Talk' (Classic Rock; AOR) over Barbra Streisand's traditional pop album, prioritizing concrete genre alignment over persuasive descriptions after learning from the 'Together Through Life' error.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "iconic rock acts with clear artistic identity in AOR/classic rock",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.77,
+      "evidence": "Selected 'Vault: Def Leppard Greatest Hits' over Otis Redding compilation because it represents a 'concrete, iconic rock act' with focused identity tailored for AOR enthusiasts, avoiding genre-blending.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "classic rock albums",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.78,
+      "evidence": "Selected 'Journey - Departure' over a world music compilation, selected 'Frontiers' (Classic Rock; AOR) over 'Wasting Light' (Pop; Adult Alternative), and now selected 'Street Talk' (Classic Rock; AOR) over Barbra Streisand's traditional pop album, reinforcing preference for classic rock's musical complexity, iconic status, and enduring appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "cohesive listening experiences tied to specific artistic identity",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.82,
+      "evidence": "Chose studio album 'Departure' over compilation, but selected 'Vault: Def Leppard Greatest Hits' because it delivers a 'focused, hit-driven experience' from a single iconic rock act with clear artistic identity, functioning as a curated portrait of a specific era.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Journey (band) - classic rock era albums",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "Selected 'Journey - Departure' previously, and now selected 'Frontiers' over 'Wasting Light', confirming preference for Journey's classic rock era albums that provide cohesive listening experiences with musical complexity and iconic status.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "album descriptions as decision factor",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.5599999999999999,
+      "evidence": "Selected 'Together Through Life' based on its detailed description matching my stated preferences, but discovered it was a wrong choice after listening, indicating I over-relied on descriptive language rather than actual album content/artist.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Album-Oriented Rock (AOR) within classic rock",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.73,
+      "evidence": "Selected 'Frontiers' (categorized as Classic Rock; Album-Oriented Rock) over 'Wasting Light', and now selected 'Street Talk' (Classic Rock; AOR) over traditional pop, indicating preference for the AOR subgenre's cohesive album experience within classic rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "genre alignment over persuasive descriptions",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "Selected 'Street Talk' (Classic Rock; AOR) over Barbra Streisand's traditional pop album, prioritizing concrete genre alignment over persuasive descriptions after learning from the 'Together Through Life' error.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "iconic rock acts with clear artistic identity in AOR/classic rock",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.77,
+      "evidence": "Selected 'Vault: Def Leppard Greatest Hits' over Otis Redding compilation because it represents a 'concrete, iconic rock act' with focused identity tailored for AOR enthusiasts, avoiding genre-blending.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "classic rock albums",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.78,
+      "evidence": "Selected 'Journey - Departure' over a world music compilation, selected 'Frontiers' (Classic Rock; AOR) over 'Wasting Light' (Pop; Adult Alternative), and now selected 'Street Talk' (Classic Rock; AOR) over Barbra Streisand's traditional pop album, reinforcing preference for classic rock's musical complexity, iconic status, and enduring appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "cohesive listening experiences tied to specific artistic identity",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.82,
+      "evidence": "Chose studio album 'Departure' over compilation, but selected 'Vault: Def Leppard Greatest Hits' because it delivers a 'focused, hit-driven experience' from a single iconic rock act with clear artistic identity, functioning as a curated portrait of a specific era.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Journey (band) - classic rock era albums",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "Selected 'Journey - Departure' previously, and now selected 'Frontiers' over 'Wasting Light', confirming preference for Journey's classic rock era albums that provide cohesive listening experiences with musical complexity and iconic status.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "album descriptions as decision factor",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.5599999999999999,
+      "evidence": "Selected 'Together Through Life' based on its detailed description matching my stated preferences, but discovered it was a wrong choice after listening, indicating I over-relied on descriptive language rather than actual album content/artist.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Album-Oriented Rock (AOR) within classic rock",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.73,
+      "evidence": "Selected 'Frontiers' (categorized as Classic Rock; Album-Oriented Rock) over 'Wasting Light', and now selected 'Street Talk' (Classic Rock; AOR) over traditional pop, indicating preference for the AOR subgenre's cohesive album experience within classic rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "genre alignment over persuasive descriptions",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "Selected 'Street Talk' (Classic Rock; AOR) over Barbra Streisand's traditional pop album, prioritizing concrete genre alignment over persuasive descriptions after learning from the 'Together Through Life' error.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "iconic rock acts with clear artistic identity in AOR/classic rock",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.77,
+      "evidence": "Selected 'Vault: Def Leppard Greatest Hits' over Otis Redding compilation because it represents a 'concrete, iconic rock act' with focused identity tailored for AOR enthusiasts, avoiding genre-blending.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 17,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

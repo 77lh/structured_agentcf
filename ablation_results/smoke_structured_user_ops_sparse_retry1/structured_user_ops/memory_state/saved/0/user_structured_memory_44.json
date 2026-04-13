@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR) genre",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.5760000000000001,
+      "evidence": "Selected 'Hi Infidelity' over 'X' due to its iconic status, hit singles, and broad appeal within the genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "albums with clear historical/cultural impact in classic rock",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.54,
+      "evidence": "Chose 'Hi Infidelity' for its multi-platinum success and recognition, rejecting vague or less iconic titles like 'X'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "NOW That's What I Call Music! series and similar iconic compilations",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "Selected 'NOW That's What I Call The '80s' for its iconic status, chart-topping hit singles, and broad cultural recognition, mirroring preferences shown with 'Hi Infidelity'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "compilations of classic rock hits over niche metal albums",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "Chose 'NOW Classic Rock' over 'The Dark' for broad appeal, but discovered progressive rock ('Phoenix') can be enjoyable despite narrower genre focus.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "albums with clear commercial success indicators (multi-platinum, chart-topping singles)",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "Rejected 'The Dark' due to absence of indicated chart success or broad appeal, while selecting 'NOW Classic Rock' for its implied compilation of multi-platinum tracks from the iconic NOW series.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Live recordings with historical significance",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "After listening, found 'Live at the Fillmore East' did not match expectations despite its iconic description, suggesting live recordings may not align with my actual listening preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Progressive Rock genre",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "Discovered 'Phoenix' was more enjoyable than expected, indicating my previous rejection of progressive rock based on assumed narrow appeal was incorrect.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR) genre",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.5760000000000001,
+      "evidence": "Selected 'Hi Infidelity' over 'X' due to its iconic status, hit singles, and broad appeal within the genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "albums with clear historical/cultural impact in classic rock",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.54,
+      "evidence": "Chose 'Hi Infidelity' for its multi-platinum success and recognition, rejecting vague or less iconic titles like 'X'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "NOW That's What I Call Music! series and similar iconic compilations",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "Selected 'NOW That's What I Call The '80s' for its iconic status, chart-topping hit singles, and broad cultural recognition, mirroring preferences shown with 'Hi Infidelity'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "compilations of classic rock hits over niche metal albums",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "Chose 'NOW Classic Rock' over 'The Dark' for broad appeal, but discovered progressive rock ('Phoenix') can be enjoyable despite narrower genre focus.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "albums with clear commercial success indicators (multi-platinum, chart-topping singles)",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "Rejected 'The Dark' due to absence of indicated chart success or broad appeal, while selecting 'NOW Classic Rock' for its implied compilation of multi-platinum tracks from the iconic NOW series.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Live recordings with historical significance",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "After listening, found 'Live at the Fillmore East' did not match expectations despite its iconic description, suggesting live recordings may not align with my actual listening preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Progressive Rock genre",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "Discovered 'Phoenix' was more enjoyable than expected, indicating my previous rejection of progressive rock based on assumed narrow appeal was incorrect.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR) genre",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.5760000000000001,
+      "evidence": "Selected 'Hi Infidelity' over 'X' due to its iconic status, hit singles, and broad appeal within the genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "albums with clear historical/cultural impact in classic rock",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.54,
+      "evidence": "Chose 'Hi Infidelity' for its multi-platinum success and recognition, rejecting vague or less iconic titles like 'X'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "NOW That's What I Call Music! series and similar iconic compilations",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "Selected 'NOW That's What I Call The '80s' for its iconic status, chart-topping hit singles, and broad cultural recognition, mirroring preferences shown with 'Hi Infidelity'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "compilations of classic rock hits over niche metal albums",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "Chose 'NOW Classic Rock' over 'The Dark' for broad appeal, but discovered progressive rock ('Phoenix') can be enjoyable despite narrower genre focus.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "albums with clear commercial success indicators (multi-platinum, chart-topping singles)",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "Rejected 'The Dark' due to absence of indicated chart success or broad appeal, while selecting 'NOW Classic Rock' for its implied compilation of multi-platinum tracks from the iconic NOW series.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Live recordings with historical significance",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "After listening, found 'Live at the Fillmore East' did not match expectations despite its iconic description, suggesting live recordings may not align with my actual listening preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Progressive Rock genre",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "Discovered 'Phoenix' was more enjoyable than expected, indicating my previous rejection of progressive rock based on assumed narrow appeal was incorrect.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 13,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

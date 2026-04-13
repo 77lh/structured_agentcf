@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Adult Contemporary music",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered I did not enjoy 'Tapestry' as expected, indicating a potential dislike for its specific pop/adult contemporary style. This was confirmed when I rejected 'Animal' (Pop; Dance Pop) as too closely aligned with that disliked style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Southern Rock music",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.8,
+      "evidence": "After listening, I found I preferred 'La Futura' over 'Tapestry', suggesting a preference for classic/southern rock genres. This preference was reinforced by selecting 'The Very Best Of Fleetwood Mac' (Classic Rock; AOR) over 'I Am Ready' (Today's Country).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Oldies; Doo Wop music",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.5850000000000001,
+      "evidence": "Selected 'Dirty Dancing: Original Soundtrack' over 'Animal' because its 'Oldies' and 'Doo Wop' genres feature live instrumentation, vocal harmonies, and a raw, organic sound more akin to classic rock roots, making it more palatable despite the pop label.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Post-Punk; Alternative Rock music (1980s era)",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "Selected 'The Best Of 1980-1990' over 'Actual Size' because U2's 1980s output embodies live band instrumentation, raw emotional energy, driving rhythms, and guitar-based rock with post-punk roots. This preference was reinforced by selecting 'Turn It On Again: The Hits' (Genesis rock compilation) which shares similar authentic, instrument-driven qualities with classic rock roots.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Glam Rock (particularly its theatrical/produced elements)",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Actual Size' (Classic Rock; Glam) because the 'Glam' component introduces theatricality and a more produced aesthetic that leans toward polished pop, which is less congruent with my documented preference for raw, organic sounds.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR) music",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.8,
+      "evidence": "Selected 'The Very Best Of Fleetwood Mac' over 'I Am Ready' because its classic rock/AOR categorization matches my documented preference for guitar-based rock, live band dynamics, and organic emotional energy. This preference was reinforced by selecting 'Turn It On Again: The Hits' which similarly features intricate live instrumentation and classic rock traditions without polished pop production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Today's Country (polished, radio-friendly production)",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "Rejected 'I Am Ready' (Country; Today's Country) because 'Today's Country' as a subgenre is known for its polished, radio-friendly production, often incorporating pop and rock influences in a highly produced way, aligning with the polished pop style I have previously rejected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Progressive/Pop-Rock compilations (well-curated, period-focused)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "Selected 'Turn It On Again: The Hits' over 'The Best of Village People' because Genesis's rock compilation embodies classic rock traditions with intricate live instrumentation, complex arrangements, and emotional depth, aligning with my preference for authentic, instrument-driven music while avoiding overly polished production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Disco (studio-engineered, dance-club oriented production)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "Rejected 'The Best of Village People' because Disco's studio-engineered beats, sequenced rhythms, and dance-club production prioritize polish and electronic elements over live band rawness, conflicting with my preference for organic sound and classic rock roots.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Adult Contemporary music",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered I did not enjoy 'Tapestry' as expected, indicating a potential dislike for its specific pop/adult contemporary style. This was confirmed when I rejected 'Animal' (Pop; Dance Pop) as too closely aligned with that disliked style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Southern Rock music",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.8,
+      "evidence": "After listening, I found I preferred 'La Futura' over 'Tapestry', suggesting a preference for classic/southern rock genres. This preference was reinforced by selecting 'The Very Best Of Fleetwood Mac' (Classic Rock; AOR) over 'I Am Ready' (Today's Country).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Oldies; Doo Wop music",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.5850000000000001,
+      "evidence": "Selected 'Dirty Dancing: Original Soundtrack' over 'Animal' because its 'Oldies' and 'Doo Wop' genres feature live instrumentation, vocal harmonies, and a raw, organic sound more akin to classic rock roots, making it more palatable despite the pop label.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Post-Punk; Alternative Rock music (1980s era)",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "Selected 'The Best Of 1980-1990' over 'Actual Size' because U2's 1980s output embodies live band instrumentation, raw emotional energy, driving rhythms, and guitar-based rock with post-punk roots. This preference was reinforced by selecting 'Turn It On Again: The Hits' (Genesis rock compilation) which shares similar authentic, instrument-driven qualities with classic rock roots.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Glam Rock (particularly its theatrical/produced elements)",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Actual Size' (Classic Rock; Glam) because the 'Glam' component introduces theatricality and a more produced aesthetic that leans toward polished pop, which is less congruent with my documented preference for raw, organic sounds.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR) music",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.8,
+      "evidence": "Selected 'The Very Best Of Fleetwood Mac' over 'I Am Ready' because its classic rock/AOR categorization matches my documented preference for guitar-based rock, live band dynamics, and organic emotional energy. This preference was reinforced by selecting 'Turn It On Again: The Hits' which similarly features intricate live instrumentation and classic rock traditions without polished pop production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Today's Country (polished, radio-friendly production)",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "Rejected 'I Am Ready' (Country; Today's Country) because 'Today's Country' as a subgenre is known for its polished, radio-friendly production, often incorporating pop and rock influences in a highly produced way, aligning with the polished pop style I have previously rejected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Progressive/Pop-Rock compilations (well-curated, period-focused)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "Selected 'Turn It On Again: The Hits' over 'The Best of Village People' because Genesis's rock compilation embodies classic rock traditions with intricate live instrumentation, complex arrangements, and emotional depth, aligning with my preference for authentic, instrument-driven music while avoiding overly polished production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Disco (studio-engineered, dance-club oriented production)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "Rejected 'The Best of Village People' because Disco's studio-engineered beats, sequenced rhythms, and dance-club production prioritize polish and electronic elements over live band rawness, conflicting with my preference for organic sound and classic rock roots.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Adult Contemporary music",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered I did not enjoy 'Tapestry' as expected, indicating a potential dislike for its specific pop/adult contemporary style. This was confirmed when I rejected 'Animal' (Pop; Dance Pop) as too closely aligned with that disliked style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Southern Rock music",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.8,
+      "evidence": "After listening, I found I preferred 'La Futura' over 'Tapestry', suggesting a preference for classic/southern rock genres. This preference was reinforced by selecting 'The Very Best Of Fleetwood Mac' (Classic Rock; AOR) over 'I Am Ready' (Today's Country).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Oldies; Doo Wop music",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.5850000000000001,
+      "evidence": "Selected 'Dirty Dancing: Original Soundtrack' over 'Animal' because its 'Oldies' and 'Doo Wop' genres feature live instrumentation, vocal harmonies, and a raw, organic sound more akin to classic rock roots, making it more palatable despite the pop label.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Post-Punk; Alternative Rock music (1980s era)",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "Selected 'The Best Of 1980-1990' over 'Actual Size' because U2's 1980s output embodies live band instrumentation, raw emotional energy, driving rhythms, and guitar-based rock with post-punk roots. This preference was reinforced by selecting 'Turn It On Again: The Hits' (Genesis rock compilation) which shares similar authentic, instrument-driven qualities with classic rock roots.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Glam Rock (particularly its theatrical/produced elements)",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Actual Size' (Classic Rock; Glam) because the 'Glam' component introduces theatricality and a more produced aesthetic that leans toward polished pop, which is less congruent with my documented preference for raw, organic sounds.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR) music",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.8,
+      "evidence": "Selected 'The Very Best Of Fleetwood Mac' over 'I Am Ready' because its classic rock/AOR categorization matches my documented preference for guitar-based rock, live band dynamics, and organic emotional energy. This preference was reinforced by selecting 'Turn It On Again: The Hits' which similarly features intricate live instrumentation and classic rock traditions without polished pop production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Today's Country (polished, radio-friendly production)",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "Rejected 'I Am Ready' (Country; Today's Country) because 'Today's Country' as a subgenre is known for its polished, radio-friendly production, often incorporating pop and rock influences in a highly produced way, aligning with the polished pop style I have previously rejected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Progressive/Pop-Rock compilations (well-curated, period-focused)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "Selected 'Turn It On Again: The Hits' over 'The Best of Village People' because Genesis's rock compilation embodies classic rock traditions with intricate live instrumentation, complex arrangements, and emotional depth, aligning with my preference for authentic, instrument-driven music while avoiding overly polished production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Disco (studio-engineered, dance-club oriented production)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "Rejected 'The Best of Village People' because Disco's studio-engineered beats, sequenced rhythms, and dance-club production prioritize polish and electronic elements over live band rawness, conflicting with my preference for organic sound and classic rock roots.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

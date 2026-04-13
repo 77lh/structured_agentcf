@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "classic rock studio albums",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.9,
+      "evidence": "Selected 'Journey - Departure' over Queen's compilation and 'Escape' over 'Together Through Life' because both Journey studio albums offer cohesive, immersive album experiences typical of classic rock/AOR, which aligns with CD listening preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "greatest hits compilations",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.85,
+      "evidence": "Rejected 'The Platinum Collection: Greatest Hits I II and III' due to its compilation nature lacking thematic unity compared to studio albums, despite Queen's legendary status. Also rejected 'The Very Best of Otis Redding' because it's a greatest hits collection from a different genre (soul) that lacks the cohesive album experience I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.95,
+      "evidence": "Chose 'Journey - Departure' specifically categorized as AOR, selected 'Escape' over another AOR candidate, and now selected Steve Perry's 'Street Talk' (explicitly categorized as 'Classic Rock; Album-Oriented Rock (AOR)'), demonstrating strong, consistent preference for full-album rock experiences with consistent musical themes from definitive AOR acts and their members.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Journey studio albums",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.81,
+      "evidence": "Selected both 'Journey - Departure' and 'Escape' over other candidates, and now 'Frontiers' over 'Wasting Light', demonstrating consistent preference for Journey's cohesive AOR studio albums from their classic era.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "classic era AOR (1970s-1980s)",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.92,
+      "evidence": "Chose Journey's 'Escape' (1981) over a later-career Bob Dylan AOR album, 'Frontiers' (1983) over modern alternative rock, Steve Perry's 'Street Talk' (1984) over traditional pop/Broadway, and now 'Vault: Def Leppard Greatest Hits' over Otis Redding's soul compilation, indicating clear preference for genre-defining AOR/hard rock works from the classic era (1970s-1980s) rather than later stylistic blends, modern alternatives, or other genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Journey's 'Frontiers' (1983)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "Selected 'Frontiers' over Foo Fighters' 'Wasting Light' because it's a cohesive studio album from Journey's classic AOR era, offering the immersive, thematically unified album experience I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Steve Perry's 'Street Talk' (1984)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "Selected 'Street Talk' over Barbra Streisand's album because it's a studio album from the classic AOR era (1984) by Journey's lead vocalist, featuring the same genre-defining AOR sound, thematic unity, and cohesive album experience I consistently favor.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "AOR studio albums by Journey members/solo projects",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.8,
+      "evidence": "Chose Steve Perry's 'Street Talk' (categorized as Classic Rock/AOR) despite not being a Journey band album, indicating my preference extends to solo works by definitive AOR artists that maintain the genre's classic era sound and cohesive album structure.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Def Leppard's AOR/hard rock sound",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.75,
+      "evidence": "Chose 'Vault: Def Leppard Greatest Hits' because Def Leppard is a definitive AOR/Hard Rock act from the classic era (1980s) that delivers the 'powerful, guitar-driven' sound I favor, even in compilation format when engineered to function like a cohesive album.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "classic rock studio albums",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.9,
+      "evidence": "Selected 'Journey - Departure' over Queen's compilation and 'Escape' over 'Together Through Life' because both Journey studio albums offer cohesive, immersive album experiences typical of classic rock/AOR, which aligns with CD listening preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "greatest hits compilations",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.85,
+      "evidence": "Rejected 'The Platinum Collection: Greatest Hits I II and III' due to its compilation nature lacking thematic unity compared to studio albums, despite Queen's legendary status. Also rejected 'The Very Best of Otis Redding' because it's a greatest hits collection from a different genre (soul) that lacks the cohesive album experience I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.95,
+      "evidence": "Chose 'Journey - Departure' specifically categorized as AOR, selected 'Escape' over another AOR candidate, and now selected Steve Perry's 'Street Talk' (explicitly categorized as 'Classic Rock; Album-Oriented Rock (AOR)'), demonstrating strong, consistent preference for full-album rock experiences with consistent musical themes from definitive AOR acts and their members.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Journey studio albums",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.81,
+      "evidence": "Selected both 'Journey - Departure' and 'Escape' over other candidates, and now 'Frontiers' over 'Wasting Light', demonstrating consistent preference for Journey's cohesive AOR studio albums from their classic era.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "classic era AOR (1970s-1980s)",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.92,
+      "evidence": "Chose Journey's 'Escape' (1981) over a later-career Bob Dylan AOR album, 'Frontiers' (1983) over modern alternative rock, Steve Perry's 'Street Talk' (1984) over traditional pop/Broadway, and now 'Vault: Def Leppard Greatest Hits' over Otis Redding's soul compilation, indicating clear preference for genre-defining AOR/hard rock works from the classic era (1970s-1980s) rather than later stylistic blends, modern alternatives, or other genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Journey's 'Frontiers' (1983)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "Selected 'Frontiers' over Foo Fighters' 'Wasting Light' because it's a cohesive studio album from Journey's classic AOR era, offering the immersive, thematically unified album experience I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Steve Perry's 'Street Talk' (1984)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "Selected 'Street Talk' over Barbra Streisand's album because it's a studio album from the classic AOR era (1984) by Journey's lead vocalist, featuring the same genre-defining AOR sound, thematic unity, and cohesive album experience I consistently favor.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "AOR studio albums by Journey members/solo projects",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.8,
+      "evidence": "Chose Steve Perry's 'Street Talk' (categorized as Classic Rock/AOR) despite not being a Journey band album, indicating my preference extends to solo works by definitive AOR artists that maintain the genre's classic era sound and cohesive album structure.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Def Leppard's AOR/hard rock sound",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.75,
+      "evidence": "Chose 'Vault: Def Leppard Greatest Hits' because Def Leppard is a definitive AOR/Hard Rock act from the classic era (1980s) that delivers the 'powerful, guitar-driven' sound I favor, even in compilation format when engineered to function like a cohesive album.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "classic rock studio albums",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.9,
+      "evidence": "Selected 'Journey - Departure' over Queen's compilation and 'Escape' over 'Together Through Life' because both Journey studio albums offer cohesive, immersive album experiences typical of classic rock/AOR, which aligns with CD listening preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "greatest hits compilations",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.85,
+      "evidence": "Rejected 'The Platinum Collection: Greatest Hits I II and III' due to its compilation nature lacking thematic unity compared to studio albums, despite Queen's legendary status. Also rejected 'The Very Best of Otis Redding' because it's a greatest hits collection from a different genre (soul) that lacks the cohesive album experience I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.95,
+      "evidence": "Chose 'Journey - Departure' specifically categorized as AOR, selected 'Escape' over another AOR candidate, and now selected Steve Perry's 'Street Talk' (explicitly categorized as 'Classic Rock; Album-Oriented Rock (AOR)'), demonstrating strong, consistent preference for full-album rock experiences with consistent musical themes from definitive AOR acts and their members.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Journey studio albums",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.81,
+      "evidence": "Selected both 'Journey - Departure' and 'Escape' over other candidates, and now 'Frontiers' over 'Wasting Light', demonstrating consistent preference for Journey's cohesive AOR studio albums from their classic era.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "classic era AOR (1970s-1980s)",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.92,
+      "evidence": "Chose Journey's 'Escape' (1981) over a later-career Bob Dylan AOR album, 'Frontiers' (1983) over modern alternative rock, Steve Perry's 'Street Talk' (1984) over traditional pop/Broadway, and now 'Vault: Def Leppard Greatest Hits' over Otis Redding's soul compilation, indicating clear preference for genre-defining AOR/hard rock works from the classic era (1970s-1980s) rather than later stylistic blends, modern alternatives, or other genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Journey's 'Frontiers' (1983)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "Selected 'Frontiers' over Foo Fighters' 'Wasting Light' because it's a cohesive studio album from Journey's classic AOR era, offering the immersive, thematically unified album experience I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Steve Perry's 'Street Talk' (1984)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "Selected 'Street Talk' over Barbra Streisand's album because it's a studio album from the classic AOR era (1984) by Journey's lead vocalist, featuring the same genre-defining AOR sound, thematic unity, and cohesive album experience I consistently favor.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "AOR studio albums by Journey members/solo projects",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.8,
+      "evidence": "Chose Steve Perry's 'Street Talk' (categorized as Classic Rock/AOR) despite not being a Journey band album, indicating my preference extends to solo works by definitive AOR artists that maintain the genre's classic era sound and cohesive album structure.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Def Leppard's AOR/hard rock sound",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.75,
+      "evidence": "Chose 'Vault: Def Leppard Greatest Hits' because Def Leppard is a definitive AOR/Hard Rock act from the classic era (1980s) that delivers the 'powerful, guitar-driven' sound I favor, even in compilation format when engineered to function like a cohesive album.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 19,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,335 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "clear identification of artist/album on CDs",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "Previously rejected CDs with ambiguous titles, but discovered that clear identification doesn't guarantee preferred listening experience (as with 'Hi Infidelity').",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "iconic/classic rock bands",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.85,
+      "evidence": "Selected Led Zeppelin for its established reputation and cultural significance as essential for CD collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "guitar-focused rock music",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.6400000000000001,
+      "evidence": "Chose Led Zeppelin categorized under 'Rock Guitarists; Guitar Gods' over Folk Rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) albums",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "After listening, discovered 'Hi Infidelity' by REO Speedwagon did not meet expectations despite its clear title and established reputation in Classic Rock/AOR genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "pop music with clear metadata structure",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.7,
+      "evidence": "Despite initially rejecting 'NEW KIDS ON THE BLOCK,The Block...' for its messy metadata format, the actual listening experience revealed enjoyable musical content in the Pop/Teen Pop genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "curated 'Greatest Hits' compilations with accurate genre labels",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.55,
+      "evidence": "Selected 'Greatest Hits' compilation over specific artist album because it explicitly promises culturally specific, accurate genre labeling (Classic Rock/AOR) and high-quality curated track selection, aligning with preference for reliable, essential collections. However, after listening to 'All-Time Greatest Hits' (Pop; Vocal Pop), discovered that not all greatest hits compilations guarantee satisfying listening experience despite clear labeling. Further confirmed by choosing 'NOW That's What I Call Music, Vol. 55' over a modern country compilation, recognizing that established compilation series with time-specific hit curation (NOW series) provide more reliable satisfaction than broad 'greatest hits' claims.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "broad pop/alternative albums without established cultural significance",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Grace Potter & The Nocturnals' (Pop/Adult Alternative) not for musical content but because it lacks the established cultural significance and curated reliability preferred in a CD collection, despite clear metadata.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "niche world music albums with artistic cohesion",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "After rejecting a niche world music album in favor of 'All-Time Greatest Hits' compilation, discovered the compilation was unsatisfying while realizing the world music album's focus on deep cultural discovery and immersive listening journey might have provided more rewarding experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "immediate hit satisfaction from compilations",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.48,
+      "evidence": "Chose 'All-Time Greatest Hits' (Pop; Vocal Pop) expecting guaranteed hit satisfaction based on clear genre labeling and compilation format, but actual listening experience revealed this expectation was not met, suggesting compilation format alone doesn't ensure satisfaction.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "time-specific, brand-recognized compilation series (e.g., NOW series)",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "Chose 'NOW That's What I Call Music, Vol. 55' over a modern country compilation because the NOW series offers clear 'Pop' labeling, established reputation for curating contemporaneous chart-topping hits, and avoids vague 'all-time' promises that previously led to disappointment. The actual listening experience confirmed this choice was correct, demonstrating that compilation series with specific volume-based, time-capsule formats provide more reliable hit satisfaction than genre-blended compilations without established curation pedigree.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m12",
+      "entity_or_aspect": "compilations with established brand reputation for hit curation",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.7,
+      "evidence": "Selected 'NOW That's What I Call Music, Vol. 55' because its long-running series format prioritizes reliable curation of actual, culturally relevant hits at time of release. This preference emerged from learning that compilation format alone doesn't ensure satisfaction, and that established brands with proven track records (like NOW series) are more dependable than compilations making broad stylistic promises without curation pedigree.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "clear identification of artist/album on CDs",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "Previously rejected CDs with ambiguous titles, but discovered that clear identification doesn't guarantee preferred listening experience (as with 'Hi Infidelity').",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "iconic/classic rock bands",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.85,
+      "evidence": "Selected Led Zeppelin for its established reputation and cultural significance as essential for CD collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "guitar-focused rock music",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.6400000000000001,
+      "evidence": "Chose Led Zeppelin categorized under 'Rock Guitarists; Guitar Gods' over Folk Rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) albums",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "After listening, discovered 'Hi Infidelity' by REO Speedwagon did not meet expectations despite its clear title and established reputation in Classic Rock/AOR genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "pop music with clear metadata structure",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.7,
+      "evidence": "Despite initially rejecting 'NEW KIDS ON THE BLOCK,The Block...' for its messy metadata format, the actual listening experience revealed enjoyable musical content in the Pop/Teen Pop genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "curated 'Greatest Hits' compilations with accurate genre labels",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.55,
+      "evidence": "Selected 'Greatest Hits' compilation over specific artist album because it explicitly promises culturally specific, accurate genre labeling (Classic Rock/AOR) and high-quality curated track selection, aligning with preference for reliable, essential collections. However, after listening to 'All-Time Greatest Hits' (Pop; Vocal Pop), discovered that not all greatest hits compilations guarantee satisfying listening experience despite clear labeling. Further confirmed by choosing 'NOW That's What I Call Music, Vol. 55' over a modern country compilation, recognizing that established compilation series with time-specific hit curation (NOW series) provide more reliable satisfaction than broad 'greatest hits' claims.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "broad pop/alternative albums without established cultural significance",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Grace Potter & The Nocturnals' (Pop/Adult Alternative) not for musical content but because it lacks the established cultural significance and curated reliability preferred in a CD collection, despite clear metadata.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "niche world music albums with artistic cohesion",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "After rejecting a niche world music album in favor of 'All-Time Greatest Hits' compilation, discovered the compilation was unsatisfying while realizing the world music album's focus on deep cultural discovery and immersive listening journey might have provided more rewarding experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "immediate hit satisfaction from compilations",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.48,
+      "evidence": "Chose 'All-Time Greatest Hits' (Pop; Vocal Pop) expecting guaranteed hit satisfaction based on clear genre labeling and compilation format, but actual listening experience revealed this expectation was not met, suggesting compilation format alone doesn't ensure satisfaction.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "time-specific, brand-recognized compilation series (e.g., NOW series)",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "Chose 'NOW That's What I Call Music, Vol. 55' over a modern country compilation because the NOW series offers clear 'Pop' labeling, established reputation for curating contemporaneous chart-topping hits, and avoids vague 'all-time' promises that previously led to disappointment. The actual listening experience confirmed this choice was correct, demonstrating that compilation series with specific volume-based, time-capsule formats provide more reliable hit satisfaction than genre-blended compilations without established curation pedigree.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m12",
+      "entity_or_aspect": "compilations with established brand reputation for hit curation",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.7,
+      "evidence": "Selected 'NOW That's What I Call Music, Vol. 55' because its long-running series format prioritizes reliable curation of actual, culturally relevant hits at time of release. This preference emerged from learning that compilation format alone doesn't ensure satisfaction, and that established brands with proven track records (like NOW series) are more dependable than compilations making broad stylistic promises without curation pedigree.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "clear identification of artist/album on CDs",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "Previously rejected CDs with ambiguous titles, but discovered that clear identification doesn't guarantee preferred listening experience (as with 'Hi Infidelity').",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "iconic/classic rock bands",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.85,
+      "evidence": "Selected Led Zeppelin for its established reputation and cultural significance as essential for CD collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "guitar-focused rock music",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.6400000000000001,
+      "evidence": "Chose Led Zeppelin categorized under 'Rock Guitarists; Guitar Gods' over Folk Rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) albums",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "After listening, discovered 'Hi Infidelity' by REO Speedwagon did not meet expectations despite its clear title and established reputation in Classic Rock/AOR genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "pop music with clear metadata structure",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.7,
+      "evidence": "Despite initially rejecting 'NEW KIDS ON THE BLOCK,The Block...' for its messy metadata format, the actual listening experience revealed enjoyable musical content in the Pop/Teen Pop genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "curated 'Greatest Hits' compilations with accurate genre labels",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.55,
+      "evidence": "Selected 'Greatest Hits' compilation over specific artist album because it explicitly promises culturally specific, accurate genre labeling (Classic Rock/AOR) and high-quality curated track selection, aligning with preference for reliable, essential collections. However, after listening to 'All-Time Greatest Hits' (Pop; Vocal Pop), discovered that not all greatest hits compilations guarantee satisfying listening experience despite clear labeling. Further confirmed by choosing 'NOW That's What I Call Music, Vol. 55' over a modern country compilation, recognizing that established compilation series with time-specific hit curation (NOW series) provide more reliable satisfaction than broad 'greatest hits' claims.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "broad pop/alternative albums without established cultural significance",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Grace Potter & The Nocturnals' (Pop/Adult Alternative) not for musical content but because it lacks the established cultural significance and curated reliability preferred in a CD collection, despite clear metadata.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "niche world music albums with artistic cohesion",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "After rejecting a niche world music album in favor of 'All-Time Greatest Hits' compilation, discovered the compilation was unsatisfying while realizing the world music album's focus on deep cultural discovery and immersive listening journey might have provided more rewarding experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "immediate hit satisfaction from compilations",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.48,
+      "evidence": "Chose 'All-Time Greatest Hits' (Pop; Vocal Pop) expecting guaranteed hit satisfaction based on clear genre labeling and compilation format, but actual listening experience revealed this expectation was not met, suggesting compilation format alone doesn't ensure satisfaction.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "time-specific, brand-recognized compilation series (e.g., NOW series)",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "Chose 'NOW That's What I Call Music, Vol. 55' over a modern country compilation because the NOW series offers clear 'Pop' labeling, established reputation for curating contemporaneous chart-topping hits, and avoids vague 'all-time' promises that previously led to disappointment. The actual listening experience confirmed this choice was correct, demonstrating that compilation series with specific volume-based, time-capsule formats provide more reliable hit satisfaction than genre-blended compilations without established curation pedigree.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m12",
+      "entity_or_aspect": "compilations with established brand reputation for hit curation",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.7,
+      "evidence": "Selected 'NOW That's What I Call Music, Vol. 55' because its long-running series format prioritizes reliable curation of actual, culturally relevant hits at time of release. This preference emerged from learning that compilation format alone doesn't ensure satisfaction, and that established brands with proven track records (like NOW series) are more dependable than compilations making broad stylistic promises without curation pedigree.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 17,
+  "memory_id_counter": 12,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.8,
+      "evidence": "Selected 'Havin' a Party' over 'Goodies' because AOR aligns with valuing cohesive album listening experiences, which suits CD enthusiasm.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Southern Rock",
+      "attitude": "neutral",
+      "timestamp": 11,
+      "confidence": 0.4,
+      "evidence": "Rejected 'Goodies' not due to dislike, but because Southern Rock is a more specialized subgenre; however, my incorrect rejection of Del Amitri and subsequent selection of '...And Justice For All' (a specialized Metal album) confirms I have overestimated my aversion to specialized genres when they provide cohesive album experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Greatest hits compilations from rock bands",
+      "attitude": "neutral",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "Selected 'Vault: Def Leppard Greatest Hits' because greatest hits compilations from such bands are often curated for a flowing, high-energy listening session, which suits CD enjoyment and aligns with my appreciation for cohesive album experiences. However, my incorrect rejection of 'From Fear to Eternity: The Best of 1990-2010' suggests I may have overestimated the cohesiveness of such compilations or underestimated their ability to provide satisfying album experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Traditional country/Nashville Sound",
+      "attitude": "neutral",
+      "timestamp": 12,
+      "confidence": 0.5,
+      "evidence": "Rejected classic country compilation not because it is inferior, but because it represents a different, more traditional niche; my selection of '...And Justice For All' over a traditional pop Christmas album reinforces that I consistently reject traditional/compilation-style niches in favor of cohesive, high-energy album experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "World Music/British Isles compilations",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "After listening, discovered 'Hatful of Rain: Best of Del Amitri' provided a cohesive, enjoyable CD listening experience despite its World Music categorization, indicating my previous assumption about niche regional compilations was incorrect.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Soft Rock/Adult Contemporary",
+      "attitude": "neutral",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "While 'Christopher Cross' was initially selected, the actual listening experience revealed it may not align as strongly with my preferences for cohesive album experiences as anticipated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Metal albums with complex structures and thematic unity",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.8,
+      "evidence": "Selected '...And Justice For All' over 'The Andy Williams Christmas Album' because it offers a cohesive, high-energy album experience with intricate musicianship and thematic depth, aligning with my preference for immersive CD listening sessions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Seasonal/traditional pop compilations",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.5249999999999999,
+      "evidence": "Rejected 'The Andy Williams Christmas Album' because such seasonal compilations typically function as collections of familiar singles rather than deliberately sequenced, cohesive listening journeys, lacking the sustained energy and thematic depth I prefer for CD listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Iron Maiden compilations spanning specific eras",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered 'From Fear to Eternity: The Best of 1990-2010' provided a cohesive, high-energy listening experience despite being a compilation, indicating that well-curated retrospective collections from specific eras of a band's career can offer thematic unity and satisfying album flow.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.8,
+      "evidence": "Selected 'Havin' a Party' over 'Goodies' because AOR aligns with valuing cohesive album listening experiences, which suits CD enthusiasm.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Southern Rock",
+      "attitude": "neutral",
+      "timestamp": 11,
+      "confidence": 0.4,
+      "evidence": "Rejected 'Goodies' not due to dislike, but because Southern Rock is a more specialized subgenre; however, my incorrect rejection of Del Amitri and subsequent selection of '...And Justice For All' (a specialized Metal album) confirms I have overestimated my aversion to specialized genres when they provide cohesive album experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Greatest hits compilations from rock bands",
+      "attitude": "neutral",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "Selected 'Vault: Def Leppard Greatest Hits' because greatest hits compilations from such bands are often curated for a flowing, high-energy listening session, which suits CD enjoyment and aligns with my appreciation for cohesive album experiences. However, my incorrect rejection of 'From Fear to Eternity: The Best of 1990-2010' suggests I may have overestimated the cohesiveness of such compilations or underestimated their ability to provide satisfying album experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Traditional country/Nashville Sound",
+      "attitude": "neutral",
+      "timestamp": 12,
+      "confidence": 0.5,
+      "evidence": "Rejected classic country compilation not because it is inferior, but because it represents a different, more traditional niche; my selection of '...And Justice For All' over a traditional pop Christmas album reinforces that I consistently reject traditional/compilation-style niches in favor of cohesive, high-energy album experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "World Music/British Isles compilations",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "After listening, discovered 'Hatful of Rain: Best of Del Amitri' provided a cohesive, enjoyable CD listening experience despite its World Music categorization, indicating my previous assumption about niche regional compilations was incorrect.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Soft Rock/Adult Contemporary",
+      "attitude": "neutral",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "While 'Christopher Cross' was initially selected, the actual listening experience revealed it may not align as strongly with my preferences for cohesive album experiences as anticipated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Metal albums with complex structures and thematic unity",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.8,
+      "evidence": "Selected '...And Justice For All' over 'The Andy Williams Christmas Album' because it offers a cohesive, high-energy album experience with intricate musicianship and thematic depth, aligning with my preference for immersive CD listening sessions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Seasonal/traditional pop compilations",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.5249999999999999,
+      "evidence": "Rejected 'The Andy Williams Christmas Album' because such seasonal compilations typically function as collections of familiar singles rather than deliberately sequenced, cohesive listening journeys, lacking the sustained energy and thematic depth I prefer for CD listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Iron Maiden compilations spanning specific eras",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered 'From Fear to Eternity: The Best of 1990-2010' provided a cohesive, high-energy listening experience despite being a compilation, indicating that well-curated retrospective collections from specific eras of a band's career can offer thematic unity and satisfying album flow.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.8,
+      "evidence": "Selected 'Havin' a Party' over 'Goodies' because AOR aligns with valuing cohesive album listening experiences, which suits CD enthusiasm.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Southern Rock",
+      "attitude": "neutral",
+      "timestamp": 11,
+      "confidence": 0.4,
+      "evidence": "Rejected 'Goodies' not due to dislike, but because Southern Rock is a more specialized subgenre; however, my incorrect rejection of Del Amitri and subsequent selection of '...And Justice For All' (a specialized Metal album) confirms I have overestimated my aversion to specialized genres when they provide cohesive album experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Greatest hits compilations from rock bands",
+      "attitude": "neutral",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "Selected 'Vault: Def Leppard Greatest Hits' because greatest hits compilations from such bands are often curated for a flowing, high-energy listening session, which suits CD enjoyment and aligns with my appreciation for cohesive album experiences. However, my incorrect rejection of 'From Fear to Eternity: The Best of 1990-2010' suggests I may have overestimated the cohesiveness of such compilations or underestimated their ability to provide satisfying album experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Traditional country/Nashville Sound",
+      "attitude": "neutral",
+      "timestamp": 12,
+      "confidence": 0.5,
+      "evidence": "Rejected classic country compilation not because it is inferior, but because it represents a different, more traditional niche; my selection of '...And Justice For All' over a traditional pop Christmas album reinforces that I consistently reject traditional/compilation-style niches in favor of cohesive, high-energy album experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "World Music/British Isles compilations",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "After listening, discovered 'Hatful of Rain: Best of Del Amitri' provided a cohesive, enjoyable CD listening experience despite its World Music categorization, indicating my previous assumption about niche regional compilations was incorrect.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Soft Rock/Adult Contemporary",
+      "attitude": "neutral",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "While 'Christopher Cross' was initially selected, the actual listening experience revealed it may not align as strongly with my preferences for cohesive album experiences as anticipated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Metal albums with complex structures and thematic unity",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.8,
+      "evidence": "Selected '...And Justice For All' over 'The Andy Williams Christmas Album' because it offers a cohesive, high-energy album experience with intricate musicianship and thematic depth, aligning with my preference for immersive CD listening sessions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Seasonal/traditional pop compilations",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.5249999999999999,
+      "evidence": "Rejected 'The Andy Williams Christmas Album' because such seasonal compilations typically function as collections of familiar singles rather than deliberately sequenced, cohesive listening journeys, lacking the sustained energy and thematic depth I prefer for CD listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Iron Maiden compilations spanning specific eras",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered 'From Fear to Eternity: The Best of 1990-2010' provided a cohesive, high-energy listening experience despite being a compilation, indicating that well-curated retrospective collections from specific eras of a band's career can offer thematic unity and satisfying album flow.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 16,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

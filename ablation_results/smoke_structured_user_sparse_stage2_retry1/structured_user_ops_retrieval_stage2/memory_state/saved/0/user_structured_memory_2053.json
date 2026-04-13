@@ -1,0 +1,335 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Def Leppard",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "After listening to 'Vault: Def Leppard Greatest Hits', I discovered my choice was wrong, indicating a dislike for their music. This was reinforced when I incorrectly chose 'The Traveling Wilburys Collection' expecting to prefer softer styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.15,
+      "evidence": "The initial assumption about disliking Alternative Rock was incorrect; after enjoying 'Dodge and Burn', this genre appears acceptable.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Adult Contemporary",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.85,
+      "evidence": "After listening to 'The Traveling Wilburys Collection' and rejecting Rick Springfield's oldies/bubblegum pop, I confirmed dislike for Adult Contemporary and similar nostalgic, mellow pop styles. This was reinforced when rejecting a candidate CD described as having 'polished, melodic pop production with strong vocal hooks and contemporary sensibility'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "The Traveling Wilburys",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.7,
+      "evidence": "After listening to 'The Traveling Wilburys Collection', I discovered my choice was wrong, indicating a dislike for their music despite its softer, folk-influenced style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Dodge and Burn",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Dodge and Burn' (categorized as 'Alternative Rock'), I confirmed my choice was correct, indicating a preference for this style over classic rock/pop blends.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "NOW Classic Rock",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "Rejected 'NOW Classic Rock' based on my previous dislikes of classic rock (Def Leppard) and pop (The Traveling Wilburys), and confirmed this aversion after comparison.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "Based on disliking Def Leppard (classic rock staple) and rejecting 'NOW Classic Rock', I dislike classic rock styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Unbreakable",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Unbreakable' (categorized as 'Pop'), I confirmed my choice was correct, indicating a preference for this straightforward pop style over nostalgic/oldies pop blends. However, this preference does not extend to polished, melodic pop production with strong vocal hooks and contemporary sensibility, which I rejected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Rick Springfield",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Playlist: The Very Best of Rick Springfield Eco-Friendly' based on its 'Pop; Oldies; Bubblegum' categorization aligning with previously disliked softer pop styles like The Traveling Wilburys.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "polished melodic pop production with strong vocal hooks and contemporary sensibility",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Rejected candidate CD described as having 'polished, melodic pop production with strong vocal hooks and contemporary sensibility' after comparing it to '25' (Rock), confirming aversion to this accessible, well-crafted pop style that aligns with previously disliked Adult Contemporary and bubblegum pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m12",
+      "entity_or_aspect": "25 (Rock)",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.7,
+      "evidence": "Chose '25' (categorized as 'Rock') over polished melodic pop candidate, confirming preference for rock over polished, accessible pop styles that resemble Adult Contemporary or bubblegum pop.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Def Leppard",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "After listening to 'Vault: Def Leppard Greatest Hits', I discovered my choice was wrong, indicating a dislike for their music. This was reinforced when I incorrectly chose 'The Traveling Wilburys Collection' expecting to prefer softer styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.15,
+      "evidence": "The initial assumption about disliking Alternative Rock was incorrect; after enjoying 'Dodge and Burn', this genre appears acceptable.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Adult Contemporary",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.85,
+      "evidence": "After listening to 'The Traveling Wilburys Collection' and rejecting Rick Springfield's oldies/bubblegum pop, I confirmed dislike for Adult Contemporary and similar nostalgic, mellow pop styles. This was reinforced when rejecting a candidate CD described as having 'polished, melodic pop production with strong vocal hooks and contemporary sensibility'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "The Traveling Wilburys",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.7,
+      "evidence": "After listening to 'The Traveling Wilburys Collection', I discovered my choice was wrong, indicating a dislike for their music despite its softer, folk-influenced style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Dodge and Burn",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Dodge and Burn' (categorized as 'Alternative Rock'), I confirmed my choice was correct, indicating a preference for this style over classic rock/pop blends.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "NOW Classic Rock",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "Rejected 'NOW Classic Rock' based on my previous dislikes of classic rock (Def Leppard) and pop (The Traveling Wilburys), and confirmed this aversion after comparison.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "Based on disliking Def Leppard (classic rock staple) and rejecting 'NOW Classic Rock', I dislike classic rock styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Unbreakable",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Unbreakable' (categorized as 'Pop'), I confirmed my choice was correct, indicating a preference for this straightforward pop style over nostalgic/oldies pop blends. However, this preference does not extend to polished, melodic pop production with strong vocal hooks and contemporary sensibility, which I rejected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Rick Springfield",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Playlist: The Very Best of Rick Springfield Eco-Friendly' based on its 'Pop; Oldies; Bubblegum' categorization aligning with previously disliked softer pop styles like The Traveling Wilburys.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "polished melodic pop production with strong vocal hooks and contemporary sensibility",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Rejected candidate CD described as having 'polished, melodic pop production with strong vocal hooks and contemporary sensibility' after comparing it to '25' (Rock), confirming aversion to this accessible, well-crafted pop style that aligns with previously disliked Adult Contemporary and bubblegum pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m12",
+      "entity_or_aspect": "25 (Rock)",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.7,
+      "evidence": "Chose '25' (categorized as 'Rock') over polished melodic pop candidate, confirming preference for rock over polished, accessible pop styles that resemble Adult Contemporary or bubblegum pop.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Def Leppard",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "After listening to 'Vault: Def Leppard Greatest Hits', I discovered my choice was wrong, indicating a dislike for their music. This was reinforced when I incorrectly chose 'The Traveling Wilburys Collection' expecting to prefer softer styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.15,
+      "evidence": "The initial assumption about disliking Alternative Rock was incorrect; after enjoying 'Dodge and Burn', this genre appears acceptable.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Adult Contemporary",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.85,
+      "evidence": "After listening to 'The Traveling Wilburys Collection' and rejecting Rick Springfield's oldies/bubblegum pop, I confirmed dislike for Adult Contemporary and similar nostalgic, mellow pop styles. This was reinforced when rejecting a candidate CD described as having 'polished, melodic pop production with strong vocal hooks and contemporary sensibility'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "The Traveling Wilburys",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.7,
+      "evidence": "After listening to 'The Traveling Wilburys Collection', I discovered my choice was wrong, indicating a dislike for their music despite its softer, folk-influenced style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Dodge and Burn",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Dodge and Burn' (categorized as 'Alternative Rock'), I confirmed my choice was correct, indicating a preference for this style over classic rock/pop blends.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "NOW Classic Rock",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "Rejected 'NOW Classic Rock' based on my previous dislikes of classic rock (Def Leppard) and pop (The Traveling Wilburys), and confirmed this aversion after comparison.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "Based on disliking Def Leppard (classic rock staple) and rejecting 'NOW Classic Rock', I dislike classic rock styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Unbreakable",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Unbreakable' (categorized as 'Pop'), I confirmed my choice was correct, indicating a preference for this straightforward pop style over nostalgic/oldies pop blends. However, this preference does not extend to polished, melodic pop production with strong vocal hooks and contemporary sensibility, which I rejected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Rick Springfield",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Playlist: The Very Best of Rick Springfield Eco-Friendly' based on its 'Pop; Oldies; Bubblegum' categorization aligning with previously disliked softer pop styles like The Traveling Wilburys.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "polished melodic pop production with strong vocal hooks and contemporary sensibility",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Rejected candidate CD described as having 'polished, melodic pop production with strong vocal hooks and contemporary sensibility' after comparing it to '25' (Rock), confirming aversion to this accessible, well-crafted pop style that aligns with previously disliked Adult Contemporary and bubblegum pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m12",
+      "entity_or_aspect": "25 (Rock)",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.7,
+      "evidence": "Chose '25' (categorized as 'Rock') over polished melodic pop candidate, confirming preference for rock over polished, accessible pop styles that resemble Adult Contemporary or bubblegum pop.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 19,
+  "memory_id_counter": 12,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.85,
+      "evidence": "After listening to 'The Very Best Of Fleetwood Mac', I discovered my choice was wrong despite its broad cultural impact. This pattern repeated with 'Abbey Road', confirming my tendency to overvalue albums with broad recognition.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "My pattern of misjudging niche works (like 'Canciones De Mi Padre') was confirmed again by wrongly rejecting 'First Night', but my preference for Pop/Adult Contemporary is now tempered by a new error with theatrical music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.52,
+      "evidence": "After listening to 'Abbey Road', I discovered my choice was wrong despite its artistic ambition and cultural significance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music; Europe; Continental Europe; Spain",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.15,
+      "evidence": "After rejecting 'Guitar Passion' based on its niche categorization, I discovered this was another misjudgment similar to my initial rejection of Linda Ronstadt's Spanish-language album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Albums initially perceived as conventional",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "After selecting a pop/adult contemporary album I initially dismissed as conventional, I discovered its direct emotional resonance and melodic accessibility offered a rewarding experience, confirming I should look beyond surface labels of 'conventionality'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Musical Theatre; Show Tunes",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Phantom of the Opera', I discovered my choice was wrong despite its dramatic narrative and emotional variety, confirming my tendency to be misled by theatrical sweep when overcorrecting for other biases.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "After rejecting 'First Night' based on its categorization as Pop/Oldies/Traditional Pop, I discovered this was another misjudgment, as its accessible, genre-rooted style likely offered the direct emotional resonance I have previously appreciated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Classic Rock/Album-Oriented Rock with direct emotional delivery and melodic accessibility",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "After selecting 'Greatest Hits by Pat Benatar' over 'No Lookin Back', I discovered its powerful vocals, anthemic melodies, and direct emotional delivery aligned with the 'direct emotional resonance' and 'melodic accessibility' I found rewarding in previous experiences with pop/adult contemporary music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Music with straightforward emotional engagement and tunefulness",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.8,
+      "evidence": "My positive experiences with pop/adult contemporary albums initially perceived as conventional, and now with Pat Benatar's Greatest Hits, confirm I value music that offers direct emotional resonance and melodic accessibility regardless of genre labels.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.85,
+      "evidence": "After listening to 'The Very Best Of Fleetwood Mac', I discovered my choice was wrong despite its broad cultural impact. This pattern repeated with 'Abbey Road', confirming my tendency to overvalue albums with broad recognition.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "My pattern of misjudging niche works (like 'Canciones De Mi Padre') was confirmed again by wrongly rejecting 'First Night', but my preference for Pop/Adult Contemporary is now tempered by a new error with theatrical music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.52,
+      "evidence": "After listening to 'Abbey Road', I discovered my choice was wrong despite its artistic ambition and cultural significance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music; Europe; Continental Europe; Spain",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.15,
+      "evidence": "After rejecting 'Guitar Passion' based on its niche categorization, I discovered this was another misjudgment similar to my initial rejection of Linda Ronstadt's Spanish-language album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Albums initially perceived as conventional",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "After selecting a pop/adult contemporary album I initially dismissed as conventional, I discovered its direct emotional resonance and melodic accessibility offered a rewarding experience, confirming I should look beyond surface labels of 'conventionality'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Musical Theatre; Show Tunes",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Phantom of the Opera', I discovered my choice was wrong despite its dramatic narrative and emotional variety, confirming my tendency to be misled by theatrical sweep when overcorrecting for other biases.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "After rejecting 'First Night' based on its categorization as Pop/Oldies/Traditional Pop, I discovered this was another misjudgment, as its accessible, genre-rooted style likely offered the direct emotional resonance I have previously appreciated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Classic Rock/Album-Oriented Rock with direct emotional delivery and melodic accessibility",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "After selecting 'Greatest Hits by Pat Benatar' over 'No Lookin Back', I discovered its powerful vocals, anthemic melodies, and direct emotional delivery aligned with the 'direct emotional resonance' and 'melodic accessibility' I found rewarding in previous experiences with pop/adult contemporary music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Music with straightforward emotional engagement and tunefulness",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.8,
+      "evidence": "My positive experiences with pop/adult contemporary albums initially perceived as conventional, and now with Pat Benatar's Greatest Hits, confirm I value music that offers direct emotional resonance and melodic accessibility regardless of genre labels.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.85,
+      "evidence": "After listening to 'The Very Best Of Fleetwood Mac', I discovered my choice was wrong despite its broad cultural impact. This pattern repeated with 'Abbey Road', confirming my tendency to overvalue albums with broad recognition.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "My pattern of misjudging niche works (like 'Canciones De Mi Padre') was confirmed again by wrongly rejecting 'First Night', but my preference for Pop/Adult Contemporary is now tempered by a new error with theatrical music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.52,
+      "evidence": "After listening to 'Abbey Road', I discovered my choice was wrong despite its artistic ambition and cultural significance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music; Europe; Continental Europe; Spain",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.15,
+      "evidence": "After rejecting 'Guitar Passion' based on its niche categorization, I discovered this was another misjudgment similar to my initial rejection of Linda Ronstadt's Spanish-language album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Albums initially perceived as conventional",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "After selecting a pop/adult contemporary album I initially dismissed as conventional, I discovered its direct emotional resonance and melodic accessibility offered a rewarding experience, confirming I should look beyond surface labels of 'conventionality'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Musical Theatre; Show Tunes",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Phantom of the Opera', I discovered my choice was wrong despite its dramatic narrative and emotional variety, confirming my tendency to be misled by theatrical sweep when overcorrecting for other biases.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "After rejecting 'First Night' based on its categorization as Pop/Oldies/Traditional Pop, I discovered this was another misjudgment, as its accessible, genre-rooted style likely offered the direct emotional resonance I have previously appreciated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Classic Rock/Album-Oriented Rock with direct emotional delivery and melodic accessibility",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "After selecting 'Greatest Hits by Pat Benatar' over 'No Lookin Back', I discovered its powerful vocals, anthemic melodies, and direct emotional delivery aligned with the 'direct emotional resonance' and 'melodic accessibility' I found rewarding in previous experiences with pop/adult contemporary music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Music with straightforward emotional engagement and tunefulness",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.8,
+      "evidence": "My positive experiences with pop/adult contemporary albums initially perceived as conventional, and now with Pat Benatar's Greatest Hits, confirm I value music that offers direct emotional resonance and melodic accessibility regardless of genre labels.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 17,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

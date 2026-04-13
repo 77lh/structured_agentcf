@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock, Hardcore & Punk, Punk genres",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "Selected 'Place in the Sun' (Alternative Rock; Hardcore & Punk; Punk) over 'Country Sunshine: Rca Hit Singles 1963 - 1974' (Country; Today's Country) based on broader cultural resonance and dynamic musical movements, and confirmed preference by selecting 'Coil' (Adult Alternative) over nostalgic pop compilation. However, after listening, discovered 'Place in the Sun' was not the better choice compared to 'Too High to Die' (Alternative Rock; Hardcore & Punk; American Punk).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country; Today's Country genres",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Country Sunshine: Rca Hit Singles 1963 - 1974' due to its narrower appeal and less pervasive cultural impact in mainstream music discourse compared to punk/alternative rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Adult Alternative genre",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "Selected 'Coil' (Pop; Adult Alternative) over a 70s/80s Pop compilation because Adult Alternative incorporates alternative rock elements and artistic innovation aligning with broader cultural resonance; further confirmed by rejecting Adult Contemporary pop in favor of American Alternative rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "classic pop/soft rock compilations from 70s/80s",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.5850000000000001,
+      "evidence": "Rejected a 70s/80s Pop compilation with explicit content due to its softer, less edge-driven sound, lack of guitar-driven edge, and likely narrower appeal to nostalgic pop enthusiasts rather than fans of punk/alternative's cultural impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Alternative Rock; American Alternative genres",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.765,
+      "evidence": "Selected 'Deluxe' (Alternative Rock; American Alternative) over 'In This Skin' (Pop; Adult Contemporary) because American alternative carries guitar-driven textures, counter-cultural ethos, and dynamic musical movements that match my preference for edge and cultural relevance; further confirmed by selecting 'Dragline' (Alternative Rock; American Alternative) over 'Ultimate Santana' (Blues/Electric Blues compilation) due to its gritty, guitar-driven sound and alternative cultural resonance over accessible crossover material.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Adult Contemporary genres",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "Rejected 'In This Skin' (Pop; Adult Contemporary) due to its polished, melodic, emotionally accessible style lacking raw energy, subcultural resonance, and instrumental aggression\u2014similar to previously rejected softer pop compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Blues/Electric Blues compilations with pop sensibility and crossover appeal",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Ultimate Santana' (Blues/Electric Blues compilation) despite its stylistic diversity because it aligns with accessible, crossover-friendly listening similar to previously rejected softer pop compilations, lacking the punk/alternative edge and cultural resonance I prefer.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "American Punk subgenre within Hardcore & Punk",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "After listening to both 'Place in the Sun' and 'Too High to Die', discovered that 'Too High to Die' (Alternative Rock; Hardcore & Punk; American Punk) better matched my preferences for raw energy, guitar-driven textures, and cultural resonance than expected based on initial description.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock, Hardcore & Punk, Punk genres",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "Selected 'Place in the Sun' (Alternative Rock; Hardcore & Punk; Punk) over 'Country Sunshine: Rca Hit Singles 1963 - 1974' (Country; Today's Country) based on broader cultural resonance and dynamic musical movements, and confirmed preference by selecting 'Coil' (Adult Alternative) over nostalgic pop compilation. However, after listening, discovered 'Place in the Sun' was not the better choice compared to 'Too High to Die' (Alternative Rock; Hardcore & Punk; American Punk).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country; Today's Country genres",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Country Sunshine: Rca Hit Singles 1963 - 1974' due to its narrower appeal and less pervasive cultural impact in mainstream music discourse compared to punk/alternative rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Adult Alternative genre",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "Selected 'Coil' (Pop; Adult Alternative) over a 70s/80s Pop compilation because Adult Alternative incorporates alternative rock elements and artistic innovation aligning with broader cultural resonance; further confirmed by rejecting Adult Contemporary pop in favor of American Alternative rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "classic pop/soft rock compilations from 70s/80s",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.5850000000000001,
+      "evidence": "Rejected a 70s/80s Pop compilation with explicit content due to its softer, less edge-driven sound, lack of guitar-driven edge, and likely narrower appeal to nostalgic pop enthusiasts rather than fans of punk/alternative's cultural impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Alternative Rock; American Alternative genres",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.765,
+      "evidence": "Selected 'Deluxe' (Alternative Rock; American Alternative) over 'In This Skin' (Pop; Adult Contemporary) because American alternative carries guitar-driven textures, counter-cultural ethos, and dynamic musical movements that match my preference for edge and cultural relevance; further confirmed by selecting 'Dragline' (Alternative Rock; American Alternative) over 'Ultimate Santana' (Blues/Electric Blues compilation) due to its gritty, guitar-driven sound and alternative cultural resonance over accessible crossover material.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Adult Contemporary genres",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "Rejected 'In This Skin' (Pop; Adult Contemporary) due to its polished, melodic, emotionally accessible style lacking raw energy, subcultural resonance, and instrumental aggression\u2014similar to previously rejected softer pop compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Blues/Electric Blues compilations with pop sensibility and crossover appeal",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Ultimate Santana' (Blues/Electric Blues compilation) despite its stylistic diversity because it aligns with accessible, crossover-friendly listening similar to previously rejected softer pop compilations, lacking the punk/alternative edge and cultural resonance I prefer.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "American Punk subgenre within Hardcore & Punk",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "After listening to both 'Place in the Sun' and 'Too High to Die', discovered that 'Too High to Die' (Alternative Rock; Hardcore & Punk; American Punk) better matched my preferences for raw energy, guitar-driven textures, and cultural resonance than expected based on initial description.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock, Hardcore & Punk, Punk genres",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "Selected 'Place in the Sun' (Alternative Rock; Hardcore & Punk; Punk) over 'Country Sunshine: Rca Hit Singles 1963 - 1974' (Country; Today's Country) based on broader cultural resonance and dynamic musical movements, and confirmed preference by selecting 'Coil' (Adult Alternative) over nostalgic pop compilation. However, after listening, discovered 'Place in the Sun' was not the better choice compared to 'Too High to Die' (Alternative Rock; Hardcore & Punk; American Punk).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country; Today's Country genres",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Country Sunshine: Rca Hit Singles 1963 - 1974' due to its narrower appeal and less pervasive cultural impact in mainstream music discourse compared to punk/alternative rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Adult Alternative genre",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "Selected 'Coil' (Pop; Adult Alternative) over a 70s/80s Pop compilation because Adult Alternative incorporates alternative rock elements and artistic innovation aligning with broader cultural resonance; further confirmed by rejecting Adult Contemporary pop in favor of American Alternative rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "classic pop/soft rock compilations from 70s/80s",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.5850000000000001,
+      "evidence": "Rejected a 70s/80s Pop compilation with explicit content due to its softer, less edge-driven sound, lack of guitar-driven edge, and likely narrower appeal to nostalgic pop enthusiasts rather than fans of punk/alternative's cultural impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Alternative Rock; American Alternative genres",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.765,
+      "evidence": "Selected 'Deluxe' (Alternative Rock; American Alternative) over 'In This Skin' (Pop; Adult Contemporary) because American alternative carries guitar-driven textures, counter-cultural ethos, and dynamic musical movements that match my preference for edge and cultural relevance; further confirmed by selecting 'Dragline' (Alternative Rock; American Alternative) over 'Ultimate Santana' (Blues/Electric Blues compilation) due to its gritty, guitar-driven sound and alternative cultural resonance over accessible crossover material.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Adult Contemporary genres",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "Rejected 'In This Skin' (Pop; Adult Contemporary) due to its polished, melodic, emotionally accessible style lacking raw energy, subcultural resonance, and instrumental aggression\u2014similar to previously rejected softer pop compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Blues/Electric Blues compilations with pop sensibility and crossover appeal",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Ultimate Santana' (Blues/Electric Blues compilation) despite its stylistic diversity because it aligns with accessible, crossover-friendly listening similar to previously rejected softer pop compilations, lacking the punk/alternative edge and cultural resonance I prefer.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "American Punk subgenre within Hardcore & Punk",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "After listening to both 'Place in the Sun' and 'Too High to Die', discovered that 'Too High to Die' (Alternative Rock; Hardcore & Punk; American Punk) better matched my preferences for raw energy, guitar-driven textures, and cultural resonance than expected based on initial description.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

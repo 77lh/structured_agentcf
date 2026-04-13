@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classical; Chamber Music",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening to 'Rudolf Serkin Plays Schubert', I found it did not match my enjoyment expectations, indicating a potential dislike for this specific classical subgenre or performance style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Alternative",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Recently', I found it more enjoyable than expected, suggesting a preference for this pop/alternative style over the classical choice I initially made.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Blues; Texas Blues; Blues-Rock",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening to 'The Essential Stevie Ray Vaughan and Double Trouble', I confirmed my choice was correct. The fiery guitar solos, passionate vocals, and rhythmic foundation resonated with my enjoyment of pop/alternative's dynamic qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Dance & Electronic; Electronica",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "I rejected 'Magik 6-Live In Amsterdam' because its synthesized, dance-focused sound lacked the organic instrumental warmth, melodic hooks, and emotional expression I prefer based on my positive reactions to pop/alternative and blues.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock; Classic Rock; Blues-Rock",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "After listening to 'Sticky Fingers', I confirmed my choice was correct. The album's organic instrumental warmth, strong melodic hooks, raw emotional expression, and cohesive blend of rock, blues, and country influences aligned perfectly with my preferences. This was further validated by my positive experience with 'Paranoid', which shares similar principles of album-oriented integrity and authentic rock expression.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Compilation albums; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.45,
+      "evidence": "I rejected 'Monsters Of Rock' and 'Mariah Carey - Greatest Hits' for compilation-related concerns, but after listening to 'Sounds of Summer: Very Best of The Beach Boys', I discovered that a well-curated era-specific compilation with sophisticated baroque pop and orchestrated production can be enjoyable despite my previous preference for cohesive studio albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Rock; Classic Rock; Heavy Metal",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.72,
+      "evidence": "After listening to 'Paranoid', I confirmed my choice was correct. The album's cohesive artistic vision, raw emotional expression through heavy guitar riffs, melodic hooks, and consistent dark, blues-tinged atmosphere aligned with my preferences for dynamic, passionate music with authentic warmth and album-oriented integrity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop; Baroque Pop; 1960s Pop",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.68,
+      "evidence": "After listening to 'Sounds of Summer: Very Best of The Beach Boys', I discovered unexpected enjoyment in its sophisticated baroque pop arrangements, strong melodic hooks, and orchestrated production style, despite it being a compilation\u2014indicating a preference for this specific 1960s pop style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Rock; Contemporary Blues-Rock; Polished Production",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.62,
+      "evidence": "After listening to the 2011 blues-infused rock album with polished pop hooks and refined energy, I found it lacked the authentic warmth, raw emotional expression, and organic instrumental qualities I prefer, despite its blues-rock foundation\u2014indicating a dislike for overly polished contemporary blues-rock production.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classical; Chamber Music",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening to 'Rudolf Serkin Plays Schubert', I found it did not match my enjoyment expectations, indicating a potential dislike for this specific classical subgenre or performance style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Alternative",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Recently', I found it more enjoyable than expected, suggesting a preference for this pop/alternative style over the classical choice I initially made.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Blues; Texas Blues; Blues-Rock",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening to 'The Essential Stevie Ray Vaughan and Double Trouble', I confirmed my choice was correct. The fiery guitar solos, passionate vocals, and rhythmic foundation resonated with my enjoyment of pop/alternative's dynamic qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Dance & Electronic; Electronica",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "I rejected 'Magik 6-Live In Amsterdam' because its synthesized, dance-focused sound lacked the organic instrumental warmth, melodic hooks, and emotional expression I prefer based on my positive reactions to pop/alternative and blues.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock; Classic Rock; Blues-Rock",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "After listening to 'Sticky Fingers', I confirmed my choice was correct. The album's organic instrumental warmth, strong melodic hooks, raw emotional expression, and cohesive blend of rock, blues, and country influences aligned perfectly with my preferences. This was further validated by my positive experience with 'Paranoid', which shares similar principles of album-oriented integrity and authentic rock expression.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Compilation albums; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.45,
+      "evidence": "I rejected 'Monsters Of Rock' and 'Mariah Carey - Greatest Hits' for compilation-related concerns, but after listening to 'Sounds of Summer: Very Best of The Beach Boys', I discovered that a well-curated era-specific compilation with sophisticated baroque pop and orchestrated production can be enjoyable despite my previous preference for cohesive studio albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Rock; Classic Rock; Heavy Metal",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.72,
+      "evidence": "After listening to 'Paranoid', I confirmed my choice was correct. The album's cohesive artistic vision, raw emotional expression through heavy guitar riffs, melodic hooks, and consistent dark, blues-tinged atmosphere aligned with my preferences for dynamic, passionate music with authentic warmth and album-oriented integrity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop; Baroque Pop; 1960s Pop",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.68,
+      "evidence": "After listening to 'Sounds of Summer: Very Best of The Beach Boys', I discovered unexpected enjoyment in its sophisticated baroque pop arrangements, strong melodic hooks, and orchestrated production style, despite it being a compilation\u2014indicating a preference for this specific 1960s pop style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Rock; Contemporary Blues-Rock; Polished Production",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.62,
+      "evidence": "After listening to the 2011 blues-infused rock album with polished pop hooks and refined energy, I found it lacked the authentic warmth, raw emotional expression, and organic instrumental qualities I prefer, despite its blues-rock foundation\u2014indicating a dislike for overly polished contemporary blues-rock production.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classical; Chamber Music",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening to 'Rudolf Serkin Plays Schubert', I found it did not match my enjoyment expectations, indicating a potential dislike for this specific classical subgenre or performance style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Alternative",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Recently', I found it more enjoyable than expected, suggesting a preference for this pop/alternative style over the classical choice I initially made.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Blues; Texas Blues; Blues-Rock",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening to 'The Essential Stevie Ray Vaughan and Double Trouble', I confirmed my choice was correct. The fiery guitar solos, passionate vocals, and rhythmic foundation resonated with my enjoyment of pop/alternative's dynamic qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Dance & Electronic; Electronica",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "I rejected 'Magik 6-Live In Amsterdam' because its synthesized, dance-focused sound lacked the organic instrumental warmth, melodic hooks, and emotional expression I prefer based on my positive reactions to pop/alternative and blues.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock; Classic Rock; Blues-Rock",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "After listening to 'Sticky Fingers', I confirmed my choice was correct. The album's organic instrumental warmth, strong melodic hooks, raw emotional expression, and cohesive blend of rock, blues, and country influences aligned perfectly with my preferences. This was further validated by my positive experience with 'Paranoid', which shares similar principles of album-oriented integrity and authentic rock expression.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Compilation albums; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.45,
+      "evidence": "I rejected 'Monsters Of Rock' and 'Mariah Carey - Greatest Hits' for compilation-related concerns, but after listening to 'Sounds of Summer: Very Best of The Beach Boys', I discovered that a well-curated era-specific compilation with sophisticated baroque pop and orchestrated production can be enjoyable despite my previous preference for cohesive studio albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Rock; Classic Rock; Heavy Metal",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.72,
+      "evidence": "After listening to 'Paranoid', I confirmed my choice was correct. The album's cohesive artistic vision, raw emotional expression through heavy guitar riffs, melodic hooks, and consistent dark, blues-tinged atmosphere aligned with my preferences for dynamic, passionate music with authentic warmth and album-oriented integrity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop; Baroque Pop; 1960s Pop",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.68,
+      "evidence": "After listening to 'Sounds of Summer: Very Best of The Beach Boys', I discovered unexpected enjoyment in its sophisticated baroque pop arrangements, strong melodic hooks, and orchestrated production style, despite it being a compilation\u2014indicating a preference for this specific 1960s pop style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Rock; Contemporary Blues-Rock; Polished Production",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.62,
+      "evidence": "After listening to the 2011 blues-infused rock album with polished pop hooks and refined energy, I found it lacked the authentic warmth, raw emotional expression, and organic instrumental qualities I prefer, despite its blues-rock foundation\u2014indicating a dislike for overly polished contemporary blues-rock production.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

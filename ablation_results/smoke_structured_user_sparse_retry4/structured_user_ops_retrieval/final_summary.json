@@ -1,0 +1,7 @@
+{
+  "setting": "structured_user_ops_retrieval",
+  "dataset": "CDs-100-user-sparse",
+  "status": "failed",
+  "error": "`np.float_` was removed in the NumPy 2.0 release. Use `np.float64` instead.",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\AgentCF-main\\run_structured_user_ablation.py\", line 151, in main\n    summary = run_one_setting(args.dataset, setting_name, study_dir, extra_overrides=extra_overrides)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\AgentCF-main\\run_structured_user_ablation.py\", line 115, in run_one_setting\n    model_name, dataset_name, payload = run_baseline(\"AgentCF\", dataset, **overrides)\n                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\AgentCF-main\\agentcf\\run.py\", line 19, in run_baseline\n    config = Config(\n             ^^^^^^^\n  File \"D:\\AgentCF-main\\.venv\\Lib\\site-packages\\recbole\\config\\configurator.py\", line 80, in __init__\n    self.compatibility_settings()\n  File \"D:\\AgentCF-main\\.venv\\Lib\\site-packages\\recbole\\config\\configurator.py\", line 630, in compatibility_settings\n    np.float = np.float_\n               ^^^^^^^^^\n  File \"D:\\AgentCF-main\\.venv\\Lib\\site-packages\\numpy\\__init__.py\", line 791, in __getattr__\n    raise AttributeError(\nAttributeError: `np.float_` was removed in the NumPy 2.0 release. Use `np.float64` instead.\n"
+}

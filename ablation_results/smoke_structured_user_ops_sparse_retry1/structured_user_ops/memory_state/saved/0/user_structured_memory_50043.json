@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.9,
+      "evidence": "Selected 'Pieces Of Eight', 'Equinox', and 'Paradise Theatre' (all progressive rock albums by Styx) over compilations and pop albums due to their historical significance, commercial success, broader iconic status, and alignment with preference for single-artist studio albums with artistic depth and genre specialization. 'Paradise Theatre' specifically is a concept album that reached #1 on Billboard 200 in 1981.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Dance & Electronic; Freestyle",
+      "attitude": "neutral",
+      "timestamp": 7,
+      "confidence": 0.63,
+      "evidence": "Rejected 'Pebbles' (a dance/electronic compilation) in favor of a progressive rock album, noting it is more specialized and less widely celebrated as a standalone CD, but without expressing active dislike.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Alternative Rock; Indie & Lo-Fi; Dream Pop",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "Selected 'So Tonight That I Might See' (a landmark dream pop album by Mazzy Star) over 'John Wick' (a pop compilation) due to its historical significance in defining 1990s dream pop sound, iconic status, and artistic depth as a specialized genre album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop compilations tied to films",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.7,
+      "evidence": "Rejected 'John Wick' (pop compilation tied to film franchise) as resembling previously rejected 'Pebbles' compilation - both lack standalone artistic depth, genre specialization, and historical significance in music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B; Soul compilations",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "Selected 'Icon: The Hits' (R&B/Soul compilation) over 'I Am Calvin' (pop compilation) because it focuses on a historically significant genre with artistic depth, though compilations are generally less preferred than single-artist studio albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop compilations/remixes",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Verve Remixed' (pop/oldies/traditional pop compilation/remix project) due to its compilation-based, genre-blending nature lacking standalone artistic vision, specialized focus, and album integrity\u2014resembling previously rejected 'Pebbles' and 'John Wick' compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Adult Alternative",
+      "attitude": "neutral",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Young Love' (Pop; Adult Alternative) in favor of Styx's progressive rock album 'Paradise Theatre', indicating pop albums without historical significance or specialized genre focus are less preferred compared to progressive rock studio albums with cohesive artistic vision.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.9,
+      "evidence": "Selected 'Pieces Of Eight', 'Equinox', and 'Paradise Theatre' (all progressive rock albums by Styx) over compilations and pop albums due to their historical significance, commercial success, broader iconic status, and alignment with preference for single-artist studio albums with artistic depth and genre specialization. 'Paradise Theatre' specifically is a concept album that reached #1 on Billboard 200 in 1981.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Dance & Electronic; Freestyle",
+      "attitude": "neutral",
+      "timestamp": 7,
+      "confidence": 0.63,
+      "evidence": "Rejected 'Pebbles' (a dance/electronic compilation) in favor of a progressive rock album, noting it is more specialized and less widely celebrated as a standalone CD, but without expressing active dislike.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Alternative Rock; Indie & Lo-Fi; Dream Pop",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "Selected 'So Tonight That I Might See' (a landmark dream pop album by Mazzy Star) over 'John Wick' (a pop compilation) due to its historical significance in defining 1990s dream pop sound, iconic status, and artistic depth as a specialized genre album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop compilations tied to films",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.7,
+      "evidence": "Rejected 'John Wick' (pop compilation tied to film franchise) as resembling previously rejected 'Pebbles' compilation - both lack standalone artistic depth, genre specialization, and historical significance in music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B; Soul compilations",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "Selected 'Icon: The Hits' (R&B/Soul compilation) over 'I Am Calvin' (pop compilation) because it focuses on a historically significant genre with artistic depth, though compilations are generally less preferred than single-artist studio albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop compilations/remixes",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Verve Remixed' (pop/oldies/traditional pop compilation/remix project) due to its compilation-based, genre-blending nature lacking standalone artistic vision, specialized focus, and album integrity\u2014resembling previously rejected 'Pebbles' and 'John Wick' compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Adult Alternative",
+      "attitude": "neutral",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Young Love' (Pop; Adult Alternative) in favor of Styx's progressive rock album 'Paradise Theatre', indicating pop albums without historical significance or specialized genre focus are less preferred compared to progressive rock studio albums with cohesive artistic vision.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.9,
+      "evidence": "Selected 'Pieces Of Eight', 'Equinox', and 'Paradise Theatre' (all progressive rock albums by Styx) over compilations and pop albums due to their historical significance, commercial success, broader iconic status, and alignment with preference for single-artist studio albums with artistic depth and genre specialization. 'Paradise Theatre' specifically is a concept album that reached #1 on Billboard 200 in 1981.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Dance & Electronic; Freestyle",
+      "attitude": "neutral",
+      "timestamp": 7,
+      "confidence": 0.63,
+      "evidence": "Rejected 'Pebbles' (a dance/electronic compilation) in favor of a progressive rock album, noting it is more specialized and less widely celebrated as a standalone CD, but without expressing active dislike.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Alternative Rock; Indie & Lo-Fi; Dream Pop",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "Selected 'So Tonight That I Might See' (a landmark dream pop album by Mazzy Star) over 'John Wick' (a pop compilation) due to its historical significance in defining 1990s dream pop sound, iconic status, and artistic depth as a specialized genre album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop compilations tied to films",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.7,
+      "evidence": "Rejected 'John Wick' (pop compilation tied to film franchise) as resembling previously rejected 'Pebbles' compilation - both lack standalone artistic depth, genre specialization, and historical significance in music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B; Soul compilations",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "Selected 'Icon: The Hits' (R&B/Soul compilation) over 'I Am Calvin' (pop compilation) because it focuses on a historically significant genre with artistic depth, though compilations are generally less preferred than single-artist studio albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop compilations/remixes",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Verve Remixed' (pop/oldies/traditional pop compilation/remix project) due to its compilation-based, genre-blending nature lacking standalone artistic vision, specialized focus, and album integrity\u2014resembling previously rejected 'Pebbles' and 'John Wick' compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Adult Alternative",
+      "attitude": "neutral",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Young Love' (Pop; Adult Alternative) in favor of Styx's progressive rock album 'Paradise Theatre', indicating pop albums without historical significance or specialized genre focus are less preferred compared to progressive rock studio albums with cohesive artistic vision.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 11,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "classic pop/oldies compilation albums",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "Selected 'Best of Bobby Vinton' over a modern pop album, but found the choice was wrong upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "straightforward/traditional pop albums",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "Selected 'Best of Bobby Vinton' over a modern pop album but found the choice was wrong upon listening; also rejected 'Unbreakable' (generic pop) in favor of 'Don't Explain' (Rock/Blues Rock); but selected 'Taking The Long Way' over pop/dance pop and found the choice was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Rock/Blues Rock fusion albums",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.36000000000000004,
+      "evidence": "Chose 'Don't Explain' (Rock; Blues Rock) over 'Unbreakable' (Pop) and confirmed the choice was correct after listening, but preference for Rock/Blues Rock fusion may not be as strong as indicated when compared to other genres like World Music. Additionally, selected 'Very Best of Solomon Burke' (Southern Soul with rock-blues foundations) over pop/dance pop but found the choice was wrong upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "genre-blended or non-traditional pop styles",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.5599999999999999,
+      "evidence": "Rejected straightforward pop ('Unbreakable') in favor of Rock/Blues Rock fusion ('Don't Explain'), and previously reconsidered modern pop album 'Unorthodox Jukebox'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "World Music compilations with curated, regionally-focused tracks",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After listening, discovered that the World Music compilation was preferable to 'Best of: Santana' despite initial rejection based on rock/guitar preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Southern Soul with rock-blues foundations",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Selected 'Very Best of Solomon Burke' (deep Southern Soul with gritty vocals and rock-blues foundations) over 'Greatest Hits - History, Vol. 1' (Pop; Dance Pop) but found the choice was wrong upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Dance Pop compilations",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Greatest Hits - History, Vol. 1' (Pop; Dance Pop) in favor of Southern Soul with rock-blues foundations but found the choice was wrong upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "critically acclaimed Country albums with personal songwriting and narrative depth",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "Selected 'Taking The Long Way' (Country) over 'HIStory: Past, Present, & Future, Book I' (Pop; Dance Pop) but found the choice was wrong upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Pop/Dance Pop compilations with historical or conceptual scope",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.55,
+      "evidence": "Rejected 'HIStory: Past, Present, & Future, Book I' (Pop; Dance Pop) in favor of a Country album but found the choice was wrong upon listening, indicating potential hidden preference for substantive pop compilations.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "classic pop/oldies compilation albums",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "Selected 'Best of Bobby Vinton' over a modern pop album, but found the choice was wrong upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "straightforward/traditional pop albums",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "Selected 'Best of Bobby Vinton' over a modern pop album but found the choice was wrong upon listening; also rejected 'Unbreakable' (generic pop) in favor of 'Don't Explain' (Rock/Blues Rock); but selected 'Taking The Long Way' over pop/dance pop and found the choice was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Rock/Blues Rock fusion albums",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.36000000000000004,
+      "evidence": "Chose 'Don't Explain' (Rock; Blues Rock) over 'Unbreakable' (Pop) and confirmed the choice was correct after listening, but preference for Rock/Blues Rock fusion may not be as strong as indicated when compared to other genres like World Music. Additionally, selected 'Very Best of Solomon Burke' (Southern Soul with rock-blues foundations) over pop/dance pop but found the choice was wrong upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "genre-blended or non-traditional pop styles",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.5599999999999999,
+      "evidence": "Rejected straightforward pop ('Unbreakable') in favor of Rock/Blues Rock fusion ('Don't Explain'), and previously reconsidered modern pop album 'Unorthodox Jukebox'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "World Music compilations with curated, regionally-focused tracks",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After listening, discovered that the World Music compilation was preferable to 'Best of: Santana' despite initial rejection based on rock/guitar preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Southern Soul with rock-blues foundations",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Selected 'Very Best of Solomon Burke' (deep Southern Soul with gritty vocals and rock-blues foundations) over 'Greatest Hits - History, Vol. 1' (Pop; Dance Pop) but found the choice was wrong upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Dance Pop compilations",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Greatest Hits - History, Vol. 1' (Pop; Dance Pop) in favor of Southern Soul with rock-blues foundations but found the choice was wrong upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "critically acclaimed Country albums with personal songwriting and narrative depth",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "Selected 'Taking The Long Way' (Country) over 'HIStory: Past, Present, & Future, Book I' (Pop; Dance Pop) but found the choice was wrong upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Pop/Dance Pop compilations with historical or conceptual scope",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.55,
+      "evidence": "Rejected 'HIStory: Past, Present, & Future, Book I' (Pop; Dance Pop) in favor of a Country album but found the choice was wrong upon listening, indicating potential hidden preference for substantive pop compilations.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "classic pop/oldies compilation albums",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "Selected 'Best of Bobby Vinton' over a modern pop album, but found the choice was wrong upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "straightforward/traditional pop albums",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "Selected 'Best of Bobby Vinton' over a modern pop album but found the choice was wrong upon listening; also rejected 'Unbreakable' (generic pop) in favor of 'Don't Explain' (Rock/Blues Rock); but selected 'Taking The Long Way' over pop/dance pop and found the choice was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Rock/Blues Rock fusion albums",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.36000000000000004,
+      "evidence": "Chose 'Don't Explain' (Rock; Blues Rock) over 'Unbreakable' (Pop) and confirmed the choice was correct after listening, but preference for Rock/Blues Rock fusion may not be as strong as indicated when compared to other genres like World Music. Additionally, selected 'Very Best of Solomon Burke' (Southern Soul with rock-blues foundations) over pop/dance pop but found the choice was wrong upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "genre-blended or non-traditional pop styles",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.5599999999999999,
+      "evidence": "Rejected straightforward pop ('Unbreakable') in favor of Rock/Blues Rock fusion ('Don't Explain'), and previously reconsidered modern pop album 'Unorthodox Jukebox'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "World Music compilations with curated, regionally-focused tracks",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After listening, discovered that the World Music compilation was preferable to 'Best of: Santana' despite initial rejection based on rock/guitar preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Southern Soul with rock-blues foundations",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Selected 'Very Best of Solomon Burke' (deep Southern Soul with gritty vocals and rock-blues foundations) over 'Greatest Hits - History, Vol. 1' (Pop; Dance Pop) but found the choice was wrong upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Dance Pop compilations",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Greatest Hits - History, Vol. 1' (Pop; Dance Pop) in favor of Southern Soul with rock-blues foundations but found the choice was wrong upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "critically acclaimed Country albums with personal songwriting and narrative depth",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "Selected 'Taking The Long Way' (Country) over 'HIStory: Past, Present, & Future, Book I' (Pop; Dance Pop) but found the choice was wrong upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Pop/Dance Pop compilations with historical or conceptual scope",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.55,
+      "evidence": "Rejected 'HIStory: Past, Present, & Future, Book I' (Pop; Dance Pop) in favor of a Country album but found the choice was wrong upon listening, indicating potential hidden preference for substantive pop compilations.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 16,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

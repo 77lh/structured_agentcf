@@ -1,0 +1,308 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR) genre",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.544,
+      "evidence": "Chose 'Greatest Hits' (Classic Rock; AOR) over 'Very Best of Robert Palmer' (R&B; Soul; Blue-Eyed Soul) and 'That's Life' (Jazz) because Classic Rock has broader appeal, timeless tracks, and better replay value for a general CD enthusiast.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.6400000000000001,
+      "evidence": "Selected 'Greatest Hits' compilation for its widely recognizable, enduring tracks with broad commercial and critical success, making it a satisfying choice. Confirmed this preference by choosing it over a Jazz album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "R&B; Soul; Blue-Eyed Soul genre",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Very Best of Robert Palmer' due to its more specialized genre focus (R&B; Soul; Blue-Eyed Soul), which has narrower audience appeal compared to Classic Rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Jazz genre",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "Rejected 'That's Life' (Jazz) because Jazz generally appeals to a more niche audience compared to Classic Rock, with tracks less likely to have widespread, cross-generational recognition and may not offer the same consistent replay value for a general enthusiast seeking broadly accessible, high-energy tracks.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Dance & Electronic; Disco (when mislabeled for mainstream pop/rock albums)",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.55,
+      "evidence": "Chose 'Thriller' based on its Dance/Disco label and Michael Jackson's reputation, but discovered the actual listening experience didn't match my preference for high-energy, broadly accessible tracks, suggesting genre labels can be misleading for my preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Blues; Acoustic Blues (when potentially mislabeled for rock compilations)",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.7,
+      "evidence": "Rejected the Motley Crue blues/acoustic CD based on category, but discovered after listening that it might have contained high-energy rock tracks I enjoy. Similarly, rejected 'Heart Of The Wind' based on world music category but it might have been preferable to 'Diver Down'. Confirmed by choosing Surf Rock over Progressive Rock, further indicating I should prioritize actual musical qualities over genre labels alone.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Rock; Rock Guitarists; Guitar Gods (when potentially mislabeled for experimental or niche rock)",
+      "attitude": "dislike",
+      "timestamp": 19,
+      "confidence": 0.7,
+      "evidence": "Chose 'Diver Down' based on its rock and guitar-focused categories, expecting high-energy, broadly accessible tracks, but discovered the actual listening experience didn't match my preference. This was reinforced by choosing Surf Rock over Progressive Rock, confirming my preference for guitar-focused music that delivers immediate, high-energy engagement rather than experimental or niche rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "World Music; North America; Native American (when potentially containing high-energy, accessible tracks)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.4,
+      "evidence": "Rejected 'Heart Of The Wind' based on its world music category, assuming it would be niche and low-energy, but discovered after comparison that it might have contained tracks more aligned with my preference for broadly accessible, engaging music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Surf Rock; Oldies & Retro; Best Of compilations",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Chose 'King Of The Surf Guitar: The Best Of Dick Dale & His Del-Tones' over Progressive Rock because it delivered high-energy, guitar-driven rock with broad accessibility, cross-generational recognition, and strong replay value, confirming my preference for direct, widely recognizable music over potentially niche artistic complexity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Progressive Rock genre",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.6,
+      "evidence": "Rejected 'It's Like You Never Left' (Progressive Rock) because, despite claims of accessibility, the genre tends toward artistic complexity and niche appeal rather than the direct, high-energy, widely recognizable qualities I seek, similar to my disappointment with 'Diver Down'.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR) genre",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.544,
+      "evidence": "Chose 'Greatest Hits' (Classic Rock; AOR) over 'Very Best of Robert Palmer' (R&B; Soul; Blue-Eyed Soul) and 'That's Life' (Jazz) because Classic Rock has broader appeal, timeless tracks, and better replay value for a general CD enthusiast.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.6400000000000001,
+      "evidence": "Selected 'Greatest Hits' compilation for its widely recognizable, enduring tracks with broad commercial and critical success, making it a satisfying choice. Confirmed this preference by choosing it over a Jazz album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "R&B; Soul; Blue-Eyed Soul genre",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Very Best of Robert Palmer' due to its more specialized genre focus (R&B; Soul; Blue-Eyed Soul), which has narrower audience appeal compared to Classic Rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Jazz genre",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "Rejected 'That's Life' (Jazz) because Jazz generally appeals to a more niche audience compared to Classic Rock, with tracks less likely to have widespread, cross-generational recognition and may not offer the same consistent replay value for a general enthusiast seeking broadly accessible, high-energy tracks.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Dance & Electronic; Disco (when mislabeled for mainstream pop/rock albums)",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.55,
+      "evidence": "Chose 'Thriller' based on its Dance/Disco label and Michael Jackson's reputation, but discovered the actual listening experience didn't match my preference for high-energy, broadly accessible tracks, suggesting genre labels can be misleading for my preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Blues; Acoustic Blues (when potentially mislabeled for rock compilations)",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.7,
+      "evidence": "Rejected the Motley Crue blues/acoustic CD based on category, but discovered after listening that it might have contained high-energy rock tracks I enjoy. Similarly, rejected 'Heart Of The Wind' based on world music category but it might have been preferable to 'Diver Down'. Confirmed by choosing Surf Rock over Progressive Rock, further indicating I should prioritize actual musical qualities over genre labels alone.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Rock; Rock Guitarists; Guitar Gods (when potentially mislabeled for experimental or niche rock)",
+      "attitude": "dislike",
+      "timestamp": 19,
+      "confidence": 0.7,
+      "evidence": "Chose 'Diver Down' based on its rock and guitar-focused categories, expecting high-energy, broadly accessible tracks, but discovered the actual listening experience didn't match my preference. This was reinforced by choosing Surf Rock over Progressive Rock, confirming my preference for guitar-focused music that delivers immediate, high-energy engagement rather than experimental or niche rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "World Music; North America; Native American (when potentially containing high-energy, accessible tracks)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.4,
+      "evidence": "Rejected 'Heart Of The Wind' based on its world music category, assuming it would be niche and low-energy, but discovered after comparison that it might have contained tracks more aligned with my preference for broadly accessible, engaging music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Surf Rock; Oldies & Retro; Best Of compilations",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Chose 'King Of The Surf Guitar: The Best Of Dick Dale & His Del-Tones' over Progressive Rock because it delivered high-energy, guitar-driven rock with broad accessibility, cross-generational recognition, and strong replay value, confirming my preference for direct, widely recognizable music over potentially niche artistic complexity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Progressive Rock genre",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.6,
+      "evidence": "Rejected 'It's Like You Never Left' (Progressive Rock) because, despite claims of accessibility, the genre tends toward artistic complexity and niche appeal rather than the direct, high-energy, widely recognizable qualities I seek, similar to my disappointment with 'Diver Down'.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR) genre",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.544,
+      "evidence": "Chose 'Greatest Hits' (Classic Rock; AOR) over 'Very Best of Robert Palmer' (R&B; Soul; Blue-Eyed Soul) and 'That's Life' (Jazz) because Classic Rock has broader appeal, timeless tracks, and better replay value for a general CD enthusiast.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.6400000000000001,
+      "evidence": "Selected 'Greatest Hits' compilation for its widely recognizable, enduring tracks with broad commercial and critical success, making it a satisfying choice. Confirmed this preference by choosing it over a Jazz album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "R&B; Soul; Blue-Eyed Soul genre",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Very Best of Robert Palmer' due to its more specialized genre focus (R&B; Soul; Blue-Eyed Soul), which has narrower audience appeal compared to Classic Rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Jazz genre",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "Rejected 'That's Life' (Jazz) because Jazz generally appeals to a more niche audience compared to Classic Rock, with tracks less likely to have widespread, cross-generational recognition and may not offer the same consistent replay value for a general enthusiast seeking broadly accessible, high-energy tracks.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Dance & Electronic; Disco (when mislabeled for mainstream pop/rock albums)",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.55,
+      "evidence": "Chose 'Thriller' based on its Dance/Disco label and Michael Jackson's reputation, but discovered the actual listening experience didn't match my preference for high-energy, broadly accessible tracks, suggesting genre labels can be misleading for my preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Blues; Acoustic Blues (when potentially mislabeled for rock compilations)",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.7,
+      "evidence": "Rejected the Motley Crue blues/acoustic CD based on category, but discovered after listening that it might have contained high-energy rock tracks I enjoy. Similarly, rejected 'Heart Of The Wind' based on world music category but it might have been preferable to 'Diver Down'. Confirmed by choosing Surf Rock over Progressive Rock, further indicating I should prioritize actual musical qualities over genre labels alone.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Rock; Rock Guitarists; Guitar Gods (when potentially mislabeled for experimental or niche rock)",
+      "attitude": "dislike",
+      "timestamp": 19,
+      "confidence": 0.7,
+      "evidence": "Chose 'Diver Down' based on its rock and guitar-focused categories, expecting high-energy, broadly accessible tracks, but discovered the actual listening experience didn't match my preference. This was reinforced by choosing Surf Rock over Progressive Rock, confirming my preference for guitar-focused music that delivers immediate, high-energy engagement rather than experimental or niche rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "World Music; North America; Native American (when potentially containing high-energy, accessible tracks)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.4,
+      "evidence": "Rejected 'Heart Of The Wind' based on its world music category, assuming it would be niche and low-energy, but discovered after comparison that it might have contained tracks more aligned with my preference for broadly accessible, engaging music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Surf Rock; Oldies & Retro; Best Of compilations",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Chose 'King Of The Surf Guitar: The Best Of Dick Dale & His Del-Tones' over Progressive Rock because it delivered high-energy, guitar-driven rock with broad accessibility, cross-generational recognition, and strong replay value, confirming my preference for direct, widely recognizable music over potentially niche artistic complexity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Progressive Rock genre",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.6,
+      "evidence": "Rejected 'It's Like You Never Left' (Progressive Rock) because, despite claims of accessibility, the genre tends toward artistic complexity and niche appeal rather than the direct, high-energy, widely recognizable qualities I seek, similar to my disappointment with 'Diver Down'.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 19,
+  "memory_id_counter": 11,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

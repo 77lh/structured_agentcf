@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.85,
+      "evidence": "Selected 'Styx - Greatest Hits, Part II' over an ambiguous option, noting that 'Greatest hits collections are often valued by CD enthusiasts for their curated selection of popular tracks, offering a comprehensive listening experience.'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rock/Progressive Rock music",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.8,
+      "evidence": "Chose a clearly identifiable rock/progressive rock album ('Styx - Greatest Hits, Part II') over an ambiguous pop option, describing it as 'the more coherent and appealing choice for a CD listener.'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "well-identified albums with clear artist/title information",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Rejected a candidate with corrupted HTML in its title, stating it was 'difficult to identify the actual album or artist,' while choosing the clearly identifiable Styx album. Also rejected a rap/hip-hop CD with incomplete HTML title lacking clear, curated appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Boston (artist)",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.675,
+      "evidence": "Selected 'Greatest Hits: Boston' over 'Gary Puckett & the Union Gap - Greatest Hits', noting that Boston is a seminal classic rock band known for highly produced, guitar-driven anthems, and their greatest hits compilation offers a curated set of definitive tracks that provide a comprehensive listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "clearly labeled hits compilations over era-specific compilations",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.7,
+      "evidence": "Chose 'Hit Parade' over 'Something To Be Proud Of: The Best Of 1999-2005', noting that 'Hit Parade' suggests a curated set of songs, whereas the country compilation's timeframe (1999-2005) might imply a narrower, era-specific focus that could feel less comprehensive.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "artist identification as a key factor in album selection",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.6000000000000001,
+      "evidence": "Rejected 'Silver' due to ambiguous artist identification, but discovered this was an incorrect choice after listening, indicating artist identification alone may not guarantee superior musical quality.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "audiophile designations like 'Original Master Recording'",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "Selected 'Bridge of Sighs Original Master Recording' partly due to its audiophile designation, but discovered this was an incorrect choice after listening, suggesting such designations may not always align with personal listening preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Classic Rock compilations with retrospective titles",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.72,
+      "evidence": "Selected 'Flashback' (Classic Rock; Album-Oriented Rock) over a rap/hip-hop CD with ambiguous HTML title, noting that 'Flashback' suggests a retrospective, likely curated compilation of hits or deep cuts from the classic rock era, offering a broad, comprehensive listening experience similar to what I valued in the Boston greatest hits album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Rap & Hip-Hop music",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "Rejected a rap/hip-hop CD with HTML fragment title, stating 'my introduction shows no affinity for rap or hip-hop' and 'the ambiguous title does not convey a cohesive, curated set.'.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.85,
+      "evidence": "Selected 'Styx - Greatest Hits, Part II' over an ambiguous option, noting that 'Greatest hits collections are often valued by CD enthusiasts for their curated selection of popular tracks, offering a comprehensive listening experience.'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rock/Progressive Rock music",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.8,
+      "evidence": "Chose a clearly identifiable rock/progressive rock album ('Styx - Greatest Hits, Part II') over an ambiguous pop option, describing it as 'the more coherent and appealing choice for a CD listener.'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "well-identified albums with clear artist/title information",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Rejected a candidate with corrupted HTML in its title, stating it was 'difficult to identify the actual album or artist,' while choosing the clearly identifiable Styx album. Also rejected a rap/hip-hop CD with incomplete HTML title lacking clear, curated appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Boston (artist)",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.675,
+      "evidence": "Selected 'Greatest Hits: Boston' over 'Gary Puckett & the Union Gap - Greatest Hits', noting that Boston is a seminal classic rock band known for highly produced, guitar-driven anthems, and their greatest hits compilation offers a curated set of definitive tracks that provide a comprehensive listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "clearly labeled hits compilations over era-specific compilations",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.7,
+      "evidence": "Chose 'Hit Parade' over 'Something To Be Proud Of: The Best Of 1999-2005', noting that 'Hit Parade' suggests a curated set of songs, whereas the country compilation's timeframe (1999-2005) might imply a narrower, era-specific focus that could feel less comprehensive.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "artist identification as a key factor in album selection",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.6000000000000001,
+      "evidence": "Rejected 'Silver' due to ambiguous artist identification, but discovered this was an incorrect choice after listening, indicating artist identification alone may not guarantee superior musical quality.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "audiophile designations like 'Original Master Recording'",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "Selected 'Bridge of Sighs Original Master Recording' partly due to its audiophile designation, but discovered this was an incorrect choice after listening, suggesting such designations may not always align with personal listening preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Classic Rock compilations with retrospective titles",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.72,
+      "evidence": "Selected 'Flashback' (Classic Rock; Album-Oriented Rock) over a rap/hip-hop CD with ambiguous HTML title, noting that 'Flashback' suggests a retrospective, likely curated compilation of hits or deep cuts from the classic rock era, offering a broad, comprehensive listening experience similar to what I valued in the Boston greatest hits album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Rap & Hip-Hop music",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "Rejected a rap/hip-hop CD with HTML fragment title, stating 'my introduction shows no affinity for rap or hip-hop' and 'the ambiguous title does not convey a cohesive, curated set.'.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.85,
+      "evidence": "Selected 'Styx - Greatest Hits, Part II' over an ambiguous option, noting that 'Greatest hits collections are often valued by CD enthusiasts for their curated selection of popular tracks, offering a comprehensive listening experience.'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rock/Progressive Rock music",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.8,
+      "evidence": "Chose a clearly identifiable rock/progressive rock album ('Styx - Greatest Hits, Part II') over an ambiguous pop option, describing it as 'the more coherent and appealing choice for a CD listener.'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "well-identified albums with clear artist/title information",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Rejected a candidate with corrupted HTML in its title, stating it was 'difficult to identify the actual album or artist,' while choosing the clearly identifiable Styx album. Also rejected a rap/hip-hop CD with incomplete HTML title lacking clear, curated appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Boston (artist)",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.675,
+      "evidence": "Selected 'Greatest Hits: Boston' over 'Gary Puckett & the Union Gap - Greatest Hits', noting that Boston is a seminal classic rock band known for highly produced, guitar-driven anthems, and their greatest hits compilation offers a curated set of definitive tracks that provide a comprehensive listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "clearly labeled hits compilations over era-specific compilations",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.7,
+      "evidence": "Chose 'Hit Parade' over 'Something To Be Proud Of: The Best Of 1999-2005', noting that 'Hit Parade' suggests a curated set of songs, whereas the country compilation's timeframe (1999-2005) might imply a narrower, era-specific focus that could feel less comprehensive.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "artist identification as a key factor in album selection",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.6000000000000001,
+      "evidence": "Rejected 'Silver' due to ambiguous artist identification, but discovered this was an incorrect choice after listening, indicating artist identification alone may not guarantee superior musical quality.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "audiophile designations like 'Original Master Recording'",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "Selected 'Bridge of Sighs Original Master Recording' partly due to its audiophile designation, but discovered this was an incorrect choice after listening, suggesting such designations may not always align with personal listening preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Classic Rock compilations with retrospective titles",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.72,
+      "evidence": "Selected 'Flashback' (Classic Rock; Album-Oriented Rock) over a rap/hip-hop CD with ambiguous HTML title, noting that 'Flashback' suggests a retrospective, likely curated compilation of hits or deep cuts from the classic rock era, offering a broad, comprehensive listening experience similar to what I valued in the Boston greatest hits album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Rap & Hip-Hop music",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "Rejected a rap/hip-hop CD with HTML fragment title, stating 'my introduction shows no affinity for rap or hip-hop' and 'the ambiguous title does not convey a cohesive, curated set.'.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

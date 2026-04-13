@@ -1,0 +1,146 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My taste has been reinforced by a newfound appreciation for albums that blend genres indie rock, folk, and lo-fi into a cohesive yet varied sonic tapestry, as found in 'My Head Is An Animal",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My taste has been reinforced by a newfound appreciation for albums that blend genres like indie rock, folk, and lo-fi into a cohesive yet varied sonic tapestry, as found in 'My Head Is An Animal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "' This complements my long-standing preference for thematic compilations and genre-spanning journeys, especially under broad labels like 'World Music' or collections built around a specific region or theme for their eclectic discovery",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "' This complements my long-standing preference for thematic compilations and genre-spanning journeys, especially under broad labels like 'World Music' or collections built around a specific region or theme for their eclectic discovery.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "also continue to value definitive collections by iconic, cohesive artists for their historical depth",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also continue to value definitive collections by iconic, cohesive artists for their historical depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "However, actively compilations overly focused on a single era from one act",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "However, I actively dislike compilations overly focused on a single era from one act.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "Crucially, single-artist albums that present a singular, consistent sonic vision, particularly within a focused genre like modern alternative metal, as find them sonically monolithic and lacking in engaging variety",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Crucially, I dislike single-artist albums that present a singular, consistent sonic vision, particularly within a focused genre like modern alternative metal, as I find them sonically monolithic and lacking in engaging variety.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My taste has been reinforced by a newfound appreciation for albums that blend genres indie rock, folk, and lo-fi into a cohesive yet varied sonic tapestry, as found in 'My Head Is An Animal",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My taste has been reinforced by a newfound appreciation for albums that blend genres like indie rock, folk, and lo-fi into a cohesive yet varied sonic tapestry, as found in 'My Head Is An Animal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "' This complements my long-standing preference for thematic compilations and genre-spanning journeys, especially under broad labels like 'World Music' or collections built around a specific region or theme for their eclectic discovery",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "' This complements my long-standing preference for thematic compilations and genre-spanning journeys, especially under broad labels like 'World Music' or collections built around a specific region or theme for their eclectic discovery.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "also continue to value definitive collections by iconic, cohesive artists for their historical depth",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also continue to value definitive collections by iconic, cohesive artists for their historical depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "However, actively compilations overly focused on a single era from one act",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "However, I actively dislike compilations overly focused on a single era from one act.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "Crucially, single-artist albums that present a singular, consistent sonic vision, particularly within a focused genre like modern alternative metal, as find them sonically monolithic and lacking in engaging variety",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Crucially, I dislike single-artist albums that present a singular, consistent sonic vision, particularly within a focused genre like modern alternative metal, as I find them sonically monolithic and lacking in engaging variety.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My taste has been reinforced by a newfound appreciation for albums that blend genres indie rock, folk, and lo-fi into a cohesive yet varied sonic tapestry, as found in 'My Head Is An Animal",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My taste has been reinforced by a newfound appreciation for albums that blend genres like indie rock, folk, and lo-fi into a cohesive yet varied sonic tapestry, as found in 'My Head Is An Animal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "' This complements my long-standing preference for thematic compilations and genre-spanning journeys, especially under broad labels like 'World Music' or collections built around a specific region or theme for their eclectic discovery",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "' This complements my long-standing preference for thematic compilations and genre-spanning journeys, especially under broad labels like 'World Music' or collections built around a specific region or theme for their eclectic discovery.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "also continue to value definitive collections by iconic, cohesive artists for their historical depth",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also continue to value definitive collections by iconic, cohesive artists for their historical depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "However, actively compilations overly focused on a single era from one act",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "However, I actively dislike compilations overly focused on a single era from one act.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "Crucially, single-artist albums that present a singular, consistent sonic vision, particularly within a focused genre like modern alternative metal, as find them sonically monolithic and lacking in engaging variety",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Crucially, I dislike single-artist albums that present a singular, consistent sonic vision, particularly within a focused genre like modern alternative metal, as I find them sonically monolithic and lacking in engaging variety.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 20,
+  "last_raw_text": "My taste has been reinforced by a newfound appreciation for albums that blend genres like indie rock, folk, and lo-fi into a cohesive yet varied sonic tapestry, as found in 'My Head Is An Animal.' This complements my long-standing preference for thematic compilations and genre-spanning journeys, especially under broad labels like 'World Music' or collections built around a specific region or theme for their eclectic discovery. I also continue to value definitive collections by iconic, cohesive artists for their historical depth. However, I actively dislike compilations overly focused on a single era from one act. Crucially, I dislike single-artist albums that present a singular, consistent sonic vision, particularly within a focused genre like modern alternative metal, as I find them sonically monolithic and lacking in engaging variety."
+}

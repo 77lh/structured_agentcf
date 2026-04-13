@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Dance Pop",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.40319999999999995,
+      "evidence": "After listening, I discovered that 'The Best of Kylie Minogue' did not match my actual taste, indicating a potential dislike for this genre despite its broad appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Alternative Rock; Singer-Songwriters",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.63,
+      "evidence": "After listening, I found 'Hotel Paper' more enjoyable than expected, suggesting a preference for this genre over Pop/Dance Pop in this instance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Comedy & Spoken Word; Country Comedy",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.5850000000000001,
+      "evidence": "After listening to 'Morning Constitutions', I discovered it was more enjoyable than expected, suggesting an appreciation for this genre despite initially rejecting it based on my previous preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.6,
+      "evidence": "After listening to 'Hope & Glory', I discovered it was more enjoyable than expected, suggesting an appreciation for this genre despite initially rejecting it based on my previous preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.49500000000000005,
+      "evidence": "After listening to 'Best of Bobby Vinton', I discovered it did not match my actual taste, indicating a potential dislike for this genre despite its initial appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Country Rock",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Dirt Farmer', I discovered it was more enjoyable than expected, confirming my preference for this hybrid genre over mainstream Country compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Country (compilation/mainstream)",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.5,
+      "evidence": "After comparing with 'Dirt Farmer', I confirmed that '35 Biggest Hits' did not match my taste, similar to my previous experience with 'The Best of Kylie Minogue'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Country; Americana",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "After comparing an Alternative Rock album with singer-songwriter authenticity against 'All I Intended to Be' (Country; Americana), I chose the latter and confirmed my preference aligns with my enjoyment of 'Dirt Farmer'.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Dance Pop",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.40319999999999995,
+      "evidence": "After listening, I discovered that 'The Best of Kylie Minogue' did not match my actual taste, indicating a potential dislike for this genre despite its broad appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Alternative Rock; Singer-Songwriters",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.63,
+      "evidence": "After listening, I found 'Hotel Paper' more enjoyable than expected, suggesting a preference for this genre over Pop/Dance Pop in this instance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Comedy & Spoken Word; Country Comedy",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.5850000000000001,
+      "evidence": "After listening to 'Morning Constitutions', I discovered it was more enjoyable than expected, suggesting an appreciation for this genre despite initially rejecting it based on my previous preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.6,
+      "evidence": "After listening to 'Hope & Glory', I discovered it was more enjoyable than expected, suggesting an appreciation for this genre despite initially rejecting it based on my previous preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.49500000000000005,
+      "evidence": "After listening to 'Best of Bobby Vinton', I discovered it did not match my actual taste, indicating a potential dislike for this genre despite its initial appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Country Rock",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Dirt Farmer', I discovered it was more enjoyable than expected, confirming my preference for this hybrid genre over mainstream Country compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Country (compilation/mainstream)",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.5,
+      "evidence": "After comparing with 'Dirt Farmer', I confirmed that '35 Biggest Hits' did not match my taste, similar to my previous experience with 'The Best of Kylie Minogue'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Country; Americana",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "After comparing an Alternative Rock album with singer-songwriter authenticity against 'All I Intended to Be' (Country; Americana), I chose the latter and confirmed my preference aligns with my enjoyment of 'Dirt Farmer'.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Dance Pop",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.40319999999999995,
+      "evidence": "After listening, I discovered that 'The Best of Kylie Minogue' did not match my actual taste, indicating a potential dislike for this genre despite its broad appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Alternative Rock; Singer-Songwriters",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.63,
+      "evidence": "After listening, I found 'Hotel Paper' more enjoyable than expected, suggesting a preference for this genre over Pop/Dance Pop in this instance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Comedy & Spoken Word; Country Comedy",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.5850000000000001,
+      "evidence": "After listening to 'Morning Constitutions', I discovered it was more enjoyable than expected, suggesting an appreciation for this genre despite initially rejecting it based on my previous preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.6,
+      "evidence": "After listening to 'Hope & Glory', I discovered it was more enjoyable than expected, suggesting an appreciation for this genre despite initially rejecting it based on my previous preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.49500000000000005,
+      "evidence": "After listening to 'Best of Bobby Vinton', I discovered it did not match my actual taste, indicating a potential dislike for this genre despite its initial appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Country Rock",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Dirt Farmer', I discovered it was more enjoyable than expected, confirming my preference for this hybrid genre over mainstream Country compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Country (compilation/mainstream)",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.5,
+      "evidence": "After comparing with 'Dirt Farmer', I confirmed that '35 Biggest Hits' did not match my taste, similar to my previous experience with 'The Best of Kylie Minogue'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Country; Americana",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "After comparing an Alternative Rock album with singer-songwriter authenticity against 'All I Intended to Be' (Country; Americana), I chose the latter and confirmed my preference aligns with my enjoyment of 'Dirt Farmer'.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

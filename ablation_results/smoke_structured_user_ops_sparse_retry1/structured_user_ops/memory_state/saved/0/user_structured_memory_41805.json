@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "live albums",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.4,
+      "evidence": "Chose 'Ozzy Osbourne - Live & Loud' for its high-fidelity live experience over a studio album, but later found studio albums like 'No Code' can also provide excellent audio quality.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "high-fidelity sound quality",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.5599999999999999,
+      "evidence": "Selected CD based on explicit description of superior performance quality and high-fidelity CD experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "proven/iconic artists in performance",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.48,
+      "evidence": "Valued 'enduring broad appeal' and 'proven artists' in the chosen CD's description.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "genre-specific audio quality expectations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.48999999999999994,
+      "evidence": "Discovered that alternative rock albums like 'No Code' can provide superior high-fidelity experiences compared to pop compilations, even when both feature proven artists.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "compilation albums by proven artists",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "Rejected 'The Classic Christmas Album' based on compilation nature, but discovered compilation albums may not necessarily have inferior audio quality compared to single-artist albums. However, after choosing 'Vault: Def Leppard Greatest Hits' over 'Classic Christmas Album' and finding the choice was wrong, I learned that even curated compilations with explicit quality claims may not deliver the expected experience. Now, after rejecting 'Christmas Songs By Sinatra' in favor of 'Roadsinger To Warm You Through The Night' and finding that choice was wrong, I realize that compilation albums by proven artists like Sinatra can provide satisfying listening experiences that match or exceed non-compilation albums. Additionally, after rejecting 'Vault: Def Leppard Greatest Hits' in favor of 'No Fixed Address' and confirming this was correct, I further recognize that my negative experience with 'Vault' was specific to that compilation, not all compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "explicit descriptions of audio quality/curation",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "After choosing 'Vault: Def Leppard Greatest Hits' based on its description of expert curation and high-energy listening session, but finding the actual experience didn't match expectations, I learned that explicit descriptions of quality may not guarantee the listening experience I value. This was reinforced when I rejected 'Vault' again in favor of 'No Fixed Address' and found my choice correct, confirming that promises of curation and cohesion in descriptions should be approached with skepticism.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "genre descriptions as predictors of experience",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.55,
+      "evidence": "Chose 'Roadsinger To Warm You Through The Night' based on its description as a Folk album offering 'acoustic warmth and melodic, soothing narratives' and being a 'refreshing alternative,' but found the actual experience didn't match expectations, while the rejected 'Christmas Songs By Sinatra' compilation would have been more satisfying.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "direct prior negative experiences with specific CDs",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.85,
+      "evidence": "After choosing 'Vault: Def Leppard Greatest Hits' based on its description and being disappointed, then rejecting it again in favor of 'No Fixed Address' and confirming this was correct, I learned to avoid CDs that have previously failed to meet my expectations, regardless of their descriptions or genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Pop albums by proven artists",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.65,
+      "evidence": "After rejecting 'Vault: Def Leppard Greatest Hits' (a hard rock compilation) in favor of 'No Fixed Address' (a Pop album by Nickelback, a proven artist) and confirming this choice was correct, I found that Pop albums by established artists can provide satisfying listening experiences, especially when they avoid the pitfalls of previous disappointing choices.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "live albums",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.4,
+      "evidence": "Chose 'Ozzy Osbourne - Live & Loud' for its high-fidelity live experience over a studio album, but later found studio albums like 'No Code' can also provide excellent audio quality.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "high-fidelity sound quality",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.5599999999999999,
+      "evidence": "Selected CD based on explicit description of superior performance quality and high-fidelity CD experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "proven/iconic artists in performance",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.48,
+      "evidence": "Valued 'enduring broad appeal' and 'proven artists' in the chosen CD's description.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "genre-specific audio quality expectations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.48999999999999994,
+      "evidence": "Discovered that alternative rock albums like 'No Code' can provide superior high-fidelity experiences compared to pop compilations, even when both feature proven artists.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "compilation albums by proven artists",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "Rejected 'The Classic Christmas Album' based on compilation nature, but discovered compilation albums may not necessarily have inferior audio quality compared to single-artist albums. However, after choosing 'Vault: Def Leppard Greatest Hits' over 'Classic Christmas Album' and finding the choice was wrong, I learned that even curated compilations with explicit quality claims may not deliver the expected experience. Now, after rejecting 'Christmas Songs By Sinatra' in favor of 'Roadsinger To Warm You Through The Night' and finding that choice was wrong, I realize that compilation albums by proven artists like Sinatra can provide satisfying listening experiences that match or exceed non-compilation albums. Additionally, after rejecting 'Vault: Def Leppard Greatest Hits' in favor of 'No Fixed Address' and confirming this was correct, I further recognize that my negative experience with 'Vault' was specific to that compilation, not all compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "explicit descriptions of audio quality/curation",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "After choosing 'Vault: Def Leppard Greatest Hits' based on its description of expert curation and high-energy listening session, but finding the actual experience didn't match expectations, I learned that explicit descriptions of quality may not guarantee the listening experience I value. This was reinforced when I rejected 'Vault' again in favor of 'No Fixed Address' and found my choice correct, confirming that promises of curation and cohesion in descriptions should be approached with skepticism.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "genre descriptions as predictors of experience",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.55,
+      "evidence": "Chose 'Roadsinger To Warm You Through The Night' based on its description as a Folk album offering 'acoustic warmth and melodic, soothing narratives' and being a 'refreshing alternative,' but found the actual experience didn't match expectations, while the rejected 'Christmas Songs By Sinatra' compilation would have been more satisfying.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "direct prior negative experiences with specific CDs",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.85,
+      "evidence": "After choosing 'Vault: Def Leppard Greatest Hits' based on its description and being disappointed, then rejecting it again in favor of 'No Fixed Address' and confirming this was correct, I learned to avoid CDs that have previously failed to meet my expectations, regardless of their descriptions or genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Pop albums by proven artists",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.65,
+      "evidence": "After rejecting 'Vault: Def Leppard Greatest Hits' (a hard rock compilation) in favor of 'No Fixed Address' (a Pop album by Nickelback, a proven artist) and confirming this choice was correct, I found that Pop albums by established artists can provide satisfying listening experiences, especially when they avoid the pitfalls of previous disappointing choices.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "live albums",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.4,
+      "evidence": "Chose 'Ozzy Osbourne - Live & Loud' for its high-fidelity live experience over a studio album, but later found studio albums like 'No Code' can also provide excellent audio quality.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "high-fidelity sound quality",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.5599999999999999,
+      "evidence": "Selected CD based on explicit description of superior performance quality and high-fidelity CD experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "proven/iconic artists in performance",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.48,
+      "evidence": "Valued 'enduring broad appeal' and 'proven artists' in the chosen CD's description.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "genre-specific audio quality expectations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.48999999999999994,
+      "evidence": "Discovered that alternative rock albums like 'No Code' can provide superior high-fidelity experiences compared to pop compilations, even when both feature proven artists.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "compilation albums by proven artists",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "Rejected 'The Classic Christmas Album' based on compilation nature, but discovered compilation albums may not necessarily have inferior audio quality compared to single-artist albums. However, after choosing 'Vault: Def Leppard Greatest Hits' over 'Classic Christmas Album' and finding the choice was wrong, I learned that even curated compilations with explicit quality claims may not deliver the expected experience. Now, after rejecting 'Christmas Songs By Sinatra' in favor of 'Roadsinger To Warm You Through The Night' and finding that choice was wrong, I realize that compilation albums by proven artists like Sinatra can provide satisfying listening experiences that match or exceed non-compilation albums. Additionally, after rejecting 'Vault: Def Leppard Greatest Hits' in favor of 'No Fixed Address' and confirming this was correct, I further recognize that my negative experience with 'Vault' was specific to that compilation, not all compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "explicit descriptions of audio quality/curation",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "After choosing 'Vault: Def Leppard Greatest Hits' based on its description of expert curation and high-energy listening session, but finding the actual experience didn't match expectations, I learned that explicit descriptions of quality may not guarantee the listening experience I value. This was reinforced when I rejected 'Vault' again in favor of 'No Fixed Address' and found my choice correct, confirming that promises of curation and cohesion in descriptions should be approached with skepticism.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "genre descriptions as predictors of experience",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.55,
+      "evidence": "Chose 'Roadsinger To Warm You Through The Night' based on its description as a Folk album offering 'acoustic warmth and melodic, soothing narratives' and being a 'refreshing alternative,' but found the actual experience didn't match expectations, while the rejected 'Christmas Songs By Sinatra' compilation would have been more satisfying.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "direct prior negative experiences with specific CDs",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.85,
+      "evidence": "After choosing 'Vault: Def Leppard Greatest Hits' based on its description and being disappointed, then rejecting it again in favor of 'No Fixed Address' and confirming this was correct, I learned to avoid CDs that have previously failed to meet my expectations, regardless of their descriptions or genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Pop albums by proven artists",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.65,
+      "evidence": "After rejecting 'Vault: Def Leppard Greatest Hits' (a hard rock compilation) in favor of 'No Fixed Address' (a Pop album by Nickelback, a proven artist) and confirming this choice was correct, I found that Pop albums by established artists can provide satisfying listening experiences, especially when they avoid the pitfalls of previous disappointing choices.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 18,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Country; Classic Country; Nashville Sound",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.63,
+      "evidence": "After listening to 'Inspirational Favorites', I discovered my choice was wrong, indicating a dislike for this genre despite its general accessibility.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal; Alternative Metal",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "After listening to 'Soundgarden - Badmotorfinger', I realized my initial rejection was incorrect, suggesting a preference for this genre over the country option. After listening to 'Superunknown', I confirmed my preference for this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music; Europe; British Isles; Britain",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Face the Music', I confirmed my rejection was correct, indicating a dislike for this genre as it aligns with accessible, traditional styles that lack the aggressive, alternative edge I prefer.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock; Glam",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Firehouse' (Classic Rock; Glam) and 'Abbey Road' and listening to both, I discovered my initial choice was wrong. I actually prefer 'Firehouse' despite its classic rock/glam style, indicating I appreciate definitive studio albums with artistic integrity and genre specificity more than I previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Progressive Rock; Polished Studio Production",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After comparing 'Abbey Road' (polished progressive rock masterpiece) and 'Firehouse' and listening to both, I discovered my initial choice was wrong. I rejected 'Abbey Road' despite its progressive elements, indicating I dislike overly polished, refined studio productions even when they contain progressive elements.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock; Psychedelic Rock; Jimi Hendrix",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.9,
+      "evidence": "After comparing a British Isles folk-rock compilation and 'Axis: Bold As Love' by Jimi Hendrix, I selected and confirmed my preference for the Hendrix CD. It aligns with my appreciation for raw, innovative, genre-defining studio albums with artistic integrity and an experimental edge, while avoiding overly polished productions. After comparing 'Hi Infidelity' (multi-platinum Classic Rock/AOR landmark) and 'Axis: Bold As Love' and listening to both, I confirmed my preference for the Hendrix CD, reinforcing my appreciation for his pioneering, psychedelic rock guitar virtuosity over polished, hit-driven mainstream rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock; AOR; Hit-Driven Mainstream Rock",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Hi Infidelity' (multi-platinum Classic Rock/AOR landmark with broad appeal and hit singles) and 'Axis: Bold As Love' and listening to both, I confirmed my rejection of 'Hi Infidelity'. Its polished, accessible, hit-driven mainstream rock style, prized for commercial success rather than raw innovation, aligns precisely with the categories of music I have consistently disliked.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Country; Classic Country; Nashville Sound",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.63,
+      "evidence": "After listening to 'Inspirational Favorites', I discovered my choice was wrong, indicating a dislike for this genre despite its general accessibility.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal; Alternative Metal",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "After listening to 'Soundgarden - Badmotorfinger', I realized my initial rejection was incorrect, suggesting a preference for this genre over the country option. After listening to 'Superunknown', I confirmed my preference for this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music; Europe; British Isles; Britain",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Face the Music', I confirmed my rejection was correct, indicating a dislike for this genre as it aligns with accessible, traditional styles that lack the aggressive, alternative edge I prefer.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock; Glam",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Firehouse' (Classic Rock; Glam) and 'Abbey Road' and listening to both, I discovered my initial choice was wrong. I actually prefer 'Firehouse' despite its classic rock/glam style, indicating I appreciate definitive studio albums with artistic integrity and genre specificity more than I previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Progressive Rock; Polished Studio Production",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After comparing 'Abbey Road' (polished progressive rock masterpiece) and 'Firehouse' and listening to both, I discovered my initial choice was wrong. I rejected 'Abbey Road' despite its progressive elements, indicating I dislike overly polished, refined studio productions even when they contain progressive elements.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock; Psychedelic Rock; Jimi Hendrix",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.9,
+      "evidence": "After comparing a British Isles folk-rock compilation and 'Axis: Bold As Love' by Jimi Hendrix, I selected and confirmed my preference for the Hendrix CD. It aligns with my appreciation for raw, innovative, genre-defining studio albums with artistic integrity and an experimental edge, while avoiding overly polished productions. After comparing 'Hi Infidelity' (multi-platinum Classic Rock/AOR landmark) and 'Axis: Bold As Love' and listening to both, I confirmed my preference for the Hendrix CD, reinforcing my appreciation for his pioneering, psychedelic rock guitar virtuosity over polished, hit-driven mainstream rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock; AOR; Hit-Driven Mainstream Rock",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Hi Infidelity' (multi-platinum Classic Rock/AOR landmark with broad appeal and hit singles) and 'Axis: Bold As Love' and listening to both, I confirmed my rejection of 'Hi Infidelity'. Its polished, accessible, hit-driven mainstream rock style, prized for commercial success rather than raw innovation, aligns precisely with the categories of music I have consistently disliked.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Country; Classic Country; Nashville Sound",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.63,
+      "evidence": "After listening to 'Inspirational Favorites', I discovered my choice was wrong, indicating a dislike for this genre despite its general accessibility.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal; Alternative Metal",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "After listening to 'Soundgarden - Badmotorfinger', I realized my initial rejection was incorrect, suggesting a preference for this genre over the country option. After listening to 'Superunknown', I confirmed my preference for this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music; Europe; British Isles; Britain",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Face the Music', I confirmed my rejection was correct, indicating a dislike for this genre as it aligns with accessible, traditional styles that lack the aggressive, alternative edge I prefer.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock; Glam",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Firehouse' (Classic Rock; Glam) and 'Abbey Road' and listening to both, I discovered my initial choice was wrong. I actually prefer 'Firehouse' despite its classic rock/glam style, indicating I appreciate definitive studio albums with artistic integrity and genre specificity more than I previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Progressive Rock; Polished Studio Production",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After comparing 'Abbey Road' (polished progressive rock masterpiece) and 'Firehouse' and listening to both, I discovered my initial choice was wrong. I rejected 'Abbey Road' despite its progressive elements, indicating I dislike overly polished, refined studio productions even when they contain progressive elements.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock; Psychedelic Rock; Jimi Hendrix",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.9,
+      "evidence": "After comparing a British Isles folk-rock compilation and 'Axis: Bold As Love' by Jimi Hendrix, I selected and confirmed my preference for the Hendrix CD. It aligns with my appreciation for raw, innovative, genre-defining studio albums with artistic integrity and an experimental edge, while avoiding overly polished productions. After comparing 'Hi Infidelity' (multi-platinum Classic Rock/AOR landmark) and 'Axis: Bold As Love' and listening to both, I confirmed my preference for the Hendrix CD, reinforcing my appreciation for his pioneering, psychedelic rock guitar virtuosity over polished, hit-driven mainstream rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock; AOR; Hit-Driven Mainstream Rock",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Hi Infidelity' (multi-platinum Classic Rock/AOR landmark with broad appeal and hit singles) and 'Axis: Bold As Love' and listening to both, I confirmed my rejection of 'Hi Infidelity'. Its polished, accessible, hit-driven mainstream rock style, prized for commercial success rather than raw innovation, aligns precisely with the categories of music I have consistently disliked.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 11,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

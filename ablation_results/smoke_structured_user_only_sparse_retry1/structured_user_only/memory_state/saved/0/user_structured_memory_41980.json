@@ -1,0 +1,146 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My recent listening confirms a strong preference for Progressive Rock, particularly works that are conceptually ambitious, instrumentally virtuosic, and adapt classical or thematic material into a cohesive rock format, as exemplified by albums like 'Pictures at an Exhibition'",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening confirms a strong preference for Progressive Rock, particularly works that are conceptually ambitious, instrumentally virtuosic, and adapt classical or thematic material into a cohesive rock format, as exemplified by albums like 'Pictures at an Exhibition'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "This complements my core appreciation for authentic, blues-rock infused Classic Rock and Album-Oriented Rock (AOR) studio works that prioritize a unified artistic vision and emotional depth",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my core appreciation for authentic, blues-rock infused Classic Rock and Album-Oriented Rock (AOR) studio works that prioritize a unified artistic vision and emotional depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "value raw, instrumental-driven traditions and substantive artistry",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I value raw, instrumental-driven traditions and substantive artistry.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "actively commercially focused, hook-driven pop music, such as upbeat Teen Pop anthems that prioritize instant catchiness and vibrant production over musical depth and cohesion",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I actively dislike commercially focused, hook-driven pop music, such as upbeat Teen Pop anthems that prioritize instant catchiness and vibrant production over musical depth and cohesion.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "also maintain my aversion to commercially curated compilations and theatrical genres Broadway show tunes, which lack the genuine artistic vision seek",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also maintain my aversion to commercially curated compilations and theatrical genres like Broadway show tunes, which lack the genuine artistic vision I seek.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My recent listening confirms a strong preference for Progressive Rock, particularly works that are conceptually ambitious, instrumentally virtuosic, and adapt classical or thematic material into a cohesive rock format, as exemplified by albums like 'Pictures at an Exhibition'",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening confirms a strong preference for Progressive Rock, particularly works that are conceptually ambitious, instrumentally virtuosic, and adapt classical or thematic material into a cohesive rock format, as exemplified by albums like 'Pictures at an Exhibition'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "This complements my core appreciation for authentic, blues-rock infused Classic Rock and Album-Oriented Rock (AOR) studio works that prioritize a unified artistic vision and emotional depth",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my core appreciation for authentic, blues-rock infused Classic Rock and Album-Oriented Rock (AOR) studio works that prioritize a unified artistic vision and emotional depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "value raw, instrumental-driven traditions and substantive artistry",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I value raw, instrumental-driven traditions and substantive artistry.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "actively commercially focused, hook-driven pop music, such as upbeat Teen Pop anthems that prioritize instant catchiness and vibrant production over musical depth and cohesion",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I actively dislike commercially focused, hook-driven pop music, such as upbeat Teen Pop anthems that prioritize instant catchiness and vibrant production over musical depth and cohesion.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "also maintain my aversion to commercially curated compilations and theatrical genres Broadway show tunes, which lack the genuine artistic vision seek",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also maintain my aversion to commercially curated compilations and theatrical genres like Broadway show tunes, which lack the genuine artistic vision I seek.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My recent listening confirms a strong preference for Progressive Rock, particularly works that are conceptually ambitious, instrumentally virtuosic, and adapt classical or thematic material into a cohesive rock format, as exemplified by albums like 'Pictures at an Exhibition'",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening confirms a strong preference for Progressive Rock, particularly works that are conceptually ambitious, instrumentally virtuosic, and adapt classical or thematic material into a cohesive rock format, as exemplified by albums like 'Pictures at an Exhibition'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "This complements my core appreciation for authentic, blues-rock infused Classic Rock and Album-Oriented Rock (AOR) studio works that prioritize a unified artistic vision and emotional depth",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my core appreciation for authentic, blues-rock infused Classic Rock and Album-Oriented Rock (AOR) studio works that prioritize a unified artistic vision and emotional depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "value raw, instrumental-driven traditions and substantive artistry",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I value raw, instrumental-driven traditions and substantive artistry.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "actively commercially focused, hook-driven pop music, such as upbeat Teen Pop anthems that prioritize instant catchiness and vibrant production over musical depth and cohesion",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I actively dislike commercially focused, hook-driven pop music, such as upbeat Teen Pop anthems that prioritize instant catchiness and vibrant production over musical depth and cohesion.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "also maintain my aversion to commercially curated compilations and theatrical genres Broadway show tunes, which lack the genuine artistic vision seek",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also maintain my aversion to commercially curated compilations and theatrical genres like Broadway show tunes, which lack the genuine artistic vision I seek.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 22,
+  "last_raw_text": "My recent listening confirms a strong preference for Progressive Rock, particularly works that are conceptually ambitious, instrumentally virtuosic, and adapt classical or thematic material into a cohesive rock format, as exemplified by albums like 'Pictures at an Exhibition'. This complements my core appreciation for authentic, blues-rock infused Classic Rock and Album-Oriented Rock (AOR) studio works that prioritize a unified artistic vision and emotional depth. I value raw, instrumental-driven traditions and substantive artistry. I actively dislike commercially focused, hook-driven pop music, such as upbeat Teen Pop anthems that prioritize instant catchiness and vibrant production over musical depth and cohesion. I also maintain my aversion to commercially curated compilations and theatrical genres like Broadway show tunes, which lack the genuine artistic vision I seek."
+}

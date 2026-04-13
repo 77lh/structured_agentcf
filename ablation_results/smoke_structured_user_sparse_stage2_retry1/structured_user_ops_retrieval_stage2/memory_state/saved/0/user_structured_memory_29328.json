@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered my choice of 'Taking The Long Way' was wrong, indicating a dislike for this genre. Rejected 'Country Sunshine: Rca Hit Singles 1963 - 1974' which falls under 'Country; Today's Country' as it aligns with the disliked style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Preference for Pop; Adult Contemporary was established but not exclusive; recent incorrect choice shows openness to progressive rock complexity. After listening, confirmed my choice of 'If I Could Turn Back Time: Cher's Greatest Hits' over 'Staying Alive' was correct, reinforcing this preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "George Michael's music",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.54,
+      "evidence": "Selected and enjoyed 'Ladies & Gentlemen: The Best of George Michael' over a country compilation, confirming preference for pop/adult contemporary style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Air Supply's music",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.6400000000000001,
+      "evidence": "Chose 'Playlist: The Very Best Of Air Supply' over 'Odessa' and confirmed the choice was correct after listening, as Air Supply's pop/adult contemporary style aligns with my established preference for melodic pop similar to George Michael.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Soft rock/pop ballads",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.6000000000000001,
+      "evidence": "Confirmed preference for Air Supply's style, which is characterized by soft rock/pop ballads and falls within the adult contemporary pop genre I enjoy.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered my choice of 'James Taylor : Greatest Hits, Vol. 2' was wrong, indicating a preference for 'Styx: Greatest Hits' with its complex arrangements and stylistic intensity in progressive rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Cher's Greatest Hits",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.7,
+      "evidence": "Chose 'If I Could Turn Back Time: Cher's Greatest Hits' over 'Staying Alive' and confirmed the choice was correct after listening, as Cher's adult contemporary pop style aligns with my established preference for melodic pop similar to George Michael and Air Supply.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Broadway & Vocalists; Traditional Vocal Pop",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Staying Alive' which falls under 'Broadway & Vocalists; Traditional Vocal Pop' as it does not align with my specific taste for contemporary pop structures and sounds, preferring Cher's adult contemporary pop instead.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered my choice of 'Taking The Long Way' was wrong, indicating a dislike for this genre. Rejected 'Country Sunshine: Rca Hit Singles 1963 - 1974' which falls under 'Country; Today's Country' as it aligns with the disliked style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Preference for Pop; Adult Contemporary was established but not exclusive; recent incorrect choice shows openness to progressive rock complexity. After listening, confirmed my choice of 'If I Could Turn Back Time: Cher's Greatest Hits' over 'Staying Alive' was correct, reinforcing this preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "George Michael's music",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.54,
+      "evidence": "Selected and enjoyed 'Ladies & Gentlemen: The Best of George Michael' over a country compilation, confirming preference for pop/adult contemporary style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Air Supply's music",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.6400000000000001,
+      "evidence": "Chose 'Playlist: The Very Best Of Air Supply' over 'Odessa' and confirmed the choice was correct after listening, as Air Supply's pop/adult contemporary style aligns with my established preference for melodic pop similar to George Michael.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Soft rock/pop ballads",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.6000000000000001,
+      "evidence": "Confirmed preference for Air Supply's style, which is characterized by soft rock/pop ballads and falls within the adult contemporary pop genre I enjoy.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered my choice of 'James Taylor : Greatest Hits, Vol. 2' was wrong, indicating a preference for 'Styx: Greatest Hits' with its complex arrangements and stylistic intensity in progressive rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Cher's Greatest Hits",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.7,
+      "evidence": "Chose 'If I Could Turn Back Time: Cher's Greatest Hits' over 'Staying Alive' and confirmed the choice was correct after listening, as Cher's adult contemporary pop style aligns with my established preference for melodic pop similar to George Michael and Air Supply.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Broadway & Vocalists; Traditional Vocal Pop",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Staying Alive' which falls under 'Broadway & Vocalists; Traditional Vocal Pop' as it does not align with my specific taste for contemporary pop structures and sounds, preferring Cher's adult contemporary pop instead.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered my choice of 'Taking The Long Way' was wrong, indicating a dislike for this genre. Rejected 'Country Sunshine: Rca Hit Singles 1963 - 1974' which falls under 'Country; Today's Country' as it aligns with the disliked style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Preference for Pop; Adult Contemporary was established but not exclusive; recent incorrect choice shows openness to progressive rock complexity. After listening, confirmed my choice of 'If I Could Turn Back Time: Cher's Greatest Hits' over 'Staying Alive' was correct, reinforcing this preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "George Michael's music",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.54,
+      "evidence": "Selected and enjoyed 'Ladies & Gentlemen: The Best of George Michael' over a country compilation, confirming preference for pop/adult contemporary style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Air Supply's music",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.6400000000000001,
+      "evidence": "Chose 'Playlist: The Very Best Of Air Supply' over 'Odessa' and confirmed the choice was correct after listening, as Air Supply's pop/adult contemporary style aligns with my established preference for melodic pop similar to George Michael.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Soft rock/pop ballads",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.6000000000000001,
+      "evidence": "Confirmed preference for Air Supply's style, which is characterized by soft rock/pop ballads and falls within the adult contemporary pop genre I enjoy.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered my choice of 'James Taylor : Greatest Hits, Vol. 2' was wrong, indicating a preference for 'Styx: Greatest Hits' with its complex arrangements and stylistic intensity in progressive rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Cher's Greatest Hits",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.7,
+      "evidence": "Chose 'If I Could Turn Back Time: Cher's Greatest Hits' over 'Staying Alive' and confirmed the choice was correct after listening, as Cher's adult contemporary pop style aligns with my established preference for melodic pop similar to George Michael and Air Supply.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Broadway & Vocalists; Traditional Vocal Pop",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Staying Alive' which falls under 'Broadway & Vocalists; Traditional Vocal Pop' as it does not align with my specific taste for contemporary pop structures and sounds, preferring Cher's adult contemporary pop instead.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 18,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

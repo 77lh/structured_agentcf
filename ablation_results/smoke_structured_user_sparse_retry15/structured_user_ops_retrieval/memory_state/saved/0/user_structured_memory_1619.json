@@ -1,0 +1,335 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.8,
+      "evidence": "Selected 'Live at the Fillmore East' over 'Concrete Rose' because it is widely regarded as one of the greatest live rock albums ever recorded, with exceptional musicianship and historical significance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "live albums with extended improvisational jams",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Chose 'Live at the Fillmore East' for extended improvisational jams, and confirmed preference by selecting 'Recorded Live' for its live format, reinforcing preference for raw, jam-oriented live recordings.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "iconic, genre-defining albums",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.9,
+      "evidence": "Selected 'Live at the Fillmore East' due to its iconic status and enduring legacy in music history, showing preference for critically acclaimed, influential works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Grateful Dead",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "Selected 'Workingman's Dead' due to its association with the Grateful Dead, whose core legacy is exceptional live improvisation, showing preference for artists with this foundational characteristic.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "theatrical, polished studio production and shorter, hook-driven songs",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "Rejected 'Get Over It' (Glam) and 'The Best Of The Doors' (compilation) for similar reasons: both represent theatrical, polished studio production and shorter, hook-driven songs, which are less correlated with the raw, jam-oriented, historically weighty music preferred.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Psychedelic Rock",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.6075,
+      "evidence": "Chose 'Here We Are Again' (categorized as Classic Rock; Psychedelic Rock) over 'The Best Of The Doors' because Psychedelic Rock implies experimental and improvisational tendencies that align with my preference for jam-oriented, historically weighty music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "compilation albums of studio hits",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.85,
+      "evidence": "Rejected 'The Best Of The Doors' and 'Greatest Hits, Vol. 1' because as 'best of' collections, they consist of shorter, radio-friendly studio tracks edited for broad appeal, emphasizing polished, hook-driven singles rather than extended live jams or cohesive artistic statements.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "live recordings in Classic Rock/British Invasion genres",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "Selected 'Recorded Live' over 'Warm, In Your Coat' because its live format and Classic Rock/British Invasion categorization imply raw, historically resonant qualities, while rejecting the studio-polished New Wave style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "New Wave & Post-Punk studio production",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Warm, In Your Coat' (categorized as Alternative Rock; New Wave & Post-Punk; New Wave) as these genres typically emphasize studio-crafted, polished production and concise song structures\u2014traits I previously rejected in Glam and compilation albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "British & Celtic Folk music with extended, narrative structures",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Selected 'Be Glad For The Song Has No Ending...' over 'Greatest Hits, Vol. 1' because British folk often embodies raw, historically resonant qualities, and The Incredible String Band's work is known for experimental, jam-oriented approaches with extended artistic statements.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m12",
+      "entity_or_aspect": "cohesive artistic statements over commercial compilations",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.85,
+      "evidence": "Rejected 'Greatest Hits, Vol. 1' because it prioritizes familiar, hook-driven songs edited for broad appeal, lacking the cohesive artistry I seek, while selecting the folk CD for its artistic depth and historical resonance.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.8,
+      "evidence": "Selected 'Live at the Fillmore East' over 'Concrete Rose' because it is widely regarded as one of the greatest live rock albums ever recorded, with exceptional musicianship and historical significance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "live albums with extended improvisational jams",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Chose 'Live at the Fillmore East' for extended improvisational jams, and confirmed preference by selecting 'Recorded Live' for its live format, reinforcing preference for raw, jam-oriented live recordings.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "iconic, genre-defining albums",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.9,
+      "evidence": "Selected 'Live at the Fillmore East' due to its iconic status and enduring legacy in music history, showing preference for critically acclaimed, influential works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Grateful Dead",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "Selected 'Workingman's Dead' due to its association with the Grateful Dead, whose core legacy is exceptional live improvisation, showing preference for artists with this foundational characteristic.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "theatrical, polished studio production and shorter, hook-driven songs",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "Rejected 'Get Over It' (Glam) and 'The Best Of The Doors' (compilation) for similar reasons: both represent theatrical, polished studio production and shorter, hook-driven songs, which are less correlated with the raw, jam-oriented, historically weighty music preferred.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Psychedelic Rock",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.6075,
+      "evidence": "Chose 'Here We Are Again' (categorized as Classic Rock; Psychedelic Rock) over 'The Best Of The Doors' because Psychedelic Rock implies experimental and improvisational tendencies that align with my preference for jam-oriented, historically weighty music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "compilation albums of studio hits",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.85,
+      "evidence": "Rejected 'The Best Of The Doors' and 'Greatest Hits, Vol. 1' because as 'best of' collections, they consist of shorter, radio-friendly studio tracks edited for broad appeal, emphasizing polished, hook-driven singles rather than extended live jams or cohesive artistic statements.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "live recordings in Classic Rock/British Invasion genres",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "Selected 'Recorded Live' over 'Warm, In Your Coat' because its live format and Classic Rock/British Invasion categorization imply raw, historically resonant qualities, while rejecting the studio-polished New Wave style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "New Wave & Post-Punk studio production",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Warm, In Your Coat' (categorized as Alternative Rock; New Wave & Post-Punk; New Wave) as these genres typically emphasize studio-crafted, polished production and concise song structures\u2014traits I previously rejected in Glam and compilation albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "British & Celtic Folk music with extended, narrative structures",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Selected 'Be Glad For The Song Has No Ending...' over 'Greatest Hits, Vol. 1' because British folk often embodies raw, historically resonant qualities, and The Incredible String Band's work is known for experimental, jam-oriented approaches with extended artistic statements.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m12",
+      "entity_or_aspect": "cohesive artistic statements over commercial compilations",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.85,
+      "evidence": "Rejected 'Greatest Hits, Vol. 1' because it prioritizes familiar, hook-driven songs edited for broad appeal, lacking the cohesive artistry I seek, while selecting the folk CD for its artistic depth and historical resonance.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.8,
+      "evidence": "Selected 'Live at the Fillmore East' over 'Concrete Rose' because it is widely regarded as one of the greatest live rock albums ever recorded, with exceptional musicianship and historical significance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "live albums with extended improvisational jams",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Chose 'Live at the Fillmore East' for extended improvisational jams, and confirmed preference by selecting 'Recorded Live' for its live format, reinforcing preference for raw, jam-oriented live recordings.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "iconic, genre-defining albums",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.9,
+      "evidence": "Selected 'Live at the Fillmore East' due to its iconic status and enduring legacy in music history, showing preference for critically acclaimed, influential works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Grateful Dead",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "Selected 'Workingman's Dead' due to its association with the Grateful Dead, whose core legacy is exceptional live improvisation, showing preference for artists with this foundational characteristic.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "theatrical, polished studio production and shorter, hook-driven songs",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "Rejected 'Get Over It' (Glam) and 'The Best Of The Doors' (compilation) for similar reasons: both represent theatrical, polished studio production and shorter, hook-driven songs, which are less correlated with the raw, jam-oriented, historically weighty music preferred.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Psychedelic Rock",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.6075,
+      "evidence": "Chose 'Here We Are Again' (categorized as Classic Rock; Psychedelic Rock) over 'The Best Of The Doors' because Psychedelic Rock implies experimental and improvisational tendencies that align with my preference for jam-oriented, historically weighty music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "compilation albums of studio hits",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.85,
+      "evidence": "Rejected 'The Best Of The Doors' and 'Greatest Hits, Vol. 1' because as 'best of' collections, they consist of shorter, radio-friendly studio tracks edited for broad appeal, emphasizing polished, hook-driven singles rather than extended live jams or cohesive artistic statements.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "live recordings in Classic Rock/British Invasion genres",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "Selected 'Recorded Live' over 'Warm, In Your Coat' because its live format and Classic Rock/British Invasion categorization imply raw, historically resonant qualities, while rejecting the studio-polished New Wave style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "New Wave & Post-Punk studio production",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Warm, In Your Coat' (categorized as Alternative Rock; New Wave & Post-Punk; New Wave) as these genres typically emphasize studio-crafted, polished production and concise song structures\u2014traits I previously rejected in Glam and compilation albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "British & Celtic Folk music with extended, narrative structures",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Selected 'Be Glad For The Song Has No Ending...' over 'Greatest Hits, Vol. 1' because British folk often embodies raw, historically resonant qualities, and The Incredible String Band's work is known for experimental, jam-oriented approaches with extended artistic statements.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m12",
+      "entity_or_aspect": "cohesive artistic statements over commercial compilations",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.85,
+      "evidence": "Rejected 'Greatest Hits, Vol. 1' because it prioritizes familiar, hook-driven songs edited for broad appeal, lacking the cohesive artistry I seek, while selecting the folk CD for its artistic depth and historical resonance.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 17,
+  "memory_id_counter": 12,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

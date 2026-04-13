@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.9,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Dance & Electronic; Disco",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.6000000000000001,
+      "evidence": "After listening, I discovered 'All the Great Hits' was more enjoyable than expected, suggesting I may have an unstated preference for dance/electronic/disco music. This was reinforced by my enjoyment of 'The Very Best of The Doobie Brothers', which shares rhythmic, danceable qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.6,
+      "evidence": "After listening, I found 'Hunter Hayes' less enjoyable than expected, suggesting I may have an unstated dislike for contemporary country music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "R&B; Soul; Blue-Eyed Soul",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.6000000000000001,
+      "evidence": "After listening, I confirmed that 'The Very Best of The Doobie Brothers' was enjoyable, and its R&B/soul-influenced style aligns with my preference for rhythm-driven, danceable music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Rock; Instrumental Rock; Guitar Instrumentals",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered 'Best Instrumentals Sony' was more enjoyable than expected, suggesting I may have an unstated preference for instrumental rock guitar music with strong rhythmic and groove-based qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.25,
+      "evidence": "After listening, I found '2 X S' less enjoyable than expected, suggesting I may have an unstated dislike for SOME classic rock/AOR that lacks strong rhythmic, danceable qualities. However, my enjoyment of 'Moondance' shows this dislike is not universal. My incorrect choice of 'Days of Future Passed' over a Rolling Stones AOR compilation suggests my aversion to classic rock/AOR may be less pronounced than previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Hard Rock; Arena Rock",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.55,
+      "evidence": "After listening, I discovered 'Pyromania' was less enjoyable than expected despite its anthemic production and mainstream recognition, suggesting I may have an unstated dislike for polished hard rock/arena rock that prioritizes massive hooks over genuine rhythmic groove.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Rock; Progressive; Symphonic Progressive",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.5,
+      "evidence": "After listening, I discovered my choice of 'Days of Future Passed' was wrong, suggesting I may have an unstated dislike for symphonic/progressive rock that emphasizes orchestral arrangements and conceptual storytelling over rhythmic, danceable qualities.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.9,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Dance & Electronic; Disco",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.6000000000000001,
+      "evidence": "After listening, I discovered 'All the Great Hits' was more enjoyable than expected, suggesting I may have an unstated preference for dance/electronic/disco music. This was reinforced by my enjoyment of 'The Very Best of The Doobie Brothers', which shares rhythmic, danceable qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.6,
+      "evidence": "After listening, I found 'Hunter Hayes' less enjoyable than expected, suggesting I may have an unstated dislike for contemporary country music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "R&B; Soul; Blue-Eyed Soul",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.6000000000000001,
+      "evidence": "After listening, I confirmed that 'The Very Best of The Doobie Brothers' was enjoyable, and its R&B/soul-influenced style aligns with my preference for rhythm-driven, danceable music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Rock; Instrumental Rock; Guitar Instrumentals",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered 'Best Instrumentals Sony' was more enjoyable than expected, suggesting I may have an unstated preference for instrumental rock guitar music with strong rhythmic and groove-based qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.25,
+      "evidence": "After listening, I found '2 X S' less enjoyable than expected, suggesting I may have an unstated dislike for SOME classic rock/AOR that lacks strong rhythmic, danceable qualities. However, my enjoyment of 'Moondance' shows this dislike is not universal. My incorrect choice of 'Days of Future Passed' over a Rolling Stones AOR compilation suggests my aversion to classic rock/AOR may be less pronounced than previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Hard Rock; Arena Rock",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.55,
+      "evidence": "After listening, I discovered 'Pyromania' was less enjoyable than expected despite its anthemic production and mainstream recognition, suggesting I may have an unstated dislike for polished hard rock/arena rock that prioritizes massive hooks over genuine rhythmic groove.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Rock; Progressive; Symphonic Progressive",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.5,
+      "evidence": "After listening, I discovered my choice of 'Days of Future Passed' was wrong, suggesting I may have an unstated dislike for symphonic/progressive rock that emphasizes orchestral arrangements and conceptual storytelling over rhythmic, danceable qualities.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.9,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Dance & Electronic; Disco",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.6000000000000001,
+      "evidence": "After listening, I discovered 'All the Great Hits' was more enjoyable than expected, suggesting I may have an unstated preference for dance/electronic/disco music. This was reinforced by my enjoyment of 'The Very Best of The Doobie Brothers', which shares rhythmic, danceable qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.6,
+      "evidence": "After listening, I found 'Hunter Hayes' less enjoyable than expected, suggesting I may have an unstated dislike for contemporary country music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "R&B; Soul; Blue-Eyed Soul",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.6000000000000001,
+      "evidence": "After listening, I confirmed that 'The Very Best of The Doobie Brothers' was enjoyable, and its R&B/soul-influenced style aligns with my preference for rhythm-driven, danceable music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Rock; Instrumental Rock; Guitar Instrumentals",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered 'Best Instrumentals Sony' was more enjoyable than expected, suggesting I may have an unstated preference for instrumental rock guitar music with strong rhythmic and groove-based qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.25,
+      "evidence": "After listening, I found '2 X S' less enjoyable than expected, suggesting I may have an unstated dislike for SOME classic rock/AOR that lacks strong rhythmic, danceable qualities. However, my enjoyment of 'Moondance' shows this dislike is not universal. My incorrect choice of 'Days of Future Passed' over a Rolling Stones AOR compilation suggests my aversion to classic rock/AOR may be less pronounced than previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Hard Rock; Arena Rock",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.55,
+      "evidence": "After listening, I discovered 'Pyromania' was less enjoyable than expected despite its anthemic production and mainstream recognition, suggesting I may have an unstated dislike for polished hard rock/arena rock that prioritizes massive hooks over genuine rhythmic groove.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Rock; Progressive; Symphonic Progressive",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.5,
+      "evidence": "After listening, I discovered my choice of 'Days of Future Passed' was wrong, suggesting I may have an unstated dislike for symphonic/progressive rock that emphasizes orchestral arrangements and conceptual storytelling over rhythmic, danceable qualities.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "polished, iconic studio albums over raw, improvisational recordings",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "Chose 'Abbey Road' over 'The Essential Stevie Ray Vaughan and Double Trouble' because raw artistic integrity does not guarantee enjoyment; prefer polished, progressive, iconic studio work with high audio quality, though surf rock experience shows some raw energy can be acceptable in iconic genre contexts.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "polished, collaborative supergroup projects and cohesive compilations",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.6120000000000001,
+      "evidence": "Chose 'The Traveling Wilburys Collection' over 'Hot Rocks' for its polished, collaborative studio work and cohesive album-like compilation format, confirming appreciation for curated compilations with refined production. Reinforced by selecting '1962-1966' over Mazzy Star's album for its polished, iconic curation and accessible melodic core.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "progressive rock elements without dense symphonic prog",
+      "attitude": "like",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Selected 'Abbey Road' for its balanced progressive elements and iconic status, confirming enjoyment of progressive rock that isn't overly dense.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "adult contemporary and folk-influenced pop-rock with melodic accessibility",
+      "attitude": "like",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "Selected 'The Traveling Wilburys Collection' (categorized as Pop; Adult Contemporary) and confirmed enjoyment after listening, appreciating its blend of rock, folk, and pop with refined, accessible production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "iconic, historically significant compilations with polished production and melodic accessibility",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.72,
+      "evidence": "Selected '1962-1966' by The Beatles over Mazzy Star's dream pop album for its definitive compilation format, polished studio craftsmanship, iconic status, and vibrant pop-rock songcraft that aligns with preferences for refined production and historical significance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "specialized, atmospheric genre immersion with lo-fi aesthetics",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "Rejected Mazzy Star's landmark dream pop album due to its hazy, lo-fi aesthetic and introspective mood, which aligns more with raw artistic integrity and atmospheric density rather than polished, accessible production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "surf rock's raw, energetic live aesthetic over generic polished compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.55,
+      "evidence": "After listening, discovered 'King Of The Surf Guitar' was less polished than expected with raw live energy, yet preferred it over the generic hits collection, indicating appreciation for authentic genre immersion even without maximum studio refinement.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "polished, iconic studio albums over raw, improvisational recordings",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "Chose 'Abbey Road' over 'The Essential Stevie Ray Vaughan and Double Trouble' because raw artistic integrity does not guarantee enjoyment; prefer polished, progressive, iconic studio work with high audio quality, though surf rock experience shows some raw energy can be acceptable in iconic genre contexts.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "polished, collaborative supergroup projects and cohesive compilations",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.6120000000000001,
+      "evidence": "Chose 'The Traveling Wilburys Collection' over 'Hot Rocks' for its polished, collaborative studio work and cohesive album-like compilation format, confirming appreciation for curated compilations with refined production. Reinforced by selecting '1962-1966' over Mazzy Star's album for its polished, iconic curation and accessible melodic core.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "progressive rock elements without dense symphonic prog",
+      "attitude": "like",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Selected 'Abbey Road' for its balanced progressive elements and iconic status, confirming enjoyment of progressive rock that isn't overly dense.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "adult contemporary and folk-influenced pop-rock with melodic accessibility",
+      "attitude": "like",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "Selected 'The Traveling Wilburys Collection' (categorized as Pop; Adult Contemporary) and confirmed enjoyment after listening, appreciating its blend of rock, folk, and pop with refined, accessible production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "iconic, historically significant compilations with polished production and melodic accessibility",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.72,
+      "evidence": "Selected '1962-1966' by The Beatles over Mazzy Star's dream pop album for its definitive compilation format, polished studio craftsmanship, iconic status, and vibrant pop-rock songcraft that aligns with preferences for refined production and historical significance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "specialized, atmospheric genre immersion with lo-fi aesthetics",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "Rejected Mazzy Star's landmark dream pop album due to its hazy, lo-fi aesthetic and introspective mood, which aligns more with raw artistic integrity and atmospheric density rather than polished, accessible production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "surf rock's raw, energetic live aesthetic over generic polished compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.55,
+      "evidence": "After listening, discovered 'King Of The Surf Guitar' was less polished than expected with raw live energy, yet preferred it over the generic hits collection, indicating appreciation for authentic genre immersion even without maximum studio refinement.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "polished, iconic studio albums over raw, improvisational recordings",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "Chose 'Abbey Road' over 'The Essential Stevie Ray Vaughan and Double Trouble' because raw artistic integrity does not guarantee enjoyment; prefer polished, progressive, iconic studio work with high audio quality, though surf rock experience shows some raw energy can be acceptable in iconic genre contexts.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "polished, collaborative supergroup projects and cohesive compilations",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.6120000000000001,
+      "evidence": "Chose 'The Traveling Wilburys Collection' over 'Hot Rocks' for its polished, collaborative studio work and cohesive album-like compilation format, confirming appreciation for curated compilations with refined production. Reinforced by selecting '1962-1966' over Mazzy Star's album for its polished, iconic curation and accessible melodic core.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "progressive rock elements without dense symphonic prog",
+      "attitude": "like",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Selected 'Abbey Road' for its balanced progressive elements and iconic status, confirming enjoyment of progressive rock that isn't overly dense.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "adult contemporary and folk-influenced pop-rock with melodic accessibility",
+      "attitude": "like",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "Selected 'The Traveling Wilburys Collection' (categorized as Pop; Adult Contemporary) and confirmed enjoyment after listening, appreciating its blend of rock, folk, and pop with refined, accessible production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "iconic, historically significant compilations with polished production and melodic accessibility",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.72,
+      "evidence": "Selected '1962-1966' by The Beatles over Mazzy Star's dream pop album for its definitive compilation format, polished studio craftsmanship, iconic status, and vibrant pop-rock songcraft that aligns with preferences for refined production and historical significance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "specialized, atmospheric genre immersion with lo-fi aesthetics",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "Rejected Mazzy Star's landmark dream pop album due to its hazy, lo-fi aesthetic and introspective mood, which aligns more with raw artistic integrity and atmospheric density rather than polished, accessible production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "surf rock's raw, energetic live aesthetic over generic polished compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.55,
+      "evidence": "After listening, discovered 'King Of The Surf Guitar' was less polished than expected with raw live energy, yet preferred it over the generic hits collection, indicating appreciation for authentic genre immersion even without maximum studio refinement.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

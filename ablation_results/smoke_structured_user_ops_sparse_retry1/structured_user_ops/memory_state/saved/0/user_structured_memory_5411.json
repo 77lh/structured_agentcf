@@ -1,0 +1,200 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "I enjoy listening to CDs very much, but my selection criteria based on descriptions like 'proven hits' and 'guaranteed satisfaction' may not always lead to correct choices.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "British World Music compilations",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening to 'Greatest Hits, Vol. 1', I discovered my choice was wrong despite its description of broad appeal and proven songs.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop albums with unspecified features",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Echoes from the Underground' initially due to lack of descriptive features, but discovered my choice of the alternative was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Compilation albums with 'Best of' or 'Greatest Hits' titles",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Chose 'The Best of Bread' partly due to its 'Oldies' subgenre, but the 'Best of' label again led to a wrong choice. Also rejected 'One of the Boys' due to similar commercial pop risk, confirming skepticism of hit-driven descriptions. Rejected 'Rearviewmirror: Greatest Hits 1991-2003' because its 'Greatest Hits' label directly contradicts my learned aversion, and this choice was confirmed correct after listening. However, my aversion to compilation cues may be overgeneralized, as 'Alice Cooper Classicks' (with 'Classicks' hinting at compilation) was chosen over a simple artist-name Pop title and proved wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop albums with artistic/conceptual titles rather than hit-compilation labels",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.6400000000000001,
+      "evidence": "Chose 'Hypnotic Eye' over 'One of the Boys' because its title suggests artistic intent rather than commercial hits, and this choice was confirmed correct after listening. Chose 'Return to Forever' over 'Rearviewmirror: Greatest Hits 1991-2003' because its evocative title suggests conceptual/artistic journey rather than hit compilation, avoiding commercial red flags, and this choice was confirmed correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Albums with sparse descriptions but evocative titles",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.5599999999999999,
+      "evidence": "Chose 'Return to Forever' (presented with only title and 'Pop' category) over 'Rearviewmirror: Greatest Hits 1991-2003' because its neutral presentation and suggestive title avoid hit-driven marketing red flags, and this choice was confirmed correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Artist-name-only titles in Pop category",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Def Leppard' (categorized as 'Pop' with minimalist artist-name title) based on learned skepticism of commercial pop risk, but discovered this choice was wrong after listening.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "I enjoy listening to CDs very much, but my selection criteria based on descriptions like 'proven hits' and 'guaranteed satisfaction' may not always lead to correct choices.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "British World Music compilations",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening to 'Greatest Hits, Vol. 1', I discovered my choice was wrong despite its description of broad appeal and proven songs.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop albums with unspecified features",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Echoes from the Underground' initially due to lack of descriptive features, but discovered my choice of the alternative was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Compilation albums with 'Best of' or 'Greatest Hits' titles",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Chose 'The Best of Bread' partly due to its 'Oldies' subgenre, but the 'Best of' label again led to a wrong choice. Also rejected 'One of the Boys' due to similar commercial pop risk, confirming skepticism of hit-driven descriptions. Rejected 'Rearviewmirror: Greatest Hits 1991-2003' because its 'Greatest Hits' label directly contradicts my learned aversion, and this choice was confirmed correct after listening. However, my aversion to compilation cues may be overgeneralized, as 'Alice Cooper Classicks' (with 'Classicks' hinting at compilation) was chosen over a simple artist-name Pop title and proved wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop albums with artistic/conceptual titles rather than hit-compilation labels",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.6400000000000001,
+      "evidence": "Chose 'Hypnotic Eye' over 'One of the Boys' because its title suggests artistic intent rather than commercial hits, and this choice was confirmed correct after listening. Chose 'Return to Forever' over 'Rearviewmirror: Greatest Hits 1991-2003' because its evocative title suggests conceptual/artistic journey rather than hit compilation, avoiding commercial red flags, and this choice was confirmed correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Albums with sparse descriptions but evocative titles",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.5599999999999999,
+      "evidence": "Chose 'Return to Forever' (presented with only title and 'Pop' category) over 'Rearviewmirror: Greatest Hits 1991-2003' because its neutral presentation and suggestive title avoid hit-driven marketing red flags, and this choice was confirmed correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Artist-name-only titles in Pop category",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Def Leppard' (categorized as 'Pop' with minimalist artist-name title) based on learned skepticism of commercial pop risk, but discovered this choice was wrong after listening.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "I enjoy listening to CDs very much, but my selection criteria based on descriptions like 'proven hits' and 'guaranteed satisfaction' may not always lead to correct choices.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "British World Music compilations",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening to 'Greatest Hits, Vol. 1', I discovered my choice was wrong despite its description of broad appeal and proven songs.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop albums with unspecified features",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Echoes from the Underground' initially due to lack of descriptive features, but discovered my choice of the alternative was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Compilation albums with 'Best of' or 'Greatest Hits' titles",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Chose 'The Best of Bread' partly due to its 'Oldies' subgenre, but the 'Best of' label again led to a wrong choice. Also rejected 'One of the Boys' due to similar commercial pop risk, confirming skepticism of hit-driven descriptions. Rejected 'Rearviewmirror: Greatest Hits 1991-2003' because its 'Greatest Hits' label directly contradicts my learned aversion, and this choice was confirmed correct after listening. However, my aversion to compilation cues may be overgeneralized, as 'Alice Cooper Classicks' (with 'Classicks' hinting at compilation) was chosen over a simple artist-name Pop title and proved wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop albums with artistic/conceptual titles rather than hit-compilation labels",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.6400000000000001,
+      "evidence": "Chose 'Hypnotic Eye' over 'One of the Boys' because its title suggests artistic intent rather than commercial hits, and this choice was confirmed correct after listening. Chose 'Return to Forever' over 'Rearviewmirror: Greatest Hits 1991-2003' because its evocative title suggests conceptual/artistic journey rather than hit compilation, avoiding commercial red flags, and this choice was confirmed correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Albums with sparse descriptions but evocative titles",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.5599999999999999,
+      "evidence": "Chose 'Return to Forever' (presented with only title and 'Pop' category) over 'Rearviewmirror: Greatest Hits 1991-2003' because its neutral presentation and suggestive title avoid hit-driven marketing red flags, and this choice was confirmed correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Artist-name-only titles in Pop category",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Def Leppard' (categorized as 'Pop' with minimalist artist-name title) based on learned skepticism of commercial pop risk, but discovered this choice was wrong after listening.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 7,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

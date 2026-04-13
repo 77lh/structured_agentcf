@@ -1,0 +1,173 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Dance Pop",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "After listening, I found 'The Best of Kylie Minogue' less enjoyable than expected, and later rejected 'Best of Bobby Vinton' due to its pop/oldies style, reinforcing my dislike for pop genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Alternative Rock; Singer-Songwriters",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.25600000000000006,
+      "evidence": "While I previously enjoyed 'Hotel Paper', my recent experience suggests my preferences may be broader than just alternative rock and singer-songwriter music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Comedy & Spoken Word; Country Comedy",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.6,
+      "evidence": "After listening to both, I discovered 'Morning Constitutions' was more enjoyable than expected, suggesting an appreciation for comedy/spoken word content that wasn't previously expressed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Hope & Glory', I confirmed my choice was correct, finding Classic Rock and AOR more enjoyable than expected compared to pop styles I dislike.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country; Americana; Roots Rock",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Dirt Farmer' and confirming my choice was correct, I found the rock-influenced country sound more enjoyable than expected, particularly appreciating its grittier, less pop-oriented approach compared to mainstream country compilations. After selecting and listening to 'All I Intended to Be', I confirmed my choice was correct, reinforcing my preference for authentic, non-pop country/Americana with cohesive album experiences and lyrical depth.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Dance Pop",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "After listening, I found 'The Best of Kylie Minogue' less enjoyable than expected, and later rejected 'Best of Bobby Vinton' due to its pop/oldies style, reinforcing my dislike for pop genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Alternative Rock; Singer-Songwriters",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.25600000000000006,
+      "evidence": "While I previously enjoyed 'Hotel Paper', my recent experience suggests my preferences may be broader than just alternative rock and singer-songwriter music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Comedy & Spoken Word; Country Comedy",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.6,
+      "evidence": "After listening to both, I discovered 'Morning Constitutions' was more enjoyable than expected, suggesting an appreciation for comedy/spoken word content that wasn't previously expressed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Hope & Glory', I confirmed my choice was correct, finding Classic Rock and AOR more enjoyable than expected compared to pop styles I dislike.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country; Americana; Roots Rock",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Dirt Farmer' and confirming my choice was correct, I found the rock-influenced country sound more enjoyable than expected, particularly appreciating its grittier, less pop-oriented approach compared to mainstream country compilations. After selecting and listening to 'All I Intended to Be', I confirmed my choice was correct, reinforcing my preference for authentic, non-pop country/Americana with cohesive album experiences and lyrical depth.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Dance Pop",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "After listening, I found 'The Best of Kylie Minogue' less enjoyable than expected, and later rejected 'Best of Bobby Vinton' due to its pop/oldies style, reinforcing my dislike for pop genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Alternative Rock; Singer-Songwriters",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.25600000000000006,
+      "evidence": "While I previously enjoyed 'Hotel Paper', my recent experience suggests my preferences may be broader than just alternative rock and singer-songwriter music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Comedy & Spoken Word; Country Comedy",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.6,
+      "evidence": "After listening to both, I discovered 'Morning Constitutions' was more enjoyable than expected, suggesting an appreciation for comedy/spoken word content that wasn't previously expressed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Hope & Glory', I confirmed my choice was correct, finding Classic Rock and AOR more enjoyable than expected compared to pop styles I dislike.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country; Americana; Roots Rock",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Dirt Farmer' and confirming my choice was correct, I found the rock-influenced country sound more enjoyable than expected, particularly appreciating its grittier, less pop-oriented approach compared to mainstream country compilations. After selecting and listening to 'All I Intended to Be', I confirmed my choice was correct, reinforcing my preference for authentic, non-pop country/Americana with cohesive album experiences and lyrical depth.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 13,
+  "memory_id_counter": 6,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

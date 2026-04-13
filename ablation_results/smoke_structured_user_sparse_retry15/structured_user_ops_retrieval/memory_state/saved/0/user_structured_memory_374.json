@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) genres",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.44799999999999995,
+      "evidence": "Selected 'John Wesley Harding' (Classic Rock; AOR) over '12\"ers' (Pop; Adult Contemporary) due to its historical significance, critical acclaim, and cultural influence, confirming the choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "historically significant or critically acclaimed albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.51,
+      "evidence": "Consistently chosen historically significant works like 'John Wesley Harding', Hall & Oates' 'Ooh Yeah!', and now 'It Never Rains in Southern California' for their enduring legacy and cultural impact, confirming satisfaction after each listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Surf Rock genre",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "Selected 'King Of The Surf Guitar' based on historical significance but discovered after listening that it didn't match my preferences despite its cultural impact claims.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music from British Isles",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.48999999999999994,
+      "evidence": "Rejected 'Communique' initially but discovered after comparison that it might better match my musical tastes despite not being in my previously demonstrated rock preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B, Soul, and Blue-Eyed Soul genres from historically significant acts",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.72,
+      "evidence": "Selected 'Ooh Yeah!' (R&B; Soul; Blue-Eyed Soul) over an ambiguous soundtrack because it clearly connects to Hall & Oates' critically acclaimed and culturally influential legacy, and confirmed satisfaction after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "coherent artistic statements from singer-songwriters over compilations",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.78,
+      "evidence": "Selected 'It Never Rains in Southern California' (Pop; Singer-Songwriters) over 'Now That's What I Call The 1990s' compilation because it represents a singular artistic voice with a lasting cultural footprint and confirmed satisfaction after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "culturally iconic songs and albums with defined historical legacy",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.49199999999999994,
+      "evidence": "Chose 'It Never Rains in Southern California' for its title track's cultural icon status and the album's reputation as a definitive work within its genre, aligning with demonstrated preference for works like 'John Wesley Harding' and Hall & Oates' catalog.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "thematic compilations documenting specific musical movements",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.65,
+      "evidence": "Chose 'Living In Oblivion' based on its description as a definitive compilation documenting the 80s Goth/Industrial movement, but discovered after listening that it didn't match my preferences despite its historical documentation claims.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "reissues or special editions of culturally iconic albums",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.7,
+      "evidence": "Rejected 'It Never Rains in Southern California: A Golden Classics Edition' based on its categorization as Latin Music, but discovered after listening that it maintained the original's cultural impact and artistic value despite being a reissue.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) genres",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.44799999999999995,
+      "evidence": "Selected 'John Wesley Harding' (Classic Rock; AOR) over '12\"ers' (Pop; Adult Contemporary) due to its historical significance, critical acclaim, and cultural influence, confirming the choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "historically significant or critically acclaimed albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.51,
+      "evidence": "Consistently chosen historically significant works like 'John Wesley Harding', Hall & Oates' 'Ooh Yeah!', and now 'It Never Rains in Southern California' for their enduring legacy and cultural impact, confirming satisfaction after each listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Surf Rock genre",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "Selected 'King Of The Surf Guitar' based on historical significance but discovered after listening that it didn't match my preferences despite its cultural impact claims.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music from British Isles",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.48999999999999994,
+      "evidence": "Rejected 'Communique' initially but discovered after comparison that it might better match my musical tastes despite not being in my previously demonstrated rock preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B, Soul, and Blue-Eyed Soul genres from historically significant acts",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.72,
+      "evidence": "Selected 'Ooh Yeah!' (R&B; Soul; Blue-Eyed Soul) over an ambiguous soundtrack because it clearly connects to Hall & Oates' critically acclaimed and culturally influential legacy, and confirmed satisfaction after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "coherent artistic statements from singer-songwriters over compilations",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.78,
+      "evidence": "Selected 'It Never Rains in Southern California' (Pop; Singer-Songwriters) over 'Now That's What I Call The 1990s' compilation because it represents a singular artistic voice with a lasting cultural footprint and confirmed satisfaction after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "culturally iconic songs and albums with defined historical legacy",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.49199999999999994,
+      "evidence": "Chose 'It Never Rains in Southern California' for its title track's cultural icon status and the album's reputation as a definitive work within its genre, aligning with demonstrated preference for works like 'John Wesley Harding' and Hall & Oates' catalog.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "thematic compilations documenting specific musical movements",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.65,
+      "evidence": "Chose 'Living In Oblivion' based on its description as a definitive compilation documenting the 80s Goth/Industrial movement, but discovered after listening that it didn't match my preferences despite its historical documentation claims.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "reissues or special editions of culturally iconic albums",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.7,
+      "evidence": "Rejected 'It Never Rains in Southern California: A Golden Classics Edition' based on its categorization as Latin Music, but discovered after listening that it maintained the original's cultural impact and artistic value despite being a reissue.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) genres",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.44799999999999995,
+      "evidence": "Selected 'John Wesley Harding' (Classic Rock; AOR) over '12\"ers' (Pop; Adult Contemporary) due to its historical significance, critical acclaim, and cultural influence, confirming the choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "historically significant or critically acclaimed albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.51,
+      "evidence": "Consistently chosen historically significant works like 'John Wesley Harding', Hall & Oates' 'Ooh Yeah!', and now 'It Never Rains in Southern California' for their enduring legacy and cultural impact, confirming satisfaction after each listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Surf Rock genre",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "Selected 'King Of The Surf Guitar' based on historical significance but discovered after listening that it didn't match my preferences despite its cultural impact claims.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music from British Isles",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.48999999999999994,
+      "evidence": "Rejected 'Communique' initially but discovered after comparison that it might better match my musical tastes despite not being in my previously demonstrated rock preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B, Soul, and Blue-Eyed Soul genres from historically significant acts",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.72,
+      "evidence": "Selected 'Ooh Yeah!' (R&B; Soul; Blue-Eyed Soul) over an ambiguous soundtrack because it clearly connects to Hall & Oates' critically acclaimed and culturally influential legacy, and confirmed satisfaction after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "coherent artistic statements from singer-songwriters over compilations",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.78,
+      "evidence": "Selected 'It Never Rains in Southern California' (Pop; Singer-Songwriters) over 'Now That's What I Call The 1990s' compilation because it represents a singular artistic voice with a lasting cultural footprint and confirmed satisfaction after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "culturally iconic songs and albums with defined historical legacy",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.49199999999999994,
+      "evidence": "Chose 'It Never Rains in Southern California' for its title track's cultural icon status and the album's reputation as a definitive work within its genre, aligning with demonstrated preference for works like 'John Wesley Harding' and Hall & Oates' catalog.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "thematic compilations documenting specific musical movements",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.65,
+      "evidence": "Chose 'Living In Oblivion' based on its description as a definitive compilation documenting the 80s Goth/Industrial movement, but discovered after listening that it didn't match my preferences despite its historical documentation claims.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "reissues or special editions of culturally iconic albums",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.7,
+      "evidence": "Rejected 'It Never Rains in Southern California: A Golden Classics Edition' based on its categorization as Latin Music, but discovered after listening that it maintained the original's cultural impact and artistic value despite being a reissue.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 17,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

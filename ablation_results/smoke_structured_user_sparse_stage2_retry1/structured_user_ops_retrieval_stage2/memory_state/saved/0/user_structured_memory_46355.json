@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classical; Symphonies (specifically Haydn)",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Haydn: Symphonies 40-54' was wrong, indicating a dislike for this specific classical symphonic work.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Broadway & Vocalists; Musicals; Narrative-driven compilations",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered my choice was correct. 'Phantom of the Opera' provided the dramatic, narrative-driven experience with vocal performances and emotional variety that aligns with my preference for curated collections over focused genre works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Rock (Alternative & Classic); Focused Genre/Instrumental Albums",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Rejected 'No Code' and 'Live at the Fillmore East' because both represent concentrated, author-driven works within their genres (alternative rock and classic rock/AOR) that lack the theatrical narrative, emotional variety, and vocal performances I prefer. Also rejected '10 From 6' for similar reasons. Additionally, discovered that even compilation albums like '20th Century Masters: The Best of the 60s' in rock genres still fail to provide the narrative-driven experience I prefer.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Adult Alternative; Confessional/Thematic Albums",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.8,
+      "evidence": "After listening, I confirmed my choice of 'Jagged Little Pill' was correct\u2014it provided the dramatic, narrative-driven experience with vocal performances and emotional variety I prefer, aligning with my taste for curated collections over focused genre works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR); Live/Instrumental-Focused Albums",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Live at the Fillmore East' because its likely emphasis on extended instrumental jams and consistent rock sound lacks the narrative storytelling, emotional variety, and vocal expressiveness I seek\u2014similar to other concentrated, genre-focused works I dislike. Also rejected '10 From 6' for featuring essential Classic Rock and AOR tracks with guitar-driven anthems, confirming my dislike for this style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Folk-Pop; Pagan/Thematic Folk",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.675,
+      "evidence": "After listening, I confirmed my choice of 'Pagan Folk' was correct\u2014its blend of folk storytelling with pop accessibility provided narrative-driven content, emotional variety, and vocal expressiveness that aligns with my preferences, unlike concentrated genre works like classic rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Multi-artist historical compilations (Classic Rock/Psych Rock era)",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered my choice of '20th Century Masters: The Millennium Collection - The Best of the 60s' was wrong, indicating that even compilation formats in classic/psychedelic rock genres still lack the narrative storytelling and vocal expressiveness I seek.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classical; Symphonies (specifically Haydn)",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Haydn: Symphonies 40-54' was wrong, indicating a dislike for this specific classical symphonic work.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Broadway & Vocalists; Musicals; Narrative-driven compilations",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered my choice was correct. 'Phantom of the Opera' provided the dramatic, narrative-driven experience with vocal performances and emotional variety that aligns with my preference for curated collections over focused genre works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Rock (Alternative & Classic); Focused Genre/Instrumental Albums",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Rejected 'No Code' and 'Live at the Fillmore East' because both represent concentrated, author-driven works within their genres (alternative rock and classic rock/AOR) that lack the theatrical narrative, emotional variety, and vocal performances I prefer. Also rejected '10 From 6' for similar reasons. Additionally, discovered that even compilation albums like '20th Century Masters: The Best of the 60s' in rock genres still fail to provide the narrative-driven experience I prefer.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Adult Alternative; Confessional/Thematic Albums",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.8,
+      "evidence": "After listening, I confirmed my choice of 'Jagged Little Pill' was correct\u2014it provided the dramatic, narrative-driven experience with vocal performances and emotional variety I prefer, aligning with my taste for curated collections over focused genre works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR); Live/Instrumental-Focused Albums",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Live at the Fillmore East' because its likely emphasis on extended instrumental jams and consistent rock sound lacks the narrative storytelling, emotional variety, and vocal expressiveness I seek\u2014similar to other concentrated, genre-focused works I dislike. Also rejected '10 From 6' for featuring essential Classic Rock and AOR tracks with guitar-driven anthems, confirming my dislike for this style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Folk-Pop; Pagan/Thematic Folk",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.675,
+      "evidence": "After listening, I confirmed my choice of 'Pagan Folk' was correct\u2014its blend of folk storytelling with pop accessibility provided narrative-driven content, emotional variety, and vocal expressiveness that aligns with my preferences, unlike concentrated genre works like classic rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Multi-artist historical compilations (Classic Rock/Psych Rock era)",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered my choice of '20th Century Masters: The Millennium Collection - The Best of the 60s' was wrong, indicating that even compilation formats in classic/psychedelic rock genres still lack the narrative storytelling and vocal expressiveness I seek.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classical; Symphonies (specifically Haydn)",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Haydn: Symphonies 40-54' was wrong, indicating a dislike for this specific classical symphonic work.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Broadway & Vocalists; Musicals; Narrative-driven compilations",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered my choice was correct. 'Phantom of the Opera' provided the dramatic, narrative-driven experience with vocal performances and emotional variety that aligns with my preference for curated collections over focused genre works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Rock (Alternative & Classic); Focused Genre/Instrumental Albums",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Rejected 'No Code' and 'Live at the Fillmore East' because both represent concentrated, author-driven works within their genres (alternative rock and classic rock/AOR) that lack the theatrical narrative, emotional variety, and vocal performances I prefer. Also rejected '10 From 6' for similar reasons. Additionally, discovered that even compilation albums like '20th Century Masters: The Best of the 60s' in rock genres still fail to provide the narrative-driven experience I prefer.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Adult Alternative; Confessional/Thematic Albums",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.8,
+      "evidence": "After listening, I confirmed my choice of 'Jagged Little Pill' was correct\u2014it provided the dramatic, narrative-driven experience with vocal performances and emotional variety I prefer, aligning with my taste for curated collections over focused genre works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR); Live/Instrumental-Focused Albums",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Live at the Fillmore East' because its likely emphasis on extended instrumental jams and consistent rock sound lacks the narrative storytelling, emotional variety, and vocal expressiveness I seek\u2014similar to other concentrated, genre-focused works I dislike. Also rejected '10 From 6' for featuring essential Classic Rock and AOR tracks with guitar-driven anthems, confirming my dislike for this style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Folk-Pop; Pagan/Thematic Folk",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.675,
+      "evidence": "After listening, I confirmed my choice of 'Pagan Folk' was correct\u2014its blend of folk storytelling with pop accessibility provided narrative-driven content, emotional variety, and vocal expressiveness that aligns with my preferences, unlike concentrated genre works like classic rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Multi-artist historical compilations (Classic Rock/Psych Rock era)",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered my choice of '20th Century Masters: The Millennium Collection - The Best of the 60s' was wrong, indicating that even compilation formats in classic/psychedelic rock genres still lack the narrative storytelling and vocal expressiveness I seek.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

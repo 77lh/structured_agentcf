@@ -1,0 +1,200 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "studio albums over compilation albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.315,
+      "evidence": "Selected 'Firehouse' (studio album) over '5 Classic Albums' (compilation) because I value cohesive artistic vision and complete listening experiences more than collections of singles. However, after choosing a progressive rock album over a Classic Rock compilation and discovering the choice was wrong, and now choosing 'The Best of the 80's' compilation over a 'Greatest Hits' collection, this preference for studio albums over compilations is significantly less absolute.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock and Glam genres",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "Chose 'Firehouse' (Classic Rock; Glam) and confirmed enjoyment after listening, indicating appreciation for this specific genre movement and era. Recently selected 'Firehouse' again over 'Play' (Dance & Electronic; Ambient) based on this established preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "progressive rock albums with cohesive suites",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6000000000000001,
+      "evidence": "Chose a landmark progressive rock album with cohesive, innovative suites over a Classic Rock compilation based on stated preference for album-oriented experiences, but discovered the choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "well-curated era-specific compilations from iconic musical periods",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.95,
+      "evidence": "Rejected 'The Best of the 70's: 20th Century Masters Millennium Collection' compilation in favor of a progressive rock album, but discovered the choice was wrong. Selected 'The Best of the 80's: 20th Century Masters Millennium Collection' over a career-spanning world music 'Greatest Hits' collection and confirmed enjoyment. Now selected '20th Century Masters: The Millennium Collection - The Best of the 60s' over a modern country studio album and confirmed enjoyment, demonstrating a clear and consistent preference for well-curated era-specific compilations from iconic musical periods.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Alternative Rock, New Wave & Post-Punk genres from the 80s",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.8,
+      "evidence": "Selected 'The Best of the 80's: 20th Century Masters Millennium Collection' (Alternative Rock; New Wave & Post-Punk; New Wave) over a world music 'Greatest Hits' collection and confirmed enjoyment after listening, indicating appreciation for this specific 80s genre movement.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock and Psychedelic Rock compilations from the 1960s",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Selected '20th Century Masters: The Millennium Collection - The Best of the 60s' (Classic Rock; Psychedelic Rock) over 'Honky Tonk Amnesia: The Hard Country Sound Of Moe Bandy' and confirmed enjoyment after listening, indicating appreciation for definitive 1960s era compilations.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "studio albums over compilation albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.315,
+      "evidence": "Selected 'Firehouse' (studio album) over '5 Classic Albums' (compilation) because I value cohesive artistic vision and complete listening experiences more than collections of singles. However, after choosing a progressive rock album over a Classic Rock compilation and discovering the choice was wrong, and now choosing 'The Best of the 80's' compilation over a 'Greatest Hits' collection, this preference for studio albums over compilations is significantly less absolute.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock and Glam genres",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "Chose 'Firehouse' (Classic Rock; Glam) and confirmed enjoyment after listening, indicating appreciation for this specific genre movement and era. Recently selected 'Firehouse' again over 'Play' (Dance & Electronic; Ambient) based on this established preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "progressive rock albums with cohesive suites",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6000000000000001,
+      "evidence": "Chose a landmark progressive rock album with cohesive, innovative suites over a Classic Rock compilation based on stated preference for album-oriented experiences, but discovered the choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "well-curated era-specific compilations from iconic musical periods",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.95,
+      "evidence": "Rejected 'The Best of the 70's: 20th Century Masters Millennium Collection' compilation in favor of a progressive rock album, but discovered the choice was wrong. Selected 'The Best of the 80's: 20th Century Masters Millennium Collection' over a career-spanning world music 'Greatest Hits' collection and confirmed enjoyment. Now selected '20th Century Masters: The Millennium Collection - The Best of the 60s' over a modern country studio album and confirmed enjoyment, demonstrating a clear and consistent preference for well-curated era-specific compilations from iconic musical periods.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Alternative Rock, New Wave & Post-Punk genres from the 80s",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.8,
+      "evidence": "Selected 'The Best of the 80's: 20th Century Masters Millennium Collection' (Alternative Rock; New Wave & Post-Punk; New Wave) over a world music 'Greatest Hits' collection and confirmed enjoyment after listening, indicating appreciation for this specific 80s genre movement.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock and Psychedelic Rock compilations from the 1960s",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Selected '20th Century Masters: The Millennium Collection - The Best of the 60s' (Classic Rock; Psychedelic Rock) over 'Honky Tonk Amnesia: The Hard Country Sound Of Moe Bandy' and confirmed enjoyment after listening, indicating appreciation for definitive 1960s era compilations.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "studio albums over compilation albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.315,
+      "evidence": "Selected 'Firehouse' (studio album) over '5 Classic Albums' (compilation) because I value cohesive artistic vision and complete listening experiences more than collections of singles. However, after choosing a progressive rock album over a Classic Rock compilation and discovering the choice was wrong, and now choosing 'The Best of the 80's' compilation over a 'Greatest Hits' collection, this preference for studio albums over compilations is significantly less absolute.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock and Glam genres",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "Chose 'Firehouse' (Classic Rock; Glam) and confirmed enjoyment after listening, indicating appreciation for this specific genre movement and era. Recently selected 'Firehouse' again over 'Play' (Dance & Electronic; Ambient) based on this established preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "progressive rock albums with cohesive suites",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6000000000000001,
+      "evidence": "Chose a landmark progressive rock album with cohesive, innovative suites over a Classic Rock compilation based on stated preference for album-oriented experiences, but discovered the choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "well-curated era-specific compilations from iconic musical periods",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.95,
+      "evidence": "Rejected 'The Best of the 70's: 20th Century Masters Millennium Collection' compilation in favor of a progressive rock album, but discovered the choice was wrong. Selected 'The Best of the 80's: 20th Century Masters Millennium Collection' over a career-spanning world music 'Greatest Hits' collection and confirmed enjoyment. Now selected '20th Century Masters: The Millennium Collection - The Best of the 60s' over a modern country studio album and confirmed enjoyment, demonstrating a clear and consistent preference for well-curated era-specific compilations from iconic musical periods.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Alternative Rock, New Wave & Post-Punk genres from the 80s",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.8,
+      "evidence": "Selected 'The Best of the 80's: 20th Century Masters Millennium Collection' (Alternative Rock; New Wave & Post-Punk; New Wave) over a world music 'Greatest Hits' collection and confirmed enjoyment after listening, indicating appreciation for this specific 80s genre movement.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock and Psychedelic Rock compilations from the 1960s",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Selected '20th Century Masters: The Millennium Collection - The Best of the 60s' (Classic Rock; Psychedelic Rock) over 'Honky Tonk Amnesia: The Hard Country Sound Of Moe Bandy' and confirmed enjoyment after listening, indicating appreciation for definitive 1960s era compilations.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 7,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop and Adult Contemporary albums by iconic mainstream artists",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.2744,
+      "evidence": "Chose 'Patience' by George Michael for its broad appeal and polished sound, aligning with common CD collecting interests.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "specialized compilations or archival recordings (e.g., 'Complete Columbia Recordings')",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.05,
+      "evidence": "Rejected 'More Today Than Yesterday: The Complete Columbia Recordings' as it may cater to niche interests rather than general enjoyment, but this filter has proven consistently unreliable when I incorrectly rejected 'Mr. Big Stuff', 'Here Comes...Shorty Long', and now 'Mojo Priest' based on similar assumptions about genre or format.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "R&B and Funk 'Best Of' compilations",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening, discovered enjoyment of 'Smiling Faces: The Best Of Undisputed Truth' despite initially rejecting it based on genre assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "canonical rock masterpieces with raw, rhythmic vitality",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "Selected 'Led Zeppelin II' for its canonical status and perceived broad appeal, but discovered after listening that its raw sound and specific rock heritage did not match my actual enjoyment preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Southern Soul/R&B singles",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Mr. Big Stuff' based on genre assumptions about Southern Soul being niche, but after listening discovered it had the immediate appeal and polished production I enjoy, similar to my previous discovery with 'Smiling Faces'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Complete Motown Stereo Masters compilations",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "After listening, discovered enjoyment of 'Here Comes...Shorty Long: The Complete Motown Stereo Masters' despite initially rejecting it based on assumptions about archival compilations being niche. Found it had polished Motown production and immediate appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Annie Lennox's 'Diva' album",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.55,
+      "evidence": "Selected 'Diva' for its polished production and immediate appeal, but after listening discovered its sophisticated pop-soul sound did not match my actual enjoyment preferences despite initial assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Blues/Contemporary Blues albums with polished production and immediate appeal",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "After listening, discovered that 'Mojo Priest' had the polished production and immediate appeal I enjoy, despite initially rejecting it based on genre assumptions similar to my previous incorrect rejection of Southern Soul/R&B works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Greatest hits compilations by soft rock/adult contemporary artists",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.6,
+      "evidence": "Selected 'The Best of Bread' for its described accessibility and polished sound, but after listening discovered its soft rock/adult contemporary style did not match my actual enjoyment preferences despite the compilation format.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop and Adult Contemporary albums by iconic mainstream artists",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.2744,
+      "evidence": "Chose 'Patience' by George Michael for its broad appeal and polished sound, aligning with common CD collecting interests.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "specialized compilations or archival recordings (e.g., 'Complete Columbia Recordings')",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.05,
+      "evidence": "Rejected 'More Today Than Yesterday: The Complete Columbia Recordings' as it may cater to niche interests rather than general enjoyment, but this filter has proven consistently unreliable when I incorrectly rejected 'Mr. Big Stuff', 'Here Comes...Shorty Long', and now 'Mojo Priest' based on similar assumptions about genre or format.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "R&B and Funk 'Best Of' compilations",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening, discovered enjoyment of 'Smiling Faces: The Best Of Undisputed Truth' despite initially rejecting it based on genre assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "canonical rock masterpieces with raw, rhythmic vitality",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "Selected 'Led Zeppelin II' for its canonical status and perceived broad appeal, but discovered after listening that its raw sound and specific rock heritage did not match my actual enjoyment preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Southern Soul/R&B singles",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Mr. Big Stuff' based on genre assumptions about Southern Soul being niche, but after listening discovered it had the immediate appeal and polished production I enjoy, similar to my previous discovery with 'Smiling Faces'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Complete Motown Stereo Masters compilations",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "After listening, discovered enjoyment of 'Here Comes...Shorty Long: The Complete Motown Stereo Masters' despite initially rejecting it based on assumptions about archival compilations being niche. Found it had polished Motown production and immediate appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Annie Lennox's 'Diva' album",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.55,
+      "evidence": "Selected 'Diva' for its polished production and immediate appeal, but after listening discovered its sophisticated pop-soul sound did not match my actual enjoyment preferences despite initial assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Blues/Contemporary Blues albums with polished production and immediate appeal",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "After listening, discovered that 'Mojo Priest' had the polished production and immediate appeal I enjoy, despite initially rejecting it based on genre assumptions similar to my previous incorrect rejection of Southern Soul/R&B works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Greatest hits compilations by soft rock/adult contemporary artists",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.6,
+      "evidence": "Selected 'The Best of Bread' for its described accessibility and polished sound, but after listening discovered its soft rock/adult contemporary style did not match my actual enjoyment preferences despite the compilation format.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop and Adult Contemporary albums by iconic mainstream artists",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.2744,
+      "evidence": "Chose 'Patience' by George Michael for its broad appeal and polished sound, aligning with common CD collecting interests.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "specialized compilations or archival recordings (e.g., 'Complete Columbia Recordings')",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.05,
+      "evidence": "Rejected 'More Today Than Yesterday: The Complete Columbia Recordings' as it may cater to niche interests rather than general enjoyment, but this filter has proven consistently unreliable when I incorrectly rejected 'Mr. Big Stuff', 'Here Comes...Shorty Long', and now 'Mojo Priest' based on similar assumptions about genre or format.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "R&B and Funk 'Best Of' compilations",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening, discovered enjoyment of 'Smiling Faces: The Best Of Undisputed Truth' despite initially rejecting it based on genre assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "canonical rock masterpieces with raw, rhythmic vitality",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "Selected 'Led Zeppelin II' for its canonical status and perceived broad appeal, but discovered after listening that its raw sound and specific rock heritage did not match my actual enjoyment preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Southern Soul/R&B singles",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Mr. Big Stuff' based on genre assumptions about Southern Soul being niche, but after listening discovered it had the immediate appeal and polished production I enjoy, similar to my previous discovery with 'Smiling Faces'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Complete Motown Stereo Masters compilations",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "After listening, discovered enjoyment of 'Here Comes...Shorty Long: The Complete Motown Stereo Masters' despite initially rejecting it based on assumptions about archival compilations being niche. Found it had polished Motown production and immediate appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Annie Lennox's 'Diva' album",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.55,
+      "evidence": "Selected 'Diva' for its polished production and immediate appeal, but after listening discovered its sophisticated pop-soul sound did not match my actual enjoyment preferences despite initial assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Blues/Contemporary Blues albums with polished production and immediate appeal",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "After listening, discovered that 'Mojo Priest' had the polished production and immediate appeal I enjoy, despite initially rejecting it based on genre assumptions similar to my previous incorrect rejection of Southern Soul/R&B works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Greatest hits compilations by soft rock/adult contemporary artists",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.6,
+      "evidence": "Selected 'The Best of Bread' for its described accessibility and polished sound, but after listening discovered its soft rock/adult contemporary style did not match my actual enjoyment preferences despite the compilation format.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 17,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

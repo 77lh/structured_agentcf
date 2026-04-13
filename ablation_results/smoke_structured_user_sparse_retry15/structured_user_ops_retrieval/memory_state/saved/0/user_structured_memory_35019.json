@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "R&B; Soul; Blue-Eyed Soul",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Diva' (R&B; Soul; Blue-Eyed Soul) and 'Night Electric Night' (Alternative Rock; Goth & Industrial; Industrial; Alt Industrial), I discovered my initial choice was wrong, indicating I did not enjoy 'Diva' as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Alternative Rock; Goth & Industrial; Industrial; Alt Industrial",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening to both CDs, I found 'Night Electric Night' (Alternative Rock; Goth & Industrial; Industrial; Alt Industrial) more enjoyable than 'Diva', revealing a preference for these genres over R&B/Soul.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Metal; Alternative Metal",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.78,
+      "evidence": "After comparing 'Flyleaf' (Metal; Alternative Metal) with Neil Young's folk-rock album, I selected and enjoyed 'Flyleaf' because its heavy, aggressive sound aligns with my preference for Alternative Rock and Alt Industrial genres. This preference was reinforced when I chose 'Rising Tied, The' (Metal; Pop Metal) over a live progressive rock album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "folk-tinged classic rock; acoustic singer-songwriter; acoustic world music",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "I rejected Neil Young's 'After The Gold Rush' because its introspective, acoustic folk-rock lacks the high-energy, darker industrial-rock elements I prefer. This was reinforced when I rejected 'Heart Of The Wind' (World Music; Native American) for similar acoustic, contemplative qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Dance Pop",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.55,
+      "evidence": "After comparing 'Heart Of The Wind' (World Music; Native American) and 'Michael Jackson's This Is It' (Pop; Dance Pop), I selected and enjoyed 'Michael Jackson's This Is It' because its high-energy, rhythmic production aligns with my preference for intense, driven music over acoustic, introspective styles. This preference for rhythmic intensity extends to metal-pop fusion as well.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "World Music; North America; Native American",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "I rejected 'Heart Of The Wind' (World Music; Native American) because its acoustic, contemplative folk style lacks the high-energy, aggressive elements I prefer, similar to my rejection of Neil Young's introspective folk-rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Broadway & Vocalists; Musicals",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.5850000000000001,
+      "evidence": "After listening to both 'Greatest Hits, Vol. 1' and 'Hedwig And The Angry Inch: Original Cast Recording', I discovered my initial choice was wrong, indicating I enjoyed the Broadway musical more than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.6,
+      "evidence": "After listening to both 'Greatest Hits, Vol. 1' and 'Hedwig And The Angry Inch: Original Cast Recording', I discovered my initial choice was wrong, indicating I did not enjoy the hits compilation as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Metal; Pop Metal",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.72,
+      "evidence": "After comparing 'Caught Live +5' (Progressive Rock) and 'Rising Tied, The' (Metal; Pop Metal), I selected and enjoyed 'Rising Tied, The' because its fusion of metal aggression with pop rhythmic production delivers the high-energy, intense, and driven sound I consistently prefer.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "R&B; Soul; Blue-Eyed Soul",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Diva' (R&B; Soul; Blue-Eyed Soul) and 'Night Electric Night' (Alternative Rock; Goth & Industrial; Industrial; Alt Industrial), I discovered my initial choice was wrong, indicating I did not enjoy 'Diva' as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Alternative Rock; Goth & Industrial; Industrial; Alt Industrial",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening to both CDs, I found 'Night Electric Night' (Alternative Rock; Goth & Industrial; Industrial; Alt Industrial) more enjoyable than 'Diva', revealing a preference for these genres over R&B/Soul.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Metal; Alternative Metal",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.78,
+      "evidence": "After comparing 'Flyleaf' (Metal; Alternative Metal) with Neil Young's folk-rock album, I selected and enjoyed 'Flyleaf' because its heavy, aggressive sound aligns with my preference for Alternative Rock and Alt Industrial genres. This preference was reinforced when I chose 'Rising Tied, The' (Metal; Pop Metal) over a live progressive rock album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "folk-tinged classic rock; acoustic singer-songwriter; acoustic world music",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "I rejected Neil Young's 'After The Gold Rush' because its introspective, acoustic folk-rock lacks the high-energy, darker industrial-rock elements I prefer. This was reinforced when I rejected 'Heart Of The Wind' (World Music; Native American) for similar acoustic, contemplative qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Dance Pop",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.55,
+      "evidence": "After comparing 'Heart Of The Wind' (World Music; Native American) and 'Michael Jackson's This Is It' (Pop; Dance Pop), I selected and enjoyed 'Michael Jackson's This Is It' because its high-energy, rhythmic production aligns with my preference for intense, driven music over acoustic, introspective styles. This preference for rhythmic intensity extends to metal-pop fusion as well.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "World Music; North America; Native American",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "I rejected 'Heart Of The Wind' (World Music; Native American) because its acoustic, contemplative folk style lacks the high-energy, aggressive elements I prefer, similar to my rejection of Neil Young's introspective folk-rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Broadway & Vocalists; Musicals",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.5850000000000001,
+      "evidence": "After listening to both 'Greatest Hits, Vol. 1' and 'Hedwig And The Angry Inch: Original Cast Recording', I discovered my initial choice was wrong, indicating I enjoyed the Broadway musical more than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.6,
+      "evidence": "After listening to both 'Greatest Hits, Vol. 1' and 'Hedwig And The Angry Inch: Original Cast Recording', I discovered my initial choice was wrong, indicating I did not enjoy the hits compilation as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Metal; Pop Metal",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.72,
+      "evidence": "After comparing 'Caught Live +5' (Progressive Rock) and 'Rising Tied, The' (Metal; Pop Metal), I selected and enjoyed 'Rising Tied, The' because its fusion of metal aggression with pop rhythmic production delivers the high-energy, intense, and driven sound I consistently prefer.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "R&B; Soul; Blue-Eyed Soul",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Diva' (R&B; Soul; Blue-Eyed Soul) and 'Night Electric Night' (Alternative Rock; Goth & Industrial; Industrial; Alt Industrial), I discovered my initial choice was wrong, indicating I did not enjoy 'Diva' as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Alternative Rock; Goth & Industrial; Industrial; Alt Industrial",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening to both CDs, I found 'Night Electric Night' (Alternative Rock; Goth & Industrial; Industrial; Alt Industrial) more enjoyable than 'Diva', revealing a preference for these genres over R&B/Soul.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Metal; Alternative Metal",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.78,
+      "evidence": "After comparing 'Flyleaf' (Metal; Alternative Metal) with Neil Young's folk-rock album, I selected and enjoyed 'Flyleaf' because its heavy, aggressive sound aligns with my preference for Alternative Rock and Alt Industrial genres. This preference was reinforced when I chose 'Rising Tied, The' (Metal; Pop Metal) over a live progressive rock album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "folk-tinged classic rock; acoustic singer-songwriter; acoustic world music",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "I rejected Neil Young's 'After The Gold Rush' because its introspective, acoustic folk-rock lacks the high-energy, darker industrial-rock elements I prefer. This was reinforced when I rejected 'Heart Of The Wind' (World Music; Native American) for similar acoustic, contemplative qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Dance Pop",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.55,
+      "evidence": "After comparing 'Heart Of The Wind' (World Music; Native American) and 'Michael Jackson's This Is It' (Pop; Dance Pop), I selected and enjoyed 'Michael Jackson's This Is It' because its high-energy, rhythmic production aligns with my preference for intense, driven music over acoustic, introspective styles. This preference for rhythmic intensity extends to metal-pop fusion as well.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "World Music; North America; Native American",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "I rejected 'Heart Of The Wind' (World Music; Native American) because its acoustic, contemplative folk style lacks the high-energy, aggressive elements I prefer, similar to my rejection of Neil Young's introspective folk-rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Broadway & Vocalists; Musicals",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.5850000000000001,
+      "evidence": "After listening to both 'Greatest Hits, Vol. 1' and 'Hedwig And The Angry Inch: Original Cast Recording', I discovered my initial choice was wrong, indicating I enjoyed the Broadway musical more than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.6,
+      "evidence": "After listening to both 'Greatest Hits, Vol. 1' and 'Hedwig And The Angry Inch: Original Cast Recording', I discovered my initial choice was wrong, indicating I did not enjoy the hits compilation as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Metal; Pop Metal",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.72,
+      "evidence": "After comparing 'Caught Live +5' (Progressive Rock) and 'Rising Tied, The' (Metal; Pop Metal), I selected and enjoyed 'Rising Tied, The' because its fusion of metal aggression with pop rhythmic production delivers the high-energy, intense, and driven sound I consistently prefer.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

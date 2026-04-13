@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "The Doors - Greatest Hits Elektra",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.45499999999999996,
+      "evidence": "While The Doors' compilation offers a distinct proto-punk/alternative rock style, my preference for it over classic rock may be less strong than previously indicated, as I now appreciate classic rock compilations more after listening to '1962-1966'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Magical Mystery Tour",
+      "attitude": "neutral",
+      "timestamp": 7,
+      "confidence": 0.5599999999999999,
+      "evidence": "While it is a masterpiece of classic rock and British Invasion, I chose The Doors' compilation for its broader genre representation, not due to dislike of this album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Disintegration by The Cure",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After actually listening to 'Disintegration', I discovered my choice was wrong. The gothic/industrial sound did not match my expectations despite its historical significance in alternative rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "1962-1966 compilation",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "After listening to both '1962-1966' and '1967-1970 The Blue Album', I confirmed my appreciation for classic rock compilations. These albums offer historical significance and musical quality that I now strongly prefer over other styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "1967-1970 The Blue Album compilation",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "After listening to '1967-1970 The Blue Album', I confirmed my choice was correct. It directly extends the listening experience from '1962-1966' that reshaped my preferences, offering a coherent narrative of classic rock's development with historical significance and musical innovation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Ultimate Collection (Blues; Contemporary Blues)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.78,
+      "evidence": "After listening to 'Ultimate Collection', I confirmed my choice was correct. As a blues compilation, it provides historical significance and musical quality that aligns with my appreciation for compilations documenting genre development, similar to classic rock compilations like '1962-1966' and '1967-1970'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "What Christmas Means (Holiday & Wedding; Christmas)",
+      "attitude": "neutral",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "I rejected 'What Christmas Means' because its seasonal focus lacks the genre-based historical narrative I prefer. This preference is reinforced after discovering that even specialized genre albums like 'Face the Music' may not provide the developmental narrative I seek without explicit historical curation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "ICON - Badfinger Timeless...The Musical Legacy",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.72,
+      "evidence": "After actually listening, I discovered this pop compilation offers stronger historical significance than expected. Badfinger's connection to The Beatles' Apple label and their role in power pop development provides a meaningful narrative of genre evolution that aligns with my appreciation for historically significant compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Face the Music (World Music; Britain)",
+      "attitude": "neutral",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "While this album has authentic British Isles folk roots, after listening I found it lacks the coherent developmental narrative I value. The specialized British world music focus doesn't provide the same clear genre evolution documentation as my preferred compilations like '1962-1966' and '1967-1970'.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "The Doors - Greatest Hits Elektra",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.45499999999999996,
+      "evidence": "While The Doors' compilation offers a distinct proto-punk/alternative rock style, my preference for it over classic rock may be less strong than previously indicated, as I now appreciate classic rock compilations more after listening to '1962-1966'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Magical Mystery Tour",
+      "attitude": "neutral",
+      "timestamp": 7,
+      "confidence": 0.5599999999999999,
+      "evidence": "While it is a masterpiece of classic rock and British Invasion, I chose The Doors' compilation for its broader genre representation, not due to dislike of this album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Disintegration by The Cure",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After actually listening to 'Disintegration', I discovered my choice was wrong. The gothic/industrial sound did not match my expectations despite its historical significance in alternative rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "1962-1966 compilation",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "After listening to both '1962-1966' and '1967-1970 The Blue Album', I confirmed my appreciation for classic rock compilations. These albums offer historical significance and musical quality that I now strongly prefer over other styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "1967-1970 The Blue Album compilation",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "After listening to '1967-1970 The Blue Album', I confirmed my choice was correct. It directly extends the listening experience from '1962-1966' that reshaped my preferences, offering a coherent narrative of classic rock's development with historical significance and musical innovation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Ultimate Collection (Blues; Contemporary Blues)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.78,
+      "evidence": "After listening to 'Ultimate Collection', I confirmed my choice was correct. As a blues compilation, it provides historical significance and musical quality that aligns with my appreciation for compilations documenting genre development, similar to classic rock compilations like '1962-1966' and '1967-1970'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "What Christmas Means (Holiday & Wedding; Christmas)",
+      "attitude": "neutral",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "I rejected 'What Christmas Means' because its seasonal focus lacks the genre-based historical narrative I prefer. This preference is reinforced after discovering that even specialized genre albums like 'Face the Music' may not provide the developmental narrative I seek without explicit historical curation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "ICON - Badfinger Timeless...The Musical Legacy",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.72,
+      "evidence": "After actually listening, I discovered this pop compilation offers stronger historical significance than expected. Badfinger's connection to The Beatles' Apple label and their role in power pop development provides a meaningful narrative of genre evolution that aligns with my appreciation for historically significant compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Face the Music (World Music; Britain)",
+      "attitude": "neutral",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "While this album has authentic British Isles folk roots, after listening I found it lacks the coherent developmental narrative I value. The specialized British world music focus doesn't provide the same clear genre evolution documentation as my preferred compilations like '1962-1966' and '1967-1970'.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "The Doors - Greatest Hits Elektra",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.45499999999999996,
+      "evidence": "While The Doors' compilation offers a distinct proto-punk/alternative rock style, my preference for it over classic rock may be less strong than previously indicated, as I now appreciate classic rock compilations more after listening to '1962-1966'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Magical Mystery Tour",
+      "attitude": "neutral",
+      "timestamp": 7,
+      "confidence": 0.5599999999999999,
+      "evidence": "While it is a masterpiece of classic rock and British Invasion, I chose The Doors' compilation for its broader genre representation, not due to dislike of this album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Disintegration by The Cure",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After actually listening to 'Disintegration', I discovered my choice was wrong. The gothic/industrial sound did not match my expectations despite its historical significance in alternative rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "1962-1966 compilation",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "After listening to both '1962-1966' and '1967-1970 The Blue Album', I confirmed my appreciation for classic rock compilations. These albums offer historical significance and musical quality that I now strongly prefer over other styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "1967-1970 The Blue Album compilation",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "After listening to '1967-1970 The Blue Album', I confirmed my choice was correct. It directly extends the listening experience from '1962-1966' that reshaped my preferences, offering a coherent narrative of classic rock's development with historical significance and musical innovation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Ultimate Collection (Blues; Contemporary Blues)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.78,
+      "evidence": "After listening to 'Ultimate Collection', I confirmed my choice was correct. As a blues compilation, it provides historical significance and musical quality that aligns with my appreciation for compilations documenting genre development, similar to classic rock compilations like '1962-1966' and '1967-1970'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "What Christmas Means (Holiday & Wedding; Christmas)",
+      "attitude": "neutral",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "I rejected 'What Christmas Means' because its seasonal focus lacks the genre-based historical narrative I prefer. This preference is reinforced after discovering that even specialized genre albums like 'Face the Music' may not provide the developmental narrative I seek without explicit historical curation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "ICON - Badfinger Timeless...The Musical Legacy",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.72,
+      "evidence": "After actually listening, I discovered this pop compilation offers stronger historical significance than expected. Badfinger's connection to The Beatles' Apple label and their role in power pop development provides a meaningful narrative of genre evolution that aligns with my appreciation for historically significant compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Face the Music (World Music; Britain)",
+      "attitude": "neutral",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "While this album has authentic British Isles folk roots, after listening I found it lacks the coherent developmental narrative I value. The specialized British world music focus doesn't provide the same clear genre evolution documentation as my preferred compilations like '1962-1966' and '1967-1970'.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

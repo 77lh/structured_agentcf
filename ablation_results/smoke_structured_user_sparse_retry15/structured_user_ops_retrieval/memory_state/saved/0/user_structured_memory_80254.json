@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "The Beatles",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of '1967-1970 The Blue Album' was wrong, indicating a dislike for this artist or compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Pop Rock",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.6000000000000001,
+      "evidence": "Wrong choice of '1967-1970 The Blue Album' suggests a dislike for this genre category, and selection of 'Night at Red Rocks VHS' over 'Von Den Elben' confirms Progressive Rock is distinct from disliked classic/pop rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Soundtracks; Movie Soundtracks",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.7,
+      "evidence": "Rejecting 'The River Wild Soundtrack' was a mistake, indicating a preference for this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Selected 'Night at Red Rocks VHS' correctly, and confirmed choice of 'Caught Live +5' over 'Greatest Hits, Vol. 1' strengthens Progressive Rock preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Moody Blues",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After listening, discovered my choice of 'Turn It On Again: The Hits' was wrong, indicating I actually prefer 'Moody Blues - Live at Montreux 1991' despite its categorization.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Live Recordings",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "Wrong choice of 'Turn It On Again: The Hits' over 'Moody Blues - Live at Montreux 1991', confirmed choice of 'Caught Live +5' over 'Greatest Hits, Vol. 1', and correct choice of 'Foreigner: All Access Tonight - Live in Concert' over 'Honky Tonk Amnesia' solidifies strong preference for live recordings across genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Greatest Hits Compilations",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Greatest Hits, Vol. 1' in favor of 'Caught Live +5', consistent with previous rejection of '1967-1970 The Blue Album' and corrected choice away from 'Turn It On Again: The Hits'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Foreigner",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.6,
+      "evidence": "Correctly chose 'Foreigner: All Access Tonight - Live in Concert' over 'Honky Tonk Amnesia: The Hard Country Sound Of Moe Bandy', indicating appreciation for this artist's live performance despite general dislike of classic rock compilations.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "The Beatles",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of '1967-1970 The Blue Album' was wrong, indicating a dislike for this artist or compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Pop Rock",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.6000000000000001,
+      "evidence": "Wrong choice of '1967-1970 The Blue Album' suggests a dislike for this genre category, and selection of 'Night at Red Rocks VHS' over 'Von Den Elben' confirms Progressive Rock is distinct from disliked classic/pop rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Soundtracks; Movie Soundtracks",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.7,
+      "evidence": "Rejecting 'The River Wild Soundtrack' was a mistake, indicating a preference for this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Selected 'Night at Red Rocks VHS' correctly, and confirmed choice of 'Caught Live +5' over 'Greatest Hits, Vol. 1' strengthens Progressive Rock preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Moody Blues",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After listening, discovered my choice of 'Turn It On Again: The Hits' was wrong, indicating I actually prefer 'Moody Blues - Live at Montreux 1991' despite its categorization.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Live Recordings",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "Wrong choice of 'Turn It On Again: The Hits' over 'Moody Blues - Live at Montreux 1991', confirmed choice of 'Caught Live +5' over 'Greatest Hits, Vol. 1', and correct choice of 'Foreigner: All Access Tonight - Live in Concert' over 'Honky Tonk Amnesia' solidifies strong preference for live recordings across genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Greatest Hits Compilations",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Greatest Hits, Vol. 1' in favor of 'Caught Live +5', consistent with previous rejection of '1967-1970 The Blue Album' and corrected choice away from 'Turn It On Again: The Hits'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Foreigner",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.6,
+      "evidence": "Correctly chose 'Foreigner: All Access Tonight - Live in Concert' over 'Honky Tonk Amnesia: The Hard Country Sound Of Moe Bandy', indicating appreciation for this artist's live performance despite general dislike of classic rock compilations.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "The Beatles",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of '1967-1970 The Blue Album' was wrong, indicating a dislike for this artist or compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Pop Rock",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.6000000000000001,
+      "evidence": "Wrong choice of '1967-1970 The Blue Album' suggests a dislike for this genre category, and selection of 'Night at Red Rocks VHS' over 'Von Den Elben' confirms Progressive Rock is distinct from disliked classic/pop rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Soundtracks; Movie Soundtracks",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.7,
+      "evidence": "Rejecting 'The River Wild Soundtrack' was a mistake, indicating a preference for this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Selected 'Night at Red Rocks VHS' correctly, and confirmed choice of 'Caught Live +5' over 'Greatest Hits, Vol. 1' strengthens Progressive Rock preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Moody Blues",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After listening, discovered my choice of 'Turn It On Again: The Hits' was wrong, indicating I actually prefer 'Moody Blues - Live at Montreux 1991' despite its categorization.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Live Recordings",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "Wrong choice of 'Turn It On Again: The Hits' over 'Moody Blues - Live at Montreux 1991', confirmed choice of 'Caught Live +5' over 'Greatest Hits, Vol. 1', and correct choice of 'Foreigner: All Access Tonight - Live in Concert' over 'Honky Tonk Amnesia' solidifies strong preference for live recordings across genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Greatest Hits Compilations",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Greatest Hits, Vol. 1' in favor of 'Caught Live +5', consistent with previous rejection of '1967-1970 The Blue Album' and corrected choice away from 'Turn It On Again: The Hits'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Foreigner",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.6,
+      "evidence": "Correctly chose 'Foreigner: All Access Tonight - Live in Concert' over 'Honky Tonk Amnesia: The Hard Country Sound Of Moe Bandy', indicating appreciation for this artist's live performance despite general dislike of classic rock compilations.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

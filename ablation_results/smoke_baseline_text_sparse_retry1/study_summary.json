@@ -1,0 +1,9 @@
+[
+  {
+    "setting": "baseline_text",
+    "dataset": "CDs-100-user-sparse",
+    "status": "failed",
+    "error": "No module named 'recbole'",
+    "traceback": "Traceback (most recent call last):\n  File \"D:\\AgentCF-main\\run_structured_user_ablation.py\", line 157, in main\n    summary = run_one_setting(args.dataset, setting_name, study_dir, extra_overrides=extra_overrides)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\AgentCF-main\\run_structured_user_ablation.py\", line 119, in run_one_setting\n    from run import run_baseline  # pylint: disable=import-outside-toplevel\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\AgentCF-main\\agentcf\\run.py\", line 5, in <module>\n    from recbole.config import Config\nModuleNotFoundError: No module named 'recbole'\n"
+  }
+]

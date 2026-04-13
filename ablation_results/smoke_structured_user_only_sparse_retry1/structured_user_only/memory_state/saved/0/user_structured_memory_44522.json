@@ -1,0 +1,146 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "My recent listening has reinforced a core preference for Classic Rock and Album-Oriented Rock (AOR), particularly valuing remastered editions that provide audiophile-quality sound for an immersive, historically authentic listening experience",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has reinforced a core preference for Classic Rock and Album-Oriented Rock (AOR), particularly valuing remastered editions that provide audiophile-quality sound for an immersive, historically authentic listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "This complements my established taste for definitive compilations of seminal 1970s hard rock and AOR, cohesive landmark albums with non-mainstream character, collector status, and textured, atmospheric soundscapes those found on The Cure's 'Disintegration'",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my established taste for definitive compilations of seminal 1970s hard rock and AOR, cohesive landmark albums with non-mainstream character, collector status, and textured, atmospheric soundscapes like those found on The Cure's 'Disintegration'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "appreciate skilled, expressive guitar work within a cohesive artistic framework",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I appreciate skilled, expressive guitar work within a cohesive artistic framework.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "specifically and consistently music from the genres of Pop, R&B, Soul, Funk, and Hip-Hop",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I specifically and consistently dislike music from the genres of Pop, R&B, Soul, Funk, and Hip-Hop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "also averse to rock music that prioritizes technical guitar virtuosity over cohesive album-oriented artistry and atmospheric narrative",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I am also averse to rock music that prioritizes technical guitar virtuosity over cohesive album-oriented artistry and atmospheric narrative.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "My recent listening has reinforced a core preference for Classic Rock and Album-Oriented Rock (AOR), particularly valuing remastered editions that provide audiophile-quality sound for an immersive, historically authentic listening experience",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has reinforced a core preference for Classic Rock and Album-Oriented Rock (AOR), particularly valuing remastered editions that provide audiophile-quality sound for an immersive, historically authentic listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "This complements my established taste for definitive compilations of seminal 1970s hard rock and AOR, cohesive landmark albums with non-mainstream character, collector status, and textured, atmospheric soundscapes those found on The Cure's 'Disintegration'",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my established taste for definitive compilations of seminal 1970s hard rock and AOR, cohesive landmark albums with non-mainstream character, collector status, and textured, atmospheric soundscapes like those found on The Cure's 'Disintegration'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "appreciate skilled, expressive guitar work within a cohesive artistic framework",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I appreciate skilled, expressive guitar work within a cohesive artistic framework.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "specifically and consistently music from the genres of Pop, R&B, Soul, Funk, and Hip-Hop",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I specifically and consistently dislike music from the genres of Pop, R&B, Soul, Funk, and Hip-Hop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "also averse to rock music that prioritizes technical guitar virtuosity over cohesive album-oriented artistry and atmospheric narrative",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I am also averse to rock music that prioritizes technical guitar virtuosity over cohesive album-oriented artistry and atmospheric narrative.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "My recent listening has reinforced a core preference for Classic Rock and Album-Oriented Rock (AOR), particularly valuing remastered editions that provide audiophile-quality sound for an immersive, historically authentic listening experience",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has reinforced a core preference for Classic Rock and Album-Oriented Rock (AOR), particularly valuing remastered editions that provide audiophile-quality sound for an immersive, historically authentic listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "This complements my established taste for definitive compilations of seminal 1970s hard rock and AOR, cohesive landmark albums with non-mainstream character, collector status, and textured, atmospheric soundscapes those found on The Cure's 'Disintegration'",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my established taste for definitive compilations of seminal 1970s hard rock and AOR, cohesive landmark albums with non-mainstream character, collector status, and textured, atmospheric soundscapes like those found on The Cure's 'Disintegration'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "appreciate skilled, expressive guitar work within a cohesive artistic framework",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I appreciate skilled, expressive guitar work within a cohesive artistic framework.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "specifically and consistently music from the genres of Pop, R&B, Soul, Funk, and Hip-Hop",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I specifically and consistently dislike music from the genres of Pop, R&B, Soul, Funk, and Hip-Hop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "also averse to rock music that prioritizes technical guitar virtuosity over cohesive album-oriented artistry and atmospheric narrative",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I am also averse to rock music that prioritizes technical guitar virtuosity over cohesive album-oriented artistry and atmospheric narrative.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 23,
+  "last_raw_text": "My recent listening has reinforced a core preference for Classic Rock and Album-Oriented Rock (AOR), particularly valuing remastered editions that provide audiophile-quality sound for an immersive, historically authentic listening experience. This complements my established taste for definitive compilations of seminal 1970s hard rock and AOR, cohesive landmark albums with non-mainstream character, collector status, and textured, atmospheric soundscapes like those found on The Cure's 'Disintegration'. I appreciate skilled, expressive guitar work within a cohesive artistic framework. I specifically and consistently dislike music from the genres of Pop, R&B, Soul, Funk, and Hip-Hop. I am also averse to rock music that prioritizes technical guitar virtuosity over cohesive album-oriented artistry and atmospheric narrative."
+}

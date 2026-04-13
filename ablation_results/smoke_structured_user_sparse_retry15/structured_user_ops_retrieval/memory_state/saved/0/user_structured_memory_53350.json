@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "I enjoy listening to CDs very much, but my preferences differ from what I assumed based on cultural significance alone.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Dance & Electronic; Trance genre",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening to 'In Search of Sunrise 2', I discovered my choice was wrong despite its cultural significance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR) genre",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "I should have chosen '10 From 6' instead of 'In Search of Sunrise 2' based on my actual listening experience. After comparing 'The Monsanto Years' and 'The Very Best of Chicago: Only the Beginning', I confirmed that Classic Rock/AOR compilations provide more reliable personal enjoyment. After choosing 'Joe Dirt - Music From The Motion Picture' over 'Diver Down' and confirming my choice was correct, I have reinforced my preference for Classic Rock/AOR compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "compilation albums (especially 'Very Best of' collections)",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.9,
+      "evidence": "After selecting 'The Very Best of Chicago: Only the Beginning' over 'The Monsanto Years', I confirmed that compilations featuring proven hits align better with my preference for accessible, enjoyable listening experiences over conceptually driven works. After choosing 'Joe Dirt - Music From The Motion Picture' (a soundtrack compilation) over 'Diver Down' (a focused studio album) and confirming my choice was correct, I have further validated my preference for compilation albums that offer broad, reliable enjoyment. After choosing 'The Best of James Taylor' over an R&B/Funk album with an unclear title and confirming my choice was correct, I have reinforced that 'Best of' compilations across multiple genres (including Folk/Contemporary Folk) provide reliable enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "conceptually driven Pop albums with specific political themes",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "I rejected 'The Monsanto Years' because its politically charged thematic focus represents the type of culturally significant but potentially less enjoyable choice I've learned to avoid, similar to my experience with 'In Search of Sunrise 2'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country; Today's Country genre",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "After choosing 'Jaded / Angel's Eye / Under My Skin' over 'Greatest Hits' and discovering my choice was wrong, I realize that 'Greatest Hits' compilations in the Country genre may provide enjoyable listening experiences despite my previous focus on Classic Rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "single/EP releases with specific track titles",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "After choosing 'Jaded / Angel's Eye / Under My Skin' (which appears to be a single or EP with specific track titles) over 'Greatest Hits' and discovering my choice was wrong, I realize that such releases may not provide the same reliable enjoyment as proper compilation albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "soundtrack compilations in Classic Rock/AOR genre",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.8,
+      "evidence": "After choosing 'Joe Dirt - Music From The Motion Picture' over 'Diver Down' and confirming my choice was correct, I recognize that soundtrack compilations in the Classic Rock/AOR genre function similarly to 'greatest hits' collections, providing curated, enjoyable listening experiences from various artists.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "focused studio albums by specific artists (especially guitar-focused)",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "After rejecting 'Diver Down' (a guitar-focused studio album by Van Halen) in favor of 'Joe Dirt - Music From The Motion Picture' and confirming my choice was correct, I recognize that focused studio albums by specific artists represent the same type of risk as single/EP releases\u2014they offer deep dives into specific artistic visions rather than the broad, reliable enjoyment of compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Folk; Contemporary Folk genre (especially 'Best of' compilations)",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "After choosing 'The Best of James Taylor' over an R&B/Funk album with an unclear title and confirming my choice was correct, I recognize that 'Best of' compilations in the Folk/Contemporary Folk genre from established artists like James Taylor provide the same reliable, hits-driven enjoyment I prefer in Classic Rock/AOR compilations.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "I enjoy listening to CDs very much, but my preferences differ from what I assumed based on cultural significance alone.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Dance & Electronic; Trance genre",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening to 'In Search of Sunrise 2', I discovered my choice was wrong despite its cultural significance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR) genre",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "I should have chosen '10 From 6' instead of 'In Search of Sunrise 2' based on my actual listening experience. After comparing 'The Monsanto Years' and 'The Very Best of Chicago: Only the Beginning', I confirmed that Classic Rock/AOR compilations provide more reliable personal enjoyment. After choosing 'Joe Dirt - Music From The Motion Picture' over 'Diver Down' and confirming my choice was correct, I have reinforced my preference for Classic Rock/AOR compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "compilation albums (especially 'Very Best of' collections)",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.9,
+      "evidence": "After selecting 'The Very Best of Chicago: Only the Beginning' over 'The Monsanto Years', I confirmed that compilations featuring proven hits align better with my preference for accessible, enjoyable listening experiences over conceptually driven works. After choosing 'Joe Dirt - Music From The Motion Picture' (a soundtrack compilation) over 'Diver Down' (a focused studio album) and confirming my choice was correct, I have further validated my preference for compilation albums that offer broad, reliable enjoyment. After choosing 'The Best of James Taylor' over an R&B/Funk album with an unclear title and confirming my choice was correct, I have reinforced that 'Best of' compilations across multiple genres (including Folk/Contemporary Folk) provide reliable enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "conceptually driven Pop albums with specific political themes",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "I rejected 'The Monsanto Years' because its politically charged thematic focus represents the type of culturally significant but potentially less enjoyable choice I've learned to avoid, similar to my experience with 'In Search of Sunrise 2'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country; Today's Country genre",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "After choosing 'Jaded / Angel's Eye / Under My Skin' over 'Greatest Hits' and discovering my choice was wrong, I realize that 'Greatest Hits' compilations in the Country genre may provide enjoyable listening experiences despite my previous focus on Classic Rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "single/EP releases with specific track titles",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "After choosing 'Jaded / Angel's Eye / Under My Skin' (which appears to be a single or EP with specific track titles) over 'Greatest Hits' and discovering my choice was wrong, I realize that such releases may not provide the same reliable enjoyment as proper compilation albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "soundtrack compilations in Classic Rock/AOR genre",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.8,
+      "evidence": "After choosing 'Joe Dirt - Music From The Motion Picture' over 'Diver Down' and confirming my choice was correct, I recognize that soundtrack compilations in the Classic Rock/AOR genre function similarly to 'greatest hits' collections, providing curated, enjoyable listening experiences from various artists.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "focused studio albums by specific artists (especially guitar-focused)",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "After rejecting 'Diver Down' (a guitar-focused studio album by Van Halen) in favor of 'Joe Dirt - Music From The Motion Picture' and confirming my choice was correct, I recognize that focused studio albums by specific artists represent the same type of risk as single/EP releases\u2014they offer deep dives into specific artistic visions rather than the broad, reliable enjoyment of compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Folk; Contemporary Folk genre (especially 'Best of' compilations)",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "After choosing 'The Best of James Taylor' over an R&B/Funk album with an unclear title and confirming my choice was correct, I recognize that 'Best of' compilations in the Folk/Contemporary Folk genre from established artists like James Taylor provide the same reliable, hits-driven enjoyment I prefer in Classic Rock/AOR compilations.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "I enjoy listening to CDs very much, but my preferences differ from what I assumed based on cultural significance alone.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Dance & Electronic; Trance genre",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening to 'In Search of Sunrise 2', I discovered my choice was wrong despite its cultural significance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR) genre",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "I should have chosen '10 From 6' instead of 'In Search of Sunrise 2' based on my actual listening experience. After comparing 'The Monsanto Years' and 'The Very Best of Chicago: Only the Beginning', I confirmed that Classic Rock/AOR compilations provide more reliable personal enjoyment. After choosing 'Joe Dirt - Music From The Motion Picture' over 'Diver Down' and confirming my choice was correct, I have reinforced my preference for Classic Rock/AOR compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "compilation albums (especially 'Very Best of' collections)",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.9,
+      "evidence": "After selecting 'The Very Best of Chicago: Only the Beginning' over 'The Monsanto Years', I confirmed that compilations featuring proven hits align better with my preference for accessible, enjoyable listening experiences over conceptually driven works. After choosing 'Joe Dirt - Music From The Motion Picture' (a soundtrack compilation) over 'Diver Down' (a focused studio album) and confirming my choice was correct, I have further validated my preference for compilation albums that offer broad, reliable enjoyment. After choosing 'The Best of James Taylor' over an R&B/Funk album with an unclear title and confirming my choice was correct, I have reinforced that 'Best of' compilations across multiple genres (including Folk/Contemporary Folk) provide reliable enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "conceptually driven Pop albums with specific political themes",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "I rejected 'The Monsanto Years' because its politically charged thematic focus represents the type of culturally significant but potentially less enjoyable choice I've learned to avoid, similar to my experience with 'In Search of Sunrise 2'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country; Today's Country genre",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "After choosing 'Jaded / Angel's Eye / Under My Skin' over 'Greatest Hits' and discovering my choice was wrong, I realize that 'Greatest Hits' compilations in the Country genre may provide enjoyable listening experiences despite my previous focus on Classic Rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "single/EP releases with specific track titles",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "After choosing 'Jaded / Angel's Eye / Under My Skin' (which appears to be a single or EP with specific track titles) over 'Greatest Hits' and discovering my choice was wrong, I realize that such releases may not provide the same reliable enjoyment as proper compilation albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "soundtrack compilations in Classic Rock/AOR genre",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.8,
+      "evidence": "After choosing 'Joe Dirt - Music From The Motion Picture' over 'Diver Down' and confirming my choice was correct, I recognize that soundtrack compilations in the Classic Rock/AOR genre function similarly to 'greatest hits' collections, providing curated, enjoyable listening experiences from various artists.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "focused studio albums by specific artists (especially guitar-focused)",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "After rejecting 'Diver Down' (a guitar-focused studio album by Van Halen) in favor of 'Joe Dirt - Music From The Motion Picture' and confirming my choice was correct, I recognize that focused studio albums by specific artists represent the same type of risk as single/EP releases\u2014they offer deep dives into specific artistic visions rather than the broad, reliable enjoyment of compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Folk; Contemporary Folk genre (especially 'Best of' compilations)",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "After choosing 'The Best of James Taylor' over an R&B/Funk album with an unclear title and confirming my choice was correct, I recognize that 'Best of' compilations in the Folk/Contemporary Folk genre from established artists like James Taylor provide the same reliable, hits-driven enjoyment I prefer in Classic Rock/AOR compilations.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 17,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

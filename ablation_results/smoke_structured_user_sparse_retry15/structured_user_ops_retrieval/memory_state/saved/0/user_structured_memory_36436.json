@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classical symphonies (e.g., Haydn)",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Haydn: Symphonies 40-54' was wrong, indicating I do not prefer this type of classical symphonic work.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop/Adult Alternative music (with caveats)",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.35,
+      "evidence": "My initial preference for Pop/Adult Alternative was based on comparison with classical symphonies, but after the Devo experience and now choosing Blue Man Group over a late-1960s Pop album, my preference for straightforward Pop has diminished in favor of more experimental styles. This was further confirmed by choosing French/Euro Pop 'Discovery' over Classic Rock/Glam 'Get Over It', indicating my preference for straightforward Pop remains diminished.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Experimental, percussive, and theatrically innovative Alternative Rock (e.g., Devo, Blue Man Group)",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered my choice of 'Streetlights' was wrong and I actually enjoyed 'Q: Are We Not Men? We Are Devo' more, indicating a preference for this style over Classic Rock/AOR. This was confirmed by choosing 'Blue Man Group - Audio' over a traditional Pop album, and further reinforced by choosing French/Euro Pop 'Discovery' over Classic Rock/Glam 'Get Over It', showing a consistent preference for inventive styles over traditional rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Streetlights' was wrong, indicating I do not prefer this type of Classic Rock/AOR as much as expected. This dislike was further confirmed by rejecting 'Get Over It' (Classic Rock; Glam) in favor of French/Euro Pop 'Discovery'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Experimental, percussive, and instrumentally innovative music (e.g., Blue Man Group)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.55,
+      "evidence": "I chose 'Blue Man Group - Audio' over 'Hard Road: The Mark 1 Studio Recordings 1968-69' because its Alternative Rock label suggested a modern, inventive approach. After listening, I confirmed this preference. However, my recent wrong choice of 'Beyond Belief' over French World Music suggests my preference for experimental, percussive music may not be as exclusive as previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "World Music from France (traditional/folk styles)",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered my choice of 'Beyond Belief' was wrong, indicating I actually enjoyed 'Discovery' more, suggesting an appreciation for traditional French World Music despite my previous focus on experimental styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "1990s thematic, anthemic rock with grand production",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.5,
+      "evidence": "After listening, I discovered my choice of 'Beyond Belief' was wrong, indicating I do not prefer this type of 1990s thematic, anthemic rock with grand production as much as I expected based on my stated preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "French/Euro Pop with eclectic, sophisticated arrangements",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.7,
+      "evidence": "After listening, I confirmed my choice of 'Discovery' (Pop; Euro Pop; French Pop) over 'Get Over It' (Classic Rock; Glam) was correct, showing appreciation for French/Euro Pop's potentially nuanced, modern, and culturally eclectic sound over traditional Classic Rock.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classical symphonies (e.g., Haydn)",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Haydn: Symphonies 40-54' was wrong, indicating I do not prefer this type of classical symphonic work.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop/Adult Alternative music (with caveats)",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.35,
+      "evidence": "My initial preference for Pop/Adult Alternative was based on comparison with classical symphonies, but after the Devo experience and now choosing Blue Man Group over a late-1960s Pop album, my preference for straightforward Pop has diminished in favor of more experimental styles. This was further confirmed by choosing French/Euro Pop 'Discovery' over Classic Rock/Glam 'Get Over It', indicating my preference for straightforward Pop remains diminished.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Experimental, percussive, and theatrically innovative Alternative Rock (e.g., Devo, Blue Man Group)",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered my choice of 'Streetlights' was wrong and I actually enjoyed 'Q: Are We Not Men? We Are Devo' more, indicating a preference for this style over Classic Rock/AOR. This was confirmed by choosing 'Blue Man Group - Audio' over a traditional Pop album, and further reinforced by choosing French/Euro Pop 'Discovery' over Classic Rock/Glam 'Get Over It', showing a consistent preference for inventive styles over traditional rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Streetlights' was wrong, indicating I do not prefer this type of Classic Rock/AOR as much as expected. This dislike was further confirmed by rejecting 'Get Over It' (Classic Rock; Glam) in favor of French/Euro Pop 'Discovery'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Experimental, percussive, and instrumentally innovative music (e.g., Blue Man Group)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.55,
+      "evidence": "I chose 'Blue Man Group - Audio' over 'Hard Road: The Mark 1 Studio Recordings 1968-69' because its Alternative Rock label suggested a modern, inventive approach. After listening, I confirmed this preference. However, my recent wrong choice of 'Beyond Belief' over French World Music suggests my preference for experimental, percussive music may not be as exclusive as previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "World Music from France (traditional/folk styles)",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered my choice of 'Beyond Belief' was wrong, indicating I actually enjoyed 'Discovery' more, suggesting an appreciation for traditional French World Music despite my previous focus on experimental styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "1990s thematic, anthemic rock with grand production",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.5,
+      "evidence": "After listening, I discovered my choice of 'Beyond Belief' was wrong, indicating I do not prefer this type of 1990s thematic, anthemic rock with grand production as much as I expected based on my stated preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "French/Euro Pop with eclectic, sophisticated arrangements",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.7,
+      "evidence": "After listening, I confirmed my choice of 'Discovery' (Pop; Euro Pop; French Pop) over 'Get Over It' (Classic Rock; Glam) was correct, showing appreciation for French/Euro Pop's potentially nuanced, modern, and culturally eclectic sound over traditional Classic Rock.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classical symphonies (e.g., Haydn)",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Haydn: Symphonies 40-54' was wrong, indicating I do not prefer this type of classical symphonic work.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop/Adult Alternative music (with caveats)",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.35,
+      "evidence": "My initial preference for Pop/Adult Alternative was based on comparison with classical symphonies, but after the Devo experience and now choosing Blue Man Group over a late-1960s Pop album, my preference for straightforward Pop has diminished in favor of more experimental styles. This was further confirmed by choosing French/Euro Pop 'Discovery' over Classic Rock/Glam 'Get Over It', indicating my preference for straightforward Pop remains diminished.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Experimental, percussive, and theatrically innovative Alternative Rock (e.g., Devo, Blue Man Group)",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered my choice of 'Streetlights' was wrong and I actually enjoyed 'Q: Are We Not Men? We Are Devo' more, indicating a preference for this style over Classic Rock/AOR. This was confirmed by choosing 'Blue Man Group - Audio' over a traditional Pop album, and further reinforced by choosing French/Euro Pop 'Discovery' over Classic Rock/Glam 'Get Over It', showing a consistent preference for inventive styles over traditional rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Streetlights' was wrong, indicating I do not prefer this type of Classic Rock/AOR as much as expected. This dislike was further confirmed by rejecting 'Get Over It' (Classic Rock; Glam) in favor of French/Euro Pop 'Discovery'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Experimental, percussive, and instrumentally innovative music (e.g., Blue Man Group)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.55,
+      "evidence": "I chose 'Blue Man Group - Audio' over 'Hard Road: The Mark 1 Studio Recordings 1968-69' because its Alternative Rock label suggested a modern, inventive approach. After listening, I confirmed this preference. However, my recent wrong choice of 'Beyond Belief' over French World Music suggests my preference for experimental, percussive music may not be as exclusive as previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "World Music from France (traditional/folk styles)",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered my choice of 'Beyond Belief' was wrong, indicating I actually enjoyed 'Discovery' more, suggesting an appreciation for traditional French World Music despite my previous focus on experimental styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "1990s thematic, anthemic rock with grand production",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.5,
+      "evidence": "After listening, I discovered my choice of 'Beyond Belief' was wrong, indicating I do not prefer this type of 1990s thematic, anthemic rock with grand production as much as I expected based on my stated preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "French/Euro Pop with eclectic, sophisticated arrangements",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.7,
+      "evidence": "After listening, I confirmed my choice of 'Discovery' (Pop; Euro Pop; French Pop) over 'Get Over It' (Classic Rock; Glam) was correct, showing appreciation for French/Euro Pop's potentially nuanced, modern, and culturally eclectic sound over traditional Classic Rock.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 17,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.8,
+      "evidence": "After listening, I discovered my choice of 'The Very Best Of Fleetwood Mac' was wrong, and I also rejected 'Greatest Hits by Pat Benatar' in favor of 'No Lookin Back' but discovered that choice was wrong, further reinforcing my dislike of Classic Rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary (Spanish-language mariachi focus)",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for Linda Ronstadt's 'Canciones De Mi Padre'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music; Spanish/European folk traditions",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.765,
+      "evidence": "After listening, I confirmed my choice of 'Guitar Passion' was correct, reinforcing my preference for Spanish-influenced world music similar to Linda Ronstadt's 'Canciones De Mi Padre'. Additionally, I confirmed my choice of 'Charo and Guitar' was correct, further reinforcing this preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music; Europe; Continental Europe; Spain; Guitar-focused",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7200000000000001,
+      "evidence": "After listening, I confirmed my choice of 'Charo and Guitar' was correct, which directly matches my preference for Spanish-influenced world music and guitar-focused pieces.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Adult Contemporary; Mainstream melodic ballads",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.675,
+      "evidence": "After comparing candidates, I rejected the Pop and Adult Contemporary album in favor of 'Charo and Guitar', and confirmed this choice was correct. This reinforces my pattern of rejecting mainstream Western pop/rock in favor of culturally specific world music. Additionally, I rejected 'First Night' (Pop/Oldies/Traditional Pop) in favor of 'Phantom of the Opera', but discovered this choice was wrong, further reinforcing my dislike of mainstream pop genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Broadway & Vocalists; Musicals; Theatrical compositions",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered my choice of 'Phantom of the Opera' was wrong, indicating I dislike Broadway musicals despite their structured, dramatic nature.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "R&B; Soul; Blue-Eyed Soul",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered my choice of 'No Lookin Back' was wrong, indicating I dislike R&B/Soul/Blue-Eyed Soul despite its cultural roots.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.8,
+      "evidence": "After listening, I discovered my choice of 'The Very Best Of Fleetwood Mac' was wrong, and I also rejected 'Greatest Hits by Pat Benatar' in favor of 'No Lookin Back' but discovered that choice was wrong, further reinforcing my dislike of Classic Rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary (Spanish-language mariachi focus)",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for Linda Ronstadt's 'Canciones De Mi Padre'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music; Spanish/European folk traditions",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.765,
+      "evidence": "After listening, I confirmed my choice of 'Guitar Passion' was correct, reinforcing my preference for Spanish-influenced world music similar to Linda Ronstadt's 'Canciones De Mi Padre'. Additionally, I confirmed my choice of 'Charo and Guitar' was correct, further reinforcing this preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music; Europe; Continental Europe; Spain; Guitar-focused",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7200000000000001,
+      "evidence": "After listening, I confirmed my choice of 'Charo and Guitar' was correct, which directly matches my preference for Spanish-influenced world music and guitar-focused pieces.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Adult Contemporary; Mainstream melodic ballads",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.675,
+      "evidence": "After comparing candidates, I rejected the Pop and Adult Contemporary album in favor of 'Charo and Guitar', and confirmed this choice was correct. This reinforces my pattern of rejecting mainstream Western pop/rock in favor of culturally specific world music. Additionally, I rejected 'First Night' (Pop/Oldies/Traditional Pop) in favor of 'Phantom of the Opera', but discovered this choice was wrong, further reinforcing my dislike of mainstream pop genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Broadway & Vocalists; Musicals; Theatrical compositions",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered my choice of 'Phantom of the Opera' was wrong, indicating I dislike Broadway musicals despite their structured, dramatic nature.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "R&B; Soul; Blue-Eyed Soul",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered my choice of 'No Lookin Back' was wrong, indicating I dislike R&B/Soul/Blue-Eyed Soul despite its cultural roots.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.8,
+      "evidence": "After listening, I discovered my choice of 'The Very Best Of Fleetwood Mac' was wrong, and I also rejected 'Greatest Hits by Pat Benatar' in favor of 'No Lookin Back' but discovered that choice was wrong, further reinforcing my dislike of Classic Rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary (Spanish-language mariachi focus)",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for Linda Ronstadt's 'Canciones De Mi Padre'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music; Spanish/European folk traditions",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.765,
+      "evidence": "After listening, I confirmed my choice of 'Guitar Passion' was correct, reinforcing my preference for Spanish-influenced world music similar to Linda Ronstadt's 'Canciones De Mi Padre'. Additionally, I confirmed my choice of 'Charo and Guitar' was correct, further reinforcing this preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music; Europe; Continental Europe; Spain; Guitar-focused",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7200000000000001,
+      "evidence": "After listening, I confirmed my choice of 'Charo and Guitar' was correct, which directly matches my preference for Spanish-influenced world music and guitar-focused pieces.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Adult Contemporary; Mainstream melodic ballads",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.675,
+      "evidence": "After comparing candidates, I rejected the Pop and Adult Contemporary album in favor of 'Charo and Guitar', and confirmed this choice was correct. This reinforces my pattern of rejecting mainstream Western pop/rock in favor of culturally specific world music. Additionally, I rejected 'First Night' (Pop/Oldies/Traditional Pop) in favor of 'Phantom of the Opera', but discovered this choice was wrong, further reinforcing my dislike of mainstream pop genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Broadway & Vocalists; Musicals; Theatrical compositions",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered my choice of 'Phantom of the Opera' was wrong, indicating I dislike Broadway musicals despite their structured, dramatic nature.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "R&B; Soul; Blue-Eyed Soul",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered my choice of 'No Lookin Back' was wrong, indicating I dislike R&B/Soul/Blue-Eyed Soul despite its cultural roots.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "cohesive studio albums",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.9,
+      "evidence": "After comparing 'Firehouse' (cohesive studio album) and 'The Essential Jim Ed Brown & The Browns' (compilation), I discovered my initial choice was wrong, indicating a preference for compilation albums over cohesive studio albums in this instance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "compilation albums",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.8,
+      "evidence": "After listening, I found 'The Essential Jim Ed Brown & The Browns' (a compilation) more enjoyable than expected, suggesting an appreciation for compilations despite prior assumptions about cohesive albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Country genre (authentic storytelling, relaxed melodic style)",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.9,
+      "evidence": "Enjoying 'The Essential Jim Ed Brown & The Browns' revealed a positive inclination toward the Country/Classic Country/Nashville Sound genre, contrary to my initial neutral stance. Confirmed by selecting 'Country Sunshine: Rca Hit Singles 1963 - 1974' over a rock compilation, and by choosing a genuine country album over 'Falling Into You' (Pop/Adult Contemporary) due to its authentic charm and rejection of theatrical productions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "compilations of hit singles spanning specific time periods",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "Selected 'Country Sunshine: Rca Hit Singles 1963 - 1974' over 'Motley Crue, Greatest Hits' because the time-span subtitle (1963-1974) suggests a curated historical collection, which aligns with my enjoyment of 'The Essential Jim Ed Brown & The Browns' compilation format.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "dislike theatrical, bombastic productions (including certain Pop/Adult Contemporary styles)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Falling Into You' (Pop/Adult Contemporary) in favor of a genuine country album, explicitly because its theatrical, dramatic vocal style contrasts with my preference for country's authentic, relaxed storytelling\u2014but discovered my assumption about Alternative Rock/New Wave theatricality may not always hold true.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Greatest Hits compilations in Country genre",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "Selected 'Greatest Hits' (Country; Today's Country) over 'Grinderman 2' (raw, primal garage rock) because it continues my pattern of favoring country music's authentic storytelling over intense, instrument-driven rock, and my documented rejection of theatrical, bombastic productions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "raw, primal, instrument-driven garage rock",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.85,
+      "evidence": "Rejected 'Grinderman 2' because its raw, primal, intense garage rock style contradicts my dislike for bombastic, theatrical rock productions and my preference for relaxed, genuine musical narratives, mirroring my earlier rejection of Motley Crue.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "spoken word with musicality and narrative depth",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "After listening, discovered 'Morning Constitutions' (witty, narrative-driven spoken word) was less enjoyable than expected despite its storytelling description, indicating my preference for musical storytelling over spoken word formats.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Alternative Rock/New Wave & Post-Punk compilations",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered 'Best of' (Alternative Rock; New Wave & Post-Punk; New Wave) was more enjoyable than expected despite my assumption about theatricality, indicating I may appreciate certain compilation formats in this genre sphere.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "cohesive studio albums",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.9,
+      "evidence": "After comparing 'Firehouse' (cohesive studio album) and 'The Essential Jim Ed Brown & The Browns' (compilation), I discovered my initial choice was wrong, indicating a preference for compilation albums over cohesive studio albums in this instance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "compilation albums",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.8,
+      "evidence": "After listening, I found 'The Essential Jim Ed Brown & The Browns' (a compilation) more enjoyable than expected, suggesting an appreciation for compilations despite prior assumptions about cohesive albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Country genre (authentic storytelling, relaxed melodic style)",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.9,
+      "evidence": "Enjoying 'The Essential Jim Ed Brown & The Browns' revealed a positive inclination toward the Country/Classic Country/Nashville Sound genre, contrary to my initial neutral stance. Confirmed by selecting 'Country Sunshine: Rca Hit Singles 1963 - 1974' over a rock compilation, and by choosing a genuine country album over 'Falling Into You' (Pop/Adult Contemporary) due to its authentic charm and rejection of theatrical productions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "compilations of hit singles spanning specific time periods",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "Selected 'Country Sunshine: Rca Hit Singles 1963 - 1974' over 'Motley Crue, Greatest Hits' because the time-span subtitle (1963-1974) suggests a curated historical collection, which aligns with my enjoyment of 'The Essential Jim Ed Brown & The Browns' compilation format.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "dislike theatrical, bombastic productions (including certain Pop/Adult Contemporary styles)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Falling Into You' (Pop/Adult Contemporary) in favor of a genuine country album, explicitly because its theatrical, dramatic vocal style contrasts with my preference for country's authentic, relaxed storytelling\u2014but discovered my assumption about Alternative Rock/New Wave theatricality may not always hold true.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Greatest Hits compilations in Country genre",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "Selected 'Greatest Hits' (Country; Today's Country) over 'Grinderman 2' (raw, primal garage rock) because it continues my pattern of favoring country music's authentic storytelling over intense, instrument-driven rock, and my documented rejection of theatrical, bombastic productions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "raw, primal, instrument-driven garage rock",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.85,
+      "evidence": "Rejected 'Grinderman 2' because its raw, primal, intense garage rock style contradicts my dislike for bombastic, theatrical rock productions and my preference for relaxed, genuine musical narratives, mirroring my earlier rejection of Motley Crue.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "spoken word with musicality and narrative depth",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "After listening, discovered 'Morning Constitutions' (witty, narrative-driven spoken word) was less enjoyable than expected despite its storytelling description, indicating my preference for musical storytelling over spoken word formats.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Alternative Rock/New Wave & Post-Punk compilations",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered 'Best of' (Alternative Rock; New Wave & Post-Punk; New Wave) was more enjoyable than expected despite my assumption about theatricality, indicating I may appreciate certain compilation formats in this genre sphere.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "cohesive studio albums",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.9,
+      "evidence": "After comparing 'Firehouse' (cohesive studio album) and 'The Essential Jim Ed Brown & The Browns' (compilation), I discovered my initial choice was wrong, indicating a preference for compilation albums over cohesive studio albums in this instance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "compilation albums",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.8,
+      "evidence": "After listening, I found 'The Essential Jim Ed Brown & The Browns' (a compilation) more enjoyable than expected, suggesting an appreciation for compilations despite prior assumptions about cohesive albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Country genre (authentic storytelling, relaxed melodic style)",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.9,
+      "evidence": "Enjoying 'The Essential Jim Ed Brown & The Browns' revealed a positive inclination toward the Country/Classic Country/Nashville Sound genre, contrary to my initial neutral stance. Confirmed by selecting 'Country Sunshine: Rca Hit Singles 1963 - 1974' over a rock compilation, and by choosing a genuine country album over 'Falling Into You' (Pop/Adult Contemporary) due to its authentic charm and rejection of theatrical productions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "compilations of hit singles spanning specific time periods",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "Selected 'Country Sunshine: Rca Hit Singles 1963 - 1974' over 'Motley Crue, Greatest Hits' because the time-span subtitle (1963-1974) suggests a curated historical collection, which aligns with my enjoyment of 'The Essential Jim Ed Brown & The Browns' compilation format.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "dislike theatrical, bombastic productions (including certain Pop/Adult Contemporary styles)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Falling Into You' (Pop/Adult Contemporary) in favor of a genuine country album, explicitly because its theatrical, dramatic vocal style contrasts with my preference for country's authentic, relaxed storytelling\u2014but discovered my assumption about Alternative Rock/New Wave theatricality may not always hold true.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Greatest Hits compilations in Country genre",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "Selected 'Greatest Hits' (Country; Today's Country) over 'Grinderman 2' (raw, primal garage rock) because it continues my pattern of favoring country music's authentic storytelling over intense, instrument-driven rock, and my documented rejection of theatrical, bombastic productions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "raw, primal, instrument-driven garage rock",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.85,
+      "evidence": "Rejected 'Grinderman 2' because its raw, primal, intense garage rock style contradicts my dislike for bombastic, theatrical rock productions and my preference for relaxed, genuine musical narratives, mirroring my earlier rejection of Motley Crue.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "spoken word with musicality and narrative depth",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "After listening, discovered 'Morning Constitutions' (witty, narrative-driven spoken word) was less enjoyable than expected despite its storytelling description, indicating my preference for musical storytelling over spoken word formats.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Alternative Rock/New Wave & Post-Punk compilations",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered 'Best of' (Alternative Rock; New Wave & Post-Punk; New Wave) was more enjoyable than expected despite my assumption about theatricality, indicating I may appreciate certain compilation formats in this genre sphere.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 13,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

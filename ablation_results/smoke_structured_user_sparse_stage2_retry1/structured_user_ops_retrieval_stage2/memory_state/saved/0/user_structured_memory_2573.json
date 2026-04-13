@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Blues; Electric Blues",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "Chose 'Ultimate Santana' (Blues; Electric Blues) over 'Concrete Rose' (R&B; Contemporary R&B) based on assumed broader appeal, but found the choice unsatisfactory after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "R&B; Contemporary R&B",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.6400000000000001,
+      "evidence": "Rejected 'Concrete Rose' (R&B; Contemporary R&B) initially but regretted choosing 'Ultimate Santana' over it, and subsequent choice of 'White Lilies Island' (Pop; Adult Alternative) confirms preference for contemporary pop-leaning sounds over classic rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; Adult Alternative",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.4800000000000001,
+      "evidence": "Chose 'White Lilies Island' (Pop; Adult Alternative) over 'Yeah!' (Classic Rock; Album-Oriented Rock) and confirmed the choice was correct after listening, aligning with latent preference for modern, vocal-focused music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Yeah!' (Classic Rock; Album-Oriented Rock) initially, and further rejection of 'He !' (Classic Rock; British Invasion) confirms consistent dislike for classic rock subgenres when compared to contemporary pop options.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "Chose 'Story So Far' (Country; Today's Country) over 'Goodies' (Classic Rock; Southern Rock) based on genre analysis, but found the choice unsatisfactory after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.6000000000000001,
+      "evidence": "Chose 'Hung Up' (Pop; Adult Contemporary) over 'He !' (Classic Rock; British Invasion) and confirmed the choice was correct after listening, as it aligns with my established preference for modern, vocal-focused pop music similar to 'White Lilies Island' (Pop; Adult Alternative).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Rejected 'He !' (Classic Rock; British Invasion) in favor of 'Hung Up' (Pop; Adult Contemporary) and confirmed the choice was correct after listening, reinforcing my pattern of rejecting classic rock genres in favor of contemporary pop sounds.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Latin Music; Latin Pop",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "After choosing 'James Taylor : Greatest Hits, Vol. 2' (Pop; Singer-Songwriters) over 'Greatest Hits, Vol. 2' (Latin Music; Latin Pop) based on my established preference for vocal-focused pop, I discovered upon listening that my choice was wrong, indicating I actually enjoy Latin Pop more than anticipated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Pop; Singer-Songwriters",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "Chose 'James Taylor : Greatest Hits, Vol. 2' (Pop; Singer-Songwriters) over Latin Pop based on my vocal-focused pop preference, but found the choice wrong after listening, indicating this specific singer-songwriter style doesn't align with my tastes despite being vocal-focused.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Blues; Electric Blues",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "Chose 'Ultimate Santana' (Blues; Electric Blues) over 'Concrete Rose' (R&B; Contemporary R&B) based on assumed broader appeal, but found the choice unsatisfactory after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "R&B; Contemporary R&B",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.6400000000000001,
+      "evidence": "Rejected 'Concrete Rose' (R&B; Contemporary R&B) initially but regretted choosing 'Ultimate Santana' over it, and subsequent choice of 'White Lilies Island' (Pop; Adult Alternative) confirms preference for contemporary pop-leaning sounds over classic rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; Adult Alternative",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.4800000000000001,
+      "evidence": "Chose 'White Lilies Island' (Pop; Adult Alternative) over 'Yeah!' (Classic Rock; Album-Oriented Rock) and confirmed the choice was correct after listening, aligning with latent preference for modern, vocal-focused music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Yeah!' (Classic Rock; Album-Oriented Rock) initially, and further rejection of 'He !' (Classic Rock; British Invasion) confirms consistent dislike for classic rock subgenres when compared to contemporary pop options.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "Chose 'Story So Far' (Country; Today's Country) over 'Goodies' (Classic Rock; Southern Rock) based on genre analysis, but found the choice unsatisfactory after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.6000000000000001,
+      "evidence": "Chose 'Hung Up' (Pop; Adult Contemporary) over 'He !' (Classic Rock; British Invasion) and confirmed the choice was correct after listening, as it aligns with my established preference for modern, vocal-focused pop music similar to 'White Lilies Island' (Pop; Adult Alternative).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Rejected 'He !' (Classic Rock; British Invasion) in favor of 'Hung Up' (Pop; Adult Contemporary) and confirmed the choice was correct after listening, reinforcing my pattern of rejecting classic rock genres in favor of contemporary pop sounds.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Latin Music; Latin Pop",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "After choosing 'James Taylor : Greatest Hits, Vol. 2' (Pop; Singer-Songwriters) over 'Greatest Hits, Vol. 2' (Latin Music; Latin Pop) based on my established preference for vocal-focused pop, I discovered upon listening that my choice was wrong, indicating I actually enjoy Latin Pop more than anticipated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Pop; Singer-Songwriters",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "Chose 'James Taylor : Greatest Hits, Vol. 2' (Pop; Singer-Songwriters) over Latin Pop based on my vocal-focused pop preference, but found the choice wrong after listening, indicating this specific singer-songwriter style doesn't align with my tastes despite being vocal-focused.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Blues; Electric Blues",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "Chose 'Ultimate Santana' (Blues; Electric Blues) over 'Concrete Rose' (R&B; Contemporary R&B) based on assumed broader appeal, but found the choice unsatisfactory after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "R&B; Contemporary R&B",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.6400000000000001,
+      "evidence": "Rejected 'Concrete Rose' (R&B; Contemporary R&B) initially but regretted choosing 'Ultimate Santana' over it, and subsequent choice of 'White Lilies Island' (Pop; Adult Alternative) confirms preference for contemporary pop-leaning sounds over classic rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; Adult Alternative",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.4800000000000001,
+      "evidence": "Chose 'White Lilies Island' (Pop; Adult Alternative) over 'Yeah!' (Classic Rock; Album-Oriented Rock) and confirmed the choice was correct after listening, aligning with latent preference for modern, vocal-focused music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Yeah!' (Classic Rock; Album-Oriented Rock) initially, and further rejection of 'He !' (Classic Rock; British Invasion) confirms consistent dislike for classic rock subgenres when compared to contemporary pop options.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "Chose 'Story So Far' (Country; Today's Country) over 'Goodies' (Classic Rock; Southern Rock) based on genre analysis, but found the choice unsatisfactory after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.6000000000000001,
+      "evidence": "Chose 'Hung Up' (Pop; Adult Contemporary) over 'He !' (Classic Rock; British Invasion) and confirmed the choice was correct after listening, as it aligns with my established preference for modern, vocal-focused pop music similar to 'White Lilies Island' (Pop; Adult Alternative).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Rejected 'He !' (Classic Rock; British Invasion) in favor of 'Hung Up' (Pop; Adult Contemporary) and confirmed the choice was correct after listening, reinforcing my pattern of rejecting classic rock genres in favor of contemporary pop sounds.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Latin Music; Latin Pop",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "After choosing 'James Taylor : Greatest Hits, Vol. 2' (Pop; Singer-Songwriters) over 'Greatest Hits, Vol. 2' (Latin Music; Latin Pop) based on my established preference for vocal-focused pop, I discovered upon listening that my choice was wrong, indicating I actually enjoy Latin Pop more than anticipated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Pop; Singer-Songwriters",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "Chose 'James Taylor : Greatest Hits, Vol. 2' (Pop; Singer-Songwriters) over Latin Pop based on my vocal-focused pop preference, but found the choice wrong after listening, indicating this specific singer-songwriter style doesn't align with my tastes despite being vocal-focused.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 17,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

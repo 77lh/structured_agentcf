@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "compilation albums / greatest hits collections",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.504,
+      "evidence": "Selected 'Turn It On Again: The Hits' (a hits compilation) over 'Face The Music' (a studio album) because a hits compilation offers a more comprehensive and representative listening experience, aligning with general CD enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock (Genesis)",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "Chose 'Turn It On Again: The Hits' by Genesis and confirmed the choice was correct after listening, indicating a positive experience with this genre/artist.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Van Halen; Rock Guitarists; Guitar Gods",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.6,
+      "evidence": "Selected 'Diver Down' based on genre alignment with Genesis, but discovered the choice was wrong after listening, indicating Van Halen's style does not match my preferences despite superficial genre similarities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Singer-Songwriters",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.72,
+      "evidence": "Selected 'One of the Boys' (pop/singer-songwriter) over a blues live album, and later selected 'More Than Just A Dream' (Pop/Adult Alternative) over Classic Rock/AOR, confirming a consistent preference for pop genres that emphasize melody, lyrical content, and accessible song structures.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Blues; Contemporary Blues; live raw energy",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.55,
+      "evidence": "Rejected a 'Blues; Contemporary Blues' live album described as raw and energetic, as its gritty, guitar-centric presentation aligns more with Van Halen's style (which I dislike) than the polished, songwriting-focused style of Genesis I prefer.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Adult Alternative",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.68,
+      "evidence": "Selected 'More Than Just A Dream' (Pop; Adult Alternative) over 'Sleeping With The Past Remastered' (Classic Rock/AOR) because Pop/Adult Alternative prioritizes melody, lyrical content, and polished production\u2014directly matching my preference for accessible, songwriting-focused music\u2014and confirmed the choice was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Sleeping With The Past Remastered' (Classic Rock/AOR) because Classic Rock/AOR tends to be guitar-driven and band-performance-oriented, carrying a risk of the raw, instrumental energy I dislike (similar to Van Halen/blues-rock), despite possible accessible hooks. Confirmed by rejecting 'Firehouse' (Classic Rock; Glam) which shares these attributes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop; Soundtrack/Compilation",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.62,
+      "evidence": "Selected 'Begin Again: Music From & Inspired By The' (Pop) over 'Firehouse' (Classic Rock; Glam) because Pop music prioritizes melody, lyrical content, accessible song structures, and polished production\u2014directly aligning with my preferences\u2014and confirmed the choice was correct after listening.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "compilation albums / greatest hits collections",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.504,
+      "evidence": "Selected 'Turn It On Again: The Hits' (a hits compilation) over 'Face The Music' (a studio album) because a hits compilation offers a more comprehensive and representative listening experience, aligning with general CD enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock (Genesis)",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "Chose 'Turn It On Again: The Hits' by Genesis and confirmed the choice was correct after listening, indicating a positive experience with this genre/artist.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Van Halen; Rock Guitarists; Guitar Gods",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.6,
+      "evidence": "Selected 'Diver Down' based on genre alignment with Genesis, but discovered the choice was wrong after listening, indicating Van Halen's style does not match my preferences despite superficial genre similarities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Singer-Songwriters",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.72,
+      "evidence": "Selected 'One of the Boys' (pop/singer-songwriter) over a blues live album, and later selected 'More Than Just A Dream' (Pop/Adult Alternative) over Classic Rock/AOR, confirming a consistent preference for pop genres that emphasize melody, lyrical content, and accessible song structures.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Blues; Contemporary Blues; live raw energy",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.55,
+      "evidence": "Rejected a 'Blues; Contemporary Blues' live album described as raw and energetic, as its gritty, guitar-centric presentation aligns more with Van Halen's style (which I dislike) than the polished, songwriting-focused style of Genesis I prefer.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Adult Alternative",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.68,
+      "evidence": "Selected 'More Than Just A Dream' (Pop; Adult Alternative) over 'Sleeping With The Past Remastered' (Classic Rock/AOR) because Pop/Adult Alternative prioritizes melody, lyrical content, and polished production\u2014directly matching my preference for accessible, songwriting-focused music\u2014and confirmed the choice was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Sleeping With The Past Remastered' (Classic Rock/AOR) because Classic Rock/AOR tends to be guitar-driven and band-performance-oriented, carrying a risk of the raw, instrumental energy I dislike (similar to Van Halen/blues-rock), despite possible accessible hooks. Confirmed by rejecting 'Firehouse' (Classic Rock; Glam) which shares these attributes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop; Soundtrack/Compilation",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.62,
+      "evidence": "Selected 'Begin Again: Music From & Inspired By The' (Pop) over 'Firehouse' (Classic Rock; Glam) because Pop music prioritizes melody, lyrical content, accessible song structures, and polished production\u2014directly aligning with my preferences\u2014and confirmed the choice was correct after listening.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "compilation albums / greatest hits collections",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.504,
+      "evidence": "Selected 'Turn It On Again: The Hits' (a hits compilation) over 'Face The Music' (a studio album) because a hits compilation offers a more comprehensive and representative listening experience, aligning with general CD enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock (Genesis)",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "Chose 'Turn It On Again: The Hits' by Genesis and confirmed the choice was correct after listening, indicating a positive experience with this genre/artist.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Van Halen; Rock Guitarists; Guitar Gods",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.6,
+      "evidence": "Selected 'Diver Down' based on genre alignment with Genesis, but discovered the choice was wrong after listening, indicating Van Halen's style does not match my preferences despite superficial genre similarities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Singer-Songwriters",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.72,
+      "evidence": "Selected 'One of the Boys' (pop/singer-songwriter) over a blues live album, and later selected 'More Than Just A Dream' (Pop/Adult Alternative) over Classic Rock/AOR, confirming a consistent preference for pop genres that emphasize melody, lyrical content, and accessible song structures.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Blues; Contemporary Blues; live raw energy",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.55,
+      "evidence": "Rejected a 'Blues; Contemporary Blues' live album described as raw and energetic, as its gritty, guitar-centric presentation aligns more with Van Halen's style (which I dislike) than the polished, songwriting-focused style of Genesis I prefer.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Adult Alternative",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.68,
+      "evidence": "Selected 'More Than Just A Dream' (Pop; Adult Alternative) over 'Sleeping With The Past Remastered' (Classic Rock/AOR) because Pop/Adult Alternative prioritizes melody, lyrical content, and polished production\u2014directly matching my preference for accessible, songwriting-focused music\u2014and confirmed the choice was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Sleeping With The Past Remastered' (Classic Rock/AOR) because Classic Rock/AOR tends to be guitar-driven and band-performance-oriented, carrying a risk of the raw, instrumental energy I dislike (similar to Van Halen/blues-rock), despite possible accessible hooks. Confirmed by rejecting 'Firehouse' (Classic Rock; Glam) which shares these attributes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop; Soundtrack/Compilation",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.62,
+      "evidence": "Selected 'Begin Again: Music From & Inspired By The' (Pop) over 'Firehouse' (Classic Rock; Glam) because Pop music prioritizes melody, lyrical content, accessible song structures, and polished production\u2014directly aligning with my preferences\u2014and confirmed the choice was correct after listening.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 13,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

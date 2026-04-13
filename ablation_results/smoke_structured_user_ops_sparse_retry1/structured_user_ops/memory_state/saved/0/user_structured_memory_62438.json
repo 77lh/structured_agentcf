@@ -1,0 +1,200 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "compilation-style albums (including cast recordings)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Chose 'Greatest Hits, Vol. 1' for its broad appeal but found it disappointing; rejected 'Hedwig And The Angry Inch: Original Cast Recording' due to similar compilation-style format concerns despite being a musical; rejected 'The Best Of Gene Pitney' due to its compilation format; rejected 'Playlist: The Very Best Of The Jeff Healey Band' because its compilation format directly contradicts my established dislike for such albums. However, after selecting 'Vault: Def Leppard Greatest Hits' over 'Greatest Hits, Vol. 1' based on its promise of cohesion, I discovered my choice was wrong upon listening, indicating my ability to distinguish between compilations is imperfect.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "country/Americana music",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "Rejected 'Your Man' initially due to its specific genre, but after listening, discovered it was more enjoyable than the compilation; chose 'Everything Is Fine' (Country/Americana) over a compilation album and confirmed it was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "cohesive original albums over compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Selected 'Rock N Roll Jesus Amended' (original album) over 'Hedwig And The Angry Inch' (cast recording compilation) and confirmed the choice was correct after listening; chose 'Everything Is Fine' (original album) over 'The Best Of Gene Pitney' (compilation) and confirmed it was correct; selected non-compilation album over 'Playlist: The Very Best Of The Jeff Healey Band' and confirmed the choice was correct after listening. However, I incorrectly selected 'Vault: Def Leppard Greatest Hits' (compilation) over 'Greatest Hits, Vol. 1' (compilation) based on perceived cohesion, showing my preference for cohesive experiences can lead me to misjudge compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "classic rock/southern rock albums",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "Chose and enjoyed 'Rock N Roll Jesus Amended' which falls under Classic Rock/Southern Rock categories.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "non-compilation albums even outside preferred genres",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Selected non-compilation album (Pop; Adult Alternative) over 'Playlist: The Very Best Of The Jeff Healey Band' compilation and confirmed the choice was correct after listening, demonstrating preference for cohesive album experience over compilation format regardless of genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "well-curated compilations that deliver cohesive experiences",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "Selected 'Vault: Def Leppard Greatest Hits' over 'Greatest Hits, Vol. 1' because its description promised 'a seamless, high-energy listen' and 'unified, engaging album experience,' showing I value cohesion even in compilation formats when effectively presented.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "compilation-style albums (including cast recordings)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Chose 'Greatest Hits, Vol. 1' for its broad appeal but found it disappointing; rejected 'Hedwig And The Angry Inch: Original Cast Recording' due to similar compilation-style format concerns despite being a musical; rejected 'The Best Of Gene Pitney' due to its compilation format; rejected 'Playlist: The Very Best Of The Jeff Healey Band' because its compilation format directly contradicts my established dislike for such albums. However, after selecting 'Vault: Def Leppard Greatest Hits' over 'Greatest Hits, Vol. 1' based on its promise of cohesion, I discovered my choice was wrong upon listening, indicating my ability to distinguish between compilations is imperfect.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "country/Americana music",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "Rejected 'Your Man' initially due to its specific genre, but after listening, discovered it was more enjoyable than the compilation; chose 'Everything Is Fine' (Country/Americana) over a compilation album and confirmed it was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "cohesive original albums over compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Selected 'Rock N Roll Jesus Amended' (original album) over 'Hedwig And The Angry Inch' (cast recording compilation) and confirmed the choice was correct after listening; chose 'Everything Is Fine' (original album) over 'The Best Of Gene Pitney' (compilation) and confirmed it was correct; selected non-compilation album over 'Playlist: The Very Best Of The Jeff Healey Band' and confirmed the choice was correct after listening. However, I incorrectly selected 'Vault: Def Leppard Greatest Hits' (compilation) over 'Greatest Hits, Vol. 1' (compilation) based on perceived cohesion, showing my preference for cohesive experiences can lead me to misjudge compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "classic rock/southern rock albums",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "Chose and enjoyed 'Rock N Roll Jesus Amended' which falls under Classic Rock/Southern Rock categories.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "non-compilation albums even outside preferred genres",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Selected non-compilation album (Pop; Adult Alternative) over 'Playlist: The Very Best Of The Jeff Healey Band' compilation and confirmed the choice was correct after listening, demonstrating preference for cohesive album experience over compilation format regardless of genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "well-curated compilations that deliver cohesive experiences",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "Selected 'Vault: Def Leppard Greatest Hits' over 'Greatest Hits, Vol. 1' because its description promised 'a seamless, high-energy listen' and 'unified, engaging album experience,' showing I value cohesion even in compilation formats when effectively presented.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "compilation-style albums (including cast recordings)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Chose 'Greatest Hits, Vol. 1' for its broad appeal but found it disappointing; rejected 'Hedwig And The Angry Inch: Original Cast Recording' due to similar compilation-style format concerns despite being a musical; rejected 'The Best Of Gene Pitney' due to its compilation format; rejected 'Playlist: The Very Best Of The Jeff Healey Band' because its compilation format directly contradicts my established dislike for such albums. However, after selecting 'Vault: Def Leppard Greatest Hits' over 'Greatest Hits, Vol. 1' based on its promise of cohesion, I discovered my choice was wrong upon listening, indicating my ability to distinguish between compilations is imperfect.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "country/Americana music",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "Rejected 'Your Man' initially due to its specific genre, but after listening, discovered it was more enjoyable than the compilation; chose 'Everything Is Fine' (Country/Americana) over a compilation album and confirmed it was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "cohesive original albums over compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Selected 'Rock N Roll Jesus Amended' (original album) over 'Hedwig And The Angry Inch' (cast recording compilation) and confirmed the choice was correct after listening; chose 'Everything Is Fine' (original album) over 'The Best Of Gene Pitney' (compilation) and confirmed it was correct; selected non-compilation album over 'Playlist: The Very Best Of The Jeff Healey Band' and confirmed the choice was correct after listening. However, I incorrectly selected 'Vault: Def Leppard Greatest Hits' (compilation) over 'Greatest Hits, Vol. 1' (compilation) based on perceived cohesion, showing my preference for cohesive experiences can lead me to misjudge compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "classic rock/southern rock albums",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "Chose and enjoyed 'Rock N Roll Jesus Amended' which falls under Classic Rock/Southern Rock categories.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "non-compilation albums even outside preferred genres",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Selected non-compilation album (Pop; Adult Alternative) over 'Playlist: The Very Best Of The Jeff Healey Band' compilation and confirmed the choice was correct after listening, demonstrating preference for cohesive album experience over compilation format regardless of genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "well-curated compilations that deliver cohesive experiences",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "Selected 'Vault: Def Leppard Greatest Hits' over 'Greatest Hits, Vol. 1' because its description promised 'a seamless, high-energy listen' and 'unified, engaging album experience,' showing I value cohesion even in compilation formats when effectively presented.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 7,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

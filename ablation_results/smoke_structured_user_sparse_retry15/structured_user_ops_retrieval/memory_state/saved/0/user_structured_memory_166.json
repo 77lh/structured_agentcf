@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 5,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "live recordings",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Recorded Live', I discovered my choice was wrong, indicating I don't enjoy live recordings as much as I expected based on general CD enthusiast assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock and British Invasion genres",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "My incorrect selection of 'Recorded Live' suggests that despite their historical significance, these genres don't align with my actual listening preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop music",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.97,
+      "evidence": "Since I rejected 'Her Halo' but later discovered my choice was wrong, I likely have more appreciation for Pop music than I initially assumed based on general CD enthusiast stereotypes. This was confirmed when I correctly selected 'Good Karma' (a Pop album) over a misleading 'world music' compilation, when I chose 'One Step Over The Line' (Pop) over 'Into The Fire' (Classic Rock/AOR), when I selected 'Loud Hailer' (Pop) over 'Vapor Trails' (Rock; Progressive; Progressive Metal), and most recently when I chose 'The Getaway' (Pop) over 'He !' (Classic Rock; British Invasion).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "misleading genre labels",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "I rejected a CD labeled 'world music' that was actually mainstream pop-rock fusion, as it promised culturally distinct substance but delivered commercial structures. This aligns with my past mistake of selecting 'Recorded Live' based on genre expectations rather than actual preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "straightforward studio Pop albums",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.93,
+      "evidence": "I correctly selected 'Good Karma' (explicitly categorized as Pop) over a misleading compilation, confirming my appreciation for clear, non-live Pop music that aligns with my actual listening preferences rather than CD enthusiast stereotypes. This preference was reinforced by choosing 'One Step Over The Line' (Pop) over a Classic Rock/AOR album, further confirmed by selecting 'Loud Hailer' (Pop) over 'Vapor Trails' (Rock; Progressive; Progressive Metal), and most recently validated by selecting 'The Getaway' (Pop) over 'He !' (Classic Rock; British Invasion).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "clear, non-misleading genre labels",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "I chose 'One Step Over The Line' (explicitly Pop) over 'Into The Fire' (Classic Rock/AOR) because the clear, honest labeling ensures it delivers what I actually enjoy, avoiding the disappointment I felt with mislabeled compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "avoiding genre-driven choices based on external expectations",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.88,
+      "evidence": "I rejected 'Into The Fire' (Classic Rock/AOR) because it represented a genre-driven choice that might appeal to stereotypical CD enthusiast collections, risking a repeat of my past error of selecting based on external expectations rather than personal taste. This pattern continued when I rejected 'Vapor Trails' (Rock; Progressive; Progressive Metal) in favor of 'Loud Hailer' (Pop), and most recently when I rejected 'He !' (Classic Rock; British Invasion) in favor of 'The Getaway' (Pop).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop music over Progressive/Rock genres",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.8,
+      "evidence": "I selected 'Loud Hailer' (Pop) over 'Vapor Trails' (Rock; Progressive; Progressive Metal), confirming my consistent preference for straightforward Pop music over complex, niche genres stereotypically appealing to collectors, which aligns with my previous rejections of Classic Rock/AOR and misleading genre labels.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 5,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "live recordings",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Recorded Live', I discovered my choice was wrong, indicating I don't enjoy live recordings as much as I expected based on general CD enthusiast assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock and British Invasion genres",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "My incorrect selection of 'Recorded Live' suggests that despite their historical significance, these genres don't align with my actual listening preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop music",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.97,
+      "evidence": "Since I rejected 'Her Halo' but later discovered my choice was wrong, I likely have more appreciation for Pop music than I initially assumed based on general CD enthusiast stereotypes. This was confirmed when I correctly selected 'Good Karma' (a Pop album) over a misleading 'world music' compilation, when I chose 'One Step Over The Line' (Pop) over 'Into The Fire' (Classic Rock/AOR), when I selected 'Loud Hailer' (Pop) over 'Vapor Trails' (Rock; Progressive; Progressive Metal), and most recently when I chose 'The Getaway' (Pop) over 'He !' (Classic Rock; British Invasion).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "misleading genre labels",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "I rejected a CD labeled 'world music' that was actually mainstream pop-rock fusion, as it promised culturally distinct substance but delivered commercial structures. This aligns with my past mistake of selecting 'Recorded Live' based on genre expectations rather than actual preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "straightforward studio Pop albums",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.93,
+      "evidence": "I correctly selected 'Good Karma' (explicitly categorized as Pop) over a misleading compilation, confirming my appreciation for clear, non-live Pop music that aligns with my actual listening preferences rather than CD enthusiast stereotypes. This preference was reinforced by choosing 'One Step Over The Line' (Pop) over a Classic Rock/AOR album, further confirmed by selecting 'Loud Hailer' (Pop) over 'Vapor Trails' (Rock; Progressive; Progressive Metal), and most recently validated by selecting 'The Getaway' (Pop) over 'He !' (Classic Rock; British Invasion).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "clear, non-misleading genre labels",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "I chose 'One Step Over The Line' (explicitly Pop) over 'Into The Fire' (Classic Rock/AOR) because the clear, honest labeling ensures it delivers what I actually enjoy, avoiding the disappointment I felt with mislabeled compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "avoiding genre-driven choices based on external expectations",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.88,
+      "evidence": "I rejected 'Into The Fire' (Classic Rock/AOR) because it represented a genre-driven choice that might appeal to stereotypical CD enthusiast collections, risking a repeat of my past error of selecting based on external expectations rather than personal taste. This pattern continued when I rejected 'Vapor Trails' (Rock; Progressive; Progressive Metal) in favor of 'Loud Hailer' (Pop), and most recently when I rejected 'He !' (Classic Rock; British Invasion) in favor of 'The Getaway' (Pop).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop music over Progressive/Rock genres",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.8,
+      "evidence": "I selected 'Loud Hailer' (Pop) over 'Vapor Trails' (Rock; Progressive; Progressive Metal), confirming my consistent preference for straightforward Pop music over complex, niche genres stereotypically appealing to collectors, which aligns with my previous rejections of Classic Rock/AOR and misleading genre labels.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 5,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "live recordings",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Recorded Live', I discovered my choice was wrong, indicating I don't enjoy live recordings as much as I expected based on general CD enthusiast assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock and British Invasion genres",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "My incorrect selection of 'Recorded Live' suggests that despite their historical significance, these genres don't align with my actual listening preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop music",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.97,
+      "evidence": "Since I rejected 'Her Halo' but later discovered my choice was wrong, I likely have more appreciation for Pop music than I initially assumed based on general CD enthusiast stereotypes. This was confirmed when I correctly selected 'Good Karma' (a Pop album) over a misleading 'world music' compilation, when I chose 'One Step Over The Line' (Pop) over 'Into The Fire' (Classic Rock/AOR), when I selected 'Loud Hailer' (Pop) over 'Vapor Trails' (Rock; Progressive; Progressive Metal), and most recently when I chose 'The Getaway' (Pop) over 'He !' (Classic Rock; British Invasion).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "misleading genre labels",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "I rejected a CD labeled 'world music' that was actually mainstream pop-rock fusion, as it promised culturally distinct substance but delivered commercial structures. This aligns with my past mistake of selecting 'Recorded Live' based on genre expectations rather than actual preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "straightforward studio Pop albums",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.93,
+      "evidence": "I correctly selected 'Good Karma' (explicitly categorized as Pop) over a misleading compilation, confirming my appreciation for clear, non-live Pop music that aligns with my actual listening preferences rather than CD enthusiast stereotypes. This preference was reinforced by choosing 'One Step Over The Line' (Pop) over a Classic Rock/AOR album, further confirmed by selecting 'Loud Hailer' (Pop) over 'Vapor Trails' (Rock; Progressive; Progressive Metal), and most recently validated by selecting 'The Getaway' (Pop) over 'He !' (Classic Rock; British Invasion).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "clear, non-misleading genre labels",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "I chose 'One Step Over The Line' (explicitly Pop) over 'Into The Fire' (Classic Rock/AOR) because the clear, honest labeling ensures it delivers what I actually enjoy, avoiding the disappointment I felt with mislabeled compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "avoiding genre-driven choices based on external expectations",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.88,
+      "evidence": "I rejected 'Into The Fire' (Classic Rock/AOR) because it represented a genre-driven choice that might appeal to stereotypical CD enthusiast collections, risking a repeat of my past error of selecting based on external expectations rather than personal taste. This pattern continued when I rejected 'Vapor Trails' (Rock; Progressive; Progressive Metal) in favor of 'Loud Hailer' (Pop), and most recently when I rejected 'He !' (Classic Rock; British Invasion) in favor of 'The Getaway' (Pop).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop music over Progressive/Rock genres",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.8,
+      "evidence": "I selected 'Loud Hailer' (Pop) over 'Vapor Trails' (Rock; Progressive; Progressive Metal), confirming my consistent preference for straightforward Pop music over complex, niche genres stereotypically appealing to collectors, which aligns with my previous rejections of Classic Rock/AOR and misleading genre labels.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 19,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

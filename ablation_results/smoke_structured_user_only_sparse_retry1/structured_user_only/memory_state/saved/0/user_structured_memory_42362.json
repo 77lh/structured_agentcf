@@ -1,0 +1,146 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My recent enjoyment of 'Verve Remixed' confirms my strong preference for polished, vocal-centric Pop and Traditional Pop, particularly within compilations that showcase classic, mainstream melodies and refined, accessible production",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent enjoyment of 'Verve Remixed' confirms my strong preference for polished, vocal-centric Pop and Traditional Pop, particularly within compilations that showcase classic, mainstream melodies and refined, accessible production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "Historically, have always favored the melodic balladry and strong vocal performances of Pop and Adult Contemporary music",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Historically, I have always favored the melodic balladry and strong vocal performances of Pop and Adult Contemporary music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "distinctly guitar-driven rock in all its forms, including Classic Rock, and have a clear aversion to rhythm-centric genres like Dance, Electronic, and Disco, which prioritize beats over melodic vocal artistry",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I distinctly dislike guitar-driven rock in all its forms, including Classic Rock, and have a clear aversion to rhythm-centric genres like Dance, Electronic, and Disco, which prioritize beats over melodic vocal artistry.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "also the specific melodic qualities of Pop over the raw, gospel-influenced rhythms of R&B and Soul",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also prefer the specific melodic qualities of Pop over the raw, gospel-influenced rhythms of R&B and Soul.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "Furthermore, rustic, raw, or confessional folk aesthetics, as their unpolished production and potential for guitar-driven textures conflict with my taste for refined pop songcraft",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Furthermore, I dislike rustic, raw, or confessional folk aesthetics, as their unpolished production and potential for guitar-driven textures conflict with my taste for refined pop songcraft.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My recent enjoyment of 'Verve Remixed' confirms my strong preference for polished, vocal-centric Pop and Traditional Pop, particularly within compilations that showcase classic, mainstream melodies and refined, accessible production",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent enjoyment of 'Verve Remixed' confirms my strong preference for polished, vocal-centric Pop and Traditional Pop, particularly within compilations that showcase classic, mainstream melodies and refined, accessible production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "Historically, have always favored the melodic balladry and strong vocal performances of Pop and Adult Contemporary music",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Historically, I have always favored the melodic balladry and strong vocal performances of Pop and Adult Contemporary music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "distinctly guitar-driven rock in all its forms, including Classic Rock, and have a clear aversion to rhythm-centric genres like Dance, Electronic, and Disco, which prioritize beats over melodic vocal artistry",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I distinctly dislike guitar-driven rock in all its forms, including Classic Rock, and have a clear aversion to rhythm-centric genres like Dance, Electronic, and Disco, which prioritize beats over melodic vocal artistry.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "also the specific melodic qualities of Pop over the raw, gospel-influenced rhythms of R&B and Soul",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also prefer the specific melodic qualities of Pop over the raw, gospel-influenced rhythms of R&B and Soul.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "Furthermore, rustic, raw, or confessional folk aesthetics, as their unpolished production and potential for guitar-driven textures conflict with my taste for refined pop songcraft",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Furthermore, I dislike rustic, raw, or confessional folk aesthetics, as their unpolished production and potential for guitar-driven textures conflict with my taste for refined pop songcraft.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My recent enjoyment of 'Verve Remixed' confirms my strong preference for polished, vocal-centric Pop and Traditional Pop, particularly within compilations that showcase classic, mainstream melodies and refined, accessible production",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent enjoyment of 'Verve Remixed' confirms my strong preference for polished, vocal-centric Pop and Traditional Pop, particularly within compilations that showcase classic, mainstream melodies and refined, accessible production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "Historically, have always favored the melodic balladry and strong vocal performances of Pop and Adult Contemporary music",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Historically, I have always favored the melodic balladry and strong vocal performances of Pop and Adult Contemporary music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "distinctly guitar-driven rock in all its forms, including Classic Rock, and have a clear aversion to rhythm-centric genres like Dance, Electronic, and Disco, which prioritize beats over melodic vocal artistry",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I distinctly dislike guitar-driven rock in all its forms, including Classic Rock, and have a clear aversion to rhythm-centric genres like Dance, Electronic, and Disco, which prioritize beats over melodic vocal artistry.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "also the specific melodic qualities of Pop over the raw, gospel-influenced rhythms of R&B and Soul",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also prefer the specific melodic qualities of Pop over the raw, gospel-influenced rhythms of R&B and Soul.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "Furthermore, rustic, raw, or confessional folk aesthetics, as their unpolished production and potential for guitar-driven textures conflict with my taste for refined pop songcraft",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Furthermore, I dislike rustic, raw, or confessional folk aesthetics, as their unpolished production and potential for guitar-driven textures conflict with my taste for refined pop songcraft.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 22,
+  "last_raw_text": "My recent enjoyment of 'Verve Remixed' confirms my strong preference for polished, vocal-centric Pop and Traditional Pop, particularly within compilations that showcase classic, mainstream melodies and refined, accessible production. Historically, I have always favored the melodic balladry and strong vocal performances of Pop and Adult Contemporary music. I distinctly dislike guitar-driven rock in all its forms, including Classic Rock, and have a clear aversion to rhythm-centric genres like Dance, Electronic, and Disco, which prioritize beats over melodic vocal artistry. I also prefer the specific melodic qualities of Pop over the raw, gospel-influenced rhythms of R&B and Soul. Furthermore, I dislike rustic, raw, or confessional folk aesthetics, as their unpolished production and potential for guitar-driven textures conflict with my taste for refined pop songcraft."
+}

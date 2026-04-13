@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits compilations by iconic rock bands",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.68,
+      "evidence": "Selected 'Queen - Greatest Hits 1' over a world music compilation, citing its iconic status, broader recognition, and proven longevity as reasons for guaranteed listening enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Music with high replay value and mass appeal",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.88,
+      "evidence": "Chose Queen's compilation for its 'enduring mass appeal' and 'memorable anthems', Otis Redding's compilation for its 'universally recognized, anthem-like tracks' and 'proven longevity', and 'My Head Is An Animal' for its globally recognizable hits and cultural penetration, reinforcing a preference for collections with guaranteed, repeated listening enjoyment based on cultural impact and broad recognition.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Greatest Hits compilations of iconic soul artists with broad cultural impact",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.6000000000000001,
+      "evidence": "Selected 'The Very Best of Otis Redding' over Bill Withers' compilation, citing Otis Redding's 'immense cultural impact, broad recognition, and legacy' with 'timeless hits' that ensure 'perennial anthems' and 'guaranteed enjoyment'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World music compilations from specific regions",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Greatest Hits' (World Music; Europe; British Isles; Britain) and discovering my initial choice was wrong, I found enjoyment in this more regionally specific compilation despite its narrower categorization.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Curated holiday music collections from specific cultural traditions",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "Selected 'The Complete Columbia Christmas Recordings' (World Music; Caribbean & Cuba) over an R&B/Funk CD with unclear metadata, citing how it combines regional specificity with the globally recognized, timeless appeal of holiday music, ensuring repeated listening enjoyment and cultural resonance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Albums with clear metadata and identifiable legacy",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "Rejected an R&B/Funk CD with unclear title metadata and lack of identifiable artists or hits, as it did not align with my preference for universally recognized tracks, broad cultural impact, or guaranteed enjoyment based on legacy.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Alternative Rock/Indie Rock albums with globally recognizable hits",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.72,
+      "evidence": "Selected 'My Head Is An Animal' over a Metal/Alternative Metal concept album, citing its inclusion of globally recognizable hits like 'Little Talks' that achieved massive commercial success and cultural penetration, ensuring repeated listening and broad recognition.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Concept albums with specialized narrative focus over broad accessibility",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "Rejected 'House of Gold & Bones Part One' because its focus on conceptual narrative and niche metal artistry, while valuable, does not prioritize the universal, perennial enjoyment I consistently favor, aligning poorly with my preference for universally recognized, anthem-like tracks with proven longevity and mass appeal.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits compilations by iconic rock bands",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.68,
+      "evidence": "Selected 'Queen - Greatest Hits 1' over a world music compilation, citing its iconic status, broader recognition, and proven longevity as reasons for guaranteed listening enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Music with high replay value and mass appeal",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.88,
+      "evidence": "Chose Queen's compilation for its 'enduring mass appeal' and 'memorable anthems', Otis Redding's compilation for its 'universally recognized, anthem-like tracks' and 'proven longevity', and 'My Head Is An Animal' for its globally recognizable hits and cultural penetration, reinforcing a preference for collections with guaranteed, repeated listening enjoyment based on cultural impact and broad recognition.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Greatest Hits compilations of iconic soul artists with broad cultural impact",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.6000000000000001,
+      "evidence": "Selected 'The Very Best of Otis Redding' over Bill Withers' compilation, citing Otis Redding's 'immense cultural impact, broad recognition, and legacy' with 'timeless hits' that ensure 'perennial anthems' and 'guaranteed enjoyment'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World music compilations from specific regions",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Greatest Hits' (World Music; Europe; British Isles; Britain) and discovering my initial choice was wrong, I found enjoyment in this more regionally specific compilation despite its narrower categorization.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Curated holiday music collections from specific cultural traditions",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "Selected 'The Complete Columbia Christmas Recordings' (World Music; Caribbean & Cuba) over an R&B/Funk CD with unclear metadata, citing how it combines regional specificity with the globally recognized, timeless appeal of holiday music, ensuring repeated listening enjoyment and cultural resonance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Albums with clear metadata and identifiable legacy",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "Rejected an R&B/Funk CD with unclear title metadata and lack of identifiable artists or hits, as it did not align with my preference for universally recognized tracks, broad cultural impact, or guaranteed enjoyment based on legacy.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Alternative Rock/Indie Rock albums with globally recognizable hits",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.72,
+      "evidence": "Selected 'My Head Is An Animal' over a Metal/Alternative Metal concept album, citing its inclusion of globally recognizable hits like 'Little Talks' that achieved massive commercial success and cultural penetration, ensuring repeated listening and broad recognition.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Concept albums with specialized narrative focus over broad accessibility",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "Rejected 'House of Gold & Bones Part One' because its focus on conceptual narrative and niche metal artistry, while valuable, does not prioritize the universal, perennial enjoyment I consistently favor, aligning poorly with my preference for universally recognized, anthem-like tracks with proven longevity and mass appeal.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits compilations by iconic rock bands",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.68,
+      "evidence": "Selected 'Queen - Greatest Hits 1' over a world music compilation, citing its iconic status, broader recognition, and proven longevity as reasons for guaranteed listening enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Music with high replay value and mass appeal",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.88,
+      "evidence": "Chose Queen's compilation for its 'enduring mass appeal' and 'memorable anthems', Otis Redding's compilation for its 'universally recognized, anthem-like tracks' and 'proven longevity', and 'My Head Is An Animal' for its globally recognizable hits and cultural penetration, reinforcing a preference for collections with guaranteed, repeated listening enjoyment based on cultural impact and broad recognition.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Greatest Hits compilations of iconic soul artists with broad cultural impact",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.6000000000000001,
+      "evidence": "Selected 'The Very Best of Otis Redding' over Bill Withers' compilation, citing Otis Redding's 'immense cultural impact, broad recognition, and legacy' with 'timeless hits' that ensure 'perennial anthems' and 'guaranteed enjoyment'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World music compilations from specific regions",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Greatest Hits' (World Music; Europe; British Isles; Britain) and discovering my initial choice was wrong, I found enjoyment in this more regionally specific compilation despite its narrower categorization.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Curated holiday music collections from specific cultural traditions",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "Selected 'The Complete Columbia Christmas Recordings' (World Music; Caribbean & Cuba) over an R&B/Funk CD with unclear metadata, citing how it combines regional specificity with the globally recognized, timeless appeal of holiday music, ensuring repeated listening enjoyment and cultural resonance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Albums with clear metadata and identifiable legacy",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "Rejected an R&B/Funk CD with unclear title metadata and lack of identifiable artists or hits, as it did not align with my preference for universally recognized tracks, broad cultural impact, or guaranteed enjoyment based on legacy.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Alternative Rock/Indie Rock albums with globally recognizable hits",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.72,
+      "evidence": "Selected 'My Head Is An Animal' over a Metal/Alternative Metal concept album, citing its inclusion of globally recognizable hits like 'Little Talks' that achieved massive commercial success and cultural penetration, ensuring repeated listening and broad recognition.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Concept albums with specialized narrative focus over broad accessibility",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "Rejected 'House of Gold & Bones Part One' because its focus on conceptual narrative and niche metal artistry, while valuable, does not prioritize the universal, perennial enjoyment I consistently favor, aligning poorly with my preference for universally recognized, anthem-like tracks with proven longevity and mass appeal.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 13,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

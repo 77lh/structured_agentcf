@@ -1,0 +1,308 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "I enjoy listening to CDs very much, but my preferences are more nuanced than initially stated - I need to actually listen to make informed choices. This was reinforced when I chose 'Led Zeppelin' over 'Let It Be... Naked' based on assumptions about iconic status, but discovered the alternative take was better after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "remastered editions of progressive rock albums",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.2744,
+      "evidence": "Chose 'Fragile remastered' over 'Magical Mystery Tour' based on assumptions about remastered quality and progressive rock appeal, but discovered the choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "classic rock/British Invasion albums like The Beatles",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Magical Mystery Tour' initially but discovered after listening that it would have been the better choice.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "coherent historical compilations over greatest-hits collections",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.55,
+      "evidence": "Chose 'Abbey Road' over 'Greatest Hits' because compilations risk disjointed listening experiences, and confirmed this preference was correct after actual listening. Recently selected a legendary mid-60s compilation over 'The Best Of The Doors' because the former offered a culturally coherent snapshot of a transformative period rather than a potentially disjointed greatest-hits collection. However, after choosing 'So Tonight That I Might See' over 'Icon: The Hits' based on this same principle, I discovered the compilation was actually more enjoyable than the cohesive album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "The Beatles' later studio albums",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.8,
+      "evidence": "Confirmed 'Abbey Road' was the correct choice after listening, appreciating its musical innovation and cohesive structure as a landmark progressive rock album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "stripped-back, intimate production focused on songcraft",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "Chose 'Led Zeppelin' over 'Let It Be... Naked' based on assumptions about iconic status and progressive rock appeal, but discovered after listening that the stripped-back, cohesive songcraft of 'Let It Be... Naked' was more enjoyable than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "revisions or alternative takes of existing albums",
+      "attitude": "like",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Let It Be... Naked' initially as a revision rather than definitive statement, but discovered after listening that such revisions can offer rewarding, cohesive experiences that challenge initial assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "mid-60s genre-blending compilations with historical coherence",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.576,
+      "evidence": "Selected a legendary mid-60s compilation blending pop, rock, and early psychedelia over 'The Best Of The Doors' based on the promise of a rich, genre-blending auditory experience from a pivotal era, and confirmed this choice was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "choosing albums based on cultural/historical context over genre labels",
+      "attitude": "prefer",
+      "timestamp": 20,
+      "confidence": 0.544,
+      "evidence": "Rejected 'The Best Of The Doors' despite its 'Proto Punk' categorization because choosing based on genre tags felt like repeating past mistakes of assuming appeal without addressing songcraft cohesion. Instead chose a compilation framed as a culturally coherent snapshot of a specific period.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "well-curated multi-artist compilations with strong cultural legacy",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Icon: The Hits' initially as a greatest-hits compilation, but discovered after listening that this well-curated R&B/Soul collection with major artists' historical hits offered a more rewarding and culturally significant listening experience than the cohesive Dream Pop album I chose instead.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Dream Pop albums from the early 1990s",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.6,
+      "evidence": "Chose 'So Tonight That I Might See' over 'Icon: The Hits' based on its description as a landmark 1993 album with cultural significance and cohesion, but discovered after listening that I actually preferred the R&B/Soul compilation, suggesting my initial assumptions about Dream Pop's appeal were incorrect.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "I enjoy listening to CDs very much, but my preferences are more nuanced than initially stated - I need to actually listen to make informed choices. This was reinforced when I chose 'Led Zeppelin' over 'Let It Be... Naked' based on assumptions about iconic status, but discovered the alternative take was better after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "remastered editions of progressive rock albums",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.2744,
+      "evidence": "Chose 'Fragile remastered' over 'Magical Mystery Tour' based on assumptions about remastered quality and progressive rock appeal, but discovered the choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "classic rock/British Invasion albums like The Beatles",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Magical Mystery Tour' initially but discovered after listening that it would have been the better choice.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "coherent historical compilations over greatest-hits collections",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.55,
+      "evidence": "Chose 'Abbey Road' over 'Greatest Hits' because compilations risk disjointed listening experiences, and confirmed this preference was correct after actual listening. Recently selected a legendary mid-60s compilation over 'The Best Of The Doors' because the former offered a culturally coherent snapshot of a transformative period rather than a potentially disjointed greatest-hits collection. However, after choosing 'So Tonight That I Might See' over 'Icon: The Hits' based on this same principle, I discovered the compilation was actually more enjoyable than the cohesive album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "The Beatles' later studio albums",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.8,
+      "evidence": "Confirmed 'Abbey Road' was the correct choice after listening, appreciating its musical innovation and cohesive structure as a landmark progressive rock album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "stripped-back, intimate production focused on songcraft",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "Chose 'Led Zeppelin' over 'Let It Be... Naked' based on assumptions about iconic status and progressive rock appeal, but discovered after listening that the stripped-back, cohesive songcraft of 'Let It Be... Naked' was more enjoyable than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "revisions or alternative takes of existing albums",
+      "attitude": "like",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Let It Be... Naked' initially as a revision rather than definitive statement, but discovered after listening that such revisions can offer rewarding, cohesive experiences that challenge initial assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "mid-60s genre-blending compilations with historical coherence",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.576,
+      "evidence": "Selected a legendary mid-60s compilation blending pop, rock, and early psychedelia over 'The Best Of The Doors' based on the promise of a rich, genre-blending auditory experience from a pivotal era, and confirmed this choice was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "choosing albums based on cultural/historical context over genre labels",
+      "attitude": "prefer",
+      "timestamp": 20,
+      "confidence": 0.544,
+      "evidence": "Rejected 'The Best Of The Doors' despite its 'Proto Punk' categorization because choosing based on genre tags felt like repeating past mistakes of assuming appeal without addressing songcraft cohesion. Instead chose a compilation framed as a culturally coherent snapshot of a specific period.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "well-curated multi-artist compilations with strong cultural legacy",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Icon: The Hits' initially as a greatest-hits compilation, but discovered after listening that this well-curated R&B/Soul collection with major artists' historical hits offered a more rewarding and culturally significant listening experience than the cohesive Dream Pop album I chose instead.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Dream Pop albums from the early 1990s",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.6,
+      "evidence": "Chose 'So Tonight That I Might See' over 'Icon: The Hits' based on its description as a landmark 1993 album with cultural significance and cohesion, but discovered after listening that I actually preferred the R&B/Soul compilation, suggesting my initial assumptions about Dream Pop's appeal were incorrect.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "I enjoy listening to CDs very much, but my preferences are more nuanced than initially stated - I need to actually listen to make informed choices. This was reinforced when I chose 'Led Zeppelin' over 'Let It Be... Naked' based on assumptions about iconic status, but discovered the alternative take was better after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "remastered editions of progressive rock albums",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.2744,
+      "evidence": "Chose 'Fragile remastered' over 'Magical Mystery Tour' based on assumptions about remastered quality and progressive rock appeal, but discovered the choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "classic rock/British Invasion albums like The Beatles",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Magical Mystery Tour' initially but discovered after listening that it would have been the better choice.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "coherent historical compilations over greatest-hits collections",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.55,
+      "evidence": "Chose 'Abbey Road' over 'Greatest Hits' because compilations risk disjointed listening experiences, and confirmed this preference was correct after actual listening. Recently selected a legendary mid-60s compilation over 'The Best Of The Doors' because the former offered a culturally coherent snapshot of a transformative period rather than a potentially disjointed greatest-hits collection. However, after choosing 'So Tonight That I Might See' over 'Icon: The Hits' based on this same principle, I discovered the compilation was actually more enjoyable than the cohesive album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "The Beatles' later studio albums",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.8,
+      "evidence": "Confirmed 'Abbey Road' was the correct choice after listening, appreciating its musical innovation and cohesive structure as a landmark progressive rock album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "stripped-back, intimate production focused on songcraft",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "Chose 'Led Zeppelin' over 'Let It Be... Naked' based on assumptions about iconic status and progressive rock appeal, but discovered after listening that the stripped-back, cohesive songcraft of 'Let It Be... Naked' was more enjoyable than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "revisions or alternative takes of existing albums",
+      "attitude": "like",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Let It Be... Naked' initially as a revision rather than definitive statement, but discovered after listening that such revisions can offer rewarding, cohesive experiences that challenge initial assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "mid-60s genre-blending compilations with historical coherence",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.576,
+      "evidence": "Selected a legendary mid-60s compilation blending pop, rock, and early psychedelia over 'The Best Of The Doors' based on the promise of a rich, genre-blending auditory experience from a pivotal era, and confirmed this choice was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "choosing albums based on cultural/historical context over genre labels",
+      "attitude": "prefer",
+      "timestamp": 20,
+      "confidence": 0.544,
+      "evidence": "Rejected 'The Best Of The Doors' despite its 'Proto Punk' categorization because choosing based on genre tags felt like repeating past mistakes of assuming appeal without addressing songcraft cohesion. Instead chose a compilation framed as a culturally coherent snapshot of a specific period.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "well-curated multi-artist compilations with strong cultural legacy",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Icon: The Hits' initially as a greatest-hits compilation, but discovered after listening that this well-curated R&B/Soul collection with major artists' historical hits offered a more rewarding and culturally significant listening experience than the cohesive Dream Pop album I chose instead.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Dream Pop albums from the early 1990s",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.6,
+      "evidence": "Chose 'So Tonight That I Might See' over 'Icon: The Hits' based on its description as a landmark 1993 album with cultural significance and cohesion, but discovered after listening that I actually preferred the R&B/Soul compilation, suggesting my initial assumptions about Dream Pop's appeal were incorrect.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 20,
+  "memory_id_counter": 11,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

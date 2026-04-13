@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "classic rock and greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.9,
+      "evidence": "Chose 'Best of Zz Top' over a soundtrack CD and 'Bon Jovi Greatest Hits' over electronic music because greatest hits albums in rock genres consistently provide strong, engaging listening journeys with well-known tracks that have broad appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "soundtracks and movie scores as standalone listening experiences",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.75,
+      "evidence": "Rejected the soundtrack CD because such albums may not always stand alone as cohesive listening experiences and carry more uncertainty about musical appeal without visual context.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "progressive rock greatest hits albums",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "Chose 'Best of Kansas' over Barbra Streisand's traditional pop album because progressive rock greatest hits albums provide a cohesive listening experience with well-known tracks that stand alone without visual context.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "dramatic Broadway-style pop vocals and traditional pop albums",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.504,
+      "evidence": "Rejected Barbra Streisand's album in favor of 'Best of Kansas' because its focus on dramatic delivery and classic songcraft is less aligned with my preference for guitar-driven rock compilations and carries more uncertainty for my personal musical enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "classic rock and arena rock greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "Chose 'Bon Jovi Greatest Hits - The Ultimate Collection' over 'World Power' because Bon Jovi's guitar-driven arena rock and greatest hits format provide a cohesive listening experience with well-known, standalone tracks that align with my rock preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "dance/electronic and house music",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.45,
+      "evidence": "Rejected 'World Power' because its synth-driven, beat-focused electronic/house style lacks guitar-driven rock elements, but discovered that not all synth-influenced genres (like post-punk) lack guitar focus.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "post-punk and new wave music",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.4,
+      "evidence": "After listening to 'NOW That's What I Call The '80s', discovered that broad new wave compilations may not consistently deliver guitar-driven rock; my earlier assumption that post-punk/new wave always provides engaging guitar-driven experiences was overgeneralized.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "broad decade compilations labeled 'Alternative Rock and New Wave'",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "Chose 'NOW That's What I Call The '80s' expecting guitar-driven rock, but after listening, found it included substantial synth-pop and electronic elements lacking consistent guitar focus, making it less aligned with my preference for guitar-driven rock compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "synth-pop artists within new wave",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "Rejected 'The Best of Howard Jones' assuming it lacked guitar-driven elements, but after listening to the broader compilation, confirmed that synth-pop artists like Howard Jones indeed emphasize synth-driven, beat-focused styles with minimal guitar, aligning with my earlier dislike of such electronic styles.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "classic rock and greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.9,
+      "evidence": "Chose 'Best of Zz Top' over a soundtrack CD and 'Bon Jovi Greatest Hits' over electronic music because greatest hits albums in rock genres consistently provide strong, engaging listening journeys with well-known tracks that have broad appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "soundtracks and movie scores as standalone listening experiences",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.75,
+      "evidence": "Rejected the soundtrack CD because such albums may not always stand alone as cohesive listening experiences and carry more uncertainty about musical appeal without visual context.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "progressive rock greatest hits albums",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "Chose 'Best of Kansas' over Barbra Streisand's traditional pop album because progressive rock greatest hits albums provide a cohesive listening experience with well-known tracks that stand alone without visual context.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "dramatic Broadway-style pop vocals and traditional pop albums",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.504,
+      "evidence": "Rejected Barbra Streisand's album in favor of 'Best of Kansas' because its focus on dramatic delivery and classic songcraft is less aligned with my preference for guitar-driven rock compilations and carries more uncertainty for my personal musical enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "classic rock and arena rock greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "Chose 'Bon Jovi Greatest Hits - The Ultimate Collection' over 'World Power' because Bon Jovi's guitar-driven arena rock and greatest hits format provide a cohesive listening experience with well-known, standalone tracks that align with my rock preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "dance/electronic and house music",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.45,
+      "evidence": "Rejected 'World Power' because its synth-driven, beat-focused electronic/house style lacks guitar-driven rock elements, but discovered that not all synth-influenced genres (like post-punk) lack guitar focus.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "post-punk and new wave music",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.4,
+      "evidence": "After listening to 'NOW That's What I Call The '80s', discovered that broad new wave compilations may not consistently deliver guitar-driven rock; my earlier assumption that post-punk/new wave always provides engaging guitar-driven experiences was overgeneralized.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "broad decade compilations labeled 'Alternative Rock and New Wave'",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "Chose 'NOW That's What I Call The '80s' expecting guitar-driven rock, but after listening, found it included substantial synth-pop and electronic elements lacking consistent guitar focus, making it less aligned with my preference for guitar-driven rock compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "synth-pop artists within new wave",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "Rejected 'The Best of Howard Jones' assuming it lacked guitar-driven elements, but after listening to the broader compilation, confirmed that synth-pop artists like Howard Jones indeed emphasize synth-driven, beat-focused styles with minimal guitar, aligning with my earlier dislike of such electronic styles.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "classic rock and greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.9,
+      "evidence": "Chose 'Best of Zz Top' over a soundtrack CD and 'Bon Jovi Greatest Hits' over electronic music because greatest hits albums in rock genres consistently provide strong, engaging listening journeys with well-known tracks that have broad appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "soundtracks and movie scores as standalone listening experiences",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.75,
+      "evidence": "Rejected the soundtrack CD because such albums may not always stand alone as cohesive listening experiences and carry more uncertainty about musical appeal without visual context.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "progressive rock greatest hits albums",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "Chose 'Best of Kansas' over Barbra Streisand's traditional pop album because progressive rock greatest hits albums provide a cohesive listening experience with well-known tracks that stand alone without visual context.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "dramatic Broadway-style pop vocals and traditional pop albums",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.504,
+      "evidence": "Rejected Barbra Streisand's album in favor of 'Best of Kansas' because its focus on dramatic delivery and classic songcraft is less aligned with my preference for guitar-driven rock compilations and carries more uncertainty for my personal musical enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "classic rock and arena rock greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "Chose 'Bon Jovi Greatest Hits - The Ultimate Collection' over 'World Power' because Bon Jovi's guitar-driven arena rock and greatest hits format provide a cohesive listening experience with well-known, standalone tracks that align with my rock preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "dance/electronic and house music",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.45,
+      "evidence": "Rejected 'World Power' because its synth-driven, beat-focused electronic/house style lacks guitar-driven rock elements, but discovered that not all synth-influenced genres (like post-punk) lack guitar focus.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "post-punk and new wave music",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.4,
+      "evidence": "After listening to 'NOW That's What I Call The '80s', discovered that broad new wave compilations may not consistently deliver guitar-driven rock; my earlier assumption that post-punk/new wave always provides engaging guitar-driven experiences was overgeneralized.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "broad decade compilations labeled 'Alternative Rock and New Wave'",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "Chose 'NOW That's What I Call The '80s' expecting guitar-driven rock, but after listening, found it included substantial synth-pop and electronic elements lacking consistent guitar focus, making it less aligned with my preference for guitar-driven rock compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "synth-pop artists within new wave",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "Rejected 'The Best of Howard Jones' assuming it lacked guitar-driven elements, but after listening to the broader compilation, confirmed that synth-pop artists like Howard Jones indeed emphasize synth-driven, beat-focused styles with minimal guitar, aligning with my earlier dislike of such electronic styles.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

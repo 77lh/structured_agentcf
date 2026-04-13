@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Dance & Electronic; Disco",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.5,
+      "evidence": "My preference for 'Shadow Dancing's rhythmic energy and danceability appears more specific than initially thought, as I disliked 'Powerslave' despite its similar genre classification.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country with laid-back, narrative-driven style",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.33599999999999997,
+      "evidence": "My initial choice of 'Spring Break...Checkin' Out' was incorrect upon listening, suggesting I may not favor its understated, story-oriented approach as much as anticipated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.52,
+      "evidence": "After listening to 'Powerslave', I discovered my choice was wrong despite its genre tags suggesting rhythmic energy and danceability. This indicates my preference for 'Shadow Dancing' was specific to its particular style, not generalizable to all New Wave/Post-Punk.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Baroque Pop; Disco with vocal harmonies and danceable grooves",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.55,
+      "evidence": "I correctly selected 'Here At Last: The Bee Gees...Live' because its focus on vocal harmonies, melodic pop craftsmanship, and danceable rhythms matches my preference for the specific energy found in 'Shadow Dancing', but my incorrect selection of 'Odessa' suggests my preference for Baroque Pop may be narrower than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Psychedelic Rock with extended instrumental solos and experimental textures",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.6,
+      "evidence": "I rejected the Jimi Hendrix CD because its focus on guitar virtuosity, psychedelic jams, and instrumental complexity lacks the vocal-driven, danceable pop sensibility I prefer, similar to my dislike of 'Powerslave's intensity despite genre labels suggesting energy.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop with experimental or genre-blending approaches lacking immediate melodic hooks",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.55,
+      "evidence": "I incorrectly rejected 'Dangerously Close' and 'Here, My Dear' despite their Pop/R&B classifications, confirming I dislike experimental or genre-blending pop/R&B that lacks immediate vocal-driven, danceable pop sensibility.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Soft Rock with polished, melodic, vocal-centric production and accessible hooks",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "I correctly selected 'Valotte' because its straightforward pop melodic appeal, vocal emphasis, and polished production align with my documented preference for immediate, vocal-driven pop craftsmanship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Classic R&B; Soul with experimental, confessional narrative and introspective themes",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.58,
+      "evidence": "I rejected 'Here, My Dear' due to its experimental, story-oriented approach and lack of danceable pop energy, consistent with my history of disliking genre-blending pop that lacks immediate vocal-driven, danceable pop sensibility.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Dance & Electronic; Disco",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.5,
+      "evidence": "My preference for 'Shadow Dancing's rhythmic energy and danceability appears more specific than initially thought, as I disliked 'Powerslave' despite its similar genre classification.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country with laid-back, narrative-driven style",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.33599999999999997,
+      "evidence": "My initial choice of 'Spring Break...Checkin' Out' was incorrect upon listening, suggesting I may not favor its understated, story-oriented approach as much as anticipated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.52,
+      "evidence": "After listening to 'Powerslave', I discovered my choice was wrong despite its genre tags suggesting rhythmic energy and danceability. This indicates my preference for 'Shadow Dancing' was specific to its particular style, not generalizable to all New Wave/Post-Punk.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Baroque Pop; Disco with vocal harmonies and danceable grooves",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.55,
+      "evidence": "I correctly selected 'Here At Last: The Bee Gees...Live' because its focus on vocal harmonies, melodic pop craftsmanship, and danceable rhythms matches my preference for the specific energy found in 'Shadow Dancing', but my incorrect selection of 'Odessa' suggests my preference for Baroque Pop may be narrower than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Psychedelic Rock with extended instrumental solos and experimental textures",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.6,
+      "evidence": "I rejected the Jimi Hendrix CD because its focus on guitar virtuosity, psychedelic jams, and instrumental complexity lacks the vocal-driven, danceable pop sensibility I prefer, similar to my dislike of 'Powerslave's intensity despite genre labels suggesting energy.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop with experimental or genre-blending approaches lacking immediate melodic hooks",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.55,
+      "evidence": "I incorrectly rejected 'Dangerously Close' and 'Here, My Dear' despite their Pop/R&B classifications, confirming I dislike experimental or genre-blending pop/R&B that lacks immediate vocal-driven, danceable pop sensibility.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Soft Rock with polished, melodic, vocal-centric production and accessible hooks",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "I correctly selected 'Valotte' because its straightforward pop melodic appeal, vocal emphasis, and polished production align with my documented preference for immediate, vocal-driven pop craftsmanship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Classic R&B; Soul with experimental, confessional narrative and introspective themes",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.58,
+      "evidence": "I rejected 'Here, My Dear' due to its experimental, story-oriented approach and lack of danceable pop energy, consistent with my history of disliking genre-blending pop that lacks immediate vocal-driven, danceable pop sensibility.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Dance & Electronic; Disco",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.5,
+      "evidence": "My preference for 'Shadow Dancing's rhythmic energy and danceability appears more specific than initially thought, as I disliked 'Powerslave' despite its similar genre classification.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country with laid-back, narrative-driven style",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.33599999999999997,
+      "evidence": "My initial choice of 'Spring Break...Checkin' Out' was incorrect upon listening, suggesting I may not favor its understated, story-oriented approach as much as anticipated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.52,
+      "evidence": "After listening to 'Powerslave', I discovered my choice was wrong despite its genre tags suggesting rhythmic energy and danceability. This indicates my preference for 'Shadow Dancing' was specific to its particular style, not generalizable to all New Wave/Post-Punk.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Baroque Pop; Disco with vocal harmonies and danceable grooves",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.55,
+      "evidence": "I correctly selected 'Here At Last: The Bee Gees...Live' because its focus on vocal harmonies, melodic pop craftsmanship, and danceable rhythms matches my preference for the specific energy found in 'Shadow Dancing', but my incorrect selection of 'Odessa' suggests my preference for Baroque Pop may be narrower than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Psychedelic Rock with extended instrumental solos and experimental textures",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.6,
+      "evidence": "I rejected the Jimi Hendrix CD because its focus on guitar virtuosity, psychedelic jams, and instrumental complexity lacks the vocal-driven, danceable pop sensibility I prefer, similar to my dislike of 'Powerslave's intensity despite genre labels suggesting energy.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop with experimental or genre-blending approaches lacking immediate melodic hooks",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.55,
+      "evidence": "I incorrectly rejected 'Dangerously Close' and 'Here, My Dear' despite their Pop/R&B classifications, confirming I dislike experimental or genre-blending pop/R&B that lacks immediate vocal-driven, danceable pop sensibility.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Soft Rock with polished, melodic, vocal-centric production and accessible hooks",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "I correctly selected 'Valotte' because its straightforward pop melodic appeal, vocal emphasis, and polished production align with my documented preference for immediate, vocal-driven pop craftsmanship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Classic R&B; Soul with experimental, confessional narrative and introspective themes",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.58,
+      "evidence": "I rejected 'Here, My Dear' due to its experimental, story-oriented approach and lack of danceable pop energy, consistent with my history of disliking genre-blending pop that lacks immediate vocal-driven, danceable pop sensibility.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

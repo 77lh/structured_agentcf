@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "pop music",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.1,
+      "evidence": "Chose 'Valotte' (pop) over 'Metallica' (metal) based on assumed mainstream appeal, but this was a mistaken preference. Subsequent choices of Metallica, Styx, and now Alice Cooper over various pop compilations confirm I consistently avoid mainstream pop in favor of harder, more intense rock/metal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "metal music",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.9,
+      "evidence": "Rejected 'Metallica' initially due to assumed niche intensity, but the choice was later discovered to be wrong. I then chose '...And Justice For All' (a Metallica album) over a pop compilation, confirming an actual appreciation for aggressive guitar riffs, fast tempos, and intense vocals.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Metallica",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "Chose '...And Justice For All' (a Metallica album) over '5 Classic Albums' (Pop), directly acting on the corrected understanding from my past mistake and confirming a preference for their music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "rock compilations over pop compilations",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.9,
+      "evidence": "Chose 'Styx: Greatest Hits' over pop compilation and now Alice Cooper over pop/doo-wop compilation, confirming strong preference for focused, band-driven rock energy over diverse pop singles, extending to Classic Rock/AOR collections with serious musical depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Styx",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.8,
+      "evidence": "Selected 'Styx: Greatest Hits' over 1990s pop compilation, appreciating its rock-oriented, crowd-pleasing tracks with guitar-driven sound that aligns with my preference for aggressive riffs and intensity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "pop compilations over smooth pop ballads",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "When forced to choose between two pop-oriented options, selected 'Now That's What I Call the 90s' compilation over George Michael's 'Patience' ballad, finding the compilation's diverse tracks and potential for occasional rhythmic drive less objectionable than a dedicated soft ballad.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "George Michael's 'Patience' style ballads",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Patience' in favor of a pop compilation, recognizing it as epitomizing the accessible, emotionally resonant mainstream pop that I have consistently moved away from in favor of harder, more intense music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Alice Cooper",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Chose 'Mascara & Monsters - The Best Of Alice Cooper' over 'Greatest Hits, Vol. 02' (Pop/Oldies/Doo Wop), confirming appreciation for Classic Rock/AOR craftsmanship, musically substantive songs with tight arrangements, and serious rock depth that aligns with my preference for guitar-driven aggression and intensity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Classic Rock/AOR compilations over pop/oldies compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Selected Alice Cooper's 'Best Of' collection over a pop/doo-wop compilation, reinforcing my pattern of choosing rock-oriented, band-driven music with compositional weight over accessible, rhythm-driven pop with energetic simplicity.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "pop music",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.1,
+      "evidence": "Chose 'Valotte' (pop) over 'Metallica' (metal) based on assumed mainstream appeal, but this was a mistaken preference. Subsequent choices of Metallica, Styx, and now Alice Cooper over various pop compilations confirm I consistently avoid mainstream pop in favor of harder, more intense rock/metal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "metal music",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.9,
+      "evidence": "Rejected 'Metallica' initially due to assumed niche intensity, but the choice was later discovered to be wrong. I then chose '...And Justice For All' (a Metallica album) over a pop compilation, confirming an actual appreciation for aggressive guitar riffs, fast tempos, and intense vocals.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Metallica",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "Chose '...And Justice For All' (a Metallica album) over '5 Classic Albums' (Pop), directly acting on the corrected understanding from my past mistake and confirming a preference for their music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "rock compilations over pop compilations",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.9,
+      "evidence": "Chose 'Styx: Greatest Hits' over pop compilation and now Alice Cooper over pop/doo-wop compilation, confirming strong preference for focused, band-driven rock energy over diverse pop singles, extending to Classic Rock/AOR collections with serious musical depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Styx",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.8,
+      "evidence": "Selected 'Styx: Greatest Hits' over 1990s pop compilation, appreciating its rock-oriented, crowd-pleasing tracks with guitar-driven sound that aligns with my preference for aggressive riffs and intensity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "pop compilations over smooth pop ballads",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "When forced to choose between two pop-oriented options, selected 'Now That's What I Call the 90s' compilation over George Michael's 'Patience' ballad, finding the compilation's diverse tracks and potential for occasional rhythmic drive less objectionable than a dedicated soft ballad.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "George Michael's 'Patience' style ballads",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Patience' in favor of a pop compilation, recognizing it as epitomizing the accessible, emotionally resonant mainstream pop that I have consistently moved away from in favor of harder, more intense music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Alice Cooper",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Chose 'Mascara & Monsters - The Best Of Alice Cooper' over 'Greatest Hits, Vol. 02' (Pop/Oldies/Doo Wop), confirming appreciation for Classic Rock/AOR craftsmanship, musically substantive songs with tight arrangements, and serious rock depth that aligns with my preference for guitar-driven aggression and intensity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Classic Rock/AOR compilations over pop/oldies compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Selected Alice Cooper's 'Best Of' collection over a pop/doo-wop compilation, reinforcing my pattern of choosing rock-oriented, band-driven music with compositional weight over accessible, rhythm-driven pop with energetic simplicity.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "pop music",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.1,
+      "evidence": "Chose 'Valotte' (pop) over 'Metallica' (metal) based on assumed mainstream appeal, but this was a mistaken preference. Subsequent choices of Metallica, Styx, and now Alice Cooper over various pop compilations confirm I consistently avoid mainstream pop in favor of harder, more intense rock/metal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "metal music",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.9,
+      "evidence": "Rejected 'Metallica' initially due to assumed niche intensity, but the choice was later discovered to be wrong. I then chose '...And Justice For All' (a Metallica album) over a pop compilation, confirming an actual appreciation for aggressive guitar riffs, fast tempos, and intense vocals.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Metallica",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "Chose '...And Justice For All' (a Metallica album) over '5 Classic Albums' (Pop), directly acting on the corrected understanding from my past mistake and confirming a preference for their music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "rock compilations over pop compilations",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.9,
+      "evidence": "Chose 'Styx: Greatest Hits' over pop compilation and now Alice Cooper over pop/doo-wop compilation, confirming strong preference for focused, band-driven rock energy over diverse pop singles, extending to Classic Rock/AOR collections with serious musical depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Styx",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.8,
+      "evidence": "Selected 'Styx: Greatest Hits' over 1990s pop compilation, appreciating its rock-oriented, crowd-pleasing tracks with guitar-driven sound that aligns with my preference for aggressive riffs and intensity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "pop compilations over smooth pop ballads",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "When forced to choose between two pop-oriented options, selected 'Now That's What I Call the 90s' compilation over George Michael's 'Patience' ballad, finding the compilation's diverse tracks and potential for occasional rhythmic drive less objectionable than a dedicated soft ballad.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "George Michael's 'Patience' style ballads",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Patience' in favor of a pop compilation, recognizing it as epitomizing the accessible, emotionally resonant mainstream pop that I have consistently moved away from in favor of harder, more intense music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Alice Cooper",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Chose 'Mascara & Monsters - The Best Of Alice Cooper' over 'Greatest Hits, Vol. 02' (Pop/Oldies/Doo Wop), confirming appreciation for Classic Rock/AOR craftsmanship, musically substantive songs with tight arrangements, and serious rock depth that aligns with my preference for guitar-driven aggression and intensity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Classic Rock/AOR compilations over pop/oldies compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Selected Alice Cooper's 'Best Of' collection over a pop/doo-wop compilation, reinforcing my pattern of choosing rock-oriented, band-driven music with compositional weight over accessible, rhythm-driven pop with energetic simplicity.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

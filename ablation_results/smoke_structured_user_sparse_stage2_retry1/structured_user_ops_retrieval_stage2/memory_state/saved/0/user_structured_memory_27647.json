@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) CDs",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "Selected 'Montrose' over 'Good Karma' due to iconic status and collector regard, and later selected 'Best of: Santana' over 'Riser' reinforcing that genre preferences (country-pop-soul vs. rock) are not absolute, but guitar-centric rock and iconic status remain strong factors.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Original Master Recording or high-quality audiophile CD releases",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.85,
+      "evidence": "Selected 'Bridge of Sighs Original Master Recording' partly because its audiophile quality enhances the listening experience on CD, aligning with my enjoyment of listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "blues-infused psychedelic rock and guitar virtuosity within classic rock",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7200000000000001,
+      "evidence": "Selected 'Bridge of Sighs' (deeply rooted in blues-based guitar work) over a synth-driven pop-rock compilation, indicating appreciation for guitar-centric rock styles contrary to the compilation's implied contrast.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music compilations with detailed curation and authentic cultural discovery",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "After listening, discovered preference for the vibrant World Music collection from Britain over the pop album 'Dopamine', despite initial selection based on genre proximity to known preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "iconic rock guitarists and 'Guitar Gods' compilations",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.78,
+      "evidence": "Selected 'Best of: Santana' over 'Riser' because Santana's legendary guitar work, blending rock, blues, and Latin influences, directly matches my demonstrated affinity for guitar-centric rock styles and iconic status, similar to previous choices like 'Bridge of Sighs' and 'Montrose'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "progressive rock albums with complex compositions and thematic depth, particularly in remastered form",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered that 'Fragile remastered' (by Yes) was more enjoyable than expected, despite initially rejecting it in favor of 'Vault: Def Leppard Greatest Hits'. This indicates an appreciation for progressive rock's musical complexity and thematic suites that was not previously accounted for in self-introduction.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "remastered versions of classic progressive rock albums",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "The 'remastered' aspect of 'Fragile' contributed to its appeal, aligning with existing preference for high-quality audiophile releases (m3), and proved more satisfying than a greatest hits compilation from an iconic rock act.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) CDs",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "Selected 'Montrose' over 'Good Karma' due to iconic status and collector regard, and later selected 'Best of: Santana' over 'Riser' reinforcing that genre preferences (country-pop-soul vs. rock) are not absolute, but guitar-centric rock and iconic status remain strong factors.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Original Master Recording or high-quality audiophile CD releases",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.85,
+      "evidence": "Selected 'Bridge of Sighs Original Master Recording' partly because its audiophile quality enhances the listening experience on CD, aligning with my enjoyment of listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "blues-infused psychedelic rock and guitar virtuosity within classic rock",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7200000000000001,
+      "evidence": "Selected 'Bridge of Sighs' (deeply rooted in blues-based guitar work) over a synth-driven pop-rock compilation, indicating appreciation for guitar-centric rock styles contrary to the compilation's implied contrast.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music compilations with detailed curation and authentic cultural discovery",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "After listening, discovered preference for the vibrant World Music collection from Britain over the pop album 'Dopamine', despite initial selection based on genre proximity to known preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "iconic rock guitarists and 'Guitar Gods' compilations",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.78,
+      "evidence": "Selected 'Best of: Santana' over 'Riser' because Santana's legendary guitar work, blending rock, blues, and Latin influences, directly matches my demonstrated affinity for guitar-centric rock styles and iconic status, similar to previous choices like 'Bridge of Sighs' and 'Montrose'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "progressive rock albums with complex compositions and thematic depth, particularly in remastered form",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered that 'Fragile remastered' (by Yes) was more enjoyable than expected, despite initially rejecting it in favor of 'Vault: Def Leppard Greatest Hits'. This indicates an appreciation for progressive rock's musical complexity and thematic suites that was not previously accounted for in self-introduction.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "remastered versions of classic progressive rock albums",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "The 'remastered' aspect of 'Fragile' contributed to its appeal, aligning with existing preference for high-quality audiophile releases (m3), and proved more satisfying than a greatest hits compilation from an iconic rock act.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) CDs",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "Selected 'Montrose' over 'Good Karma' due to iconic status and collector regard, and later selected 'Best of: Santana' over 'Riser' reinforcing that genre preferences (country-pop-soul vs. rock) are not absolute, but guitar-centric rock and iconic status remain strong factors.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Original Master Recording or high-quality audiophile CD releases",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.85,
+      "evidence": "Selected 'Bridge of Sighs Original Master Recording' partly because its audiophile quality enhances the listening experience on CD, aligning with my enjoyment of listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "blues-infused psychedelic rock and guitar virtuosity within classic rock",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7200000000000001,
+      "evidence": "Selected 'Bridge of Sighs' (deeply rooted in blues-based guitar work) over a synth-driven pop-rock compilation, indicating appreciation for guitar-centric rock styles contrary to the compilation's implied contrast.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music compilations with detailed curation and authentic cultural discovery",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "After listening, discovered preference for the vibrant World Music collection from Britain over the pop album 'Dopamine', despite initial selection based on genre proximity to known preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "iconic rock guitarists and 'Guitar Gods' compilations",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.78,
+      "evidence": "Selected 'Best of: Santana' over 'Riser' because Santana's legendary guitar work, blending rock, blues, and Latin influences, directly matches my demonstrated affinity for guitar-centric rock styles and iconic status, similar to previous choices like 'Bridge of Sighs' and 'Montrose'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "progressive rock albums with complex compositions and thematic depth, particularly in remastered form",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered that 'Fragile remastered' (by Yes) was more enjoyable than expected, despite initially rejecting it in favor of 'Vault: Def Leppard Greatest Hits'. This indicates an appreciation for progressive rock's musical complexity and thematic suites that was not previously accounted for in self-introduction.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "remastered versions of classic progressive rock albums",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "The 'remastered' aspect of 'Fragile' contributed to its appeal, aligning with existing preference for high-quality audiophile releases (m3), and proved more satisfying than a greatest hits compilation from an iconic rock act.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 11,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

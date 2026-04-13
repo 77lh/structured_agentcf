@@ -1,0 +1,308 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.6400000000000001,
+      "evidence": "Selected 'Havin' a Party' (Classic Rock; AOR) over 'Goodies' (Classic Rock; Southern Rock) because AOR's cohesive album structure complements CD listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Southern Rock",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "Consistently rejected Southern Rock and Nashville Sound due to country/blues influences, confirming dislike for country-influenced genres in rock contexts.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Greatest Hits compilations from rock and metal bands",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Previously selected 'Vault: Def Leppard Greatest Hits' for hit-driven tracklist, and now selected 'From Fear to Eternity: The Best of 1990 - 2010', confirming my preference for greatest hits compilations is specific to rock and metal genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Country and country-influenced genres (Nashville Sound, Southern Rock)",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.8,
+      "evidence": "Rejected 'Inspirational Favorites' (Nashville Sound) and previously rejected Southern Rock due to country/blues influences falling outside rock-oriented preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "World Music/British Isles categorization as misleading for pop-rock bands",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.5599999999999999,
+      "evidence": "Rejected 'Hatful of Rain: Best of Del Amitri' based on its World Music; Europe; British Isles; Britain categorization, but discovered Del Amitri is actually a Scottish pop-rock band, suggesting this categorization can be misleading for rock-oriented listeners.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Soft Pop/Adult Contemporary albums with Grammy-winning songwriting",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Selected Christopher Cross's debut expecting polished, melodic consistency but discovered after listening that soft Pop/Adult Contemporary lacks the rock-oriented elements I prefer, despite its Grammy-winning acclaim. This was reinforced by rejecting 'The Andy Williams Christmas Album' for similar reasons.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Complex, heavy, and aggressive Metal albums",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "Selected '...And Justice For All' over 'The Andy Williams Christmas Album' because its complex, heavy, and aggressive guitar-driven sound directly matches my rock-oriented preferences and rejection of mainstream pop accessibility.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Traditional Pop/Oldies (especially Christmas albums)",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Rejected 'The Andy Williams Christmas Album' because its polished, melodic traditional pop style lacks rock-oriented elements and represents the kind of accessible, non-rock music I find unappealing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Metal (especially Iron Maiden-style) compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.82,
+      "evidence": "Selected 'From Fear to Eternity: The Best of 1990 - 2010' over 'Moondance' because Iron Maiden's guitar-driven, complex, and aggressive metal sound aligns with my preference for heavy rock-oriented music, confirming my enjoyment of metal compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "R&B/Soul/Blue-Eyed Soul albums",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.78,
+      "evidence": "Rejected 'Moondance' (R&B; Soul; Blue-Eyed Soul) because its smooth, melodic, soulful sound lacks rock-oriented elements and resembles the accessible, non-rock styles I previously dismissed in soft pop and adult contemporary.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.6400000000000001,
+      "evidence": "Selected 'Havin' a Party' (Classic Rock; AOR) over 'Goodies' (Classic Rock; Southern Rock) because AOR's cohesive album structure complements CD listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Southern Rock",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "Consistently rejected Southern Rock and Nashville Sound due to country/blues influences, confirming dislike for country-influenced genres in rock contexts.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Greatest Hits compilations from rock and metal bands",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Previously selected 'Vault: Def Leppard Greatest Hits' for hit-driven tracklist, and now selected 'From Fear to Eternity: The Best of 1990 - 2010', confirming my preference for greatest hits compilations is specific to rock and metal genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Country and country-influenced genres (Nashville Sound, Southern Rock)",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.8,
+      "evidence": "Rejected 'Inspirational Favorites' (Nashville Sound) and previously rejected Southern Rock due to country/blues influences falling outside rock-oriented preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "World Music/British Isles categorization as misleading for pop-rock bands",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.5599999999999999,
+      "evidence": "Rejected 'Hatful of Rain: Best of Del Amitri' based on its World Music; Europe; British Isles; Britain categorization, but discovered Del Amitri is actually a Scottish pop-rock band, suggesting this categorization can be misleading for rock-oriented listeners.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Soft Pop/Adult Contemporary albums with Grammy-winning songwriting",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Selected Christopher Cross's debut expecting polished, melodic consistency but discovered after listening that soft Pop/Adult Contemporary lacks the rock-oriented elements I prefer, despite its Grammy-winning acclaim. This was reinforced by rejecting 'The Andy Williams Christmas Album' for similar reasons.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Complex, heavy, and aggressive Metal albums",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "Selected '...And Justice For All' over 'The Andy Williams Christmas Album' because its complex, heavy, and aggressive guitar-driven sound directly matches my rock-oriented preferences and rejection of mainstream pop accessibility.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Traditional Pop/Oldies (especially Christmas albums)",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Rejected 'The Andy Williams Christmas Album' because its polished, melodic traditional pop style lacks rock-oriented elements and represents the kind of accessible, non-rock music I find unappealing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Metal (especially Iron Maiden-style) compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.82,
+      "evidence": "Selected 'From Fear to Eternity: The Best of 1990 - 2010' over 'Moondance' because Iron Maiden's guitar-driven, complex, and aggressive metal sound aligns with my preference for heavy rock-oriented music, confirming my enjoyment of metal compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "R&B/Soul/Blue-Eyed Soul albums",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.78,
+      "evidence": "Rejected 'Moondance' (R&B; Soul; Blue-Eyed Soul) because its smooth, melodic, soulful sound lacks rock-oriented elements and resembles the accessible, non-rock styles I previously dismissed in soft pop and adult contemporary.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.6400000000000001,
+      "evidence": "Selected 'Havin' a Party' (Classic Rock; AOR) over 'Goodies' (Classic Rock; Southern Rock) because AOR's cohesive album structure complements CD listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Southern Rock",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "Consistently rejected Southern Rock and Nashville Sound due to country/blues influences, confirming dislike for country-influenced genres in rock contexts.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Greatest Hits compilations from rock and metal bands",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Previously selected 'Vault: Def Leppard Greatest Hits' for hit-driven tracklist, and now selected 'From Fear to Eternity: The Best of 1990 - 2010', confirming my preference for greatest hits compilations is specific to rock and metal genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Country and country-influenced genres (Nashville Sound, Southern Rock)",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.8,
+      "evidence": "Rejected 'Inspirational Favorites' (Nashville Sound) and previously rejected Southern Rock due to country/blues influences falling outside rock-oriented preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "World Music/British Isles categorization as misleading for pop-rock bands",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.5599999999999999,
+      "evidence": "Rejected 'Hatful of Rain: Best of Del Amitri' based on its World Music; Europe; British Isles; Britain categorization, but discovered Del Amitri is actually a Scottish pop-rock band, suggesting this categorization can be misleading for rock-oriented listeners.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Soft Pop/Adult Contemporary albums with Grammy-winning songwriting",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Selected Christopher Cross's debut expecting polished, melodic consistency but discovered after listening that soft Pop/Adult Contemporary lacks the rock-oriented elements I prefer, despite its Grammy-winning acclaim. This was reinforced by rejecting 'The Andy Williams Christmas Album' for similar reasons.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Complex, heavy, and aggressive Metal albums",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "Selected '...And Justice For All' over 'The Andy Williams Christmas Album' because its complex, heavy, and aggressive guitar-driven sound directly matches my rock-oriented preferences and rejection of mainstream pop accessibility.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Traditional Pop/Oldies (especially Christmas albums)",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Rejected 'The Andy Williams Christmas Album' because its polished, melodic traditional pop style lacks rock-oriented elements and represents the kind of accessible, non-rock music I find unappealing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Metal (especially Iron Maiden-style) compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.82,
+      "evidence": "Selected 'From Fear to Eternity: The Best of 1990 - 2010' over 'Moondance' because Iron Maiden's guitar-driven, complex, and aggressive metal sound aligns with my preference for heavy rock-oriented music, confirming my enjoyment of metal compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "R&B/Soul/Blue-Eyed Soul albums",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.78,
+      "evidence": "Rejected 'Moondance' (R&B; Soul; Blue-Eyed Soul) because its smooth, melodic, soulful sound lacks rock-oriented elements and resembles the accessible, non-rock styles I previously dismissed in soft pop and adult contemporary.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 17,
+  "memory_id_counter": 11,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

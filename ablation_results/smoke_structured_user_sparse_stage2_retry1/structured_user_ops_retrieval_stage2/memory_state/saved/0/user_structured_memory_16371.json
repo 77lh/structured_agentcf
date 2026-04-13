@@ -1,0 +1,200 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Dance & Electronic; Trance",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'In Search of Sunrise 2', I discovered my choice was wrong, indicating I do not actually prefer this genre despite its critical acclaim.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.45,
+      "evidence": "My rejection-then-acceptance of 'Invisible Touch' showed I'm open to revisiting genres when they offer substantive craftsmanship, which was confirmed by my correct choice of 'Van Lear Rose' in country music and 'Something Special' in R&B/Funk. This reinforces that my preferences are complex and not easily predicted by genre labels alone, focusing instead on musical craftsmanship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.384,
+      "evidence": "After listening to 'Alice Cooper Classicks', I discovered my choice was wrong, indicating I do not actually prefer this genre despite its apparent similarity to my previously liked rock music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music; Celtic; Folk",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.68,
+      "evidence": "After listening to the British world music 'Greatest Hits' collection, I discovered my choice was wrong, indicating I do not actually prefer this genre despite its description aligning with my previously discovered preferences for melodic, well-structured music. This was reinforced by rejecting 'The Long Black Veil' which shares similar British world music characteristics.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country; Classic Country; Nashville Sound",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Van Lear Rose', I confirmed my choice was correct. The album's strong narrative songwriting, emotional resonance, melodic clarity, and cohesive structure align with my proven inclination toward melodic, structured works with emotional depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "R&B; Funk",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Something Special', I confirmed my choice was correct. The album's strong melodic hooks, rhythmic sophistication, and structured arrangements align with my appreciation for substantive craftsmanship and melodic, well-crafted music.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Dance & Electronic; Trance",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'In Search of Sunrise 2', I discovered my choice was wrong, indicating I do not actually prefer this genre despite its critical acclaim.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.45,
+      "evidence": "My rejection-then-acceptance of 'Invisible Touch' showed I'm open to revisiting genres when they offer substantive craftsmanship, which was confirmed by my correct choice of 'Van Lear Rose' in country music and 'Something Special' in R&B/Funk. This reinforces that my preferences are complex and not easily predicted by genre labels alone, focusing instead on musical craftsmanship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.384,
+      "evidence": "After listening to 'Alice Cooper Classicks', I discovered my choice was wrong, indicating I do not actually prefer this genre despite its apparent similarity to my previously liked rock music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music; Celtic; Folk",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.68,
+      "evidence": "After listening to the British world music 'Greatest Hits' collection, I discovered my choice was wrong, indicating I do not actually prefer this genre despite its description aligning with my previously discovered preferences for melodic, well-structured music. This was reinforced by rejecting 'The Long Black Veil' which shares similar British world music characteristics.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country; Classic Country; Nashville Sound",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Van Lear Rose', I confirmed my choice was correct. The album's strong narrative songwriting, emotional resonance, melodic clarity, and cohesive structure align with my proven inclination toward melodic, structured works with emotional depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "R&B; Funk",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Something Special', I confirmed my choice was correct. The album's strong melodic hooks, rhythmic sophistication, and structured arrangements align with my appreciation for substantive craftsmanship and melodic, well-crafted music.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Dance & Electronic; Trance",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'In Search of Sunrise 2', I discovered my choice was wrong, indicating I do not actually prefer this genre despite its critical acclaim.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.45,
+      "evidence": "My rejection-then-acceptance of 'Invisible Touch' showed I'm open to revisiting genres when they offer substantive craftsmanship, which was confirmed by my correct choice of 'Van Lear Rose' in country music and 'Something Special' in R&B/Funk. This reinforces that my preferences are complex and not easily predicted by genre labels alone, focusing instead on musical craftsmanship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.384,
+      "evidence": "After listening to 'Alice Cooper Classicks', I discovered my choice was wrong, indicating I do not actually prefer this genre despite its apparent similarity to my previously liked rock music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music; Celtic; Folk",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.68,
+      "evidence": "After listening to the British world music 'Greatest Hits' collection, I discovered my choice was wrong, indicating I do not actually prefer this genre despite its description aligning with my previously discovered preferences for melodic, well-structured music. This was reinforced by rejecting 'The Long Black Veil' which shares similar British world music characteristics.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country; Classic Country; Nashville Sound",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Van Lear Rose', I confirmed my choice was correct. The album's strong narrative songwriting, emotional resonance, melodic clarity, and cohesive structure align with my proven inclination toward melodic, structured works with emotional depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "R&B; Funk",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Something Special', I confirmed my choice was correct. The album's strong melodic hooks, rhythmic sophistication, and structured arrangements align with my appreciation for substantive craftsmanship and melodic, well-crafted music.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 16,
+  "memory_id_counter": 7,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

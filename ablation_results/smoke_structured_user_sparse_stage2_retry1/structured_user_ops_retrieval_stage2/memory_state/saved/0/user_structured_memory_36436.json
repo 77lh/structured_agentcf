@@ -1,0 +1,146 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock genre",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.6400000000000001,
+      "evidence": "Selected 'Blue Man Group - Audio' (Alternative Rock) over 'Hard Road: The Mark 1 Studio Recordings '1968-69'' (Pop) because its innovative and engaging soundscapes aligned better with my general enthusiasm for immersive CD experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "contemporary and dynamically creative music",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.5599999999999999,
+      "evidence": "Chose Blue Man Group's Alternative Rock for its fresh and novel listening experience over archival late-1960s Pop recordings, which felt more niche and historical.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop/Euro Pop/French Pop with innovative soundscapes",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "Selected 'Discovery' (Pop/Euro Pop/French Pop) over 'Get Over It' (Classic Rock/Glam) because it delivers unexpected sonic exploration and immersive qualities that align with my preference for innovative soundscapes, confirming my appreciation extends beyond genre labels to actual audio experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "music with experimental, layered production over conventional structure",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Get Over It' (Classic Rock/Glam) as its genres are generally more conventional in structure and sound compared to the experimental, layered production I favor, choosing 'Discovery' instead for its inventive audio journey.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock genre",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.6400000000000001,
+      "evidence": "Selected 'Blue Man Group - Audio' (Alternative Rock) over 'Hard Road: The Mark 1 Studio Recordings '1968-69'' (Pop) because its innovative and engaging soundscapes aligned better with my general enthusiasm for immersive CD experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "contemporary and dynamically creative music",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.5599999999999999,
+      "evidence": "Chose Blue Man Group's Alternative Rock for its fresh and novel listening experience over archival late-1960s Pop recordings, which felt more niche and historical.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop/Euro Pop/French Pop with innovative soundscapes",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "Selected 'Discovery' (Pop/Euro Pop/French Pop) over 'Get Over It' (Classic Rock/Glam) because it delivers unexpected sonic exploration and immersive qualities that align with my preference for innovative soundscapes, confirming my appreciation extends beyond genre labels to actual audio experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "music with experimental, layered production over conventional structure",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Get Over It' (Classic Rock/Glam) as its genres are generally more conventional in structure and sound compared to the experimental, layered production I favor, choosing 'Discovery' instead for its inventive audio journey.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock genre",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.6400000000000001,
+      "evidence": "Selected 'Blue Man Group - Audio' (Alternative Rock) over 'Hard Road: The Mark 1 Studio Recordings '1968-69'' (Pop) because its innovative and engaging soundscapes aligned better with my general enthusiasm for immersive CD experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "contemporary and dynamically creative music",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.5599999999999999,
+      "evidence": "Chose Blue Man Group's Alternative Rock for its fresh and novel listening experience over archival late-1960s Pop recordings, which felt more niche and historical.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop/Euro Pop/French Pop with innovative soundscapes",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "Selected 'Discovery' (Pop/Euro Pop/French Pop) over 'Get Over It' (Classic Rock/Glam) because it delivers unexpected sonic exploration and immersive qualities that align with my preference for innovative soundscapes, confirming my appreciation extends beyond genre labels to actual audio experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "music with experimental, layered production over conventional structure",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Get Over It' (Classic Rock/Glam) as its genres are generally more conventional in structure and sound compared to the experimental, layered production I favor, choosing 'Discovery' instead for its inventive audio journey.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 8,
+  "memory_id_counter": 5,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

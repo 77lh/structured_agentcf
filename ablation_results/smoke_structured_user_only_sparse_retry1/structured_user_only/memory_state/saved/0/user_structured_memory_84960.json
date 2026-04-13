@@ -1,0 +1,146 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "My primary passion is for the guitar-driven, meticulously produced sound of Classic Rock and Album-Oriented Rock, with a core for landmark studio albums that offer a cohesive, immersive listening experience",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My primary passion is for the guitar-driven, meticulously produced sound of Classic Rock and Album-Oriented Rock, with a core love for landmark studio albums that offer a cohesive, immersive listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "This extends to the polished, arena-ready melodic hard rock epitomized by artists Def Leppard, where dual-guitar harmonies, riff-driven structures, and clear solos define the instrumental essence",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This extends to the polished, arena-ready melodic hard rock epitomized by artists like Def Leppard, where dual-guitar harmonies, riff-driven structures, and clear solos define the instrumental essence.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "While ideally artistically sequenced studio albums, can appreciate a definitive 'Greatest Hits' collection if it perfectly captures this specific guitar-rock sonic identity and production quality",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "While I ideally prefer artistically sequenced studio albums, I can appreciate a definitive 'Greatest Hits' collection if it perfectly captures this specific guitar-rock sonic identity and production quality.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "have no interest in vocal or horn-driven genres Southern Soul, as they fundamentally lack the guitar-centric power, riff-based architecture, and AOR studio craftsmanship seek",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I have no interest in vocal or horn-driven genres like Southern Soul, as they fundamentally lack the guitar-centric power, riff-based architecture, and AOR studio craftsmanship I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "strongly compilation-style presentations that disrupt artistic flow, unless they serve as the sole comprehensive document of a core artist's essential guitar-rock work",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I strongly dislike compilation-style presentations that disrupt artistic flow, unless they serve as the sole comprehensive document of a core artist's essential guitar-rock work.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "My primary passion is for the guitar-driven, meticulously produced sound of Classic Rock and Album-Oriented Rock, with a core for landmark studio albums that offer a cohesive, immersive listening experience",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My primary passion is for the guitar-driven, meticulously produced sound of Classic Rock and Album-Oriented Rock, with a core love for landmark studio albums that offer a cohesive, immersive listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "This extends to the polished, arena-ready melodic hard rock epitomized by artists Def Leppard, where dual-guitar harmonies, riff-driven structures, and clear solos define the instrumental essence",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This extends to the polished, arena-ready melodic hard rock epitomized by artists like Def Leppard, where dual-guitar harmonies, riff-driven structures, and clear solos define the instrumental essence.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "While ideally artistically sequenced studio albums, can appreciate a definitive 'Greatest Hits' collection if it perfectly captures this specific guitar-rock sonic identity and production quality",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "While I ideally prefer artistically sequenced studio albums, I can appreciate a definitive 'Greatest Hits' collection if it perfectly captures this specific guitar-rock sonic identity and production quality.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "have no interest in vocal or horn-driven genres Southern Soul, as they fundamentally lack the guitar-centric power, riff-based architecture, and AOR studio craftsmanship seek",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I have no interest in vocal or horn-driven genres like Southern Soul, as they fundamentally lack the guitar-centric power, riff-based architecture, and AOR studio craftsmanship I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "strongly compilation-style presentations that disrupt artistic flow, unless they serve as the sole comprehensive document of a core artist's essential guitar-rock work",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I strongly dislike compilation-style presentations that disrupt artistic flow, unless they serve as the sole comprehensive document of a core artist's essential guitar-rock work.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "My primary passion is for the guitar-driven, meticulously produced sound of Classic Rock and Album-Oriented Rock, with a core for landmark studio albums that offer a cohesive, immersive listening experience",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My primary passion is for the guitar-driven, meticulously produced sound of Classic Rock and Album-Oriented Rock, with a core love for landmark studio albums that offer a cohesive, immersive listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "This extends to the polished, arena-ready melodic hard rock epitomized by artists Def Leppard, where dual-guitar harmonies, riff-driven structures, and clear solos define the instrumental essence",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This extends to the polished, arena-ready melodic hard rock epitomized by artists like Def Leppard, where dual-guitar harmonies, riff-driven structures, and clear solos define the instrumental essence.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "While ideally artistically sequenced studio albums, can appreciate a definitive 'Greatest Hits' collection if it perfectly captures this specific guitar-rock sonic identity and production quality",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "While I ideally prefer artistically sequenced studio albums, I can appreciate a definitive 'Greatest Hits' collection if it perfectly captures this specific guitar-rock sonic identity and production quality.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "have no interest in vocal or horn-driven genres Southern Soul, as they fundamentally lack the guitar-centric power, riff-based architecture, and AOR studio craftsmanship seek",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I have no interest in vocal or horn-driven genres like Southern Soul, as they fundamentally lack the guitar-centric power, riff-based architecture, and AOR studio craftsmanship I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "strongly compilation-style presentations that disrupt artistic flow, unless they serve as the sole comprehensive document of a core artist's essential guitar-rock work",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I strongly dislike compilation-style presentations that disrupt artistic flow, unless they serve as the sole comprehensive document of a core artist's essential guitar-rock work.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 24,
+  "last_raw_text": "My primary passion is for the guitar-driven, meticulously produced sound of Classic Rock and Album-Oriented Rock, with a core love for landmark studio albums that offer a cohesive, immersive listening experience. This extends to the polished, arena-ready melodic hard rock epitomized by artists like Def Leppard, where dual-guitar harmonies, riff-driven structures, and clear solos define the instrumental essence. While I ideally prefer artistically sequenced studio albums, I can appreciate a definitive 'Greatest Hits' collection if it perfectly captures this specific guitar-rock sonic identity and production quality. I have no interest in vocal or horn-driven genres like Southern Soul, as they fundamentally lack the guitar-centric power, riff-based architecture, and AOR studio craftsmanship I seek. I strongly dislike compilation-style presentations that disrupt artistic flow, unless they serve as the sole comprehensive document of a core artist's essential guitar-rock work."
+}

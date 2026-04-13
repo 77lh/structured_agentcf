@@ -1,0 +1,362 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Dance & Electronic; Trance music",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.9,
+      "evidence": "Selected 'In Search of Sunrise 2' and 'Global Trancemissions 2' because Dance & Electronic/Trance music offers cohesive, immersive listening experiences with seamless mixing and uplifting melodies, aligning with enjoying CDs as a format.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "well-curated electronic music compilations",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "Chose 'In Search of Sunrise 2' and 'Global Trancemissions 2' for their artistic unity and appeal as dedicated music compilations with continuous mixing, confirming choices were correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "television soundtracks with disjointed song collections",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Miami Vice: Music From the Television Series' because soundtrack albums often lack musical coherence and serve the show's narrative rather than offering a consistent listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "thematic/holiday albums with discrete tracks",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.7,
+      "evidence": "Rejected 'The Andy Williams Christmas Album' because its format as a thematic/holiday album risks lack of musical coherence and narrative servitude, similar to disliked soundtracks.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "continuous DJ-mixed trance compilations",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "Selected 'Global Trancemissions 2' because trance compilations offer artistic unity, seamless mixing, and immersive sonic atmosphere, confirming preference after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "live DJ-mixed electronic compilations (e.g., Magik series)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "Selected 'Magik 6-Live In Amsterdam' because it directly correlates with my core preferences for a dedicated, continuously mixed electronic music compilation designed for a coherent and uplifting listening experience from start to finish, confirming after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "ambient electronic music prioritizing atmospheric textures over beats",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Play' because its ambient focus suggests beatless, static, or less rhythmically driven structure, lacking continuous mixing and uplifting rhythmic energy; reinforced by rejecting 'Level Best' for similar lack of rhythmic continuity and mixing potential.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Dance & Electronic; House music compilations",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "Selected 'Travelling' over a classic rock greatest hits compilation because House music shares rhythmic drive, continuous mixing potential, and uplifting energy with my preferred trance compilations, confirming after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "thematic electronic albums suggesting journey/flow",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Selected 'Travelling' because its title and genre suggest a thematic, flow-oriented listening experience consistent with electronic genres I enjoy, even if not explicitly labeled a mix CD.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "greatest hits compilations of discrete rock tracks",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.72,
+      "evidence": "Rejected Tom Petty greatest hits CD because it lacks seamless transitions, rhythmic electronic foundation, and curated journey; reinforced by rejecting 'Level Best' for similar format incompatibility with continuous electronic mixes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m12",
+      "entity_or_aspect": "Dance & Electronic; Electronica compilations with dance-focused titles",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.78,
+      "evidence": "Selected 'The Politics of Dancing' over 'Level Best' because its 'Dance & Electronic; Electronica' category and dance-focused title strongly imply a curated, mixed compilation with rhythmic drive, seamless transitions, and uplifting energy\u2014directly matching my preferences for continuous electronic mixes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m13",
+      "entity_or_aspect": "World Music; Europe; British Isles; Britain albums",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Level Best' because its world music classification indicates a format lacking continuous mixing, consistent rhythmic pulse, and dance-floor-oriented energy\u2014aligning with my previous rejection of static, non-rhythmically driven structures.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Dance & Electronic; Trance music",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.9,
+      "evidence": "Selected 'In Search of Sunrise 2' and 'Global Trancemissions 2' because Dance & Electronic/Trance music offers cohesive, immersive listening experiences with seamless mixing and uplifting melodies, aligning with enjoying CDs as a format.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "well-curated electronic music compilations",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "Chose 'In Search of Sunrise 2' and 'Global Trancemissions 2' for their artistic unity and appeal as dedicated music compilations with continuous mixing, confirming choices were correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "television soundtracks with disjointed song collections",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Miami Vice: Music From the Television Series' because soundtrack albums often lack musical coherence and serve the show's narrative rather than offering a consistent listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "thematic/holiday albums with discrete tracks",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.7,
+      "evidence": "Rejected 'The Andy Williams Christmas Album' because its format as a thematic/holiday album risks lack of musical coherence and narrative servitude, similar to disliked soundtracks.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "continuous DJ-mixed trance compilations",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "Selected 'Global Trancemissions 2' because trance compilations offer artistic unity, seamless mixing, and immersive sonic atmosphere, confirming preference after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "live DJ-mixed electronic compilations (e.g., Magik series)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "Selected 'Magik 6-Live In Amsterdam' because it directly correlates with my core preferences for a dedicated, continuously mixed electronic music compilation designed for a coherent and uplifting listening experience from start to finish, confirming after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "ambient electronic music prioritizing atmospheric textures over beats",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Play' because its ambient focus suggests beatless, static, or less rhythmically driven structure, lacking continuous mixing and uplifting rhythmic energy; reinforced by rejecting 'Level Best' for similar lack of rhythmic continuity and mixing potential.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Dance & Electronic; House music compilations",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "Selected 'Travelling' over a classic rock greatest hits compilation because House music shares rhythmic drive, continuous mixing potential, and uplifting energy with my preferred trance compilations, confirming after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "thematic electronic albums suggesting journey/flow",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Selected 'Travelling' because its title and genre suggest a thematic, flow-oriented listening experience consistent with electronic genres I enjoy, even if not explicitly labeled a mix CD.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "greatest hits compilations of discrete rock tracks",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.72,
+      "evidence": "Rejected Tom Petty greatest hits CD because it lacks seamless transitions, rhythmic electronic foundation, and curated journey; reinforced by rejecting 'Level Best' for similar format incompatibility with continuous electronic mixes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m12",
+      "entity_or_aspect": "Dance & Electronic; Electronica compilations with dance-focused titles",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.78,
+      "evidence": "Selected 'The Politics of Dancing' over 'Level Best' because its 'Dance & Electronic; Electronica' category and dance-focused title strongly imply a curated, mixed compilation with rhythmic drive, seamless transitions, and uplifting energy\u2014directly matching my preferences for continuous electronic mixes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m13",
+      "entity_or_aspect": "World Music; Europe; British Isles; Britain albums",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Level Best' because its world music classification indicates a format lacking continuous mixing, consistent rhythmic pulse, and dance-floor-oriented energy\u2014aligning with my previous rejection of static, non-rhythmically driven structures.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Dance & Electronic; Trance music",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.9,
+      "evidence": "Selected 'In Search of Sunrise 2' and 'Global Trancemissions 2' because Dance & Electronic/Trance music offers cohesive, immersive listening experiences with seamless mixing and uplifting melodies, aligning with enjoying CDs as a format.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "well-curated electronic music compilations",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "Chose 'In Search of Sunrise 2' and 'Global Trancemissions 2' for their artistic unity and appeal as dedicated music compilations with continuous mixing, confirming choices were correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "television soundtracks with disjointed song collections",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Miami Vice: Music From the Television Series' because soundtrack albums often lack musical coherence and serve the show's narrative rather than offering a consistent listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "thematic/holiday albums with discrete tracks",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.7,
+      "evidence": "Rejected 'The Andy Williams Christmas Album' because its format as a thematic/holiday album risks lack of musical coherence and narrative servitude, similar to disliked soundtracks.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "continuous DJ-mixed trance compilations",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "Selected 'Global Trancemissions 2' because trance compilations offer artistic unity, seamless mixing, and immersive sonic atmosphere, confirming preference after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "live DJ-mixed electronic compilations (e.g., Magik series)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "Selected 'Magik 6-Live In Amsterdam' because it directly correlates with my core preferences for a dedicated, continuously mixed electronic music compilation designed for a coherent and uplifting listening experience from start to finish, confirming after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "ambient electronic music prioritizing atmospheric textures over beats",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Play' because its ambient focus suggests beatless, static, or less rhythmically driven structure, lacking continuous mixing and uplifting rhythmic energy; reinforced by rejecting 'Level Best' for similar lack of rhythmic continuity and mixing potential.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Dance & Electronic; House music compilations",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "Selected 'Travelling' over a classic rock greatest hits compilation because House music shares rhythmic drive, continuous mixing potential, and uplifting energy with my preferred trance compilations, confirming after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "thematic electronic albums suggesting journey/flow",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Selected 'Travelling' because its title and genre suggest a thematic, flow-oriented listening experience consistent with electronic genres I enjoy, even if not explicitly labeled a mix CD.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "greatest hits compilations of discrete rock tracks",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.72,
+      "evidence": "Rejected Tom Petty greatest hits CD because it lacks seamless transitions, rhythmic electronic foundation, and curated journey; reinforced by rejecting 'Level Best' for similar format incompatibility with continuous electronic mixes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m12",
+      "entity_or_aspect": "Dance & Electronic; Electronica compilations with dance-focused titles",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.78,
+      "evidence": "Selected 'The Politics of Dancing' over 'Level Best' because its 'Dance & Electronic; Electronica' category and dance-focused title strongly imply a curated, mixed compilation with rhythmic drive, seamless transitions, and uplifting energy\u2014directly matching my preferences for continuous electronic mixes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m13",
+      "entity_or_aspect": "World Music; Europe; British Isles; Britain albums",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Level Best' because its world music classification indicates a format lacking continuous mixing, consistent rhythmic pulse, and dance-floor-oriented energy\u2014aligning with my previous rejection of static, non-rhythmically driven structures.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 18,
+  "memory_id_counter": 13,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

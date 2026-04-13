@@ -1,0 +1,362 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Ozzy Osbourne's music",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.85,
+      "evidence": "Chose 'Ozzy Osbourne - Live & Loud' over a niche glam rock compilation and confirmed satisfaction after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "live albums by major rock artists",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.8,
+      "evidence": "Selected a live album by a globally recognized rock icon (Ozzy Osbourne) and found it satisfying.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "obscure or niche compilations with unconventional titles",
+      "attitude": "dislike",
+      "timestamp": 20,
+      "confidence": 0.34650000000000003,
+      "evidence": "Rejected 'Gett Off / Violet / Gangster Glam / Jizz' due to its niche appearance, but misjudged 'Jagged Little Pill' as mainstream despite actual listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Led Zeppelin's music",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.8,
+      "evidence": "Chose 'Led Zeppelin' over 'Turn It On Again: The Hits' based on universal icon status, but subsequent selection of Genesis compilation shows appreciation for progressive rock compilations with artistic depth, not rejection of Genesis specifically.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "mainstream rock legends with massive cultural impact",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.72,
+      "evidence": "Selected Led Zeppelin over Genesis compilation because Led Zeppelin represents universal rock icon status with broad appeal, similar to previous choice of Ozzy Osbourne; reinforced by choosing 'Crossroads 2' over modern Pop Metal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Alanis Morissette's music",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "Selected 'Jagged Little Pill' over Eric Clapton live album based on mainstream appeal but found it unsatisfying after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Eric Clapton's live blues albums",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Eric Clapton - One More Car One More Rider' initially but discovered it was more satisfying than expected alternative.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Crossroads 2 (Guitar Gods compilations)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Selected 'Crossroads 2' over a dynamic Pop Metal album and confirmed satisfaction after listening, citing alignment with preference for mainstream, globally recognized rock icons and legendary guitarists.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "compilations featuring legendary guitarists",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Chose 'Crossroads 2' (Rock; Rock Guitarists; Guitar Gods) over modern Pop Metal, confirming satisfaction with established, iconic guitar-focused collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Genesis's progressive rock music",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Selected 'Turn It On Again: The Hits' over explicit East Coast hip-hop album and confirmed satisfaction after listening, citing alignment with preference for artist-focused body of work with varied musical complexity and sophisticated music with artistic depth over mainstream pop collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m12",
+      "entity_or_aspect": "progressive rock compilations with artistic depth",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.7,
+      "evidence": "Chose Genesis compilation over hip-hop album, confirming satisfaction with distinctive, sophisticated music that offers varied musical complexity and beat-driven intensity, fitting preference for legendary, respected acts in rock genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m13",
+      "entity_or_aspect": "explicit East Coast hip-hop",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.65,
+      "evidence": "Rejected explicit East Coast hip-hop album featuring raw, rhythmic beats and intricate lyrical flow, as it does not align with established preferences for rock music, iconic rock bands, and guitar-driven work documented in previous choices.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Ozzy Osbourne's music",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.85,
+      "evidence": "Chose 'Ozzy Osbourne - Live & Loud' over a niche glam rock compilation and confirmed satisfaction after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "live albums by major rock artists",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.8,
+      "evidence": "Selected a live album by a globally recognized rock icon (Ozzy Osbourne) and found it satisfying.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "obscure or niche compilations with unconventional titles",
+      "attitude": "dislike",
+      "timestamp": 20,
+      "confidence": 0.34650000000000003,
+      "evidence": "Rejected 'Gett Off / Violet / Gangster Glam / Jizz' due to its niche appearance, but misjudged 'Jagged Little Pill' as mainstream despite actual listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Led Zeppelin's music",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.8,
+      "evidence": "Chose 'Led Zeppelin' over 'Turn It On Again: The Hits' based on universal icon status, but subsequent selection of Genesis compilation shows appreciation for progressive rock compilations with artistic depth, not rejection of Genesis specifically.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "mainstream rock legends with massive cultural impact",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.72,
+      "evidence": "Selected Led Zeppelin over Genesis compilation because Led Zeppelin represents universal rock icon status with broad appeal, similar to previous choice of Ozzy Osbourne; reinforced by choosing 'Crossroads 2' over modern Pop Metal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Alanis Morissette's music",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "Selected 'Jagged Little Pill' over Eric Clapton live album based on mainstream appeal but found it unsatisfying after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Eric Clapton's live blues albums",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Eric Clapton - One More Car One More Rider' initially but discovered it was more satisfying than expected alternative.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Crossroads 2 (Guitar Gods compilations)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Selected 'Crossroads 2' over a dynamic Pop Metal album and confirmed satisfaction after listening, citing alignment with preference for mainstream, globally recognized rock icons and legendary guitarists.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "compilations featuring legendary guitarists",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Chose 'Crossroads 2' (Rock; Rock Guitarists; Guitar Gods) over modern Pop Metal, confirming satisfaction with established, iconic guitar-focused collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Genesis's progressive rock music",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Selected 'Turn It On Again: The Hits' over explicit East Coast hip-hop album and confirmed satisfaction after listening, citing alignment with preference for artist-focused body of work with varied musical complexity and sophisticated music with artistic depth over mainstream pop collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m12",
+      "entity_or_aspect": "progressive rock compilations with artistic depth",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.7,
+      "evidence": "Chose Genesis compilation over hip-hop album, confirming satisfaction with distinctive, sophisticated music that offers varied musical complexity and beat-driven intensity, fitting preference for legendary, respected acts in rock genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m13",
+      "entity_or_aspect": "explicit East Coast hip-hop",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.65,
+      "evidence": "Rejected explicit East Coast hip-hop album featuring raw, rhythmic beats and intricate lyrical flow, as it does not align with established preferences for rock music, iconic rock bands, and guitar-driven work documented in previous choices.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Ozzy Osbourne's music",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.85,
+      "evidence": "Chose 'Ozzy Osbourne - Live & Loud' over a niche glam rock compilation and confirmed satisfaction after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "live albums by major rock artists",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.8,
+      "evidence": "Selected a live album by a globally recognized rock icon (Ozzy Osbourne) and found it satisfying.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "obscure or niche compilations with unconventional titles",
+      "attitude": "dislike",
+      "timestamp": 20,
+      "confidence": 0.34650000000000003,
+      "evidence": "Rejected 'Gett Off / Violet / Gangster Glam / Jizz' due to its niche appearance, but misjudged 'Jagged Little Pill' as mainstream despite actual listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Led Zeppelin's music",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.8,
+      "evidence": "Chose 'Led Zeppelin' over 'Turn It On Again: The Hits' based on universal icon status, but subsequent selection of Genesis compilation shows appreciation for progressive rock compilations with artistic depth, not rejection of Genesis specifically.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "mainstream rock legends with massive cultural impact",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.72,
+      "evidence": "Selected Led Zeppelin over Genesis compilation because Led Zeppelin represents universal rock icon status with broad appeal, similar to previous choice of Ozzy Osbourne; reinforced by choosing 'Crossroads 2' over modern Pop Metal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Alanis Morissette's music",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "Selected 'Jagged Little Pill' over Eric Clapton live album based on mainstream appeal but found it unsatisfying after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Eric Clapton's live blues albums",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Eric Clapton - One More Car One More Rider' initially but discovered it was more satisfying than expected alternative.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Crossroads 2 (Guitar Gods compilations)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Selected 'Crossroads 2' over a dynamic Pop Metal album and confirmed satisfaction after listening, citing alignment with preference for mainstream, globally recognized rock icons and legendary guitarists.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "compilations featuring legendary guitarists",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Chose 'Crossroads 2' (Rock; Rock Guitarists; Guitar Gods) over modern Pop Metal, confirming satisfaction with established, iconic guitar-focused collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Genesis's progressive rock music",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Selected 'Turn It On Again: The Hits' over explicit East Coast hip-hop album and confirmed satisfaction after listening, citing alignment with preference for artist-focused body of work with varied musical complexity and sophisticated music with artistic depth over mainstream pop collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m12",
+      "entity_or_aspect": "progressive rock compilations with artistic depth",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.7,
+      "evidence": "Chose Genesis compilation over hip-hop album, confirming satisfaction with distinctive, sophisticated music that offers varied musical complexity and beat-driven intensity, fitting preference for legendary, respected acts in rock genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m13",
+      "entity_or_aspect": "explicit East Coast hip-hop",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.65,
+      "evidence": "Rejected explicit East Coast hip-hop album featuring raw, rhythmic beats and intricate lyrical flow, as it does not align with established preferences for rock music, iconic rock bands, and guitar-driven work documented in previous choices.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 20,
+  "memory_id_counter": 13,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,119 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My newest appreciation is for cohesive, contemporary pop compilations that deliver immediate, pleasurable engagement through polished production, strong melodic hooks, and resonant vocal-driven songcraft, prioritizing accessible emotional energy over instrumental virtuosity or niche historical curation",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My newest appreciation is for cohesive, contemporary pop compilations that deliver immediate, pleasurable engagement through polished production, strong melodic hooks, and resonant vocal-driven songcraft, prioritizing accessible emotional energy over instrumental virtuosity or niche historical curation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "This complements my longstanding preference for definitive greatest-hits albums that offer a curated journey through a foundational musical era, capturing the iconic hits and melodic songcraft of timeless rock 'n' roll, and for collaborative supergroup albums with a singular, melodic sound within a classic rock framework",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my longstanding preference for definitive greatest-hits albums that offer a curated journey through a foundational musical era, capturing the iconic hits and melodic songcraft of timeless rock 'n' roll, and for collaborative supergroup albums with a singular, melodic sound within a classic rock framework.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "strongly compilations focused intensely on raw, instrumental genre expression, particularly those defined by a repetitive, niche sonic character like surf rock, which prioritize a specific instrumental texture over diverse and vocal-centric melodic accessibility",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I strongly dislike compilations focused intensely on raw, instrumental genre expression, particularly those defined by a repetitive, niche sonic character like surf rock, which prioritize a specific instrumental texture over diverse and vocal-centric melodic accessibility.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "also disjointed collections that lack a unifying artistic vision",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also dislike disjointed collections that lack a unifying artistic vision.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My newest appreciation is for cohesive, contemporary pop compilations that deliver immediate, pleasurable engagement through polished production, strong melodic hooks, and resonant vocal-driven songcraft, prioritizing accessible emotional energy over instrumental virtuosity or niche historical curation",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My newest appreciation is for cohesive, contemporary pop compilations that deliver immediate, pleasurable engagement through polished production, strong melodic hooks, and resonant vocal-driven songcraft, prioritizing accessible emotional energy over instrumental virtuosity or niche historical curation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "This complements my longstanding preference for definitive greatest-hits albums that offer a curated journey through a foundational musical era, capturing the iconic hits and melodic songcraft of timeless rock 'n' roll, and for collaborative supergroup albums with a singular, melodic sound within a classic rock framework",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my longstanding preference for definitive greatest-hits albums that offer a curated journey through a foundational musical era, capturing the iconic hits and melodic songcraft of timeless rock 'n' roll, and for collaborative supergroup albums with a singular, melodic sound within a classic rock framework.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "strongly compilations focused intensely on raw, instrumental genre expression, particularly those defined by a repetitive, niche sonic character like surf rock, which prioritize a specific instrumental texture over diverse and vocal-centric melodic accessibility",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I strongly dislike compilations focused intensely on raw, instrumental genre expression, particularly those defined by a repetitive, niche sonic character like surf rock, which prioritize a specific instrumental texture over diverse and vocal-centric melodic accessibility.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "also disjointed collections that lack a unifying artistic vision",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also dislike disjointed collections that lack a unifying artistic vision.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My newest appreciation is for cohesive, contemporary pop compilations that deliver immediate, pleasurable engagement through polished production, strong melodic hooks, and resonant vocal-driven songcraft, prioritizing accessible emotional energy over instrumental virtuosity or niche historical curation",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My newest appreciation is for cohesive, contemporary pop compilations that deliver immediate, pleasurable engagement through polished production, strong melodic hooks, and resonant vocal-driven songcraft, prioritizing accessible emotional energy over instrumental virtuosity or niche historical curation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "This complements my longstanding preference for definitive greatest-hits albums that offer a curated journey through a foundational musical era, capturing the iconic hits and melodic songcraft of timeless rock 'n' roll, and for collaborative supergroup albums with a singular, melodic sound within a classic rock framework",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my longstanding preference for definitive greatest-hits albums that offer a curated journey through a foundational musical era, capturing the iconic hits and melodic songcraft of timeless rock 'n' roll, and for collaborative supergroup albums with a singular, melodic sound within a classic rock framework.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "strongly compilations focused intensely on raw, instrumental genre expression, particularly those defined by a repetitive, niche sonic character like surf rock, which prioritize a specific instrumental texture over diverse and vocal-centric melodic accessibility",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I strongly dislike compilations focused intensely on raw, instrumental genre expression, particularly those defined by a repetitive, niche sonic character like surf rock, which prioritize a specific instrumental texture over diverse and vocal-centric melodic accessibility.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "also disjointed collections that lack a unifying artistic vision",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also dislike disjointed collections that lack a unifying artistic vision.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 21,
+  "last_raw_text": "My newest appreciation is for cohesive, contemporary pop compilations that deliver immediate, pleasurable engagement through polished production, strong melodic hooks, and resonant vocal-driven songcraft, prioritizing accessible emotional energy over instrumental virtuosity or niche historical curation. This complements my longstanding preference for definitive greatest-hits albums that offer a curated journey through a foundational musical era, capturing the iconic hits and melodic songcraft of timeless rock 'n' roll, and for collaborative supergroup albums with a singular, melodic sound within a classic rock framework. I strongly dislike compilations focused intensely on raw, instrumental genre expression, particularly those defined by a repetitive, niche sonic character like surf rock, which prioritize a specific instrumental texture over diverse and vocal-centric melodic accessibility. I also dislike disjointed collections that lack a unifying artistic vision."
+}

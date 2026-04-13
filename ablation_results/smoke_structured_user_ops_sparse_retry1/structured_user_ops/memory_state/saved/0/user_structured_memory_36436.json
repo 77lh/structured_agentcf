@@ -1,0 +1,200 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "choosing based on assumptions about artistic merit or genre prestige",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.95,
+      "evidence": "After selecting 'Haydn: Symphonies 40-54' over 'Audio' based on assumptions about artistic merit and quality, I discovered my choice was wrong upon actual listening. Similarly, I would have chosen 'Streetlights' over 'Q: Are We Not Men? We Are Devo' based on conventional genre assumptions, but my actual listening confirmed the latter was more enjoyable. This pattern repeated when I chose 'Beyond Belief' over 'Discovery' based on assumptions about genre alignment with my alternative rock preferences, only to find the French world music CD more enjoyable.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "CDs with generic/unassuming titles or unconventional categories that defy initial assumptions",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.98,
+      "evidence": "The rejected CD 'Audio' turned out to be more enjoyable than expected when actually listened to, despite its generic title. Similarly, 'Q: Are We Not Men? We Are Devo' (with its bizarre title and alternative/punk category) delivered unexpected enjoyment compared to the more conventional 'Streetlights'. This pattern was reinforced when I chose 'Blue Man Group - Audio' over 'Hard Road: The Mark 1 Studio Recordings 1968-69' and found the generic-titled alternative rock album more enjoyable than the conventional pop compilation. The pattern continued with 'Discovery' (World Music; France) being more enjoyable than expected despite its conventional-sounding title and category. This pattern was further confirmed when I chose 'Discovery' (Pop; Euro Pop; French Pop) over 'Get Over It' (Classic Rock; Glam) and found the French pop album more enjoyable despite its generic title and conventional genre labels.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Alternative Rock; American Punk; experimental/innovative approaches",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.68,
+      "evidence": "After comparing 'Streetlights' (Classic Rock/AOR) with 'Q: Are We Not Men? We Are Devo' (Alternative Rock/American Punk), I selected the latter and confirmed through listening that its non-conformist, satirical, and innovative approach provided more enjoyment than the conventional rock offering. This preference was validated again when I chose 'Blue Man Group - Audio' (Alternative Rock) over 'Hard Road: The Mark 1 Studio Recordings 1968-69' (Pop) and found the alternative/experimental approach more satisfying.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "avant-garde, theatrical, or performance-art influenced music",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "I chose 'Blue Man Group - Audio' (known for avant-garde, percussive, and theatrical performances) over a conventional pop compilation and confirmed through listening that this innovative, non-conformist approach aligns with my enjoyment of satirical and experimental music like Devo.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "French music across multiple genres (World Music, Pop)",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.85,
+      "evidence": "After selecting 'Beyond Belief' over 'Discovery' based on assumptions about genre alignment with my alternative rock preferences, I discovered upon actual listening that the French world music CD 'Discovery' was more enjoyable, indicating my appreciation extends beyond my documented alternative/experimental preferences. This was further confirmed when I chose 'Discovery' (Pop; Euro Pop; French Pop) over 'Get Over It' (Classic Rock; Glam) and found the French pop album more enjoyable, suggesting a consistent appreciation for French musical styles regardless of specific genre labels.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "music that challenges assumptions about genre conventions",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.82,
+      "evidence": "I consistently chose albums that defied my initial genre-based assumptions and found them more enjoyable: 'Discovery' (World Music; France) over 'Beyond Belief', and now 'Discovery' (Pop; Euro Pop; French Pop) over 'Get Over It' (Classic Rock; Glam). In both cases, I selected the album with conventional-sounding genre labels over what seemed more aligned with my documented preferences, and both times the choice proved correct upon listening.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "choosing based on assumptions about artistic merit or genre prestige",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.95,
+      "evidence": "After selecting 'Haydn: Symphonies 40-54' over 'Audio' based on assumptions about artistic merit and quality, I discovered my choice was wrong upon actual listening. Similarly, I would have chosen 'Streetlights' over 'Q: Are We Not Men? We Are Devo' based on conventional genre assumptions, but my actual listening confirmed the latter was more enjoyable. This pattern repeated when I chose 'Beyond Belief' over 'Discovery' based on assumptions about genre alignment with my alternative rock preferences, only to find the French world music CD more enjoyable.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "CDs with generic/unassuming titles or unconventional categories that defy initial assumptions",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.98,
+      "evidence": "The rejected CD 'Audio' turned out to be more enjoyable than expected when actually listened to, despite its generic title. Similarly, 'Q: Are We Not Men? We Are Devo' (with its bizarre title and alternative/punk category) delivered unexpected enjoyment compared to the more conventional 'Streetlights'. This pattern was reinforced when I chose 'Blue Man Group - Audio' over 'Hard Road: The Mark 1 Studio Recordings 1968-69' and found the generic-titled alternative rock album more enjoyable than the conventional pop compilation. The pattern continued with 'Discovery' (World Music; France) being more enjoyable than expected despite its conventional-sounding title and category. This pattern was further confirmed when I chose 'Discovery' (Pop; Euro Pop; French Pop) over 'Get Over It' (Classic Rock; Glam) and found the French pop album more enjoyable despite its generic title and conventional genre labels.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Alternative Rock; American Punk; experimental/innovative approaches",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.68,
+      "evidence": "After comparing 'Streetlights' (Classic Rock/AOR) with 'Q: Are We Not Men? We Are Devo' (Alternative Rock/American Punk), I selected the latter and confirmed through listening that its non-conformist, satirical, and innovative approach provided more enjoyment than the conventional rock offering. This preference was validated again when I chose 'Blue Man Group - Audio' (Alternative Rock) over 'Hard Road: The Mark 1 Studio Recordings 1968-69' (Pop) and found the alternative/experimental approach more satisfying.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "avant-garde, theatrical, or performance-art influenced music",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "I chose 'Blue Man Group - Audio' (known for avant-garde, percussive, and theatrical performances) over a conventional pop compilation and confirmed through listening that this innovative, non-conformist approach aligns with my enjoyment of satirical and experimental music like Devo.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "French music across multiple genres (World Music, Pop)",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.85,
+      "evidence": "After selecting 'Beyond Belief' over 'Discovery' based on assumptions about genre alignment with my alternative rock preferences, I discovered upon actual listening that the French world music CD 'Discovery' was more enjoyable, indicating my appreciation extends beyond my documented alternative/experimental preferences. This was further confirmed when I chose 'Discovery' (Pop; Euro Pop; French Pop) over 'Get Over It' (Classic Rock; Glam) and found the French pop album more enjoyable, suggesting a consistent appreciation for French musical styles regardless of specific genre labels.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "music that challenges assumptions about genre conventions",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.82,
+      "evidence": "I consistently chose albums that defied my initial genre-based assumptions and found them more enjoyable: 'Discovery' (World Music; France) over 'Beyond Belief', and now 'Discovery' (Pop; Euro Pop; French Pop) over 'Get Over It' (Classic Rock; Glam). In both cases, I selected the album with conventional-sounding genre labels over what seemed more aligned with my documented preferences, and both times the choice proved correct upon listening.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "choosing based on assumptions about artistic merit or genre prestige",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.95,
+      "evidence": "After selecting 'Haydn: Symphonies 40-54' over 'Audio' based on assumptions about artistic merit and quality, I discovered my choice was wrong upon actual listening. Similarly, I would have chosen 'Streetlights' over 'Q: Are We Not Men? We Are Devo' based on conventional genre assumptions, but my actual listening confirmed the latter was more enjoyable. This pattern repeated when I chose 'Beyond Belief' over 'Discovery' based on assumptions about genre alignment with my alternative rock preferences, only to find the French world music CD more enjoyable.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "CDs with generic/unassuming titles or unconventional categories that defy initial assumptions",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.98,
+      "evidence": "The rejected CD 'Audio' turned out to be more enjoyable than expected when actually listened to, despite its generic title. Similarly, 'Q: Are We Not Men? We Are Devo' (with its bizarre title and alternative/punk category) delivered unexpected enjoyment compared to the more conventional 'Streetlights'. This pattern was reinforced when I chose 'Blue Man Group - Audio' over 'Hard Road: The Mark 1 Studio Recordings 1968-69' and found the generic-titled alternative rock album more enjoyable than the conventional pop compilation. The pattern continued with 'Discovery' (World Music; France) being more enjoyable than expected despite its conventional-sounding title and category. This pattern was further confirmed when I chose 'Discovery' (Pop; Euro Pop; French Pop) over 'Get Over It' (Classic Rock; Glam) and found the French pop album more enjoyable despite its generic title and conventional genre labels.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Alternative Rock; American Punk; experimental/innovative approaches",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.68,
+      "evidence": "After comparing 'Streetlights' (Classic Rock/AOR) with 'Q: Are We Not Men? We Are Devo' (Alternative Rock/American Punk), I selected the latter and confirmed through listening that its non-conformist, satirical, and innovative approach provided more enjoyment than the conventional rock offering. This preference was validated again when I chose 'Blue Man Group - Audio' (Alternative Rock) over 'Hard Road: The Mark 1 Studio Recordings 1968-69' (Pop) and found the alternative/experimental approach more satisfying.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "avant-garde, theatrical, or performance-art influenced music",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "I chose 'Blue Man Group - Audio' (known for avant-garde, percussive, and theatrical performances) over a conventional pop compilation and confirmed through listening that this innovative, non-conformist approach aligns with my enjoyment of satirical and experimental music like Devo.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "French music across multiple genres (World Music, Pop)",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.85,
+      "evidence": "After selecting 'Beyond Belief' over 'Discovery' based on assumptions about genre alignment with my alternative rock preferences, I discovered upon actual listening that the French world music CD 'Discovery' was more enjoyable, indicating my appreciation extends beyond my documented alternative/experimental preferences. This was further confirmed when I chose 'Discovery' (Pop; Euro Pop; French Pop) over 'Get Over It' (Classic Rock; Glam) and found the French pop album more enjoyable, suggesting a consistent appreciation for French musical styles regardless of specific genre labels.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "music that challenges assumptions about genre conventions",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.82,
+      "evidence": "I consistently chose albums that defied my initial genre-based assumptions and found them more enjoyable: 'Discovery' (World Music; France) over 'Beyond Belief', and now 'Discovery' (Pop; Euro Pop; French Pop) over 'Get Over It' (Classic Rock; Glam). In both cases, I selected the album with conventional-sounding genre labels over what seemed more aligned with my documented preferences, and both times the choice proved correct upon listening.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 16,
+  "memory_id_counter": 7,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

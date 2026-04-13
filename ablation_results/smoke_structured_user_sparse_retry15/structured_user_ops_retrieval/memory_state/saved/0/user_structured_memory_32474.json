@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Country; Classic Country; Nashville Sound",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered my choice of 'The Essential Jim Ed Brown & The Browns' was wrong, indicating a dislike for its polished, mainstream country style. This was reinforced when I rejected 'Slow Me Down' based on its country categorization.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "R&B; Soul; Memphis Soul",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.765,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for the energetic, funk-driven style of 'The Best of The Bar-Kays' over the country CD I selected. This preference was reinforced by enjoying 'Pickin' Up the Pieces: The Best of Average White Band 1974-1980'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Gospel; Contemporary Christian; Pop Gospel",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening to 'WOW Gospel 2014', I confirmed my choice was correct, enjoying its contemporary pop-influenced gospel style which aligns with my preference for energetic, rhythmic music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Funk; R&B; Soul; British Funk",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.78,
+      "evidence": "After listening to 'Pickin' Up the Pieces: The Best of Average White Band 1974-1980', I confirmed my choice was correct, enjoying its tight, rhythmic, funk-driven sound which aligns with my preference for energetic, groove-driven music. This preference was reinforced by choosing 'Thunder' (Smooth Jazz) for its similar rhythmic focus.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.7200000000000001,
+      "evidence": "I rejected 'Special Forces' because its polished, mainstream AOR style may share qualities I disliked in the rejected country CDs, preferring more raw, rhythmic energy. This was reinforced when I discovered my choice of Classic Rock 'Greatest Hits' was wrong compared to Jody Watley's dance-pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Dance Pop",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered my choice was wrong, indicating a preference for 'Jody Watley - Greatest Hits' over the Classic Rock 'Greatest Hits', showing I enjoy its danceable pop style. This aligns with my choice of 'Thunder' for its rhythmic, accessible qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Jazz; Smooth Jazz",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.73,
+      "evidence": "After listening to 'Thunder', I confirmed my choice was correct, enjoying its rhythm-focused, groove-driven instrumental style which aligns with my preference for energetic, rhythmic music like funk and dance-pop.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Country; Classic Country; Nashville Sound",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered my choice of 'The Essential Jim Ed Brown & The Browns' was wrong, indicating a dislike for its polished, mainstream country style. This was reinforced when I rejected 'Slow Me Down' based on its country categorization.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "R&B; Soul; Memphis Soul",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.765,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for the energetic, funk-driven style of 'The Best of The Bar-Kays' over the country CD I selected. This preference was reinforced by enjoying 'Pickin' Up the Pieces: The Best of Average White Band 1974-1980'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Gospel; Contemporary Christian; Pop Gospel",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening to 'WOW Gospel 2014', I confirmed my choice was correct, enjoying its contemporary pop-influenced gospel style which aligns with my preference for energetic, rhythmic music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Funk; R&B; Soul; British Funk",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.78,
+      "evidence": "After listening to 'Pickin' Up the Pieces: The Best of Average White Band 1974-1980', I confirmed my choice was correct, enjoying its tight, rhythmic, funk-driven sound which aligns with my preference for energetic, groove-driven music. This preference was reinforced by choosing 'Thunder' (Smooth Jazz) for its similar rhythmic focus.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.7200000000000001,
+      "evidence": "I rejected 'Special Forces' because its polished, mainstream AOR style may share qualities I disliked in the rejected country CDs, preferring more raw, rhythmic energy. This was reinforced when I discovered my choice of Classic Rock 'Greatest Hits' was wrong compared to Jody Watley's dance-pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Dance Pop",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered my choice was wrong, indicating a preference for 'Jody Watley - Greatest Hits' over the Classic Rock 'Greatest Hits', showing I enjoy its danceable pop style. This aligns with my choice of 'Thunder' for its rhythmic, accessible qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Jazz; Smooth Jazz",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.73,
+      "evidence": "After listening to 'Thunder', I confirmed my choice was correct, enjoying its rhythm-focused, groove-driven instrumental style which aligns with my preference for energetic, rhythmic music like funk and dance-pop.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Country; Classic Country; Nashville Sound",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered my choice of 'The Essential Jim Ed Brown & The Browns' was wrong, indicating a dislike for its polished, mainstream country style. This was reinforced when I rejected 'Slow Me Down' based on its country categorization.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "R&B; Soul; Memphis Soul",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.765,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for the energetic, funk-driven style of 'The Best of The Bar-Kays' over the country CD I selected. This preference was reinforced by enjoying 'Pickin' Up the Pieces: The Best of Average White Band 1974-1980'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Gospel; Contemporary Christian; Pop Gospel",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening to 'WOW Gospel 2014', I confirmed my choice was correct, enjoying its contemporary pop-influenced gospel style which aligns with my preference for energetic, rhythmic music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Funk; R&B; Soul; British Funk",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.78,
+      "evidence": "After listening to 'Pickin' Up the Pieces: The Best of Average White Band 1974-1980', I confirmed my choice was correct, enjoying its tight, rhythmic, funk-driven sound which aligns with my preference for energetic, groove-driven music. This preference was reinforced by choosing 'Thunder' (Smooth Jazz) for its similar rhythmic focus.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.7200000000000001,
+      "evidence": "I rejected 'Special Forces' because its polished, mainstream AOR style may share qualities I disliked in the rejected country CDs, preferring more raw, rhythmic energy. This was reinforced when I discovered my choice of Classic Rock 'Greatest Hits' was wrong compared to Jody Watley's dance-pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Dance Pop",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered my choice was wrong, indicating a preference for 'Jody Watley - Greatest Hits' over the Classic Rock 'Greatest Hits', showing I enjoy its danceable pop style. This aligns with my choice of 'Thunder' for its rhythmic, accessible qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Jazz; Smooth Jazz",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.73,
+      "evidence": "After listening to 'Thunder', I confirmed my choice was correct, enjoying its rhythm-focused, groove-driven instrumental style which aligns with my preference for energetic, rhythmic music like funk and dance-pop.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 16,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

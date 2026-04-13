@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock / Album-Oriented Rock (AOR) genre",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.78,
+      "evidence": "Selected 'Together Through Life' (Classic Rock/AOR) over 'Valotte' (Pop) and 'Modern Times' (Classic Rock; AOR) over 'Falling Into You' (Pop; Adult Contemporary), and 'Fork In The Road' (Classic Rock; AOR) over 'Return to Forever' (Pop), consistently preferring Classic Rock/AOR for critical acclaim, historical significance, and substantive quality, confirmed after multiple listening experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Bob Dylan's music",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.9,
+      "evidence": "Chose 'Together Through Life' by Bob Dylan for its blend of influences and enduring recognition, and confirmed preference for Dylan's work again by selecting 'Modern Times' over pop alternative, validating appreciation for his late-career renaissance albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "music with historical significance or iconic status",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Valotte' for lacking the same iconic status as Dylan's work, and favored 'Together Through Life' for its genre-defining influence, confirmed after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Progressive Rock genre",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.6120000000000001,
+      "evidence": "Selected 'Snakes and Arrows' (Rock; Progressive; Progressive Rock) over 'Streetlights' (Classic Rock; AOR) because Progressive Rock aligns with my appreciation for complexity, artistic ambition, historical significance, and substantive quality, confirming this preference after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "music with complexity and thematic exploration",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.6400000000000001,
+      "evidence": "Chose 'Snakes and Arrows' for its progressive rock characteristics suggesting depth of composition and thematic exploration, which mirrors the 'blend of influences' I praised in Dylan's album, confirming this preference after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Bob Dylan's 'Modern Times' album",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.85,
+      "evidence": "Selected 'Modern Times' (Classic Rock; AOR) over 'Falling Into You' (Pop; Adult Contemporary) because it aligns with my preference for historically significant, critically acclaimed works with artistic ambition, substantive quality, and genre-defining influence, confirmed after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "music with Grammy recognition and chart success",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "Selected 'Modern Times' which won a Grammy for Best Contemporary Folk/Americana Album and debuted at #1 on Billboard, indicating preference for works with both critical and commercial recognition within substantive genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "music with instrumental mastery and raw energy",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "Selected guitar-centric Rock album over 'Grinderman 2' (Pop) for its virtuosic riffs, powerful solos, raw energy, and focus on instrumental mastery, aligning with appreciation for substantive quality and artistic ambition in musicianship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Pop genre",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Grinderman 2' based on its 'Pop' categorization, consistent with previous rejections of pop albums like 'Valotte', 'Falling Into You', and 'Return to Forever' in favor of more substantive rock genres, confirming dislike for Pop regardless of artistic presentation.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock / Album-Oriented Rock (AOR) genre",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.78,
+      "evidence": "Selected 'Together Through Life' (Classic Rock/AOR) over 'Valotte' (Pop) and 'Modern Times' (Classic Rock; AOR) over 'Falling Into You' (Pop; Adult Contemporary), and 'Fork In The Road' (Classic Rock; AOR) over 'Return to Forever' (Pop), consistently preferring Classic Rock/AOR for critical acclaim, historical significance, and substantive quality, confirmed after multiple listening experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Bob Dylan's music",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.9,
+      "evidence": "Chose 'Together Through Life' by Bob Dylan for its blend of influences and enduring recognition, and confirmed preference for Dylan's work again by selecting 'Modern Times' over pop alternative, validating appreciation for his late-career renaissance albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "music with historical significance or iconic status",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Valotte' for lacking the same iconic status as Dylan's work, and favored 'Together Through Life' for its genre-defining influence, confirmed after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Progressive Rock genre",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.6120000000000001,
+      "evidence": "Selected 'Snakes and Arrows' (Rock; Progressive; Progressive Rock) over 'Streetlights' (Classic Rock; AOR) because Progressive Rock aligns with my appreciation for complexity, artistic ambition, historical significance, and substantive quality, confirming this preference after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "music with complexity and thematic exploration",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.6400000000000001,
+      "evidence": "Chose 'Snakes and Arrows' for its progressive rock characteristics suggesting depth of composition and thematic exploration, which mirrors the 'blend of influences' I praised in Dylan's album, confirming this preference after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Bob Dylan's 'Modern Times' album",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.85,
+      "evidence": "Selected 'Modern Times' (Classic Rock; AOR) over 'Falling Into You' (Pop; Adult Contemporary) because it aligns with my preference for historically significant, critically acclaimed works with artistic ambition, substantive quality, and genre-defining influence, confirmed after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "music with Grammy recognition and chart success",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "Selected 'Modern Times' which won a Grammy for Best Contemporary Folk/Americana Album and debuted at #1 on Billboard, indicating preference for works with both critical and commercial recognition within substantive genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "music with instrumental mastery and raw energy",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "Selected guitar-centric Rock album over 'Grinderman 2' (Pop) for its virtuosic riffs, powerful solos, raw energy, and focus on instrumental mastery, aligning with appreciation for substantive quality and artistic ambition in musicianship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Pop genre",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Grinderman 2' based on its 'Pop' categorization, consistent with previous rejections of pop albums like 'Valotte', 'Falling Into You', and 'Return to Forever' in favor of more substantive rock genres, confirming dislike for Pop regardless of artistic presentation.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock / Album-Oriented Rock (AOR) genre",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.78,
+      "evidence": "Selected 'Together Through Life' (Classic Rock/AOR) over 'Valotte' (Pop) and 'Modern Times' (Classic Rock; AOR) over 'Falling Into You' (Pop; Adult Contemporary), and 'Fork In The Road' (Classic Rock; AOR) over 'Return to Forever' (Pop), consistently preferring Classic Rock/AOR for critical acclaim, historical significance, and substantive quality, confirmed after multiple listening experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Bob Dylan's music",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.9,
+      "evidence": "Chose 'Together Through Life' by Bob Dylan for its blend of influences and enduring recognition, and confirmed preference for Dylan's work again by selecting 'Modern Times' over pop alternative, validating appreciation for his late-career renaissance albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "music with historical significance or iconic status",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Valotte' for lacking the same iconic status as Dylan's work, and favored 'Together Through Life' for its genre-defining influence, confirmed after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Progressive Rock genre",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.6120000000000001,
+      "evidence": "Selected 'Snakes and Arrows' (Rock; Progressive; Progressive Rock) over 'Streetlights' (Classic Rock; AOR) because Progressive Rock aligns with my appreciation for complexity, artistic ambition, historical significance, and substantive quality, confirming this preference after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "music with complexity and thematic exploration",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.6400000000000001,
+      "evidence": "Chose 'Snakes and Arrows' for its progressive rock characteristics suggesting depth of composition and thematic exploration, which mirrors the 'blend of influences' I praised in Dylan's album, confirming this preference after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Bob Dylan's 'Modern Times' album",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.85,
+      "evidence": "Selected 'Modern Times' (Classic Rock; AOR) over 'Falling Into You' (Pop; Adult Contemporary) because it aligns with my preference for historically significant, critically acclaimed works with artistic ambition, substantive quality, and genre-defining influence, confirmed after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "music with Grammy recognition and chart success",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "Selected 'Modern Times' which won a Grammy for Best Contemporary Folk/Americana Album and debuted at #1 on Billboard, indicating preference for works with both critical and commercial recognition within substantive genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "music with instrumental mastery and raw energy",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "Selected guitar-centric Rock album over 'Grinderman 2' (Pop) for its virtuosic riffs, powerful solos, raw energy, and focus on instrumental mastery, aligning with appreciation for substantive quality and artistic ambition in musicianship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Pop genre",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Grinderman 2' based on its 'Pop' categorization, consistent with previous rejections of pop albums like 'Valotte', 'Falling Into You', and 'Return to Forever' in favor of more substantive rock genres, confirming dislike for Pop regardless of artistic presentation.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 18,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

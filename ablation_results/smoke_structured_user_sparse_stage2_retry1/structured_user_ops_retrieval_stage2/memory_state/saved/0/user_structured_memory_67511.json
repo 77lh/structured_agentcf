@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR) compilations",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I discovered my choice of 'Greatest Hits' (Classic Rock/AOR) was wrong, indicating a potential mismatch with my taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "curated compilations with cultural richness (especially folk, world music)",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my rejection of 'Greatest Hits, Vol. 1' (World Music from Britain) was wrong, suggesting an appreciation for curated, culturally rich regional compilations. However, my choice of 'Double Dose' (Blues Rock) over '16 Biggest Hits by Liberace' (Pop/Easy Listening) was wrong, indicating my preference for cultural richness may not extend strongly to raw, guitar-centric blues rock with historical significance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Folk music compilations (especially singer-songwriter)",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Chose 'The Greatest Hits - Don McLean' (Folk) over 'The Union' (Pop) because folk compilations by seminal artists like Don McLean align with my taste for culturally rich, curated collections with storytelling and regional identity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop/Easy Listening compilations (especially flamboyant, polished performers)",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.52,
+      "evidence": "Rejected '16 Biggest Hits by Liberace' (Pop/Easy Listening) in favor of 'Double Dose', but after listening, discovered my choice was wrong, suggesting I may have undervalued the curated, accessible entertainment value of such compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "raw, guitar-centric Blues Rock albums with historical significance",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.54,
+      "evidence": "Chose 'Double Dose' (Blues Rock) over '16 Biggest Hits by Liberace' (Pop/Easy Listening) based on its described historical significance and gritty energy, but after listening, discovered my choice was wrong, indicating a potential mismatch with my taste for this specific style of musical complexity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "curated, era-defining Dance/Disco compilations (especially from established series)",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.78,
+      "evidence": "Chose 'Millennium Collection - 20th Century Masters' (Dance & Electronic; Disco) over 'Golden Age of Rock 'n' Roll' (Pop; Vocal Pop) and confirmed the choice was correct, appreciating its focused curation of a definitive cultural phenomenon from a reliable compilation series.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "raw, historically significant 'outlaw' country compilations with gritty, rebellious energy",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Wanted! The Outlaws 1976-1996 20th Anniversary' (Country; Classic Country; Nashville Sound) in favor of 'Liberace: The Ultimate Entertainer' and confirmed the choice was correct, indicating a similar mismatch as with raw Blues Rock albums\u2014historical significance and rebel ethos do not align with my taste for polished, culturally rich entertainment compilations.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR) compilations",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I discovered my choice of 'Greatest Hits' (Classic Rock/AOR) was wrong, indicating a potential mismatch with my taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "curated compilations with cultural richness (especially folk, world music)",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my rejection of 'Greatest Hits, Vol. 1' (World Music from Britain) was wrong, suggesting an appreciation for curated, culturally rich regional compilations. However, my choice of 'Double Dose' (Blues Rock) over '16 Biggest Hits by Liberace' (Pop/Easy Listening) was wrong, indicating my preference for cultural richness may not extend strongly to raw, guitar-centric blues rock with historical significance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Folk music compilations (especially singer-songwriter)",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Chose 'The Greatest Hits - Don McLean' (Folk) over 'The Union' (Pop) because folk compilations by seminal artists like Don McLean align with my taste for culturally rich, curated collections with storytelling and regional identity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop/Easy Listening compilations (especially flamboyant, polished performers)",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.52,
+      "evidence": "Rejected '16 Biggest Hits by Liberace' (Pop/Easy Listening) in favor of 'Double Dose', but after listening, discovered my choice was wrong, suggesting I may have undervalued the curated, accessible entertainment value of such compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "raw, guitar-centric Blues Rock albums with historical significance",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.54,
+      "evidence": "Chose 'Double Dose' (Blues Rock) over '16 Biggest Hits by Liberace' (Pop/Easy Listening) based on its described historical significance and gritty energy, but after listening, discovered my choice was wrong, indicating a potential mismatch with my taste for this specific style of musical complexity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "curated, era-defining Dance/Disco compilations (especially from established series)",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.78,
+      "evidence": "Chose 'Millennium Collection - 20th Century Masters' (Dance & Electronic; Disco) over 'Golden Age of Rock 'n' Roll' (Pop; Vocal Pop) and confirmed the choice was correct, appreciating its focused curation of a definitive cultural phenomenon from a reliable compilation series.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "raw, historically significant 'outlaw' country compilations with gritty, rebellious energy",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Wanted! The Outlaws 1976-1996 20th Anniversary' (Country; Classic Country; Nashville Sound) in favor of 'Liberace: The Ultimate Entertainer' and confirmed the choice was correct, indicating a similar mismatch as with raw Blues Rock albums\u2014historical significance and rebel ethos do not align with my taste for polished, culturally rich entertainment compilations.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR) compilations",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I discovered my choice of 'Greatest Hits' (Classic Rock/AOR) was wrong, indicating a potential mismatch with my taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "curated compilations with cultural richness (especially folk, world music)",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my rejection of 'Greatest Hits, Vol. 1' (World Music from Britain) was wrong, suggesting an appreciation for curated, culturally rich regional compilations. However, my choice of 'Double Dose' (Blues Rock) over '16 Biggest Hits by Liberace' (Pop/Easy Listening) was wrong, indicating my preference for cultural richness may not extend strongly to raw, guitar-centric blues rock with historical significance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Folk music compilations (especially singer-songwriter)",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Chose 'The Greatest Hits - Don McLean' (Folk) over 'The Union' (Pop) because folk compilations by seminal artists like Don McLean align with my taste for culturally rich, curated collections with storytelling and regional identity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop/Easy Listening compilations (especially flamboyant, polished performers)",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.52,
+      "evidence": "Rejected '16 Biggest Hits by Liberace' (Pop/Easy Listening) in favor of 'Double Dose', but after listening, discovered my choice was wrong, suggesting I may have undervalued the curated, accessible entertainment value of such compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "raw, guitar-centric Blues Rock albums with historical significance",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.54,
+      "evidence": "Chose 'Double Dose' (Blues Rock) over '16 Biggest Hits by Liberace' (Pop/Easy Listening) based on its described historical significance and gritty energy, but after listening, discovered my choice was wrong, indicating a potential mismatch with my taste for this specific style of musical complexity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "curated, era-defining Dance/Disco compilations (especially from established series)",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.78,
+      "evidence": "Chose 'Millennium Collection - 20th Century Masters' (Dance & Electronic; Disco) over 'Golden Age of Rock 'n' Roll' (Pop; Vocal Pop) and confirmed the choice was correct, appreciating its focused curation of a definitive cultural phenomenon from a reliable compilation series.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "raw, historically significant 'outlaw' country compilations with gritty, rebellious energy",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Wanted! The Outlaws 1976-1996 20th Anniversary' (Country; Classic Country; Nashville Sound) in favor of 'Liberace: The Ultimate Entertainer' and confirmed the choice was correct, indicating a similar mismatch as with raw Blues Rock albums\u2014historical significance and rebel ethos do not align with my taste for polished, culturally rich entertainment compilations.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 13,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

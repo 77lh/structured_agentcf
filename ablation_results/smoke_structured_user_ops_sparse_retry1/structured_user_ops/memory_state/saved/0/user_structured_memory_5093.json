@@ -1,0 +1,200 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.9,
+      "evidence": "After listening, I found 'Kinda Kinks Mono' less enjoyable than expected, and I rejected 'Chrome Dreams II' due to its classic rock categorization, confirming my dislike for classic rock. I also rejected 'Jimi Hendrix, Axis: Bold As Love Mini Lp Cd' for the same reason.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal; Pop Metal",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.63,
+      "evidence": "After listening, I discovered 'Dark Horse' was more enjoyable than anticipated, suggesting a preference for metal or pop metal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Folk; Contemporary Folk",
+      "attitude": "like",
+      "timestamp": 11,
+      "confidence": 0.5850000000000001,
+      "evidence": "I chose 'Roadsinger To Warm You Through The Night' over a classic rock album and found it enjoyable, indicating an appreciation for folk music as a refreshing alternative.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music; Caribbean & Cuba; Cuba",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.54,
+      "evidence": "I selected 'Reality Killed the Video Star' over a comedy album and confirmed it was correct after listening, showing appreciation for Caribbean/Cuban world music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B; Soul",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.5850000000000001,
+      "evidence": "I selected 'Michael' over a classic rock album and confirmed it was correct after listening, showing appreciation for R&B and Soul music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Alternative Rock; Indie Rock; Indie & Lo-Fi",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.55,
+      "evidence": "I selected 'Different Gear, Still Speeding' over a Rap & Hip-Hop album and confirmed it was correct after listening, showing appreciation for Alternative/Indie Rock as it aligns with my enjoyment of folk music as a refreshing alternative to classic rock.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.9,
+      "evidence": "After listening, I found 'Kinda Kinks Mono' less enjoyable than expected, and I rejected 'Chrome Dreams II' due to its classic rock categorization, confirming my dislike for classic rock. I also rejected 'Jimi Hendrix, Axis: Bold As Love Mini Lp Cd' for the same reason.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal; Pop Metal",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.63,
+      "evidence": "After listening, I discovered 'Dark Horse' was more enjoyable than anticipated, suggesting a preference for metal or pop metal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Folk; Contemporary Folk",
+      "attitude": "like",
+      "timestamp": 11,
+      "confidence": 0.5850000000000001,
+      "evidence": "I chose 'Roadsinger To Warm You Through The Night' over a classic rock album and found it enjoyable, indicating an appreciation for folk music as a refreshing alternative.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music; Caribbean & Cuba; Cuba",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.54,
+      "evidence": "I selected 'Reality Killed the Video Star' over a comedy album and confirmed it was correct after listening, showing appreciation for Caribbean/Cuban world music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B; Soul",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.5850000000000001,
+      "evidence": "I selected 'Michael' over a classic rock album and confirmed it was correct after listening, showing appreciation for R&B and Soul music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Alternative Rock; Indie Rock; Indie & Lo-Fi",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.55,
+      "evidence": "I selected 'Different Gear, Still Speeding' over a Rap & Hip-Hop album and confirmed it was correct after listening, showing appreciation for Alternative/Indie Rock as it aligns with my enjoyment of folk music as a refreshing alternative to classic rock.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.9,
+      "evidence": "After listening, I found 'Kinda Kinks Mono' less enjoyable than expected, and I rejected 'Chrome Dreams II' due to its classic rock categorization, confirming my dislike for classic rock. I also rejected 'Jimi Hendrix, Axis: Bold As Love Mini Lp Cd' for the same reason.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal; Pop Metal",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.63,
+      "evidence": "After listening, I discovered 'Dark Horse' was more enjoyable than anticipated, suggesting a preference for metal or pop metal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Folk; Contemporary Folk",
+      "attitude": "like",
+      "timestamp": 11,
+      "confidence": 0.5850000000000001,
+      "evidence": "I chose 'Roadsinger To Warm You Through The Night' over a classic rock album and found it enjoyable, indicating an appreciation for folk music as a refreshing alternative.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music; Caribbean & Cuba; Cuba",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.54,
+      "evidence": "I selected 'Reality Killed the Video Star' over a comedy album and confirmed it was correct after listening, showing appreciation for Caribbean/Cuban world music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B; Soul",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.5850000000000001,
+      "evidence": "I selected 'Michael' over a classic rock album and confirmed it was correct after listening, showing appreciation for R&B and Soul music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Alternative Rock; Indie Rock; Indie & Lo-Fi",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.55,
+      "evidence": "I selected 'Different Gear, Still Speeding' over a Rap & Hip-Hop album and confirmed it was correct after listening, showing appreciation for Alternative/Indie Rock as it aligns with my enjoyment of folk music as a refreshing alternative to classic rock.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 13,
+  "memory_id_counter": 7,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

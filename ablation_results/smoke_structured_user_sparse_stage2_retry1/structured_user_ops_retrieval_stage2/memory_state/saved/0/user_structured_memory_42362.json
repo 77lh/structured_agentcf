@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "After listening to 'He !' (categorized as Classic Rock; British Invasion), I discovered my choice was wrong, and this dislike was reinforced when I rejected a garage-rock revival album due to its stylistic similarity to classic rock traditions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.9,
+      "evidence": "After listening to 'Mariah Carey - Greatest Hits' (categorized as Pop; Adult Contemporary), I realized I should have chosen it, and this preference was reinforced when I correctly chose 'Crossword Puzzle' (Pop; Oldies; Bubblegum) over a garage-rock revival album, and again when I chose 'Ultimate Collection' (Pop; Oldies; Traditional Pop) over a soul/R&B album. This preference was further confirmed when I selected 'Living Proof' (Pop; Adult Contemporary) over a disco album and found my choice correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; Oldies; Bubblegum",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "After listening to 'Crossword Puzzle' (categorized as Pop; Oldies; Bubblegum) and confirming my choice was correct, I prefer this genre as it aligns with my established pop preference. This preference was further reinforced when I correctly chose 'Ultimate Collection' (Pop; Oldies; Traditional Pop) over a soul/R&B album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "garage-rock revival; blues-infused rock",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "Rejected a critically acclaimed 2011 garage-rock revival album with blues-infused pop hooks because its core style is closely related to Classic Rock/British Invasion, which I already discovered I do not prefer.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "After comparing 'Ultimate Collection' (Pop; Oldies; Traditional Pop) with 'Diva' (R&B; Soul; Blue-Eyed Soul), I selected 'Ultimate Collection' and confirmed my choice was correct. This reinforces my preference for Pop and Oldies genres, specifically Traditional Pop which aligns with my established pop preference. This preference was further confirmed when I selected 'Verve Remixed' (Pop; Oldies; Traditional Pop) over a folk-pop theatrical album and found my choice correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "After comparing 'Living Proof' (Pop; Adult Contemporary) with 'Shadow Dancing' (Disco), I selected 'Living Proof' and confirmed my choice was correct. This reinforces my established preference for the Pop genre, specifically Adult Contemporary, which features polished production, strong melodies, and accessible songwriting.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "After comparing 'Verve Remixed' (Pop; Oldies; Traditional Pop) with 'Pagan Folk' (folk-pop theatrical), I selected 'Verve Remixed' and confirmed my choice was correct. This reinforces my preference for polished, melody-driven traditional pop over folk-based theatrical storytelling.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "After listening to 'He !' (categorized as Classic Rock; British Invasion), I discovered my choice was wrong, and this dislike was reinforced when I rejected a garage-rock revival album due to its stylistic similarity to classic rock traditions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.9,
+      "evidence": "After listening to 'Mariah Carey - Greatest Hits' (categorized as Pop; Adult Contemporary), I realized I should have chosen it, and this preference was reinforced when I correctly chose 'Crossword Puzzle' (Pop; Oldies; Bubblegum) over a garage-rock revival album, and again when I chose 'Ultimate Collection' (Pop; Oldies; Traditional Pop) over a soul/R&B album. This preference was further confirmed when I selected 'Living Proof' (Pop; Adult Contemporary) over a disco album and found my choice correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; Oldies; Bubblegum",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "After listening to 'Crossword Puzzle' (categorized as Pop; Oldies; Bubblegum) and confirming my choice was correct, I prefer this genre as it aligns with my established pop preference. This preference was further reinforced when I correctly chose 'Ultimate Collection' (Pop; Oldies; Traditional Pop) over a soul/R&B album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "garage-rock revival; blues-infused rock",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "Rejected a critically acclaimed 2011 garage-rock revival album with blues-infused pop hooks because its core style is closely related to Classic Rock/British Invasion, which I already discovered I do not prefer.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "After comparing 'Ultimate Collection' (Pop; Oldies; Traditional Pop) with 'Diva' (R&B; Soul; Blue-Eyed Soul), I selected 'Ultimate Collection' and confirmed my choice was correct. This reinforces my preference for Pop and Oldies genres, specifically Traditional Pop which aligns with my established pop preference. This preference was further confirmed when I selected 'Verve Remixed' (Pop; Oldies; Traditional Pop) over a folk-pop theatrical album and found my choice correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "After comparing 'Living Proof' (Pop; Adult Contemporary) with 'Shadow Dancing' (Disco), I selected 'Living Proof' and confirmed my choice was correct. This reinforces my established preference for the Pop genre, specifically Adult Contemporary, which features polished production, strong melodies, and accessible songwriting.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "After comparing 'Verve Remixed' (Pop; Oldies; Traditional Pop) with 'Pagan Folk' (folk-pop theatrical), I selected 'Verve Remixed' and confirmed my choice was correct. This reinforces my preference for polished, melody-driven traditional pop over folk-based theatrical storytelling.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "After listening to 'He !' (categorized as Classic Rock; British Invasion), I discovered my choice was wrong, and this dislike was reinforced when I rejected a garage-rock revival album due to its stylistic similarity to classic rock traditions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.9,
+      "evidence": "After listening to 'Mariah Carey - Greatest Hits' (categorized as Pop; Adult Contemporary), I realized I should have chosen it, and this preference was reinforced when I correctly chose 'Crossword Puzzle' (Pop; Oldies; Bubblegum) over a garage-rock revival album, and again when I chose 'Ultimate Collection' (Pop; Oldies; Traditional Pop) over a soul/R&B album. This preference was further confirmed when I selected 'Living Proof' (Pop; Adult Contemporary) over a disco album and found my choice correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; Oldies; Bubblegum",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "After listening to 'Crossword Puzzle' (categorized as Pop; Oldies; Bubblegum) and confirming my choice was correct, I prefer this genre as it aligns with my established pop preference. This preference was further reinforced when I correctly chose 'Ultimate Collection' (Pop; Oldies; Traditional Pop) over a soul/R&B album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "garage-rock revival; blues-infused rock",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "Rejected a critically acclaimed 2011 garage-rock revival album with blues-infused pop hooks because its core style is closely related to Classic Rock/British Invasion, which I already discovered I do not prefer.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "After comparing 'Ultimate Collection' (Pop; Oldies; Traditional Pop) with 'Diva' (R&B; Soul; Blue-Eyed Soul), I selected 'Ultimate Collection' and confirmed my choice was correct. This reinforces my preference for Pop and Oldies genres, specifically Traditional Pop which aligns with my established pop preference. This preference was further confirmed when I selected 'Verve Remixed' (Pop; Oldies; Traditional Pop) over a folk-pop theatrical album and found my choice correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "After comparing 'Living Proof' (Pop; Adult Contemporary) with 'Shadow Dancing' (Disco), I selected 'Living Proof' and confirmed my choice was correct. This reinforces my established preference for the Pop genre, specifically Adult Contemporary, which features polished production, strong melodies, and accessible songwriting.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "After comparing 'Verve Remixed' (Pop; Oldies; Traditional Pop) with 'Pagan Folk' (folk-pop theatrical), I selected 'Verve Remixed' and confirmed my choice was correct. This reinforces my preference for polished, melody-driven traditional pop over folk-based theatrical storytelling.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

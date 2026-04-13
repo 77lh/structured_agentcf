@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits albums",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7200000000000001,
+      "evidence": "Chose 'Styx - Greatest Hits, Part II' over an ambiguous option, noting that greatest hits albums are accessible and representative of an artist's best work.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rock, Progressive, Progressive Rock genres",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.63,
+      "evidence": "Selected 'Styx - Greatest Hits, Part II' (categorized as Rock; Progressive; Progressive Rock) and confirmed the choice after listening, indicating a positive experience with these genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "CDs with clear, legitimate artistic identity",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.78,
+      "evidence": "Rejected a CD with a corrupted HTML tag title, deeming it unreliable and unappealing due to lack of clear artistic identity, in favor of a well-defined compilation. Confirmed this preference by rejecting '<span id=\"parentalAdvisory\"...' and choosing 'Flashback' instead.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) artists with distinct sound",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.54,
+      "evidence": "Chose 'Greatest Hits: Boston' (Classic Rock; AOR) over 'Gary Puckett & the Union Gap - Greatest Hits' (Pop; Oldies) because Boston's distinct, consistent sound aligns with preference for clear artistic identity and rock genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "compilations with clear thematic identity (e.g., 'Hit Parade')",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "Selected 'Hit Parade' (Christian; Pop & Contemporary) over 'Something To Be Proud Of: The Best Of 1999-2005' (Country; Today's Country) because its title suggests a cohesive thematic identity and a curated collection of popular tracks, aligning with preference for clear artistic identity and representative compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "limited-date-range compilations (e.g., '1999-2005')",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Something To Be Proud Of: The Best Of 1999-2005' partly because its specified date range may indicate a narrower or less representative compilation compared to broader collections, contrary to preference for accessible, representative compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Original Master Recording editions of Classic Rock albums",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Chose 'Bridge of Sighs Original Master Recording' over 'Silver' based on its detailed description emphasizing high-fidelity and historical significance, but discovered after listening that this choice was wrong, indicating Original Master Recording editions may not align with actual listening preferences despite appealing descriptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "CDs with minimal information but matching preferred genres",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.72,
+      "evidence": "Rejected 'Silver' (Classic Rock; AOR) due to minimal information, but discovered after listening that 'Bridge of Sighs Original Master Recording' was the wrong choice. Confirmed that CDs with only title and genre information can be preferable when the genre strongly matches established preferences by successfully choosing 'Flashback' (Classic Rock; AOR) with minimal information.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Rap & Hip-Hop and Pop Rap genres",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.68,
+      "evidence": "Rejected a CD with corrupted HTML title in 'Rap & Hip-Hop; Pop Rap' genre in favor of 'Flashback' (Classic Rock; AOR), indicating no affinity for rap/hip-hop genres and preference for rock genres instead.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits albums",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7200000000000001,
+      "evidence": "Chose 'Styx - Greatest Hits, Part II' over an ambiguous option, noting that greatest hits albums are accessible and representative of an artist's best work.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rock, Progressive, Progressive Rock genres",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.63,
+      "evidence": "Selected 'Styx - Greatest Hits, Part II' (categorized as Rock; Progressive; Progressive Rock) and confirmed the choice after listening, indicating a positive experience with these genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "CDs with clear, legitimate artistic identity",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.78,
+      "evidence": "Rejected a CD with a corrupted HTML tag title, deeming it unreliable and unappealing due to lack of clear artistic identity, in favor of a well-defined compilation. Confirmed this preference by rejecting '<span id=\"parentalAdvisory\"...' and choosing 'Flashback' instead.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) artists with distinct sound",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.54,
+      "evidence": "Chose 'Greatest Hits: Boston' (Classic Rock; AOR) over 'Gary Puckett & the Union Gap - Greatest Hits' (Pop; Oldies) because Boston's distinct, consistent sound aligns with preference for clear artistic identity and rock genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "compilations with clear thematic identity (e.g., 'Hit Parade')",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "Selected 'Hit Parade' (Christian; Pop & Contemporary) over 'Something To Be Proud Of: The Best Of 1999-2005' (Country; Today's Country) because its title suggests a cohesive thematic identity and a curated collection of popular tracks, aligning with preference for clear artistic identity and representative compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "limited-date-range compilations (e.g., '1999-2005')",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Something To Be Proud Of: The Best Of 1999-2005' partly because its specified date range may indicate a narrower or less representative compilation compared to broader collections, contrary to preference for accessible, representative compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Original Master Recording editions of Classic Rock albums",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Chose 'Bridge of Sighs Original Master Recording' over 'Silver' based on its detailed description emphasizing high-fidelity and historical significance, but discovered after listening that this choice was wrong, indicating Original Master Recording editions may not align with actual listening preferences despite appealing descriptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "CDs with minimal information but matching preferred genres",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.72,
+      "evidence": "Rejected 'Silver' (Classic Rock; AOR) due to minimal information, but discovered after listening that 'Bridge of Sighs Original Master Recording' was the wrong choice. Confirmed that CDs with only title and genre information can be preferable when the genre strongly matches established preferences by successfully choosing 'Flashback' (Classic Rock; AOR) with minimal information.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Rap & Hip-Hop and Pop Rap genres",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.68,
+      "evidence": "Rejected a CD with corrupted HTML title in 'Rap & Hip-Hop; Pop Rap' genre in favor of 'Flashback' (Classic Rock; AOR), indicating no affinity for rap/hip-hop genres and preference for rock genres instead.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits albums",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7200000000000001,
+      "evidence": "Chose 'Styx - Greatest Hits, Part II' over an ambiguous option, noting that greatest hits albums are accessible and representative of an artist's best work.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rock, Progressive, Progressive Rock genres",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.63,
+      "evidence": "Selected 'Styx - Greatest Hits, Part II' (categorized as Rock; Progressive; Progressive Rock) and confirmed the choice after listening, indicating a positive experience with these genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "CDs with clear, legitimate artistic identity",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.78,
+      "evidence": "Rejected a CD with a corrupted HTML tag title, deeming it unreliable and unappealing due to lack of clear artistic identity, in favor of a well-defined compilation. Confirmed this preference by rejecting '<span id=\"parentalAdvisory\"...' and choosing 'Flashback' instead.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) artists with distinct sound",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.54,
+      "evidence": "Chose 'Greatest Hits: Boston' (Classic Rock; AOR) over 'Gary Puckett & the Union Gap - Greatest Hits' (Pop; Oldies) because Boston's distinct, consistent sound aligns with preference for clear artistic identity and rock genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "compilations with clear thematic identity (e.g., 'Hit Parade')",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "Selected 'Hit Parade' (Christian; Pop & Contemporary) over 'Something To Be Proud Of: The Best Of 1999-2005' (Country; Today's Country) because its title suggests a cohesive thematic identity and a curated collection of popular tracks, aligning with preference for clear artistic identity and representative compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "limited-date-range compilations (e.g., '1999-2005')",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Something To Be Proud Of: The Best Of 1999-2005' partly because its specified date range may indicate a narrower or less representative compilation compared to broader collections, contrary to preference for accessible, representative compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Original Master Recording editions of Classic Rock albums",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Chose 'Bridge of Sighs Original Master Recording' over 'Silver' based on its detailed description emphasizing high-fidelity and historical significance, but discovered after listening that this choice was wrong, indicating Original Master Recording editions may not align with actual listening preferences despite appealing descriptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "CDs with minimal information but matching preferred genres",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.72,
+      "evidence": "Rejected 'Silver' (Classic Rock; AOR) due to minimal information, but discovered after listening that 'Bridge of Sighs Original Master Recording' was the wrong choice. Confirmed that CDs with only title and genre information can be preferable when the genre strongly matches established preferences by successfully choosing 'Flashback' (Classic Rock; AOR) with minimal information.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Rap & Hip-Hop and Pop Rap genres",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.68,
+      "evidence": "Rejected a CD with corrupted HTML title in 'Rap & Hip-Hop; Pop Rap' genre in favor of 'Flashback' (Classic Rock; AOR), indicating no affinity for rap/hip-hop genres and preference for rock genres instead.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 17,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

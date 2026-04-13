@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Mainstream Rock Compilations",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.48999999999999994,
+      "evidence": "Chose 'Vault: Def Leppard Greatest Hits' over a niche world music compilation based on assumed broad appeal, but the choice was later discovered to be wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "World Music/British Isles genre",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.48,
+      "evidence": "Rejected 'Greatest Hits, Vol. 1 (World Music/British Isles)' initially, but the actual listening experience revealed a misalignment, suggesting a potential dislike for this specific niche genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Dance & Electronic; Disco genre compilations",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.52,
+      "evidence": "Rejected 'Rhapsody In White' (a Dance & Electronic; Disco compilation) in favor of a mainstream rock greatest hits album, but the rock choice was later discovered to be wrong, suggesting the rejected genre might not have been the cause of misalignment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Accessible Pop/R&B with Mainstream Appeal",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "Chose a vibrant pop album with strong R&B influences over 'Ultimate Isaac Hayes: Can You Dig It' because its description aligned with my preference for accessible, commercially successful music, and this choice was confirmed correct after listening. This preference was reinforced by correctly choosing the 'Golden Classics Edition' (iconic singer-songwriter pop) over a niche country album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR) compilations",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.55,
+      "evidence": "Chose 'X' (Classic Rock; AOR) over 'Sixties Hits' (Country; Today's Country) based on assumed mainstream appeal, but the choice was discovered to be wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Country; Today's Country compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.42,
+      "evidence": "Rejected 'Sixties Hits' (Country; Today's Country) in favor of 'X' (Classic Rock; AOR), but the choice was wrong, suggesting a potential preference for this modern country style over Classic Rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Iconic Singer-Songwriter Pop (Golden Classics Editions)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "Chose 'Golden Classics Edition' (iconic singer-songwriter pop) over 'Honky Tonk Amnesia: The Hard Country Sound Of Moe Bandy' because its description of 'enduring artistic statements,' 'singular voice,' 'definitive genre impact,' and 'confirmed satisfaction' aligned with my preference for accessible, commercially crafted music with mainstream legacy, and this choice was confirmed correct after listening.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Mainstream Rock Compilations",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.48999999999999994,
+      "evidence": "Chose 'Vault: Def Leppard Greatest Hits' over a niche world music compilation based on assumed broad appeal, but the choice was later discovered to be wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "World Music/British Isles genre",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.48,
+      "evidence": "Rejected 'Greatest Hits, Vol. 1 (World Music/British Isles)' initially, but the actual listening experience revealed a misalignment, suggesting a potential dislike for this specific niche genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Dance & Electronic; Disco genre compilations",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.52,
+      "evidence": "Rejected 'Rhapsody In White' (a Dance & Electronic; Disco compilation) in favor of a mainstream rock greatest hits album, but the rock choice was later discovered to be wrong, suggesting the rejected genre might not have been the cause of misalignment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Accessible Pop/R&B with Mainstream Appeal",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "Chose a vibrant pop album with strong R&B influences over 'Ultimate Isaac Hayes: Can You Dig It' because its description aligned with my preference for accessible, commercially successful music, and this choice was confirmed correct after listening. This preference was reinforced by correctly choosing the 'Golden Classics Edition' (iconic singer-songwriter pop) over a niche country album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR) compilations",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.55,
+      "evidence": "Chose 'X' (Classic Rock; AOR) over 'Sixties Hits' (Country; Today's Country) based on assumed mainstream appeal, but the choice was discovered to be wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Country; Today's Country compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.42,
+      "evidence": "Rejected 'Sixties Hits' (Country; Today's Country) in favor of 'X' (Classic Rock; AOR), but the choice was wrong, suggesting a potential preference for this modern country style over Classic Rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Iconic Singer-Songwriter Pop (Golden Classics Editions)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "Chose 'Golden Classics Edition' (iconic singer-songwriter pop) over 'Honky Tonk Amnesia: The Hard Country Sound Of Moe Bandy' because its description of 'enduring artistic statements,' 'singular voice,' 'definitive genre impact,' and 'confirmed satisfaction' aligned with my preference for accessible, commercially crafted music with mainstream legacy, and this choice was confirmed correct after listening.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Mainstream Rock Compilations",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.48999999999999994,
+      "evidence": "Chose 'Vault: Def Leppard Greatest Hits' over a niche world music compilation based on assumed broad appeal, but the choice was later discovered to be wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "World Music/British Isles genre",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.48,
+      "evidence": "Rejected 'Greatest Hits, Vol. 1 (World Music/British Isles)' initially, but the actual listening experience revealed a misalignment, suggesting a potential dislike for this specific niche genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Dance & Electronic; Disco genre compilations",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.52,
+      "evidence": "Rejected 'Rhapsody In White' (a Dance & Electronic; Disco compilation) in favor of a mainstream rock greatest hits album, but the rock choice was later discovered to be wrong, suggesting the rejected genre might not have been the cause of misalignment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Accessible Pop/R&B with Mainstream Appeal",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "Chose a vibrant pop album with strong R&B influences over 'Ultimate Isaac Hayes: Can You Dig It' because its description aligned with my preference for accessible, commercially successful music, and this choice was confirmed correct after listening. This preference was reinforced by correctly choosing the 'Golden Classics Edition' (iconic singer-songwriter pop) over a niche country album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR) compilations",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.55,
+      "evidence": "Chose 'X' (Classic Rock; AOR) over 'Sixties Hits' (Country; Today's Country) based on assumed mainstream appeal, but the choice was discovered to be wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Country; Today's Country compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.42,
+      "evidence": "Rejected 'Sixties Hits' (Country; Today's Country) in favor of 'X' (Classic Rock; AOR), but the choice was wrong, suggesting a potential preference for this modern country style over Classic Rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Iconic Singer-Songwriter Pop (Golden Classics Editions)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "Chose 'Golden Classics Edition' (iconic singer-songwriter pop) over 'Honky Tonk Amnesia: The Hard Country Sound Of Moe Bandy' because its description of 'enduring artistic statements,' 'singular voice,' 'definitive genre impact,' and 'confirmed satisfaction' aligned with my preference for accessible, commercially crafted music with mainstream legacy, and this choice was confirmed correct after listening.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 13,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

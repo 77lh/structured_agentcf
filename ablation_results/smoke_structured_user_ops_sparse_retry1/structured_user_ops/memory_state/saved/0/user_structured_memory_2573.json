@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Blues; Electric Blues",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered my choice of 'Ultimate Santana' was wrong despite its listed category, and similarly 'Yeah!' was wrong despite its Classic Rock/AOR label.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "R&B; Contemporary R&B",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.63,
+      "evidence": "After listening, I discovered my choice was wrong, implying 'Concrete Rose' was the better choice.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.72,
+      "evidence": "After listening, I discovered my choice of 'Yeah!' was wrong despite its Classic Rock/AOR categorization, and similarly 'He !' (Classic Rock; British Invasion) was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Adult Alternative",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.5850000000000001,
+      "evidence": "After listening, I discovered 'White Lilies Island' was the better choice despite initially rejecting it.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "After comparing 'Story So Far' (Country; Today's Country) and 'Goodies' (Classic Rock; Southern Rock), I selected 'Story So Far' and confirmed it was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.68,
+      "evidence": "After comparing 'He !' (Classic Rock; British Invasion) and 'Hung Up' (Pop; Adult Contemporary), I selected 'He !' but discovered my choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Latin Music; Latin Pop",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "After comparing 'James Taylor : Greatest Hits, Vol. 2' (Pop; Singer-Songwriters) and 'Greatest Hits, Vol. 2' (Latin Music; Latin Pop), I selected James Taylor but discovered my choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop; Singer-Songwriters",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "After comparing 'James Taylor : Greatest Hits, Vol. 2' (Pop; Singer-Songwriters) and 'Greatest Hits, Vol. 2' (Latin Music; Latin Pop), I selected James Taylor but discovered my choice was wrong after listening.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Blues; Electric Blues",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered my choice of 'Ultimate Santana' was wrong despite its listed category, and similarly 'Yeah!' was wrong despite its Classic Rock/AOR label.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "R&B; Contemporary R&B",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.63,
+      "evidence": "After listening, I discovered my choice was wrong, implying 'Concrete Rose' was the better choice.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.72,
+      "evidence": "After listening, I discovered my choice of 'Yeah!' was wrong despite its Classic Rock/AOR categorization, and similarly 'He !' (Classic Rock; British Invasion) was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Adult Alternative",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.5850000000000001,
+      "evidence": "After listening, I discovered 'White Lilies Island' was the better choice despite initially rejecting it.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "After comparing 'Story So Far' (Country; Today's Country) and 'Goodies' (Classic Rock; Southern Rock), I selected 'Story So Far' and confirmed it was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.68,
+      "evidence": "After comparing 'He !' (Classic Rock; British Invasion) and 'Hung Up' (Pop; Adult Contemporary), I selected 'He !' but discovered my choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Latin Music; Latin Pop",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "After comparing 'James Taylor : Greatest Hits, Vol. 2' (Pop; Singer-Songwriters) and 'Greatest Hits, Vol. 2' (Latin Music; Latin Pop), I selected James Taylor but discovered my choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop; Singer-Songwriters",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "After comparing 'James Taylor : Greatest Hits, Vol. 2' (Pop; Singer-Songwriters) and 'Greatest Hits, Vol. 2' (Latin Music; Latin Pop), I selected James Taylor but discovered my choice was wrong after listening.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Blues; Electric Blues",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered my choice of 'Ultimate Santana' was wrong despite its listed category, and similarly 'Yeah!' was wrong despite its Classic Rock/AOR label.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "R&B; Contemporary R&B",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.63,
+      "evidence": "After listening, I discovered my choice was wrong, implying 'Concrete Rose' was the better choice.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.72,
+      "evidence": "After listening, I discovered my choice of 'Yeah!' was wrong despite its Classic Rock/AOR categorization, and similarly 'He !' (Classic Rock; British Invasion) was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Adult Alternative",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.5850000000000001,
+      "evidence": "After listening, I discovered 'White Lilies Island' was the better choice despite initially rejecting it.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "After comparing 'Story So Far' (Country; Today's Country) and 'Goodies' (Classic Rock; Southern Rock), I selected 'Story So Far' and confirmed it was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.68,
+      "evidence": "After comparing 'He !' (Classic Rock; British Invasion) and 'Hung Up' (Pop; Adult Contemporary), I selected 'He !' but discovered my choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Latin Music; Latin Pop",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "After comparing 'James Taylor : Greatest Hits, Vol. 2' (Pop; Singer-Songwriters) and 'Greatest Hits, Vol. 2' (Latin Music; Latin Pop), I selected James Taylor but discovered my choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop; Singer-Songwriters",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "After comparing 'James Taylor : Greatest Hits, Vol. 2' (Pop; Singer-Songwriters) and 'Greatest Hits, Vol. 2' (Latin Music; Latin Pop), I selected James Taylor but discovered my choice was wrong after listening.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 13,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

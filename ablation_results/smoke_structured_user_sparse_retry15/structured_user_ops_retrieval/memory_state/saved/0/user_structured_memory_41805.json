@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much, but with specific genre preferences that differ from initial assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "high-energy live rock performances",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.45,
+      "evidence": "Selected Ozzy Osbourne - Live & Loud over Neil Young's After The Gold Rush based on described high-energy appeal, but recent experience with Def Leppard compilation suggests described energy/appeal may not always match actual listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "introspective folk-influenced classic rock",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.2688,
+      "evidence": "Rejected Neil Young's After The Gold Rush despite its critical acclaim, suggesting it didn't match actual listening preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "experimental alternative rock",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "Chose 'No Code' expecting high-energy rock but discovered it was more experimental and less intense than anticipated, leading to dissatisfaction.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "guitar-centric AOR compilations from early-80s peak era",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Chose a guitar-centric AOR compilation described as having 'strong artistic continuity and immersive album experience built around driving rock anthems from early-80s peak era' but discovered it didn't match expectations despite specific description targeting my interests.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "traditional pop/oldies holiday music",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.315,
+      "evidence": "After choosing 'Roadsinger To Warm You Through The Night' over 'Christmas Songs By Sinatra' based on described acoustic authenticity, discovered the actual listening experience was disappointing, suggesting traditional pop/oldies might be more enjoyable than anticipated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "intimate acoustic contemporary folk",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.5,
+      "evidence": "Chose 'Roadsinger To Warm You Through The Night' expecting resonant acoustic storytelling but discovered it didn't match expectations despite description emphasizing lyrical depth and unadorned sound.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "vague pop album descriptions",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "Rejected 'No Fixed Address' due to vague 'Pop' category description, but after choosing the alternative rock compilation and being disappointed, realized the pop album might have been preferable despite lack of details.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much, but with specific genre preferences that differ from initial assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "high-energy live rock performances",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.45,
+      "evidence": "Selected Ozzy Osbourne - Live & Loud over Neil Young's After The Gold Rush based on described high-energy appeal, but recent experience with Def Leppard compilation suggests described energy/appeal may not always match actual listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "introspective folk-influenced classic rock",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.2688,
+      "evidence": "Rejected Neil Young's After The Gold Rush despite its critical acclaim, suggesting it didn't match actual listening preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "experimental alternative rock",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "Chose 'No Code' expecting high-energy rock but discovered it was more experimental and less intense than anticipated, leading to dissatisfaction.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "guitar-centric AOR compilations from early-80s peak era",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Chose a guitar-centric AOR compilation described as having 'strong artistic continuity and immersive album experience built around driving rock anthems from early-80s peak era' but discovered it didn't match expectations despite specific description targeting my interests.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "traditional pop/oldies holiday music",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.315,
+      "evidence": "After choosing 'Roadsinger To Warm You Through The Night' over 'Christmas Songs By Sinatra' based on described acoustic authenticity, discovered the actual listening experience was disappointing, suggesting traditional pop/oldies might be more enjoyable than anticipated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "intimate acoustic contemporary folk",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.5,
+      "evidence": "Chose 'Roadsinger To Warm You Through The Night' expecting resonant acoustic storytelling but discovered it didn't match expectations despite description emphasizing lyrical depth and unadorned sound.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "vague pop album descriptions",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "Rejected 'No Fixed Address' due to vague 'Pop' category description, but after choosing the alternative rock compilation and being disappointed, realized the pop album might have been preferable despite lack of details.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much, but with specific genre preferences that differ from initial assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "high-energy live rock performances",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.45,
+      "evidence": "Selected Ozzy Osbourne - Live & Loud over Neil Young's After The Gold Rush based on described high-energy appeal, but recent experience with Def Leppard compilation suggests described energy/appeal may not always match actual listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "introspective folk-influenced classic rock",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.2688,
+      "evidence": "Rejected Neil Young's After The Gold Rush despite its critical acclaim, suggesting it didn't match actual listening preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "experimental alternative rock",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "Chose 'No Code' expecting high-energy rock but discovered it was more experimental and less intense than anticipated, leading to dissatisfaction.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "guitar-centric AOR compilations from early-80s peak era",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Chose a guitar-centric AOR compilation described as having 'strong artistic continuity and immersive album experience built around driving rock anthems from early-80s peak era' but discovered it didn't match expectations despite specific description targeting my interests.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "traditional pop/oldies holiday music",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.315,
+      "evidence": "After choosing 'Roadsinger To Warm You Through The Night' over 'Christmas Songs By Sinatra' based on described acoustic authenticity, discovered the actual listening experience was disappointing, suggesting traditional pop/oldies might be more enjoyable than anticipated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "intimate acoustic contemporary folk",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.5,
+      "evidence": "Chose 'Roadsinger To Warm You Through The Night' expecting resonant acoustic storytelling but discovered it didn't match expectations despite description emphasizing lyrical depth and unadorned sound.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "vague pop album descriptions",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "Rejected 'No Fixed Address' due to vague 'Pop' category description, but after choosing the alternative rock compilation and being disappointed, realized the pop album might have been preferable despite lack of details.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 16,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

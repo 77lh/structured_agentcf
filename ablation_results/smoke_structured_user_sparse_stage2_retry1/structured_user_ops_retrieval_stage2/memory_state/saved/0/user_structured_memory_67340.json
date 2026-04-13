@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Hope & Glory', discovered my initial choice based on general popularity was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal; Pop Metal",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening to both CDs, found the Metal/Pop Metal CD more enjoyable despite initial rejection.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "choosing music based on general popularity assumptions",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "My initial selection method using general genre popularity led to an incorrect choice, and my subsequent avoidance of popularity-based choices also proved incorrect with 'Rattle & Hum' vs 'The Best Of 1980-1990', with 'Albedo 0.39' vs 'No Code', and now again with 'Ultimate Santana' vs 'Rearviewmirror'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "U2 greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.6000000000000001,
+      "evidence": "After listening to both 'Rattle & Hum' and 'The Best Of 1980-1990', found the greatest hits compilation more enjoyable despite my initial rejection based on anti-popularity bias.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "U2 experimental/raw albums",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "Found 'Rattle & Hum' less enjoyable than expected after choosing it over 'The Best Of 1980-1990' based on anti-popularity reasoning.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Vangelis; Progressive Electronic; Ambient",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Albedo 0.39', discovered my choice based on avoiding anti-popularity bias was wrong - the album was less enjoyable than expected despite its artistic coherence.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pearl Jam; Alternative Rock; Experimental Rock",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "After listening to both 'Albedo 0.39' and 'No Code', found Pearl Jam's experimental album more enjoyable despite its anti-popularity stance, contradicting my previous assumption.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Santana; Blues/Electric Blues compilations",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Ultimate Santana', discovered my choice based on corrected preference for accessible compilations was wrong - the album was less enjoyable than expected despite its pop sensibility and stylistic diversity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Pearl Jam; greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "After listening to both 'Ultimate Santana' and 'Rearviewmirror', found Pearl Jam's focused retrospective more enjoyable despite my rejection based on similarity to previously disliked artist-specific projects.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Hope & Glory', discovered my initial choice based on general popularity was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal; Pop Metal",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening to both CDs, found the Metal/Pop Metal CD more enjoyable despite initial rejection.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "choosing music based on general popularity assumptions",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "My initial selection method using general genre popularity led to an incorrect choice, and my subsequent avoidance of popularity-based choices also proved incorrect with 'Rattle & Hum' vs 'The Best Of 1980-1990', with 'Albedo 0.39' vs 'No Code', and now again with 'Ultimate Santana' vs 'Rearviewmirror'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "U2 greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.6000000000000001,
+      "evidence": "After listening to both 'Rattle & Hum' and 'The Best Of 1980-1990', found the greatest hits compilation more enjoyable despite my initial rejection based on anti-popularity bias.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "U2 experimental/raw albums",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "Found 'Rattle & Hum' less enjoyable than expected after choosing it over 'The Best Of 1980-1990' based on anti-popularity reasoning.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Vangelis; Progressive Electronic; Ambient",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Albedo 0.39', discovered my choice based on avoiding anti-popularity bias was wrong - the album was less enjoyable than expected despite its artistic coherence.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pearl Jam; Alternative Rock; Experimental Rock",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "After listening to both 'Albedo 0.39' and 'No Code', found Pearl Jam's experimental album more enjoyable despite its anti-popularity stance, contradicting my previous assumption.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Santana; Blues/Electric Blues compilations",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Ultimate Santana', discovered my choice based on corrected preference for accessible compilations was wrong - the album was less enjoyable than expected despite its pop sensibility and stylistic diversity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Pearl Jam; greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "After listening to both 'Ultimate Santana' and 'Rearviewmirror', found Pearl Jam's focused retrospective more enjoyable despite my rejection based on similarity to previously disliked artist-specific projects.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Hope & Glory', discovered my initial choice based on general popularity was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal; Pop Metal",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening to both CDs, found the Metal/Pop Metal CD more enjoyable despite initial rejection.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "choosing music based on general popularity assumptions",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "My initial selection method using general genre popularity led to an incorrect choice, and my subsequent avoidance of popularity-based choices also proved incorrect with 'Rattle & Hum' vs 'The Best Of 1980-1990', with 'Albedo 0.39' vs 'No Code', and now again with 'Ultimate Santana' vs 'Rearviewmirror'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "U2 greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.6000000000000001,
+      "evidence": "After listening to both 'Rattle & Hum' and 'The Best Of 1980-1990', found the greatest hits compilation more enjoyable despite my initial rejection based on anti-popularity bias.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "U2 experimental/raw albums",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "Found 'Rattle & Hum' less enjoyable than expected after choosing it over 'The Best Of 1980-1990' based on anti-popularity reasoning.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Vangelis; Progressive Electronic; Ambient",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Albedo 0.39', discovered my choice based on avoiding anti-popularity bias was wrong - the album was less enjoyable than expected despite its artistic coherence.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pearl Jam; Alternative Rock; Experimental Rock",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "After listening to both 'Albedo 0.39' and 'No Code', found Pearl Jam's experimental album more enjoyable despite its anti-popularity stance, contradicting my previous assumption.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Santana; Blues/Electric Blues compilations",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Ultimate Santana', discovered my choice based on corrected preference for accessible compilations was wrong - the album was less enjoyable than expected despite its pop sensibility and stylistic diversity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Pearl Jam; greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "After listening to both 'Ultimate Santana' and 'Rearviewmirror', found Pearl Jam's focused retrospective more enjoyable despite my rejection based on similarity to previously disliked artist-specific projects.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

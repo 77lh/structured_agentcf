@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Mainstream classic rock; Iconic, widely celebrated rock albums",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.8,
+      "evidence": "After listening, I discovered that 'The Very Best Of Fleetwood Mac' did not satisfy me. I then rejected 'Abbey Road'\u2014another iconic, mainstream rock album\u2014in favor of culturally specific world music, confirming a dislike for broadly popular rock despite its recognition.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "World Music; Culturally specific or niche music traditions",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.765,
+      "evidence": "I rejected 'Linda Ronstadt: Canciones De Mi Padre' initially but later realized its niche focus aligns with my taste. I then chose 'Guitar Passion' (World Music; Spain) over 'Abbey Road' (mainstream rock) and confirmed this preference after listening, showing a clear preference for specialized, culturally rooted music over broad mainstream hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Spanish guitar or flamenco-influenced world music",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.6885,
+      "evidence": "I selected 'Guitar Passion' (World Music; Europe; Continental Europe; Spain) over 'Abbey Road' because it offered a focused, culturally specific exploration of Spanish music traditions, aligning with my appreciation for niche, culturally rooted works. After listening, I confirmed this choice was correct. I also chose 'Charo and Guitar' (World Music; Europe; Continental Europe; Spain) over vibrant pop/adult contemporary tracks, confirming my preference for Spanish guitar music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Spanish world music over mainstream pop/adult contemporary",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7200000000000001,
+      "evidence": "I selected 'Charo and Guitar' (World Music; Europe; Continental Europe; Spain) over vibrant pop and adult contemporary tracks with immediate, catchy appeal, confirming my preference for culturally specific Spanish music over accessible mainstream styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Charo and Guitar (Spanish world music album)",
+      "attitude": "like",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "After listening to 'Charo and Guitar', I confirmed my choice was correct, showing appreciation for this specific Spanish world music recording.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Traditional pop/oldies over mainstream Broadway musicals",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "I selected 'First Night' (Pop; Oldies; Traditional Pop) over 'Phantom of the Opera' (Broadway & Vocalists) because traditional pop represents a more niche, culturally specific style rooted in mid-20th-century traditions, while 'Phantom' is a globally famous mainstream blockbuster with broad commercial appeal similar to the rock albums I have rejected. After listening, I confirmed this choice was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Blue-Eyed Soul/R&B",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "After listening to 'No Lookin Back' (R&B; Soul; Blue-Eyed Soul) and discovering my choice was wrong, I realized this subgenre does not align with my preferences despite its niche classification.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Mainstream classic rock; Iconic, widely celebrated rock albums",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.8,
+      "evidence": "After listening, I discovered that 'The Very Best Of Fleetwood Mac' did not satisfy me. I then rejected 'Abbey Road'\u2014another iconic, mainstream rock album\u2014in favor of culturally specific world music, confirming a dislike for broadly popular rock despite its recognition.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "World Music; Culturally specific or niche music traditions",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.765,
+      "evidence": "I rejected 'Linda Ronstadt: Canciones De Mi Padre' initially but later realized its niche focus aligns with my taste. I then chose 'Guitar Passion' (World Music; Spain) over 'Abbey Road' (mainstream rock) and confirmed this preference after listening, showing a clear preference for specialized, culturally rooted music over broad mainstream hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Spanish guitar or flamenco-influenced world music",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.6885,
+      "evidence": "I selected 'Guitar Passion' (World Music; Europe; Continental Europe; Spain) over 'Abbey Road' because it offered a focused, culturally specific exploration of Spanish music traditions, aligning with my appreciation for niche, culturally rooted works. After listening, I confirmed this choice was correct. I also chose 'Charo and Guitar' (World Music; Europe; Continental Europe; Spain) over vibrant pop/adult contemporary tracks, confirming my preference for Spanish guitar music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Spanish world music over mainstream pop/adult contemporary",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7200000000000001,
+      "evidence": "I selected 'Charo and Guitar' (World Music; Europe; Continental Europe; Spain) over vibrant pop and adult contemporary tracks with immediate, catchy appeal, confirming my preference for culturally specific Spanish music over accessible mainstream styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Charo and Guitar (Spanish world music album)",
+      "attitude": "like",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "After listening to 'Charo and Guitar', I confirmed my choice was correct, showing appreciation for this specific Spanish world music recording.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Traditional pop/oldies over mainstream Broadway musicals",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "I selected 'First Night' (Pop; Oldies; Traditional Pop) over 'Phantom of the Opera' (Broadway & Vocalists) because traditional pop represents a more niche, culturally specific style rooted in mid-20th-century traditions, while 'Phantom' is a globally famous mainstream blockbuster with broad commercial appeal similar to the rock albums I have rejected. After listening, I confirmed this choice was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Blue-Eyed Soul/R&B",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "After listening to 'No Lookin Back' (R&B; Soul; Blue-Eyed Soul) and discovering my choice was wrong, I realized this subgenre does not align with my preferences despite its niche classification.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Mainstream classic rock; Iconic, widely celebrated rock albums",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.8,
+      "evidence": "After listening, I discovered that 'The Very Best Of Fleetwood Mac' did not satisfy me. I then rejected 'Abbey Road'\u2014another iconic, mainstream rock album\u2014in favor of culturally specific world music, confirming a dislike for broadly popular rock despite its recognition.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "World Music; Culturally specific or niche music traditions",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.765,
+      "evidence": "I rejected 'Linda Ronstadt: Canciones De Mi Padre' initially but later realized its niche focus aligns with my taste. I then chose 'Guitar Passion' (World Music; Spain) over 'Abbey Road' (mainstream rock) and confirmed this preference after listening, showing a clear preference for specialized, culturally rooted music over broad mainstream hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Spanish guitar or flamenco-influenced world music",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.6885,
+      "evidence": "I selected 'Guitar Passion' (World Music; Europe; Continental Europe; Spain) over 'Abbey Road' because it offered a focused, culturally specific exploration of Spanish music traditions, aligning with my appreciation for niche, culturally rooted works. After listening, I confirmed this choice was correct. I also chose 'Charo and Guitar' (World Music; Europe; Continental Europe; Spain) over vibrant pop/adult contemporary tracks, confirming my preference for Spanish guitar music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Spanish world music over mainstream pop/adult contemporary",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7200000000000001,
+      "evidence": "I selected 'Charo and Guitar' (World Music; Europe; Continental Europe; Spain) over vibrant pop and adult contemporary tracks with immediate, catchy appeal, confirming my preference for culturally specific Spanish music over accessible mainstream styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Charo and Guitar (Spanish world music album)",
+      "attitude": "like",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "After listening to 'Charo and Guitar', I confirmed my choice was correct, showing appreciation for this specific Spanish world music recording.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Traditional pop/oldies over mainstream Broadway musicals",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "I selected 'First Night' (Pop; Oldies; Traditional Pop) over 'Phantom of the Opera' (Broadway & Vocalists) because traditional pop represents a more niche, culturally specific style rooted in mid-20th-century traditions, while 'Phantom' is a globally famous mainstream blockbuster with broad commercial appeal similar to the rock albums I have rejected. After listening, I confirmed this choice was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Blue-Eyed Soul/R&B",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "After listening to 'No Lookin Back' (R&B; Soul; Blue-Eyed Soul) and discovering my choice was wrong, I realized this subgenre does not align with my preferences despite its niche classification.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

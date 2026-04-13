@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "R&B; Soul; Blue-Eyed Soul",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Diva' (R&B; Soul; Blue-Eyed Soul) and 'Night Electric Night' (Alternative Rock; Goth & Industrial; Industrial; Alt Industrial), I discovered my initial choice was wrong, indicating I did not enjoy 'Diva' as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Alternative Rock; Goth & Industrial; Industrial; Alt Industrial",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening to both CDs, I found 'Night Electric Night' (Alternative Rock; Goth & Industrial; Industrial; Alt Industrial) more enjoyable than 'Diva', revealing a preference for these genres over R&B/Soul.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Metal; Alternative Metal",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After comparing a meticulously produced introspective album with 'Flyleaf' (Metal; Alternative Metal), I selected and enjoyed 'Flyleaf', confirming its genre alignment with my preference for Alternative Rock and Industrial styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "energetic, guitar-driven, alternative-heavy experience",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.9,
+      "evidence": "Rejected a meticulously produced introspective album in favor of 'Flyleaf', rejected 'Heart Of The Wind' in favor of 'Michael Jackson's This Is It', rejected a niche world music album in favor of 'Hedwig And The Angry Inch', and rejected 'Caught Live +5' (progressive rock) in favor of 'Rising Tied, The', consistently favoring energetic, guitar-driven, alternative-heavy experiences over quieter, more contemplative styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Dance Pop",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.5265000000000001,
+      "evidence": "After comparing 'Heart Of The Wind' (World Music; Native American) and 'Michael Jackson's This Is It' (Pop; Dance Pop), I selected and enjoyed the latter, confirming its energetic, rhythmically intense style aligns with my preference for high-energy music over quiet, contemplative genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "World Music; North America; Native American",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Heart Of The Wind' (World Music; Native American) in favor of 'Michael Jackson's This Is It', as its tranquil, spiritual, acoustic style falls into the 'quieter, more contemplative styles' I previously rejected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Broadway & Vocalists; Musicals (rock musicals with alternative/punk energy)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "After comparing a niche world music album with 'Hedwig And The Angry Inch: Original Cast Recording', I selected and enjoyed the latter, confirming my preference for its raw, punk-influenced energy, driving guitar work, and high-voltage theatricality over contemplative world music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Metal; Pop Metal",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Caught Live +5' (progressive rock) and 'Rising Tied, The' (Metal; Pop Metal), I selected and enjoyed the latter, confirming its high-energy, guitar-driven, rhythmically intense style aligns with my preference for immediate, high-voltage music over progressive rock's potentially contemplative or complex passages.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "R&B; Soul; Blue-Eyed Soul",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Diva' (R&B; Soul; Blue-Eyed Soul) and 'Night Electric Night' (Alternative Rock; Goth & Industrial; Industrial; Alt Industrial), I discovered my initial choice was wrong, indicating I did not enjoy 'Diva' as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Alternative Rock; Goth & Industrial; Industrial; Alt Industrial",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening to both CDs, I found 'Night Electric Night' (Alternative Rock; Goth & Industrial; Industrial; Alt Industrial) more enjoyable than 'Diva', revealing a preference for these genres over R&B/Soul.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Metal; Alternative Metal",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After comparing a meticulously produced introspective album with 'Flyleaf' (Metal; Alternative Metal), I selected and enjoyed 'Flyleaf', confirming its genre alignment with my preference for Alternative Rock and Industrial styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "energetic, guitar-driven, alternative-heavy experience",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.9,
+      "evidence": "Rejected a meticulously produced introspective album in favor of 'Flyleaf', rejected 'Heart Of The Wind' in favor of 'Michael Jackson's This Is It', rejected a niche world music album in favor of 'Hedwig And The Angry Inch', and rejected 'Caught Live +5' (progressive rock) in favor of 'Rising Tied, The', consistently favoring energetic, guitar-driven, alternative-heavy experiences over quieter, more contemplative styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Dance Pop",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.5265000000000001,
+      "evidence": "After comparing 'Heart Of The Wind' (World Music; Native American) and 'Michael Jackson's This Is It' (Pop; Dance Pop), I selected and enjoyed the latter, confirming its energetic, rhythmically intense style aligns with my preference for high-energy music over quiet, contemplative genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "World Music; North America; Native American",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Heart Of The Wind' (World Music; Native American) in favor of 'Michael Jackson's This Is It', as its tranquil, spiritual, acoustic style falls into the 'quieter, more contemplative styles' I previously rejected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Broadway & Vocalists; Musicals (rock musicals with alternative/punk energy)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "After comparing a niche world music album with 'Hedwig And The Angry Inch: Original Cast Recording', I selected and enjoyed the latter, confirming my preference for its raw, punk-influenced energy, driving guitar work, and high-voltage theatricality over contemplative world music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Metal; Pop Metal",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Caught Live +5' (progressive rock) and 'Rising Tied, The' (Metal; Pop Metal), I selected and enjoyed the latter, confirming its high-energy, guitar-driven, rhythmically intense style aligns with my preference for immediate, high-voltage music over progressive rock's potentially contemplative or complex passages.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "R&B; Soul; Blue-Eyed Soul",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Diva' (R&B; Soul; Blue-Eyed Soul) and 'Night Electric Night' (Alternative Rock; Goth & Industrial; Industrial; Alt Industrial), I discovered my initial choice was wrong, indicating I did not enjoy 'Diva' as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Alternative Rock; Goth & Industrial; Industrial; Alt Industrial",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening to both CDs, I found 'Night Electric Night' (Alternative Rock; Goth & Industrial; Industrial; Alt Industrial) more enjoyable than 'Diva', revealing a preference for these genres over R&B/Soul.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Metal; Alternative Metal",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After comparing a meticulously produced introspective album with 'Flyleaf' (Metal; Alternative Metal), I selected and enjoyed 'Flyleaf', confirming its genre alignment with my preference for Alternative Rock and Industrial styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "energetic, guitar-driven, alternative-heavy experience",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.9,
+      "evidence": "Rejected a meticulously produced introspective album in favor of 'Flyleaf', rejected 'Heart Of The Wind' in favor of 'Michael Jackson's This Is It', rejected a niche world music album in favor of 'Hedwig And The Angry Inch', and rejected 'Caught Live +5' (progressive rock) in favor of 'Rising Tied, The', consistently favoring energetic, guitar-driven, alternative-heavy experiences over quieter, more contemplative styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Dance Pop",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.5265000000000001,
+      "evidence": "After comparing 'Heart Of The Wind' (World Music; Native American) and 'Michael Jackson's This Is It' (Pop; Dance Pop), I selected and enjoyed the latter, confirming its energetic, rhythmically intense style aligns with my preference for high-energy music over quiet, contemplative genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "World Music; North America; Native American",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Heart Of The Wind' (World Music; Native American) in favor of 'Michael Jackson's This Is It', as its tranquil, spiritual, acoustic style falls into the 'quieter, more contemplative styles' I previously rejected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Broadway & Vocalists; Musicals (rock musicals with alternative/punk energy)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "After comparing a niche world music album with 'Hedwig And The Angry Inch: Original Cast Recording', I selected and enjoyed the latter, confirming my preference for its raw, punk-influenced energy, driving guitar work, and high-voltage theatricality over contemplative world music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Metal; Pop Metal",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Caught Live +5' (progressive rock) and 'Rising Tied, The' (Metal; Pop Metal), I selected and enjoyed the latter, confirming its high-energy, guitar-driven, rhythmically intense style aligns with my preference for immediate, high-voltage music over progressive rock's potentially contemplative or complex passages.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

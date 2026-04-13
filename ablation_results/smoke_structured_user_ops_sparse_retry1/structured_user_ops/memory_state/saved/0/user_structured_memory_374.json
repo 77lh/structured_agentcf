@@ -1,0 +1,308 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "John Wesley Harding (Bob Dylan album)",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.6,
+      "evidence": "Selected 'John Wesley Harding' initially for its iconic status and collector appeal, but subsequent choices show historical significance alone doesn't guarantee listening enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.55,
+      "evidence": "Implied preference from initial choice, but subsequent selections show genre is less important than engaging listening experience and clear artistic identity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Surf Rock compilations",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.7,
+      "evidence": "After listening to 'King Of The Surf Guitar: The Best Of Dick Dale & His Del-Tones', discovered my theoretical preference for its historical significance did not match my actual listening enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Dire Straits' 'Communique'",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.85,
+      "evidence": "Enjoyed 'Communique' despite misclassification, and now also chose 'Ooh Yeah!' (R&B/Soul) over a soundtrack, confirming strong preference for flexible categorization and prioritizing listening enjoyment over rigid genre boundaries.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B; Soul; Blue-Eyed Soul",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "Chose 'Ooh Yeah!' over a Movie Scores soundtrack because R&B/Soul offers engaging listening experience with groove and emotional delivery, and Blue-Eyed Soul has cultural significance that aligns with interest in noteworthy music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "music with clear artistic identity",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.85,
+      "evidence": "Rejected soundtrack with ambiguous HTML snippet title in favor of 'Ooh Yeah!' with clear identity, showing preference for releases with discernible artistic intent over poorly documented ones. Also chose 'It Never Rains in Southern California' over a hits compilation because it represents a singular artistic vision rather than a collection of disparate tracks.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "listening enjoyment over theoretical historical interest",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.85,
+      "evidence": "Confirmed choice of 'Ooh Yeah!' was correct after listening, reinforcing pattern from Dick Dale experience: actual listening pleasure trumps purely academic or collector interest in historical significance. Also confirmed choice of 'It Never Rains in Southern California' over a historical compilation, showing listening enjoyment trumps broad historical documentation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "cohesive album experiences over compilation albums",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.85,
+      "evidence": "Chose 'It Never Rains in Southern California' over 'Now That's What I Call The 1990s' because the former offers a unified artistic statement and cohesive listening experience from a singular artist, while the latter is a fragmented collection of hits without artistic intent. Also rejected a curated 80s Goth/Alternative Rock compilation despite its historical significance because it remains a collection of various artists, confirming strong preference for singular artist albums over compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "singer-songwriter albums",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.8,
+      "evidence": "Chose 'It Never Rains in Southern California' (Pop/Singer-Songwriters) because it offers personal, crafted artistic statements with emotional delivery, similar to my appreciation for R&B/Soul's emotional engagement, confirming genre flexibility when the listening experience is engaging. Reaffirmed this preference by choosing Albert Hammond's 'Golden Classics Edition' over a genre compilation, showing consistent appreciation for singer-songwriter craft regardless of genre labeling.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Albert Hammond's music",
+      "attitude": "prefer",
+      "timestamp": 20,
+      "confidence": 0.75,
+      "evidence": "Chose 'It Never Rains in Southern California: A Golden Classics Edition' over a curated 80s Goth/Alternative Rock compilation, confirming enjoyment of Hammond's personal singer-songwriter craft and emotional delivery. This builds on previous positive experience with his album, showing consistent appreciation for his artistic vision.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "John Wesley Harding (Bob Dylan album)",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.6,
+      "evidence": "Selected 'John Wesley Harding' initially for its iconic status and collector appeal, but subsequent choices show historical significance alone doesn't guarantee listening enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.55,
+      "evidence": "Implied preference from initial choice, but subsequent selections show genre is less important than engaging listening experience and clear artistic identity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Surf Rock compilations",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.7,
+      "evidence": "After listening to 'King Of The Surf Guitar: The Best Of Dick Dale & His Del-Tones', discovered my theoretical preference for its historical significance did not match my actual listening enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Dire Straits' 'Communique'",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.85,
+      "evidence": "Enjoyed 'Communique' despite misclassification, and now also chose 'Ooh Yeah!' (R&B/Soul) over a soundtrack, confirming strong preference for flexible categorization and prioritizing listening enjoyment over rigid genre boundaries.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B; Soul; Blue-Eyed Soul",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "Chose 'Ooh Yeah!' over a Movie Scores soundtrack because R&B/Soul offers engaging listening experience with groove and emotional delivery, and Blue-Eyed Soul has cultural significance that aligns with interest in noteworthy music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "music with clear artistic identity",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.85,
+      "evidence": "Rejected soundtrack with ambiguous HTML snippet title in favor of 'Ooh Yeah!' with clear identity, showing preference for releases with discernible artistic intent over poorly documented ones. Also chose 'It Never Rains in Southern California' over a hits compilation because it represents a singular artistic vision rather than a collection of disparate tracks.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "listening enjoyment over theoretical historical interest",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.85,
+      "evidence": "Confirmed choice of 'Ooh Yeah!' was correct after listening, reinforcing pattern from Dick Dale experience: actual listening pleasure trumps purely academic or collector interest in historical significance. Also confirmed choice of 'It Never Rains in Southern California' over a historical compilation, showing listening enjoyment trumps broad historical documentation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "cohesive album experiences over compilation albums",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.85,
+      "evidence": "Chose 'It Never Rains in Southern California' over 'Now That's What I Call The 1990s' because the former offers a unified artistic statement and cohesive listening experience from a singular artist, while the latter is a fragmented collection of hits without artistic intent. Also rejected a curated 80s Goth/Alternative Rock compilation despite its historical significance because it remains a collection of various artists, confirming strong preference for singular artist albums over compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "singer-songwriter albums",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.8,
+      "evidence": "Chose 'It Never Rains in Southern California' (Pop/Singer-Songwriters) because it offers personal, crafted artistic statements with emotional delivery, similar to my appreciation for R&B/Soul's emotional engagement, confirming genre flexibility when the listening experience is engaging. Reaffirmed this preference by choosing Albert Hammond's 'Golden Classics Edition' over a genre compilation, showing consistent appreciation for singer-songwriter craft regardless of genre labeling.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Albert Hammond's music",
+      "attitude": "prefer",
+      "timestamp": 20,
+      "confidence": 0.75,
+      "evidence": "Chose 'It Never Rains in Southern California: A Golden Classics Edition' over a curated 80s Goth/Alternative Rock compilation, confirming enjoyment of Hammond's personal singer-songwriter craft and emotional delivery. This builds on previous positive experience with his album, showing consistent appreciation for his artistic vision.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "John Wesley Harding (Bob Dylan album)",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.6,
+      "evidence": "Selected 'John Wesley Harding' initially for its iconic status and collector appeal, but subsequent choices show historical significance alone doesn't guarantee listening enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.55,
+      "evidence": "Implied preference from initial choice, but subsequent selections show genre is less important than engaging listening experience and clear artistic identity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Surf Rock compilations",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.7,
+      "evidence": "After listening to 'King Of The Surf Guitar: The Best Of Dick Dale & His Del-Tones', discovered my theoretical preference for its historical significance did not match my actual listening enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Dire Straits' 'Communique'",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.85,
+      "evidence": "Enjoyed 'Communique' despite misclassification, and now also chose 'Ooh Yeah!' (R&B/Soul) over a soundtrack, confirming strong preference for flexible categorization and prioritizing listening enjoyment over rigid genre boundaries.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B; Soul; Blue-Eyed Soul",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "Chose 'Ooh Yeah!' over a Movie Scores soundtrack because R&B/Soul offers engaging listening experience with groove and emotional delivery, and Blue-Eyed Soul has cultural significance that aligns with interest in noteworthy music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "music with clear artistic identity",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.85,
+      "evidence": "Rejected soundtrack with ambiguous HTML snippet title in favor of 'Ooh Yeah!' with clear identity, showing preference for releases with discernible artistic intent over poorly documented ones. Also chose 'It Never Rains in Southern California' over a hits compilation because it represents a singular artistic vision rather than a collection of disparate tracks.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "listening enjoyment over theoretical historical interest",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.85,
+      "evidence": "Confirmed choice of 'Ooh Yeah!' was correct after listening, reinforcing pattern from Dick Dale experience: actual listening pleasure trumps purely academic or collector interest in historical significance. Also confirmed choice of 'It Never Rains in Southern California' over a historical compilation, showing listening enjoyment trumps broad historical documentation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "cohesive album experiences over compilation albums",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.85,
+      "evidence": "Chose 'It Never Rains in Southern California' over 'Now That's What I Call The 1990s' because the former offers a unified artistic statement and cohesive listening experience from a singular artist, while the latter is a fragmented collection of hits without artistic intent. Also rejected a curated 80s Goth/Alternative Rock compilation despite its historical significance because it remains a collection of various artists, confirming strong preference for singular artist albums over compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "singer-songwriter albums",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.8,
+      "evidence": "Chose 'It Never Rains in Southern California' (Pop/Singer-Songwriters) because it offers personal, crafted artistic statements with emotional delivery, similar to my appreciation for R&B/Soul's emotional engagement, confirming genre flexibility when the listening experience is engaging. Reaffirmed this preference by choosing Albert Hammond's 'Golden Classics Edition' over a genre compilation, showing consistent appreciation for singer-songwriter craft regardless of genre labeling.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Albert Hammond's music",
+      "attitude": "prefer",
+      "timestamp": 20,
+      "confidence": 0.75,
+      "evidence": "Chose 'It Never Rains in Southern California: A Golden Classics Edition' over a curated 80s Goth/Alternative Rock compilation, confirming enjoyment of Hammond's personal singer-songwriter craft and emotional delivery. This builds on previous positive experience with his album, showing consistent appreciation for his artistic vision.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 20,
+  "memory_id_counter": 11,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

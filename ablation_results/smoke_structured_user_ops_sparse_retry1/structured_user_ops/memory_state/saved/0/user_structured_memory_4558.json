@@ -1,0 +1,308 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "remastered CDs",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.48999999999999994,
+      "evidence": "Chose 'Fragile remastered' over 'Magical Mystery Tour' based on assumed superior audio quality and collectible appeal, but later discovered the choice was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "symphonic progressive rock (e.g., Yes)",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "After listening, found I did not enjoy 'Fragile remastered' as expected, indicating a dislike for this specific progressive rock style. Enjoyed 'Abbey Road' despite its progressive rock tag, confirming the distinction.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "The Beatles' studio albums (e.g., Abbey Road)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "Chose 'The Beatles Yesterday and Today' over 'The Best Of The Doors' based on proven affinity for The Beatles, but after listening discovered the choice was wrong. This suggests my preference may be more specific to their cohesive studio albums rather than compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "The Beatles' cohesive studio albums (e.g., Abbey Road)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Chose 'The Beatles Yesterday and Today' over 'The Best Of The Doors' based on enjoyment of 'Abbey Road', but wrong choice suggests my preference is specifically for their cohesive studio albums rather than compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Led Zeppelin (IV)",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "Chose 'Led Zeppelin (IV)' over a stripped-down rock option based on assumptions about cohesive album experience and collectibility, but after listening discovered the choice was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "stripped-down, intimate rock with clear vocals",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "Rejected the stripped-down rock option in favor of 'Led Zeppelin (IV)', but the wrong choice suggests I might actually prefer this more direct, less guitar-intensive style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "compilation albums (e.g., The Beatles Yesterday and Today)",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.45,
+      "evidence": "Chose 'The Beatles Yesterday and Today' over 'The Best Of The Doors' based on proven Beatles affinity and collectibility appeal, but after listening discovered the choice was wrong. This suggests I may not enjoy compilation albums as much as cohesive studio albums, even from artists I otherwise like. However, my wrong choice of Mazzy Star over an R&B compilation indicates my dislike for compilations may not be as strong or universal as previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "raw, theatrical rock with blues/psychedelic elements (e.g., The Doors)",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.55,
+      "evidence": "Rejected 'The Best Of The Doors' in favor of 'The Beatles Yesterday and Today', but wrong choice suggests I might actually enjoy The Doors' raw, theatrical, blues-rock style. This aligns with m7's suggestion of preferring more direct, less polished styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "dream pop/atmospheric alternative rock (e.g., Mazzy Star)",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.65,
+      "evidence": "Chose Mazzy Star's 'So Tonight That I Might See' over an R&B compilation based on its cohesive studio album format and dream pop style, but after listening discovered the choice was wrong, indicating I do not enjoy this specific atmospheric, hazy alternative sound.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "R&B/Soul compilations with historical significance",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Icon: The Hits' R&B/Soul compilation in favor of Mazzy Star's dream pop album, but after listening discovered the choice was wrong, suggesting I might actually enjoy well-curated R&B/Soul compilations that focus on historically significant genre works.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "remastered CDs",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.48999999999999994,
+      "evidence": "Chose 'Fragile remastered' over 'Magical Mystery Tour' based on assumed superior audio quality and collectible appeal, but later discovered the choice was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "symphonic progressive rock (e.g., Yes)",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "After listening, found I did not enjoy 'Fragile remastered' as expected, indicating a dislike for this specific progressive rock style. Enjoyed 'Abbey Road' despite its progressive rock tag, confirming the distinction.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "The Beatles' studio albums (e.g., Abbey Road)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "Chose 'The Beatles Yesterday and Today' over 'The Best Of The Doors' based on proven affinity for The Beatles, but after listening discovered the choice was wrong. This suggests my preference may be more specific to their cohesive studio albums rather than compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "The Beatles' cohesive studio albums (e.g., Abbey Road)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Chose 'The Beatles Yesterday and Today' over 'The Best Of The Doors' based on enjoyment of 'Abbey Road', but wrong choice suggests my preference is specifically for their cohesive studio albums rather than compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Led Zeppelin (IV)",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "Chose 'Led Zeppelin (IV)' over a stripped-down rock option based on assumptions about cohesive album experience and collectibility, but after listening discovered the choice was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "stripped-down, intimate rock with clear vocals",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "Rejected the stripped-down rock option in favor of 'Led Zeppelin (IV)', but the wrong choice suggests I might actually prefer this more direct, less guitar-intensive style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "compilation albums (e.g., The Beatles Yesterday and Today)",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.45,
+      "evidence": "Chose 'The Beatles Yesterday and Today' over 'The Best Of The Doors' based on proven Beatles affinity and collectibility appeal, but after listening discovered the choice was wrong. This suggests I may not enjoy compilation albums as much as cohesive studio albums, even from artists I otherwise like. However, my wrong choice of Mazzy Star over an R&B compilation indicates my dislike for compilations may not be as strong or universal as previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "raw, theatrical rock with blues/psychedelic elements (e.g., The Doors)",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.55,
+      "evidence": "Rejected 'The Best Of The Doors' in favor of 'The Beatles Yesterday and Today', but wrong choice suggests I might actually enjoy The Doors' raw, theatrical, blues-rock style. This aligns with m7's suggestion of preferring more direct, less polished styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "dream pop/atmospheric alternative rock (e.g., Mazzy Star)",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.65,
+      "evidence": "Chose Mazzy Star's 'So Tonight That I Might See' over an R&B compilation based on its cohesive studio album format and dream pop style, but after listening discovered the choice was wrong, indicating I do not enjoy this specific atmospheric, hazy alternative sound.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "R&B/Soul compilations with historical significance",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Icon: The Hits' R&B/Soul compilation in favor of Mazzy Star's dream pop album, but after listening discovered the choice was wrong, suggesting I might actually enjoy well-curated R&B/Soul compilations that focus on historically significant genre works.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "remastered CDs",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.48999999999999994,
+      "evidence": "Chose 'Fragile remastered' over 'Magical Mystery Tour' based on assumed superior audio quality and collectible appeal, but later discovered the choice was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "symphonic progressive rock (e.g., Yes)",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "After listening, found I did not enjoy 'Fragile remastered' as expected, indicating a dislike for this specific progressive rock style. Enjoyed 'Abbey Road' despite its progressive rock tag, confirming the distinction.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "The Beatles' studio albums (e.g., Abbey Road)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "Chose 'The Beatles Yesterday and Today' over 'The Best Of The Doors' based on proven affinity for The Beatles, but after listening discovered the choice was wrong. This suggests my preference may be more specific to their cohesive studio albums rather than compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "The Beatles' cohesive studio albums (e.g., Abbey Road)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Chose 'The Beatles Yesterday and Today' over 'The Best Of The Doors' based on enjoyment of 'Abbey Road', but wrong choice suggests my preference is specifically for their cohesive studio albums rather than compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Led Zeppelin (IV)",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "Chose 'Led Zeppelin (IV)' over a stripped-down rock option based on assumptions about cohesive album experience and collectibility, but after listening discovered the choice was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "stripped-down, intimate rock with clear vocals",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "Rejected the stripped-down rock option in favor of 'Led Zeppelin (IV)', but the wrong choice suggests I might actually prefer this more direct, less guitar-intensive style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "compilation albums (e.g., The Beatles Yesterday and Today)",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.45,
+      "evidence": "Chose 'The Beatles Yesterday and Today' over 'The Best Of The Doors' based on proven Beatles affinity and collectibility appeal, but after listening discovered the choice was wrong. This suggests I may not enjoy compilation albums as much as cohesive studio albums, even from artists I otherwise like. However, my wrong choice of Mazzy Star over an R&B compilation indicates my dislike for compilations may not be as strong or universal as previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "raw, theatrical rock with blues/psychedelic elements (e.g., The Doors)",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.55,
+      "evidence": "Rejected 'The Best Of The Doors' in favor of 'The Beatles Yesterday and Today', but wrong choice suggests I might actually enjoy The Doors' raw, theatrical, blues-rock style. This aligns with m7's suggestion of preferring more direct, less polished styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "dream pop/atmospheric alternative rock (e.g., Mazzy Star)",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.65,
+      "evidence": "Chose Mazzy Star's 'So Tonight That I Might See' over an R&B compilation based on its cohesive studio album format and dream pop style, but after listening discovered the choice was wrong, indicating I do not enjoy this specific atmospheric, hazy alternative sound.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "R&B/Soul compilations with historical significance",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Icon: The Hits' R&B/Soul compilation in favor of Mazzy Star's dream pop album, but after listening discovered the choice was wrong, suggesting I might actually enjoy well-curated R&B/Soul compilations that focus on historically significant genre works.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 17,
+  "memory_id_counter": 11,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

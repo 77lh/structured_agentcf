@@ -1,0 +1,92 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My recent enjoyment of 'All Intended to Be' solidifies my strong affinity for the narrative depth and acoustic intimacy found in Country and Americana, particularly when it delivers raw, personal storytelling with a cohesive, album-oriented vision",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent enjoyment of 'All I Intended to Be' solidifies my strong affinity for the narrative depth and acoustic intimacy found in Country and Americana, particularly when it delivers raw, personal storytelling with a cohesive, album-oriented vision.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "This complements my longstanding appreciation for artistically complete works where rock and country rock blend through guitar-driven arrangements, introspective lyrics, and thematic resonance, as seen in my enjoyment of album-oriented rock, Alternative Rock, and Singer-Songwriter genres",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my longstanding appreciation for artistically complete works where rock and country rock blend through guitar-driven arrangements, introspective lyrics, and thematic resonance, as seen in my enjoyment of album-oriented rock, Alternative Rock, and Singer-Songwriter genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "actively polished, mainstream compilations like 'Best of' packages, and also lyric-focused alternative rock that, despite its introspective description, can feel sonically uniform or lack the authentic, resonant emotional core seek, as exemplified by 'Hotel Paper'",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I actively dislike polished, mainstream compilations like 'Best of' packages, and I also dislike lyric-focused alternative rock that, despite its introspective description, can feel sonically uniform or lack the authentic, resonant emotional core I seek, as exemplified by 'Hotel Paper'.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My recent enjoyment of 'All Intended to Be' solidifies my strong affinity for the narrative depth and acoustic intimacy found in Country and Americana, particularly when it delivers raw, personal storytelling with a cohesive, album-oriented vision",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent enjoyment of 'All I Intended to Be' solidifies my strong affinity for the narrative depth and acoustic intimacy found in Country and Americana, particularly when it delivers raw, personal storytelling with a cohesive, album-oriented vision.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "This complements my longstanding appreciation for artistically complete works where rock and country rock blend through guitar-driven arrangements, introspective lyrics, and thematic resonance, as seen in my enjoyment of album-oriented rock, Alternative Rock, and Singer-Songwriter genres",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my longstanding appreciation for artistically complete works where rock and country rock blend through guitar-driven arrangements, introspective lyrics, and thematic resonance, as seen in my enjoyment of album-oriented rock, Alternative Rock, and Singer-Songwriter genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "actively polished, mainstream compilations like 'Best of' packages, and also lyric-focused alternative rock that, despite its introspective description, can feel sonically uniform or lack the authentic, resonant emotional core seek, as exemplified by 'Hotel Paper'",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I actively dislike polished, mainstream compilations like 'Best of' packages, and I also dislike lyric-focused alternative rock that, despite its introspective description, can feel sonically uniform or lack the authentic, resonant emotional core I seek, as exemplified by 'Hotel Paper'.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My recent enjoyment of 'All Intended to Be' solidifies my strong affinity for the narrative depth and acoustic intimacy found in Country and Americana, particularly when it delivers raw, personal storytelling with a cohesive, album-oriented vision",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent enjoyment of 'All I Intended to Be' solidifies my strong affinity for the narrative depth and acoustic intimacy found in Country and Americana, particularly when it delivers raw, personal storytelling with a cohesive, album-oriented vision.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "This complements my longstanding appreciation for artistically complete works where rock and country rock blend through guitar-driven arrangements, introspective lyrics, and thematic resonance, as seen in my enjoyment of album-oriented rock, Alternative Rock, and Singer-Songwriter genres",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my longstanding appreciation for artistically complete works where rock and country rock blend through guitar-driven arrangements, introspective lyrics, and thematic resonance, as seen in my enjoyment of album-oriented rock, Alternative Rock, and Singer-Songwriter genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "actively polished, mainstream compilations like 'Best of' packages, and also lyric-focused alternative rock that, despite its introspective description, can feel sonically uniform or lack the authentic, resonant emotional core seek, as exemplified by 'Hotel Paper'",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I actively dislike polished, mainstream compilations like 'Best of' packages, and I also dislike lyric-focused alternative rock that, despite its introspective description, can feel sonically uniform or lack the authentic, resonant emotional core I seek, as exemplified by 'Hotel Paper'.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 20,
+  "last_raw_text": "My recent enjoyment of 'All I Intended to Be' solidifies my strong affinity for the narrative depth and acoustic intimacy found in Country and Americana, particularly when it delivers raw, personal storytelling with a cohesive, album-oriented vision. This complements my longstanding appreciation for artistically complete works where rock and country rock blend through guitar-driven arrangements, introspective lyrics, and thematic resonance, as seen in my enjoyment of album-oriented rock, Alternative Rock, and Singer-Songwriter genres. I actively dislike polished, mainstream compilations like 'Best of' packages, and I also dislike lyric-focused alternative rock that, despite its introspective description, can feel sonically uniform or lack the authentic, resonant emotional core I seek, as exemplified by 'Hotel Paper'."
+}

@@ -1,0 +1,308 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "World Music, especially Italian",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered I preferred 'Eh Paisano!' over the Def Leppard greatest hits album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Mainstream rock greatest hits compilations",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.48,
+      "evidence": "After listening, I discovered I did not enjoy 'Vault: Def Leppard Greatest Hits' as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "curated World Music compilations from Britain",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.6000000000000001,
+      "evidence": "Selected and enjoyed a celebrated British World Music compilation with regionally-focused tracks over a pop album, confirming my preference for authentic discovery beyond mainstream genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "mainstream pop albums",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.5,
+      "evidence": "Rejected 'Loud Hailer' (a pop album) in favor of a curated World Music compilation, but subsequent experience shows my dislike of mainstream pop may not extend to all mainstream genre formats equally.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "progressive rock albums with cohesive suites",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.55,
+      "evidence": "After listening, discovered I did not enjoy the landmark progressive rock album as much as expected, confirming that genre categorization alone (like Alternative/Indie Rock or Classic Rock) does not guarantee personal enjoyment despite apparent alignment with album-oriented preferences, as further demonstrated by rejecting 'La Futura' based on this insight.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Today's Country albums",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "After listening, discovered I enjoyed 'Taking The Long Way' more than expected, despite its categorization as mainstream 'Today's Country'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Spoken Word albums with musical depth",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.75,
+      "evidence": "After listening, discovered I enjoyed 'American IV: The Man Comes Around' more than expected, and this preference for cohesive artistic vision was reinforced by choosing 'The Traveling Wilburys Collection' for its similar emphasis on unified, album-oriented depth over genre-specific attributes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Alternative/Indie Rock albums",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.55,
+      "evidence": "After listening, discovered I did not enjoy 'Cowboys and Englishmen' as much as expected, despite its categorization suggesting album-oriented craftsmanship and non-mainstream authenticity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "cohesive, album-oriented artistic statements by supergroups/collaborations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Selected 'The Traveling Wilburys Collection' over 'La Futura' because its description emphasized complete studio albums, cohesive collaborative artistic statement, and album-oriented depth, which aligned with my evolved preference for unified projects over genre-based selections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "genre categorization as primary selection criterion",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "Rejected 'La Futura' despite its Classic Rock/Southern Rock tags because my experience shows genre alignment alone doesn't guarantee enjoyment; I now prioritize cohesive artistic vision over genre promises.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "World Music, especially Italian",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered I preferred 'Eh Paisano!' over the Def Leppard greatest hits album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Mainstream rock greatest hits compilations",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.48,
+      "evidence": "After listening, I discovered I did not enjoy 'Vault: Def Leppard Greatest Hits' as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "curated World Music compilations from Britain",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.6000000000000001,
+      "evidence": "Selected and enjoyed a celebrated British World Music compilation with regionally-focused tracks over a pop album, confirming my preference for authentic discovery beyond mainstream genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "mainstream pop albums",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.5,
+      "evidence": "Rejected 'Loud Hailer' (a pop album) in favor of a curated World Music compilation, but subsequent experience shows my dislike of mainstream pop may not extend to all mainstream genre formats equally.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "progressive rock albums with cohesive suites",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.55,
+      "evidence": "After listening, discovered I did not enjoy the landmark progressive rock album as much as expected, confirming that genre categorization alone (like Alternative/Indie Rock or Classic Rock) does not guarantee personal enjoyment despite apparent alignment with album-oriented preferences, as further demonstrated by rejecting 'La Futura' based on this insight.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Today's Country albums",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "After listening, discovered I enjoyed 'Taking The Long Way' more than expected, despite its categorization as mainstream 'Today's Country'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Spoken Word albums with musical depth",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.75,
+      "evidence": "After listening, discovered I enjoyed 'American IV: The Man Comes Around' more than expected, and this preference for cohesive artistic vision was reinforced by choosing 'The Traveling Wilburys Collection' for its similar emphasis on unified, album-oriented depth over genre-specific attributes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Alternative/Indie Rock albums",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.55,
+      "evidence": "After listening, discovered I did not enjoy 'Cowboys and Englishmen' as much as expected, despite its categorization suggesting album-oriented craftsmanship and non-mainstream authenticity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "cohesive, album-oriented artistic statements by supergroups/collaborations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Selected 'The Traveling Wilburys Collection' over 'La Futura' because its description emphasized complete studio albums, cohesive collaborative artistic statement, and album-oriented depth, which aligned with my evolved preference for unified projects over genre-based selections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "genre categorization as primary selection criterion",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "Rejected 'La Futura' despite its Classic Rock/Southern Rock tags because my experience shows genre alignment alone doesn't guarantee enjoyment; I now prioritize cohesive artistic vision over genre promises.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "World Music, especially Italian",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered I preferred 'Eh Paisano!' over the Def Leppard greatest hits album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Mainstream rock greatest hits compilations",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.48,
+      "evidence": "After listening, I discovered I did not enjoy 'Vault: Def Leppard Greatest Hits' as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "curated World Music compilations from Britain",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.6000000000000001,
+      "evidence": "Selected and enjoyed a celebrated British World Music compilation with regionally-focused tracks over a pop album, confirming my preference for authentic discovery beyond mainstream genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "mainstream pop albums",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.5,
+      "evidence": "Rejected 'Loud Hailer' (a pop album) in favor of a curated World Music compilation, but subsequent experience shows my dislike of mainstream pop may not extend to all mainstream genre formats equally.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "progressive rock albums with cohesive suites",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.55,
+      "evidence": "After listening, discovered I did not enjoy the landmark progressive rock album as much as expected, confirming that genre categorization alone (like Alternative/Indie Rock or Classic Rock) does not guarantee personal enjoyment despite apparent alignment with album-oriented preferences, as further demonstrated by rejecting 'La Futura' based on this insight.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Today's Country albums",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "After listening, discovered I enjoyed 'Taking The Long Way' more than expected, despite its categorization as mainstream 'Today's Country'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Spoken Word albums with musical depth",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.75,
+      "evidence": "After listening, discovered I enjoyed 'American IV: The Man Comes Around' more than expected, and this preference for cohesive artistic vision was reinforced by choosing 'The Traveling Wilburys Collection' for its similar emphasis on unified, album-oriented depth over genre-specific attributes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Alternative/Indie Rock albums",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.55,
+      "evidence": "After listening, discovered I did not enjoy 'Cowboys and Englishmen' as much as expected, despite its categorization suggesting album-oriented craftsmanship and non-mainstream authenticity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "cohesive, album-oriented artistic statements by supergroups/collaborations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Selected 'The Traveling Wilburys Collection' over 'La Futura' because its description emphasized complete studio albums, cohesive collaborative artistic statement, and album-oriented depth, which aligned with my evolved preference for unified projects over genre-based selections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "genre categorization as primary selection criterion",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "Rejected 'La Futura' despite its Classic Rock/Southern Rock tags because my experience shows genre alignment alone doesn't guarantee enjoyment; I now prioritize cohesive artistic vision over genre promises.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 17,
+  "memory_id_counter": 11,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

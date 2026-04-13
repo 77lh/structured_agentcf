@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Adult Contemporary genre",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I found I did not enjoy the 'Tapestry' album as expected based on its acclaim.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Greatest Hits compilations; Mainstream Rock/New Wave",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.95,
+      "evidence": "After listening, I discovered I preferred the 'Millennium Collection - 20th Century Masters' compilation, later confirmed enjoyment of 'Vault: Def Leppard Greatest Hits,' and rejected a cohesive studio album prioritizing raw expression, reinforcing preference for greatest hits compilations with accessible rock style. Further confirmed by selecting Aerosmith's greatest hits compilation over a country compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Aggressive Thrash Metal intensity",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Metallica' album despite its acclaim, as its powerful thrash riffs and aggressive energy represent an extreme intensity not aligned with my preference for accessible, hit-driven compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Van Halen; Guitar-driven Rock Compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Selected and enjoyed 'Best Of Both Worlds, The' (Van Halen greatest hits compilation) over 'Actual Size', confirming preference for hit-driven compilations with accessible, melodic guitar work. This pattern was reinforced by choosing Aerosmith's greatest hits compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rush; Progressive Rock with melodic accessibility",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "After listening, confirmed enjoyment of 'Vapor Trails' despite it being a studio album, appreciating its melodic guitar work and structured progressive rock style over emotionally raw, genre-defying alternatives.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Cohesive studio albums prioritizing raw personal expression over mainstream accessibility",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "Rejected the first candidate album described as 'emotionally raw' and 'defying genre labels,' confirming it conflicts with preference for hit-driven compilations with accessible, melodic guitar work.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Aerosmith; Classic Rock Greatest Hits Compilations",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "Selected and enjoyed 'Devil's Got a New Disguise: The Very Best of Aerosmith' over a country compilation, confirming preference for greatest hits compilations within the accessible classic rock genre with melodic guitar work and anthemic songs.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Country/Today's Country genre",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Something To Be Proud Of: The Best Of 1999-2005' country compilation in favor of Aerosmith rock compilation, indicating genre preference for rock over country despite both being greatest hits collections with melodic hooks.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Adult Contemporary genre",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I found I did not enjoy the 'Tapestry' album as expected based on its acclaim.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Greatest Hits compilations; Mainstream Rock/New Wave",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.95,
+      "evidence": "After listening, I discovered I preferred the 'Millennium Collection - 20th Century Masters' compilation, later confirmed enjoyment of 'Vault: Def Leppard Greatest Hits,' and rejected a cohesive studio album prioritizing raw expression, reinforcing preference for greatest hits compilations with accessible rock style. Further confirmed by selecting Aerosmith's greatest hits compilation over a country compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Aggressive Thrash Metal intensity",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Metallica' album despite its acclaim, as its powerful thrash riffs and aggressive energy represent an extreme intensity not aligned with my preference for accessible, hit-driven compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Van Halen; Guitar-driven Rock Compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Selected and enjoyed 'Best Of Both Worlds, The' (Van Halen greatest hits compilation) over 'Actual Size', confirming preference for hit-driven compilations with accessible, melodic guitar work. This pattern was reinforced by choosing Aerosmith's greatest hits compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rush; Progressive Rock with melodic accessibility",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "After listening, confirmed enjoyment of 'Vapor Trails' despite it being a studio album, appreciating its melodic guitar work and structured progressive rock style over emotionally raw, genre-defying alternatives.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Cohesive studio albums prioritizing raw personal expression over mainstream accessibility",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "Rejected the first candidate album described as 'emotionally raw' and 'defying genre labels,' confirming it conflicts with preference for hit-driven compilations with accessible, melodic guitar work.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Aerosmith; Classic Rock Greatest Hits Compilations",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "Selected and enjoyed 'Devil's Got a New Disguise: The Very Best of Aerosmith' over a country compilation, confirming preference for greatest hits compilations within the accessible classic rock genre with melodic guitar work and anthemic songs.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Country/Today's Country genre",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Something To Be Proud Of: The Best Of 1999-2005' country compilation in favor of Aerosmith rock compilation, indicating genre preference for rock over country despite both being greatest hits collections with melodic hooks.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Adult Contemporary genre",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I found I did not enjoy the 'Tapestry' album as expected based on its acclaim.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Greatest Hits compilations; Mainstream Rock/New Wave",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.95,
+      "evidence": "After listening, I discovered I preferred the 'Millennium Collection - 20th Century Masters' compilation, later confirmed enjoyment of 'Vault: Def Leppard Greatest Hits,' and rejected a cohesive studio album prioritizing raw expression, reinforcing preference for greatest hits compilations with accessible rock style. Further confirmed by selecting Aerosmith's greatest hits compilation over a country compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Aggressive Thrash Metal intensity",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Metallica' album despite its acclaim, as its powerful thrash riffs and aggressive energy represent an extreme intensity not aligned with my preference for accessible, hit-driven compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Van Halen; Guitar-driven Rock Compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Selected and enjoyed 'Best Of Both Worlds, The' (Van Halen greatest hits compilation) over 'Actual Size', confirming preference for hit-driven compilations with accessible, melodic guitar work. This pattern was reinforced by choosing Aerosmith's greatest hits compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rush; Progressive Rock with melodic accessibility",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "After listening, confirmed enjoyment of 'Vapor Trails' despite it being a studio album, appreciating its melodic guitar work and structured progressive rock style over emotionally raw, genre-defying alternatives.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Cohesive studio albums prioritizing raw personal expression over mainstream accessibility",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "Rejected the first candidate album described as 'emotionally raw' and 'defying genre labels,' confirming it conflicts with preference for hit-driven compilations with accessible, melodic guitar work.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Aerosmith; Classic Rock Greatest Hits Compilations",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "Selected and enjoyed 'Devil's Got a New Disguise: The Very Best of Aerosmith' over a country compilation, confirming preference for greatest hits compilations within the accessible classic rock genre with melodic guitar work and anthemic songs.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Country/Today's Country genre",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Something To Be Proud Of: The Best Of 1999-2005' country compilation in favor of Aerosmith rock compilation, indicating genre preference for rock over country despite both being greatest hits collections with melodic hooks.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

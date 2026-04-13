@@ -1,0 +1,119 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m15",
+      "entity_or_aspect": "My recent listening has reinforced a strong appreciation for grand, anthemic pop and adult contemporary music characterized by powerful, emotive vocals and polished, dynamic productions, as exemplified by Cher's greatest hits",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has reinforced a strong appreciation for grand, anthemic pop and adult contemporary music characterized by powerful, emotive vocals and polished, dynamic productions, as exemplified by Cher's greatest hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "This complements my long-standing enjoyment of sophisticated pop songcraft and refined vocals from artists George Michael and Air Supply, as well as my core affinity for intricate, guitar-driven progressive classic rock and cohesive album experiences from bands Styx",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my long-standing enjoyment of sophisticated pop songcraft and refined vocals from artists like George Michael and Air Supply, as well as my core affinity for intricate, guitar-driven progressive classic rock and cohesive album experiences from bands like Styx.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "find have little affinity for the subdued, theatrical arrangements of traditional vocal pop and Broadway styles, which lack the instrumental dynamism and compositional scale seek",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I find I have little affinity for the subdued, theatrical arrangements of traditional vocal pop and Broadway styles, which lack the instrumental dynamism and compositional scale I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "also continue to understated singer-songwriter material and have no affinity for Country music, especially the 'Today's Country' subgenre",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also continue to dislike understated singer-songwriter material and have no affinity for Country music, especially the 'Today's Country' subgenre.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m15",
+      "entity_or_aspect": "My recent listening has reinforced a strong appreciation for grand, anthemic pop and adult contemporary music characterized by powerful, emotive vocals and polished, dynamic productions, as exemplified by Cher's greatest hits",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has reinforced a strong appreciation for grand, anthemic pop and adult contemporary music characterized by powerful, emotive vocals and polished, dynamic productions, as exemplified by Cher's greatest hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "This complements my long-standing enjoyment of sophisticated pop songcraft and refined vocals from artists George Michael and Air Supply, as well as my core affinity for intricate, guitar-driven progressive classic rock and cohesive album experiences from bands Styx",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my long-standing enjoyment of sophisticated pop songcraft and refined vocals from artists like George Michael and Air Supply, as well as my core affinity for intricate, guitar-driven progressive classic rock and cohesive album experiences from bands like Styx.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "find have little affinity for the subdued, theatrical arrangements of traditional vocal pop and Broadway styles, which lack the instrumental dynamism and compositional scale seek",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I find I have little affinity for the subdued, theatrical arrangements of traditional vocal pop and Broadway styles, which lack the instrumental dynamism and compositional scale I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "also continue to understated singer-songwriter material and have no affinity for Country music, especially the 'Today's Country' subgenre",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also continue to dislike understated singer-songwriter material and have no affinity for Country music, especially the 'Today's Country' subgenre.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m15",
+      "entity_or_aspect": "My recent listening has reinforced a strong appreciation for grand, anthemic pop and adult contemporary music characterized by powerful, emotive vocals and polished, dynamic productions, as exemplified by Cher's greatest hits",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has reinforced a strong appreciation for grand, anthemic pop and adult contemporary music characterized by powerful, emotive vocals and polished, dynamic productions, as exemplified by Cher's greatest hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "This complements my long-standing enjoyment of sophisticated pop songcraft and refined vocals from artists George Michael and Air Supply, as well as my core affinity for intricate, guitar-driven progressive classic rock and cohesive album experiences from bands Styx",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my long-standing enjoyment of sophisticated pop songcraft and refined vocals from artists like George Michael and Air Supply, as well as my core affinity for intricate, guitar-driven progressive classic rock and cohesive album experiences from bands like Styx.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "find have little affinity for the subdued, theatrical arrangements of traditional vocal pop and Broadway styles, which lack the instrumental dynamism and compositional scale seek",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I find I have little affinity for the subdued, theatrical arrangements of traditional vocal pop and Broadway styles, which lack the instrumental dynamism and compositional scale I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "also continue to understated singer-songwriter material and have no affinity for Country music, especially the 'Today's Country' subgenre",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also continue to dislike understated singer-songwriter material and have no affinity for Country music, especially the 'Today's Country' subgenre.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 18,
+  "last_raw_text": "My recent listening has reinforced a strong appreciation for grand, anthemic pop and adult contemporary music characterized by powerful, emotive vocals and polished, dynamic productions, as exemplified by Cher's greatest hits. This complements my long-standing enjoyment of sophisticated pop songcraft and refined vocals from artists like George Michael and Air Supply, as well as my core affinity for intricate, guitar-driven progressive classic rock and cohesive album experiences from bands like Styx. I find I have little affinity for the subdued, theatrical arrangements of traditional vocal pop and Broadway styles, which lack the instrumental dynamism and compositional scale I seek. I also continue to dislike understated singer-songwriter material and have no affinity for Country music, especially the 'Today's Country' subgenre."
+}

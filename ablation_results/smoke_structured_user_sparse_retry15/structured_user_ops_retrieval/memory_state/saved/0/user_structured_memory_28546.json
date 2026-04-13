@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock / Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "Selected 'One Night Only' over explicit East Coast hip-hop; found Classic Rock/AOR to be a broadly appealing genre that aligns with general CD enjoyment; confirmed preference by choosing 'Peachtree Road' (Classic Rock; AOR) over 'The Best of Cranberries' (Pop; Adult Alternative); but need to be more cautious about assuming all rock subgenres with Classic Rock roots will match my taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "explicit East Coast hip-hop with raw beats and intricate lyrical flow",
+      "attitude": "neutral",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "Rejected the hip-hop CD not due to dislike, but because its targeting (listeners who regretted not choosing Rap & Hip-Hop, dislike pop) did not match my stated preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop music",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.85,
+      "evidence": "Rejected 'The Best of Cranberries' due to its Pop categorization; also rejected 'A Thousand Different Ways' (Pop; Adult Contemporary) in favor of 'Play', but discovered after listening that my dislike of Pop remains consistent.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Dance & Electronic; Ambient with melodic depth and atmospheric layers",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "After listening, discovered that 'Play' (Dance & Electronic; Ambient) did not align with my preferences despite its melodic description, indicating I dislike this genre in practice.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Alternative Rock; Indie Rock",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "Selected 'I Am Not Afraid Of You And I Will Beat Your Ass' (Alternative Rock; Indie & Lo-Fi; Indie Rock) over a Folk Rock album, confirming after listening that Alternative Rock aligns with my established taste for guitar-driven rock music with accessible melodies, but this doesn't guarantee preference for all rock subgenres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Folk Rock",
+      "attitude": "neutral",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "Rejected a Folk Rock CD because it is more acoustic and narrative-driven than the Classic Rock/AOR style I prefer, but it remains rock-adjacent and not actively disliked.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Progressive Rock",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Pieces Of Eight' (Rock; Progressive Rock), discovered that despite its description aligning with Classic Rock tradition and cultural significance, the actual listening experience did not match my preferences for accessible melodies and guitar-driven rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Country Rock",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Face The Promise' (Rock; Country Rock), discovered that despite initial rejection due to folk/country influences, the actual listening experience aligned well with my taste for guitar-driven rock music with accessible melodies, showing that Country Rock can be compatible with my preferences.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock / Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "Selected 'One Night Only' over explicit East Coast hip-hop; found Classic Rock/AOR to be a broadly appealing genre that aligns with general CD enjoyment; confirmed preference by choosing 'Peachtree Road' (Classic Rock; AOR) over 'The Best of Cranberries' (Pop; Adult Alternative); but need to be more cautious about assuming all rock subgenres with Classic Rock roots will match my taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "explicit East Coast hip-hop with raw beats and intricate lyrical flow",
+      "attitude": "neutral",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "Rejected the hip-hop CD not due to dislike, but because its targeting (listeners who regretted not choosing Rap & Hip-Hop, dislike pop) did not match my stated preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop music",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.85,
+      "evidence": "Rejected 'The Best of Cranberries' due to its Pop categorization; also rejected 'A Thousand Different Ways' (Pop; Adult Contemporary) in favor of 'Play', but discovered after listening that my dislike of Pop remains consistent.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Dance & Electronic; Ambient with melodic depth and atmospheric layers",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "After listening, discovered that 'Play' (Dance & Electronic; Ambient) did not align with my preferences despite its melodic description, indicating I dislike this genre in practice.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Alternative Rock; Indie Rock",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "Selected 'I Am Not Afraid Of You And I Will Beat Your Ass' (Alternative Rock; Indie & Lo-Fi; Indie Rock) over a Folk Rock album, confirming after listening that Alternative Rock aligns with my established taste for guitar-driven rock music with accessible melodies, but this doesn't guarantee preference for all rock subgenres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Folk Rock",
+      "attitude": "neutral",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "Rejected a Folk Rock CD because it is more acoustic and narrative-driven than the Classic Rock/AOR style I prefer, but it remains rock-adjacent and not actively disliked.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Progressive Rock",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Pieces Of Eight' (Rock; Progressive Rock), discovered that despite its description aligning with Classic Rock tradition and cultural significance, the actual listening experience did not match my preferences for accessible melodies and guitar-driven rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Country Rock",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Face The Promise' (Rock; Country Rock), discovered that despite initial rejection due to folk/country influences, the actual listening experience aligned well with my taste for guitar-driven rock music with accessible melodies, showing that Country Rock can be compatible with my preferences.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock / Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "Selected 'One Night Only' over explicit East Coast hip-hop; found Classic Rock/AOR to be a broadly appealing genre that aligns with general CD enjoyment; confirmed preference by choosing 'Peachtree Road' (Classic Rock; AOR) over 'The Best of Cranberries' (Pop; Adult Alternative); but need to be more cautious about assuming all rock subgenres with Classic Rock roots will match my taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "explicit East Coast hip-hop with raw beats and intricate lyrical flow",
+      "attitude": "neutral",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "Rejected the hip-hop CD not due to dislike, but because its targeting (listeners who regretted not choosing Rap & Hip-Hop, dislike pop) did not match my stated preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop music",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.85,
+      "evidence": "Rejected 'The Best of Cranberries' due to its Pop categorization; also rejected 'A Thousand Different Ways' (Pop; Adult Contemporary) in favor of 'Play', but discovered after listening that my dislike of Pop remains consistent.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Dance & Electronic; Ambient with melodic depth and atmospheric layers",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "After listening, discovered that 'Play' (Dance & Electronic; Ambient) did not align with my preferences despite its melodic description, indicating I dislike this genre in practice.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Alternative Rock; Indie Rock",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "Selected 'I Am Not Afraid Of You And I Will Beat Your Ass' (Alternative Rock; Indie & Lo-Fi; Indie Rock) over a Folk Rock album, confirming after listening that Alternative Rock aligns with my established taste for guitar-driven rock music with accessible melodies, but this doesn't guarantee preference for all rock subgenres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Folk Rock",
+      "attitude": "neutral",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "Rejected a Folk Rock CD because it is more acoustic and narrative-driven than the Classic Rock/AOR style I prefer, but it remains rock-adjacent and not actively disliked.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Progressive Rock",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Pieces Of Eight' (Rock; Progressive Rock), discovered that despite its description aligning with Classic Rock tradition and cultural significance, the actual listening experience did not match my preferences for accessible melodies and guitar-driven rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Country Rock",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Face The Promise' (Rock; Country Rock), discovered that despite initial rejection due to folk/country influences, the actual listening experience aligned well with my taste for guitar-driven rock music with accessible melodies, showing that Country Rock can be compatible with my preferences.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

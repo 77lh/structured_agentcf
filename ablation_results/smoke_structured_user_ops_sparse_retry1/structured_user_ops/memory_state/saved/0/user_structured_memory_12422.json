@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "cohesive album experiences",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "Selected 'Cheek to Cheek' over 'Greatest Hits - Chapter One' because it offers a consistent thematic and musical journey with artistic cohesion, which aligns with appreciation for curated album formats. Rejected 'Kurtis Blow Presents The History of Rap: Vol. 1' due to its fragmented, anthology-style format lacking thematic unity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "vocal craftsmanship and artistry",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "Chose 'Cheek to Cheek' for its exceptional vocal interplay and sophisticated arrangements, indicating a preference for albums that showcase vocal artistry. Selected 'Gary Puckett & the Union Gap - Greatest Hits' for its distinct, dramatic vocal style and classic vocal pop craftsmanship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "timeless, classic rock/pop from specific eras",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.8,
+      "evidence": "Selected 'Cheek to Cheek' (jazz/vocal pop standards) over a late 1990s/2000s pop compilation, suggesting a leaning toward timeless, classic-inspired vocal pop. Chose 'Gary Puckett & the Union Gap - Greatest Hits' (Pop/Oldies) for its orchestrated pop ballads with strong lead vocals from a specific classic era. Selected 'The Byrds - Greatest Hits' for its definitive 1960s classic rock sound with distinctive vocal harmonies. Selected 'Peter & Gordon - Greatest Hits' for its 1960s British Invasion vocal harmonies, reinforcing preference for classic pop/rock from specific historical eras.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "single-artist greatest hits collections over multi-artist compilations",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.9,
+      "evidence": "Selected 'Gary Puckett & the Union Gap - Greatest Hits' over 'Kurtis Blow Presents The History of Rap: Vol. 1' because single-artist collections offer more consistent sonic and thematic identity, providing a curated showcase of vocal artistry within a specific style. Rejected 'From Fear to Eternity: The Best of 1990 - 2010' due to its multi-artist, decade-spanning anthology format lacking unified artistic voice. Rejected 'Shaken & Stirred' (likely multi-artist New Wave compilation) in favor of 'Peter & Gordon - Greatest Hits' because single-artist greatest hits collections provide cohesive artistic voice while multi-artist genre compilations lack thematic unity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "vocal harmony-focused classic rock",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "Selected 'The Byrds - Greatest Hits' for its premier example of vocal artistry through distinctive harmonies, blending folk, rock, and psychedelia with strong, consistent thematic and sonic identity rooted in vocal craftsmanship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "1960s British Invasion vocal duos/harmony groups",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Selected 'Peter & Gordon - Greatest Hits' over 'Shaken & Stirred' because Peter & Gordon represent classic 1960s British Invasion vocal harmony pop, aligning with demonstrated preference for vocal craftsmanship from specific classic eras. Their close-harmony style complements previous selections of The Byrds and Gary Puckett & the Union Gap.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "1960s female vocalists with soulful/orchestrated pop style",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.8,
+      "evidence": "Selected '20th Century Masters: The Best Of Dusty Springfield' over 'No Fixed Address' because Dusty Springfield represents definitive 1960s vocal pop with powerful, soulful lead vocals and orchestrated arrangements, aligning with demonstrated preference for classic-era vocal craftsmanship and cohesive single-artist greatest hits collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "modern hard rock/pop albums from post-2000 era",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Rejected 'No Fixed Address' (Nickelback, 2014) because its modern rock/pop sound and era do not align with demonstrated preference for classic 1960s and early 1970s vocal craftsmanship, specific historical periods, and timeless vocal pop styles.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "cohesive album experiences",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "Selected 'Cheek to Cheek' over 'Greatest Hits - Chapter One' because it offers a consistent thematic and musical journey with artistic cohesion, which aligns with appreciation for curated album formats. Rejected 'Kurtis Blow Presents The History of Rap: Vol. 1' due to its fragmented, anthology-style format lacking thematic unity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "vocal craftsmanship and artistry",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "Chose 'Cheek to Cheek' for its exceptional vocal interplay and sophisticated arrangements, indicating a preference for albums that showcase vocal artistry. Selected 'Gary Puckett & the Union Gap - Greatest Hits' for its distinct, dramatic vocal style and classic vocal pop craftsmanship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "timeless, classic rock/pop from specific eras",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.8,
+      "evidence": "Selected 'Cheek to Cheek' (jazz/vocal pop standards) over a late 1990s/2000s pop compilation, suggesting a leaning toward timeless, classic-inspired vocal pop. Chose 'Gary Puckett & the Union Gap - Greatest Hits' (Pop/Oldies) for its orchestrated pop ballads with strong lead vocals from a specific classic era. Selected 'The Byrds - Greatest Hits' for its definitive 1960s classic rock sound with distinctive vocal harmonies. Selected 'Peter & Gordon - Greatest Hits' for its 1960s British Invasion vocal harmonies, reinforcing preference for classic pop/rock from specific historical eras.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "single-artist greatest hits collections over multi-artist compilations",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.9,
+      "evidence": "Selected 'Gary Puckett & the Union Gap - Greatest Hits' over 'Kurtis Blow Presents The History of Rap: Vol. 1' because single-artist collections offer more consistent sonic and thematic identity, providing a curated showcase of vocal artistry within a specific style. Rejected 'From Fear to Eternity: The Best of 1990 - 2010' due to its multi-artist, decade-spanning anthology format lacking unified artistic voice. Rejected 'Shaken & Stirred' (likely multi-artist New Wave compilation) in favor of 'Peter & Gordon - Greatest Hits' because single-artist greatest hits collections provide cohesive artistic voice while multi-artist genre compilations lack thematic unity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "vocal harmony-focused classic rock",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "Selected 'The Byrds - Greatest Hits' for its premier example of vocal artistry through distinctive harmonies, blending folk, rock, and psychedelia with strong, consistent thematic and sonic identity rooted in vocal craftsmanship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "1960s British Invasion vocal duos/harmony groups",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Selected 'Peter & Gordon - Greatest Hits' over 'Shaken & Stirred' because Peter & Gordon represent classic 1960s British Invasion vocal harmony pop, aligning with demonstrated preference for vocal craftsmanship from specific classic eras. Their close-harmony style complements previous selections of The Byrds and Gary Puckett & the Union Gap.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "1960s female vocalists with soulful/orchestrated pop style",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.8,
+      "evidence": "Selected '20th Century Masters: The Best Of Dusty Springfield' over 'No Fixed Address' because Dusty Springfield represents definitive 1960s vocal pop with powerful, soulful lead vocals and orchestrated arrangements, aligning with demonstrated preference for classic-era vocal craftsmanship and cohesive single-artist greatest hits collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "modern hard rock/pop albums from post-2000 era",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Rejected 'No Fixed Address' (Nickelback, 2014) because its modern rock/pop sound and era do not align with demonstrated preference for classic 1960s and early 1970s vocal craftsmanship, specific historical periods, and timeless vocal pop styles.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "cohesive album experiences",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "Selected 'Cheek to Cheek' over 'Greatest Hits - Chapter One' because it offers a consistent thematic and musical journey with artistic cohesion, which aligns with appreciation for curated album formats. Rejected 'Kurtis Blow Presents The History of Rap: Vol. 1' due to its fragmented, anthology-style format lacking thematic unity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "vocal craftsmanship and artistry",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "Chose 'Cheek to Cheek' for its exceptional vocal interplay and sophisticated arrangements, indicating a preference for albums that showcase vocal artistry. Selected 'Gary Puckett & the Union Gap - Greatest Hits' for its distinct, dramatic vocal style and classic vocal pop craftsmanship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "timeless, classic rock/pop from specific eras",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.8,
+      "evidence": "Selected 'Cheek to Cheek' (jazz/vocal pop standards) over a late 1990s/2000s pop compilation, suggesting a leaning toward timeless, classic-inspired vocal pop. Chose 'Gary Puckett & the Union Gap - Greatest Hits' (Pop/Oldies) for its orchestrated pop ballads with strong lead vocals from a specific classic era. Selected 'The Byrds - Greatest Hits' for its definitive 1960s classic rock sound with distinctive vocal harmonies. Selected 'Peter & Gordon - Greatest Hits' for its 1960s British Invasion vocal harmonies, reinforcing preference for classic pop/rock from specific historical eras.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "single-artist greatest hits collections over multi-artist compilations",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.9,
+      "evidence": "Selected 'Gary Puckett & the Union Gap - Greatest Hits' over 'Kurtis Blow Presents The History of Rap: Vol. 1' because single-artist collections offer more consistent sonic and thematic identity, providing a curated showcase of vocal artistry within a specific style. Rejected 'From Fear to Eternity: The Best of 1990 - 2010' due to its multi-artist, decade-spanning anthology format lacking unified artistic voice. Rejected 'Shaken & Stirred' (likely multi-artist New Wave compilation) in favor of 'Peter & Gordon - Greatest Hits' because single-artist greatest hits collections provide cohesive artistic voice while multi-artist genre compilations lack thematic unity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "vocal harmony-focused classic rock",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "Selected 'The Byrds - Greatest Hits' for its premier example of vocal artistry through distinctive harmonies, blending folk, rock, and psychedelia with strong, consistent thematic and sonic identity rooted in vocal craftsmanship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "1960s British Invasion vocal duos/harmony groups",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Selected 'Peter & Gordon - Greatest Hits' over 'Shaken & Stirred' because Peter & Gordon represent classic 1960s British Invasion vocal harmony pop, aligning with demonstrated preference for vocal craftsmanship from specific classic eras. Their close-harmony style complements previous selections of The Byrds and Gary Puckett & the Union Gap.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "1960s female vocalists with soulful/orchestrated pop style",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.8,
+      "evidence": "Selected '20th Century Masters: The Best Of Dusty Springfield' over 'No Fixed Address' because Dusty Springfield represents definitive 1960s vocal pop with powerful, soulful lead vocals and orchestrated arrangements, aligning with demonstrated preference for classic-era vocal craftsmanship and cohesive single-artist greatest hits collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "modern hard rock/pop albums from post-2000 era",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Rejected 'No Fixed Address' (Nickelback, 2014) because its modern rock/pop sound and era do not align with demonstrated preference for classic 1960s and early 1970s vocal craftsmanship, specific historical periods, and timeless vocal pop styles.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 16,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

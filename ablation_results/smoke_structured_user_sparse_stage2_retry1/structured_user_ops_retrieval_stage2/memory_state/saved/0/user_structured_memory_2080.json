@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest hits compilations of certain pop artists",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.6000000000000001,
+      "evidence": "After listening to 'If I Could Turn Back Time: Cher's Greatest Hits', I discovered my initial choice was wrong, indicating I don't actually enjoy this genre as much as expected. However, my positive experience with 'Bobby Darin The Hit Singles Collection' shows this dislike is specific to certain artists/eras, not all greatest hits albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Bold contemporary pop and traditional oldies pop",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.4,
+      "evidence": "After listening to 'Wrecking Ball', I discovered my initial rejection was wrong, indicating I actually enjoy this genre more than expected. This was further confirmed by enjoying 'Bobby Darin The Hit Singles Collection', showing appreciation spans both contemporary and traditional pop styles. However, my negative experience with Bon Jovi's greatest hits suggests my rock preferences may be more specific than initially thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Traditional pop/oldies greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Bobby Darin The Hit Singles Collection' and confirming my choice was correct, I discovered I enjoy well-curated traditional pop/oldies greatest hits albums, particularly from mid-20th century artists with swing and rock and roll influences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Live pop albums without known artists",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "Based on my rejection of 'Live at the Bass Performance Hall' and subsequent confirmation that this choice was correct, I tend to avoid live pop albums when the performer is unfamiliar, preferring curated studio recordings or greatest hits collections instead.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Adult Contemporary pop albums by iconic vocalists",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "After listening to 'Just Whitney' and discovering my choice was wrong, I found I don't enjoy this specific type of adult contemporary pop despite Whitney Houston's iconic status.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Television soundtrack collections",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After discovering my rejection of 'Outlander - The Series - Season One SoundTrack Collection' was wrong, I found I actually enjoy television soundtrack collections, which may include orchestral or folk-inspired compositions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Blues music",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Fire Red Moon' and discovering my rejection was wrong, I found I actually enjoy blues music, which expands my musical tastes beyond pop genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Country music albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.55,
+      "evidence": "After listening to 'Traveller' and discovering my rejection was wrong, I found I actually enjoy country music, which expands my musical tastes beyond pop, rock, and blues genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Greatest hits compilations of arena rock bands",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.6,
+      "evidence": "After listening to 'Bon Jovi Greatest Hits - The Ultimate Collection' and discovering my choice was wrong, I found I don't enjoy this specific type of guitar-driven arena rock greatest hits compilation despite my general appreciation for rock music.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest hits compilations of certain pop artists",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.6000000000000001,
+      "evidence": "After listening to 'If I Could Turn Back Time: Cher's Greatest Hits', I discovered my initial choice was wrong, indicating I don't actually enjoy this genre as much as expected. However, my positive experience with 'Bobby Darin The Hit Singles Collection' shows this dislike is specific to certain artists/eras, not all greatest hits albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Bold contemporary pop and traditional oldies pop",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.4,
+      "evidence": "After listening to 'Wrecking Ball', I discovered my initial rejection was wrong, indicating I actually enjoy this genre more than expected. This was further confirmed by enjoying 'Bobby Darin The Hit Singles Collection', showing appreciation spans both contemporary and traditional pop styles. However, my negative experience with Bon Jovi's greatest hits suggests my rock preferences may be more specific than initially thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Traditional pop/oldies greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Bobby Darin The Hit Singles Collection' and confirming my choice was correct, I discovered I enjoy well-curated traditional pop/oldies greatest hits albums, particularly from mid-20th century artists with swing and rock and roll influences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Live pop albums without known artists",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "Based on my rejection of 'Live at the Bass Performance Hall' and subsequent confirmation that this choice was correct, I tend to avoid live pop albums when the performer is unfamiliar, preferring curated studio recordings or greatest hits collections instead.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Adult Contemporary pop albums by iconic vocalists",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "After listening to 'Just Whitney' and discovering my choice was wrong, I found I don't enjoy this specific type of adult contemporary pop despite Whitney Houston's iconic status.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Television soundtrack collections",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After discovering my rejection of 'Outlander - The Series - Season One SoundTrack Collection' was wrong, I found I actually enjoy television soundtrack collections, which may include orchestral or folk-inspired compositions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Blues music",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Fire Red Moon' and discovering my rejection was wrong, I found I actually enjoy blues music, which expands my musical tastes beyond pop genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Country music albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.55,
+      "evidence": "After listening to 'Traveller' and discovering my rejection was wrong, I found I actually enjoy country music, which expands my musical tastes beyond pop, rock, and blues genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Greatest hits compilations of arena rock bands",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.6,
+      "evidence": "After listening to 'Bon Jovi Greatest Hits - The Ultimate Collection' and discovering my choice was wrong, I found I don't enjoy this specific type of guitar-driven arena rock greatest hits compilation despite my general appreciation for rock music.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest hits compilations of certain pop artists",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.6000000000000001,
+      "evidence": "After listening to 'If I Could Turn Back Time: Cher's Greatest Hits', I discovered my initial choice was wrong, indicating I don't actually enjoy this genre as much as expected. However, my positive experience with 'Bobby Darin The Hit Singles Collection' shows this dislike is specific to certain artists/eras, not all greatest hits albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Bold contemporary pop and traditional oldies pop",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.4,
+      "evidence": "After listening to 'Wrecking Ball', I discovered my initial rejection was wrong, indicating I actually enjoy this genre more than expected. This was further confirmed by enjoying 'Bobby Darin The Hit Singles Collection', showing appreciation spans both contemporary and traditional pop styles. However, my negative experience with Bon Jovi's greatest hits suggests my rock preferences may be more specific than initially thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Traditional pop/oldies greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Bobby Darin The Hit Singles Collection' and confirming my choice was correct, I discovered I enjoy well-curated traditional pop/oldies greatest hits albums, particularly from mid-20th century artists with swing and rock and roll influences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Live pop albums without known artists",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "Based on my rejection of 'Live at the Bass Performance Hall' and subsequent confirmation that this choice was correct, I tend to avoid live pop albums when the performer is unfamiliar, preferring curated studio recordings or greatest hits collections instead.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Adult Contemporary pop albums by iconic vocalists",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "After listening to 'Just Whitney' and discovering my choice was wrong, I found I don't enjoy this specific type of adult contemporary pop despite Whitney Houston's iconic status.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Television soundtrack collections",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After discovering my rejection of 'Outlander - The Series - Season One SoundTrack Collection' was wrong, I found I actually enjoy television soundtrack collections, which may include orchestral or folk-inspired compositions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Blues music",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Fire Red Moon' and discovering my rejection was wrong, I found I actually enjoy blues music, which expands my musical tastes beyond pop genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Country music albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.55,
+      "evidence": "After listening to 'Traveller' and discovering my rejection was wrong, I found I actually enjoy country music, which expands my musical tastes beyond pop, rock, and blues genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Greatest hits compilations of arena rock bands",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.6,
+      "evidence": "After listening to 'Bon Jovi Greatest Hits - The Ultimate Collection' and discovering my choice was wrong, I found I don't enjoy this specific type of guitar-driven arena rock greatest hits compilation despite my general appreciation for rock music.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 17,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

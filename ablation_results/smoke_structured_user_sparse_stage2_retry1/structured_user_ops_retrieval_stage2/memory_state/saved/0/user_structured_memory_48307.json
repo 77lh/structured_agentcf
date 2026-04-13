@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Queen's music (Rock/Progressive Rock)",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.85,
+      "evidence": "Selected 'Queen - Greatest Hits 1' over a World Music compilation, citing its iconic status, broad appeal, and quality listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Greatest Hits compilations by iconic bands",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.8,
+      "evidence": "Chose a greatest hits album by a globally celebrated band, valuing timeless hits, musical innovation, and cultural impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "regionally-focused World Music compilations (without specific artist context)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.25,
+      "evidence": "Rejected 'Greatest Hits, Vol. 1' (British World Music) due to its niche, specialized nature, lacking expressed preference for that genre/region. However, after discovering that the generic 'Greatest Hits' (World Music; Europe; British Isles; Britain) CD contained unexpectedly appealing content, AND after similarly enjoying 'The Complete Columbia Christmas Recordings' (Caribbean/Cuba), AND after learning from the 'My Head Is An Animal' choice that I prioritize actual listening experience over rigid genre labels, my dislike for regionally-focused World Music compilations is even weaker than previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Otis Redding's music (R&B/Soul)",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Selected 'The Very Best of Otis Redding' over Bill Withers compilation, citing Otis Redding's iconic status, broader cultural footprint, passionate performances, and quality listening experience aligning with preferences for timeless impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Four Tops' music (Motown/Soul)",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "Selected 'The Best of Four Tops: 20th Century Masters The Millennium Collection' over a World Music compilation based on preferences for iconic status and cultural footprint, but discovered after listening that the actual experience did not align with expectations, indicating my preference for this specific artist/compilation was incorrect.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "World Music compilations with specific cultural/regional focus (Caribbean/Cuba)",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "After listening to 'The Complete Columbia Christmas Recordings' (World Music; Caribbean & Cuba) and finding it unexpectedly appealing despite initially rejecting it as too specialized, I discovered I enjoy this specific regional/cultural world music style more than anticipated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "R&B/Funk albums described as 'raw, gritty, and danceable'",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "Selected 'Parental Advisory' (R&B; Funk) expecting raw, rhythmic funk energy and gritty authenticity based on my stated preferences, but discovered after listening that the actual experience did not align with expectations, indicating my preference for this specific style/description was incorrect.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Alternative Rock/Indie Rock albums (like 'My Head Is An Animal')",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Selected 'My Head Is An Animal' (Alternative Rock; Indie & Lo-Fi; Indie Rock) over a narrowly defined Metal album, finding its less dogmatically defined genre and potential for unexpected appeal better matched my evolved preference for letting the actual listening experience, not rigid genre labels, guide enjoyment. After listening, confirmed this choice was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "choosing music based on actual listening experience over rigid genre labels or presumed allegiances",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Rejected 'House of Gold & Bones Part One' (Metal; Alternative Metal) because its selection rationale depended on a fixed, pre-declared genre loyalty I have not expressed. My history shows I now question such rigid categorical decisions, preferring to assess music based on content appeal rather than conforming to explicit genre categorizations.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Queen's music (Rock/Progressive Rock)",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.85,
+      "evidence": "Selected 'Queen - Greatest Hits 1' over a World Music compilation, citing its iconic status, broad appeal, and quality listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Greatest Hits compilations by iconic bands",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.8,
+      "evidence": "Chose a greatest hits album by a globally celebrated band, valuing timeless hits, musical innovation, and cultural impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "regionally-focused World Music compilations (without specific artist context)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.25,
+      "evidence": "Rejected 'Greatest Hits, Vol. 1' (British World Music) due to its niche, specialized nature, lacking expressed preference for that genre/region. However, after discovering that the generic 'Greatest Hits' (World Music; Europe; British Isles; Britain) CD contained unexpectedly appealing content, AND after similarly enjoying 'The Complete Columbia Christmas Recordings' (Caribbean/Cuba), AND after learning from the 'My Head Is An Animal' choice that I prioritize actual listening experience over rigid genre labels, my dislike for regionally-focused World Music compilations is even weaker than previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Otis Redding's music (R&B/Soul)",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Selected 'The Very Best of Otis Redding' over Bill Withers compilation, citing Otis Redding's iconic status, broader cultural footprint, passionate performances, and quality listening experience aligning with preferences for timeless impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Four Tops' music (Motown/Soul)",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "Selected 'The Best of Four Tops: 20th Century Masters The Millennium Collection' over a World Music compilation based on preferences for iconic status and cultural footprint, but discovered after listening that the actual experience did not align with expectations, indicating my preference for this specific artist/compilation was incorrect.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "World Music compilations with specific cultural/regional focus (Caribbean/Cuba)",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "After listening to 'The Complete Columbia Christmas Recordings' (World Music; Caribbean & Cuba) and finding it unexpectedly appealing despite initially rejecting it as too specialized, I discovered I enjoy this specific regional/cultural world music style more than anticipated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "R&B/Funk albums described as 'raw, gritty, and danceable'",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "Selected 'Parental Advisory' (R&B; Funk) expecting raw, rhythmic funk energy and gritty authenticity based on my stated preferences, but discovered after listening that the actual experience did not align with expectations, indicating my preference for this specific style/description was incorrect.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Alternative Rock/Indie Rock albums (like 'My Head Is An Animal')",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Selected 'My Head Is An Animal' (Alternative Rock; Indie & Lo-Fi; Indie Rock) over a narrowly defined Metal album, finding its less dogmatically defined genre and potential for unexpected appeal better matched my evolved preference for letting the actual listening experience, not rigid genre labels, guide enjoyment. After listening, confirmed this choice was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "choosing music based on actual listening experience over rigid genre labels or presumed allegiances",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Rejected 'House of Gold & Bones Part One' (Metal; Alternative Metal) because its selection rationale depended on a fixed, pre-declared genre loyalty I have not expressed. My history shows I now question such rigid categorical decisions, preferring to assess music based on content appeal rather than conforming to explicit genre categorizations.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Queen's music (Rock/Progressive Rock)",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.85,
+      "evidence": "Selected 'Queen - Greatest Hits 1' over a World Music compilation, citing its iconic status, broad appeal, and quality listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Greatest Hits compilations by iconic bands",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.8,
+      "evidence": "Chose a greatest hits album by a globally celebrated band, valuing timeless hits, musical innovation, and cultural impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "regionally-focused World Music compilations (without specific artist context)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.25,
+      "evidence": "Rejected 'Greatest Hits, Vol. 1' (British World Music) due to its niche, specialized nature, lacking expressed preference for that genre/region. However, after discovering that the generic 'Greatest Hits' (World Music; Europe; British Isles; Britain) CD contained unexpectedly appealing content, AND after similarly enjoying 'The Complete Columbia Christmas Recordings' (Caribbean/Cuba), AND after learning from the 'My Head Is An Animal' choice that I prioritize actual listening experience over rigid genre labels, my dislike for regionally-focused World Music compilations is even weaker than previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Otis Redding's music (R&B/Soul)",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Selected 'The Very Best of Otis Redding' over Bill Withers compilation, citing Otis Redding's iconic status, broader cultural footprint, passionate performances, and quality listening experience aligning with preferences for timeless impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Four Tops' music (Motown/Soul)",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "Selected 'The Best of Four Tops: 20th Century Masters The Millennium Collection' over a World Music compilation based on preferences for iconic status and cultural footprint, but discovered after listening that the actual experience did not align with expectations, indicating my preference for this specific artist/compilation was incorrect.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "World Music compilations with specific cultural/regional focus (Caribbean/Cuba)",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "After listening to 'The Complete Columbia Christmas Recordings' (World Music; Caribbean & Cuba) and finding it unexpectedly appealing despite initially rejecting it as too specialized, I discovered I enjoy this specific regional/cultural world music style more than anticipated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "R&B/Funk albums described as 'raw, gritty, and danceable'",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "Selected 'Parental Advisory' (R&B; Funk) expecting raw, rhythmic funk energy and gritty authenticity based on my stated preferences, but discovered after listening that the actual experience did not align with expectations, indicating my preference for this specific style/description was incorrect.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Alternative Rock/Indie Rock albums (like 'My Head Is An Animal')",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Selected 'My Head Is An Animal' (Alternative Rock; Indie & Lo-Fi; Indie Rock) over a narrowly defined Metal album, finding its less dogmatically defined genre and potential for unexpected appeal better matched my evolved preference for letting the actual listening experience, not rigid genre labels, guide enjoyment. After listening, confirmed this choice was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "choosing music based on actual listening experience over rigid genre labels or presumed allegiances",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Rejected 'House of Gold & Bones Part One' (Metal; Alternative Metal) because its selection rationale depended on a fixed, pre-declared genre loyalty I have not expressed. My history shows I now question such rigid categorical decisions, preferring to assess music based on content appeal rather than conforming to explicit genre categorizations.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 13,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

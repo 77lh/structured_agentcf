@@ -1,0 +1,200 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.9,
+      "evidence": "I enjoy listening to CDs very much, but my preferences may be broader than initially assumed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "world music compilations",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered the curated world music compilation was more rewarding than expected, despite initial rejection based on vague description.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "genre exploration",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "The world music compilation challenged initial assumptions about musical preference and proved unexpectedly enjoyable. This was reinforced by selecting 'Ultimate Santana' for its genre-crossing diversity over a single-genre metal compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "artists with eclectic stylistic blending",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.44799999999999995,
+      "evidence": "Chose 'Ultimate Santana' over 'The Essential Aerosmith' because Santana's work blends blues, rock, Latin, jazz, and world music influences, offering the kind of boundary-pushing, integrative musical journey that aligns with preference for discovery beyond single genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "compilations that challenge genre expectations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.44000000000000006,
+      "evidence": "Selected 'Ultimate Santana' over 'The Essential Aerosmith' because compilations that defy simple categorization often provide rewarding experiences, but learned that genre labels alone are unreliable predictors\u2014'Face The Promise' (Rock/Country Rock) was less diverse than expected while 'Greatest Hits' (Classic Rock/AOR) offered more variety.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B/Soul music",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After listening, discovered the R&B/Soul CD was more rewarding than expected, despite initial rejection based on vague description and single-genre label.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "live recordings",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "Found 'Live at the Fillmore East' less engaging than anticipated; its raw energy and historical significance did not translate to the integrative, boundary-pushing musical journey preferred.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.9,
+      "evidence": "I enjoy listening to CDs very much, but my preferences may be broader than initially assumed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "world music compilations",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered the curated world music compilation was more rewarding than expected, despite initial rejection based on vague description.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "genre exploration",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "The world music compilation challenged initial assumptions about musical preference and proved unexpectedly enjoyable. This was reinforced by selecting 'Ultimate Santana' for its genre-crossing diversity over a single-genre metal compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "artists with eclectic stylistic blending",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.44799999999999995,
+      "evidence": "Chose 'Ultimate Santana' over 'The Essential Aerosmith' because Santana's work blends blues, rock, Latin, jazz, and world music influences, offering the kind of boundary-pushing, integrative musical journey that aligns with preference for discovery beyond single genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "compilations that challenge genre expectations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.44000000000000006,
+      "evidence": "Selected 'Ultimate Santana' over 'The Essential Aerosmith' because compilations that defy simple categorization often provide rewarding experiences, but learned that genre labels alone are unreliable predictors\u2014'Face The Promise' (Rock/Country Rock) was less diverse than expected while 'Greatest Hits' (Classic Rock/AOR) offered more variety.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B/Soul music",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After listening, discovered the R&B/Soul CD was more rewarding than expected, despite initial rejection based on vague description and single-genre label.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "live recordings",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "Found 'Live at the Fillmore East' less engaging than anticipated; its raw energy and historical significance did not translate to the integrative, boundary-pushing musical journey preferred.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.9,
+      "evidence": "I enjoy listening to CDs very much, but my preferences may be broader than initially assumed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "world music compilations",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered the curated world music compilation was more rewarding than expected, despite initial rejection based on vague description.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "genre exploration",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "The world music compilation challenged initial assumptions about musical preference and proved unexpectedly enjoyable. This was reinforced by selecting 'Ultimate Santana' for its genre-crossing diversity over a single-genre metal compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "artists with eclectic stylistic blending",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.44799999999999995,
+      "evidence": "Chose 'Ultimate Santana' over 'The Essential Aerosmith' because Santana's work blends blues, rock, Latin, jazz, and world music influences, offering the kind of boundary-pushing, integrative musical journey that aligns with preference for discovery beyond single genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "compilations that challenge genre expectations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.44000000000000006,
+      "evidence": "Selected 'Ultimate Santana' over 'The Essential Aerosmith' because compilations that defy simple categorization often provide rewarding experiences, but learned that genre labels alone are unreliable predictors\u2014'Face The Promise' (Rock/Country Rock) was less diverse than expected while 'Greatest Hits' (Classic Rock/AOR) offered more variety.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B/Soul music",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After listening, discovered the R&B/Soul CD was more rewarding than expected, despite initial rejection based on vague description and single-genre label.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "live recordings",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "Found 'Live at the Fillmore East' less engaging than anticipated; its raw energy and historical significance did not translate to the integrative, boundary-pushing musical journey preferred.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 13,
+  "memory_id_counter": 7,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

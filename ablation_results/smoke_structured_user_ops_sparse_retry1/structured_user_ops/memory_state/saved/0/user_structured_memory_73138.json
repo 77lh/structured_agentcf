@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.63,
+      "evidence": "After listening, I discovered I did not enjoy 'Vault: Def Leppard Greatest Hits' as expected based on its general popularity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "World Music; Europe; Continental Europe; Italy",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered I enjoyed 'Eh Paisano!' more than the rejected alternative. This pattern was reinforced when I chose and confirmed enjoyment of 'Greatest Hits, Vol. 1' over 'Loud Hailer' for similar reasons.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music; Global; Curated Compilations; Non-mainstream",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.5249999999999999,
+      "evidence": "After listening, I confirmed that 'Greatest Hits, Vol. 1' (world music compilation) was a correct choice, as it provided a refreshing, curated discovery beyond mainstream rock that challenged my assumptions, similar to my experience with 'Eh Paisano!'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Music that challenges genre assumptions; Unexpected discoveries",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.25,
+      "evidence": "My choice of 'Cowboys and Englishmen' over 'American IV: The Man Comes Around' was incorrect, and my recent choice of 'The Traveling Wilburys Collection' over 'La Futura' was also wrong, indicating my preference for music that challenges assumptions is highly inconsistent and unreliable as a decision-making criterion.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country; Today's Country; Mainstream Country",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered I enjoyed 'Taking The Long Way' more than expected, challenging my assumption that I would prefer the polished progressive rock of 'Abbey Road'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Alternative Rock; Indie & Lo-Fi; Indie Rock",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered I did not enjoy 'Cowboys and Englishmen' as expected, despite choosing it over 'American IV: The Man Comes Around' based on my preference for music that challenges assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Comedy & Spoken Word; Spoken Word",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered I enjoyed 'American IV: The Man Comes Around' more than expected, challenging my assumption that spoken word formats would not align with my musical discovery preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Rock; Classic Rock; Raw & Gritty Southern Rock",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered I enjoyed 'La Futura' more than expected, challenging my assumption that I would prefer the polished, collaborative studio work of 'The Traveling Wilburys Collection'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Rock; Collaborative Supergroups; Polished Studio Collections",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered I did not enjoy 'The Traveling Wilburys Collection' as expected, despite choosing it over 'La Futura' based on my previous pattern of enjoying polished, cohesive productions.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.63,
+      "evidence": "After listening, I discovered I did not enjoy 'Vault: Def Leppard Greatest Hits' as expected based on its general popularity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "World Music; Europe; Continental Europe; Italy",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered I enjoyed 'Eh Paisano!' more than the rejected alternative. This pattern was reinforced when I chose and confirmed enjoyment of 'Greatest Hits, Vol. 1' over 'Loud Hailer' for similar reasons.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music; Global; Curated Compilations; Non-mainstream",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.5249999999999999,
+      "evidence": "After listening, I confirmed that 'Greatest Hits, Vol. 1' (world music compilation) was a correct choice, as it provided a refreshing, curated discovery beyond mainstream rock that challenged my assumptions, similar to my experience with 'Eh Paisano!'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Music that challenges genre assumptions; Unexpected discoveries",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.25,
+      "evidence": "My choice of 'Cowboys and Englishmen' over 'American IV: The Man Comes Around' was incorrect, and my recent choice of 'The Traveling Wilburys Collection' over 'La Futura' was also wrong, indicating my preference for music that challenges assumptions is highly inconsistent and unreliable as a decision-making criterion.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country; Today's Country; Mainstream Country",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered I enjoyed 'Taking The Long Way' more than expected, challenging my assumption that I would prefer the polished progressive rock of 'Abbey Road'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Alternative Rock; Indie & Lo-Fi; Indie Rock",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered I did not enjoy 'Cowboys and Englishmen' as expected, despite choosing it over 'American IV: The Man Comes Around' based on my preference for music that challenges assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Comedy & Spoken Word; Spoken Word",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered I enjoyed 'American IV: The Man Comes Around' more than expected, challenging my assumption that spoken word formats would not align with my musical discovery preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Rock; Classic Rock; Raw & Gritty Southern Rock",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered I enjoyed 'La Futura' more than expected, challenging my assumption that I would prefer the polished, collaborative studio work of 'The Traveling Wilburys Collection'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Rock; Collaborative Supergroups; Polished Studio Collections",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered I did not enjoy 'The Traveling Wilburys Collection' as expected, despite choosing it over 'La Futura' based on my previous pattern of enjoying polished, cohesive productions.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.63,
+      "evidence": "After listening, I discovered I did not enjoy 'Vault: Def Leppard Greatest Hits' as expected based on its general popularity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "World Music; Europe; Continental Europe; Italy",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered I enjoyed 'Eh Paisano!' more than the rejected alternative. This pattern was reinforced when I chose and confirmed enjoyment of 'Greatest Hits, Vol. 1' over 'Loud Hailer' for similar reasons.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music; Global; Curated Compilations; Non-mainstream",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.5249999999999999,
+      "evidence": "After listening, I confirmed that 'Greatest Hits, Vol. 1' (world music compilation) was a correct choice, as it provided a refreshing, curated discovery beyond mainstream rock that challenged my assumptions, similar to my experience with 'Eh Paisano!'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Music that challenges genre assumptions; Unexpected discoveries",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.25,
+      "evidence": "My choice of 'Cowboys and Englishmen' over 'American IV: The Man Comes Around' was incorrect, and my recent choice of 'The Traveling Wilburys Collection' over 'La Futura' was also wrong, indicating my preference for music that challenges assumptions is highly inconsistent and unreliable as a decision-making criterion.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country; Today's Country; Mainstream Country",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered I enjoyed 'Taking The Long Way' more than expected, challenging my assumption that I would prefer the polished progressive rock of 'Abbey Road'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Alternative Rock; Indie & Lo-Fi; Indie Rock",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered I did not enjoy 'Cowboys and Englishmen' as expected, despite choosing it over 'American IV: The Man Comes Around' based on my preference for music that challenges assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Comedy & Spoken Word; Spoken Word",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered I enjoyed 'American IV: The Man Comes Around' more than expected, challenging my assumption that spoken word formats would not align with my musical discovery preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Rock; Classic Rock; Raw & Gritty Southern Rock",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered I enjoyed 'La Futura' more than expected, challenging my assumption that I would prefer the polished, collaborative studio work of 'The Traveling Wilburys Collection'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Rock; Collaborative Supergroups; Polished Studio Collections",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered I did not enjoy 'The Traveling Wilburys Collection' as expected, despite choosing it over 'La Futura' based on my previous pattern of enjoying polished, cohesive productions.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 16,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "World Music from Britain",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "Chose 'Greatest Hits, Vol. 1' expecting a culturally rich, high-quality compilation but found the actual listening experience disappointing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Mainstream Country music",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Your Man' initially due to lack of stated preference, but after listening, found it more enjoyable than the chosen World Music CD. Additionally, after listening to 'Everything Is Fine' (Country; Americana), found it more enjoyable than 'The Best Of Gene Pitney'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Broadway musical soundtracks",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.65,
+      "evidence": "Chose 'Hedwig And The Angry Inch: Original Cast Recording' expecting narrative depth and artistic integrity but found the actual listening experience disappointing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock; Southern Rock albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.2688,
+      "evidence": "Rejected 'Rock N Roll Jesus Amended' initially due to concerns about repackaging, but after listening to both, found it more enjoyable than the chosen Broadway soundtrack.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Straightforward 'Best Of' Pop compilations",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "Chose 'The Best Of Gene Pitney' expecting a classic pop compilation with proven hits, but found the actual listening experience disappointing compared to 'Everything Is Fine'. Also found 'Playlist: The Very Best Of The Jeff Healey Band' disappointing compared to Adult Alternative Pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Adult Alternative Pop",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.72,
+      "evidence": "After listening, found the 'Pop; Adult Alternative' CD more enjoyable than 'Playlist: The Very Best Of The Jeff Healey Band', despite initially rejecting it due to unclear title.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Niche World Music albums with deep cultural immersion",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.68,
+      "evidence": "After listening to both, found the niche world music album more enjoyable than 'Vault: Def Leppard Greatest Hits', despite initially rejecting it based on past negative experience with World Music compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Greatest Hits compilations from iconic rock acts",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "Chose 'Vault: Def Leppard Greatest Hits' expecting a cohesive, hit-driven experience from a clear artistic identity, but found the actual listening experience disappointing compared to the niche world music album.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "World Music from Britain",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "Chose 'Greatest Hits, Vol. 1' expecting a culturally rich, high-quality compilation but found the actual listening experience disappointing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Mainstream Country music",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Your Man' initially due to lack of stated preference, but after listening, found it more enjoyable than the chosen World Music CD. Additionally, after listening to 'Everything Is Fine' (Country; Americana), found it more enjoyable than 'The Best Of Gene Pitney'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Broadway musical soundtracks",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.65,
+      "evidence": "Chose 'Hedwig And The Angry Inch: Original Cast Recording' expecting narrative depth and artistic integrity but found the actual listening experience disappointing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock; Southern Rock albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.2688,
+      "evidence": "Rejected 'Rock N Roll Jesus Amended' initially due to concerns about repackaging, but after listening to both, found it more enjoyable than the chosen Broadway soundtrack.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Straightforward 'Best Of' Pop compilations",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "Chose 'The Best Of Gene Pitney' expecting a classic pop compilation with proven hits, but found the actual listening experience disappointing compared to 'Everything Is Fine'. Also found 'Playlist: The Very Best Of The Jeff Healey Band' disappointing compared to Adult Alternative Pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Adult Alternative Pop",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.72,
+      "evidence": "After listening, found the 'Pop; Adult Alternative' CD more enjoyable than 'Playlist: The Very Best Of The Jeff Healey Band', despite initially rejecting it due to unclear title.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Niche World Music albums with deep cultural immersion",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.68,
+      "evidence": "After listening to both, found the niche world music album more enjoyable than 'Vault: Def Leppard Greatest Hits', despite initially rejecting it based on past negative experience with World Music compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Greatest Hits compilations from iconic rock acts",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "Chose 'Vault: Def Leppard Greatest Hits' expecting a cohesive, hit-driven experience from a clear artistic identity, but found the actual listening experience disappointing compared to the niche world music album.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "World Music from Britain",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "Chose 'Greatest Hits, Vol. 1' expecting a culturally rich, high-quality compilation but found the actual listening experience disappointing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Mainstream Country music",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Your Man' initially due to lack of stated preference, but after listening, found it more enjoyable than the chosen World Music CD. Additionally, after listening to 'Everything Is Fine' (Country; Americana), found it more enjoyable than 'The Best Of Gene Pitney'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Broadway musical soundtracks",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.65,
+      "evidence": "Chose 'Hedwig And The Angry Inch: Original Cast Recording' expecting narrative depth and artistic integrity but found the actual listening experience disappointing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock; Southern Rock albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.2688,
+      "evidence": "Rejected 'Rock N Roll Jesus Amended' initially due to concerns about repackaging, but after listening to both, found it more enjoyable than the chosen Broadway soundtrack.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Straightforward 'Best Of' Pop compilations",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "Chose 'The Best Of Gene Pitney' expecting a classic pop compilation with proven hits, but found the actual listening experience disappointing compared to 'Everything Is Fine'. Also found 'Playlist: The Very Best Of The Jeff Healey Band' disappointing compared to Adult Alternative Pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Adult Alternative Pop",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.72,
+      "evidence": "After listening, found the 'Pop; Adult Alternative' CD more enjoyable than 'Playlist: The Very Best Of The Jeff Healey Band', despite initially rejecting it due to unclear title.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Niche World Music albums with deep cultural immersion",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.68,
+      "evidence": "After listening to both, found the niche world music album more enjoyable than 'Vault: Def Leppard Greatest Hits', despite initially rejecting it based on past negative experience with World Music compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Greatest Hits compilations from iconic rock acts",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "Chose 'Vault: Def Leppard Greatest Hits' expecting a cohesive, hit-driven experience from a clear artistic identity, but found the actual listening experience disappointing compared to the niche world music album.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

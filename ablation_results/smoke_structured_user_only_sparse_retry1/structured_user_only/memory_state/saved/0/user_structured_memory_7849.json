@@ -1,0 +1,146 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "My musical taste is firmly rooted in direct, energetic, and rhythmically sophisticated sounds",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My musical taste is firmly rooted in direct, energetic, and rhythmically sophisticated sounds.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "have a confirmed and specific preference for the raw, explosive power of blues-rock, characterized by virtuosic guitar work, heavy riff-driven foundations, and importantly, powerfully characterful, soulful, and gritty vocals, as perfectly exemplified by artists like Janis Joplin",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I have a confirmed and specific preference for the raw, explosive power of blues-rock, characterized by virtuosic guitar work, heavy riff-driven foundations, and most importantly, powerfully characterful, soulful, and gritty vocals, as perfectly exemplified by artists like Janis Joplin.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "This complements my enduring for the tight grooves and instrumental prowess of classic R&B and Funk, and the raw energy of Classic and Hard Rock",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my enduring love for the tight grooves and instrumental prowess of classic R&B and Funk, and the raw energy of Classic and Hard Rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m25",
+      "entity_or_aspect": "highly value the concentrated format of 'Greatest Hits' compilations that showcase these core strengths",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I highly value the concentrated format of 'Greatest Hits' compilations that showcase these core strengths.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m26",
+      "entity_or_aspect": "generally the smoother, polished, and reflective side of Album-Oriented Rock (AOR) that lacks relentless rhythmic drive, organic grit, and foundational blues-rock fire, finding it too cerebral and insufficiently energetic",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I generally dislike the smoother, more polished, and reflective side of Album-Oriented Rock (AOR) that lacks relentless rhythmic drive, organic grit, and foundational blues-rock fire, finding it too cerebral and insufficiently energetic.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "My musical taste is firmly rooted in direct, energetic, and rhythmically sophisticated sounds",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My musical taste is firmly rooted in direct, energetic, and rhythmically sophisticated sounds.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "have a confirmed and specific preference for the raw, explosive power of blues-rock, characterized by virtuosic guitar work, heavy riff-driven foundations, and importantly, powerfully characterful, soulful, and gritty vocals, as perfectly exemplified by artists like Janis Joplin",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I have a confirmed and specific preference for the raw, explosive power of blues-rock, characterized by virtuosic guitar work, heavy riff-driven foundations, and most importantly, powerfully characterful, soulful, and gritty vocals, as perfectly exemplified by artists like Janis Joplin.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "This complements my enduring for the tight grooves and instrumental prowess of classic R&B and Funk, and the raw energy of Classic and Hard Rock",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my enduring love for the tight grooves and instrumental prowess of classic R&B and Funk, and the raw energy of Classic and Hard Rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m25",
+      "entity_or_aspect": "highly value the concentrated format of 'Greatest Hits' compilations that showcase these core strengths",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I highly value the concentrated format of 'Greatest Hits' compilations that showcase these core strengths.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m26",
+      "entity_or_aspect": "generally the smoother, polished, and reflective side of Album-Oriented Rock (AOR) that lacks relentless rhythmic drive, organic grit, and foundational blues-rock fire, finding it too cerebral and insufficiently energetic",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I generally dislike the smoother, more polished, and reflective side of Album-Oriented Rock (AOR) that lacks relentless rhythmic drive, organic grit, and foundational blues-rock fire, finding it too cerebral and insufficiently energetic.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "My musical taste is firmly rooted in direct, energetic, and rhythmically sophisticated sounds",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My musical taste is firmly rooted in direct, energetic, and rhythmically sophisticated sounds.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "have a confirmed and specific preference for the raw, explosive power of blues-rock, characterized by virtuosic guitar work, heavy riff-driven foundations, and importantly, powerfully characterful, soulful, and gritty vocals, as perfectly exemplified by artists like Janis Joplin",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I have a confirmed and specific preference for the raw, explosive power of blues-rock, characterized by virtuosic guitar work, heavy riff-driven foundations, and most importantly, powerfully characterful, soulful, and gritty vocals, as perfectly exemplified by artists like Janis Joplin.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "This complements my enduring for the tight grooves and instrumental prowess of classic R&B and Funk, and the raw energy of Classic and Hard Rock",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my enduring love for the tight grooves and instrumental prowess of classic R&B and Funk, and the raw energy of Classic and Hard Rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m25",
+      "entity_or_aspect": "highly value the concentrated format of 'Greatest Hits' compilations that showcase these core strengths",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I highly value the concentrated format of 'Greatest Hits' compilations that showcase these core strengths.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m26",
+      "entity_or_aspect": "generally the smoother, polished, and reflective side of Album-Oriented Rock (AOR) that lacks relentless rhythmic drive, organic grit, and foundational blues-rock fire, finding it too cerebral and insufficiently energetic",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I generally dislike the smoother, more polished, and reflective side of Album-Oriented Rock (AOR) that lacks relentless rhythmic drive, organic grit, and foundational blues-rock fire, finding it too cerebral and insufficiently energetic.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 26,
+  "last_raw_text": "My musical taste is firmly rooted in direct, energetic, and rhythmically sophisticated sounds. I have a confirmed and specific preference for the raw, explosive power of blues-rock, characterized by virtuosic guitar work, heavy riff-driven foundations, and most importantly, powerfully characterful, soulful, and gritty vocals, as perfectly exemplified by artists like Janis Joplin. This complements my enduring love for the tight grooves and instrumental prowess of classic R&B and Funk, and the raw energy of Classic and Hard Rock. I highly value the concentrated format of 'Greatest Hits' compilations that showcase these core strengths. I generally dislike the smoother, more polished, and reflective side of Album-Oriented Rock (AOR) that lacks relentless rhythmic drive, organic grit, and foundational blues-rock fire, finding it too cerebral and insufficiently energetic."
+}

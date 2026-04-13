@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "The Beatles' music",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "Selected 'The Beatles Yesterday and Today' over Adele's '25' based on appreciation for enduring legacy and historical significance in popular music; reinforced by similar preference for Haydn's foundational symphonies in classical music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "classic pop albums with cultural impact",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.7200000000000001,
+      "evidence": "Chose The Beatles' album for its timeless songwriting and richer listening experience as a CD enthusiast.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "soul/R&B music with timeless songwriting",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.675,
+      "evidence": "Selected 'Lean on Me: The Best of Bill Withers' over Metallica's self-titled album based on appreciation for melodic craftsmanship, emotional depth, and songs with enduring cultural legacy.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "classical symphonies by foundational composers",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.82,
+      "evidence": "Selected 'Haydn: Symphonies 40-54' over 'Reimagines Gershwin' based on appreciation for Haydn as the 'Father of the Symphony,' valuing the direct engagement with historically pivotal source material, architectural brilliance, melodic genius, and the richer listening experience of original classical works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "original compositions over reinterpretations",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7020000000000001,
+      "evidence": "Chose Haydn's original symphonies over a Gershwin reinterpretation album, prioritizing authentic, foundational works that offer intellectual engagement and direct connection to musical roots over derivative, genre-specific tributes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "country music compilations with historical significance",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Selected '35 Biggest Hits' (Country) over a modern Pop/Dance Pop collection based on appreciation for the genre's storytelling tradition, melodic craftsmanship, and cultural legacy\u2014reinforced by similar rejection of 'The Getaway' for being contemporary derivative pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "classic rock compilations from foundational periods",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Selected '1970-1975: You Can Make Me Dance, Sing Or Anything...' over 'The Getaway' because it offers a direct connection to rock's foundational period, historical significance, and enduring cultural legacy\u2014aligning with my pattern of choosing works with authentic roots over contemporary, derivative pop productions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "contemporary derivative pop albums",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Rejected 'The Getaway' because its description as straightforward, accessible pop aligns with contemporary, derivative productions I consistently undervalue in favor of works with deeper roots and enduring artistic merit, similar to rejecting modern Pop/Dance Pop collections previously.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "The Beatles' music",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "Selected 'The Beatles Yesterday and Today' over Adele's '25' based on appreciation for enduring legacy and historical significance in popular music; reinforced by similar preference for Haydn's foundational symphonies in classical music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "classic pop albums with cultural impact",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.7200000000000001,
+      "evidence": "Chose The Beatles' album for its timeless songwriting and richer listening experience as a CD enthusiast.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "soul/R&B music with timeless songwriting",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.675,
+      "evidence": "Selected 'Lean on Me: The Best of Bill Withers' over Metallica's self-titled album based on appreciation for melodic craftsmanship, emotional depth, and songs with enduring cultural legacy.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "classical symphonies by foundational composers",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.82,
+      "evidence": "Selected 'Haydn: Symphonies 40-54' over 'Reimagines Gershwin' based on appreciation for Haydn as the 'Father of the Symphony,' valuing the direct engagement with historically pivotal source material, architectural brilliance, melodic genius, and the richer listening experience of original classical works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "original compositions over reinterpretations",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7020000000000001,
+      "evidence": "Chose Haydn's original symphonies over a Gershwin reinterpretation album, prioritizing authentic, foundational works that offer intellectual engagement and direct connection to musical roots over derivative, genre-specific tributes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "country music compilations with historical significance",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Selected '35 Biggest Hits' (Country) over a modern Pop/Dance Pop collection based on appreciation for the genre's storytelling tradition, melodic craftsmanship, and cultural legacy\u2014reinforced by similar rejection of 'The Getaway' for being contemporary derivative pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "classic rock compilations from foundational periods",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Selected '1970-1975: You Can Make Me Dance, Sing Or Anything...' over 'The Getaway' because it offers a direct connection to rock's foundational period, historical significance, and enduring cultural legacy\u2014aligning with my pattern of choosing works with authentic roots over contemporary, derivative pop productions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "contemporary derivative pop albums",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Rejected 'The Getaway' because its description as straightforward, accessible pop aligns with contemporary, derivative productions I consistently undervalue in favor of works with deeper roots and enduring artistic merit, similar to rejecting modern Pop/Dance Pop collections previously.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "The Beatles' music",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "Selected 'The Beatles Yesterday and Today' over Adele's '25' based on appreciation for enduring legacy and historical significance in popular music; reinforced by similar preference for Haydn's foundational symphonies in classical music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "classic pop albums with cultural impact",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.7200000000000001,
+      "evidence": "Chose The Beatles' album for its timeless songwriting and richer listening experience as a CD enthusiast.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "soul/R&B music with timeless songwriting",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.675,
+      "evidence": "Selected 'Lean on Me: The Best of Bill Withers' over Metallica's self-titled album based on appreciation for melodic craftsmanship, emotional depth, and songs with enduring cultural legacy.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "classical symphonies by foundational composers",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.82,
+      "evidence": "Selected 'Haydn: Symphonies 40-54' over 'Reimagines Gershwin' based on appreciation for Haydn as the 'Father of the Symphony,' valuing the direct engagement with historically pivotal source material, architectural brilliance, melodic genius, and the richer listening experience of original classical works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "original compositions over reinterpretations",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7020000000000001,
+      "evidence": "Chose Haydn's original symphonies over a Gershwin reinterpretation album, prioritizing authentic, foundational works that offer intellectual engagement and direct connection to musical roots over derivative, genre-specific tributes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "country music compilations with historical significance",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Selected '35 Biggest Hits' (Country) over a modern Pop/Dance Pop collection based on appreciation for the genre's storytelling tradition, melodic craftsmanship, and cultural legacy\u2014reinforced by similar rejection of 'The Getaway' for being contemporary derivative pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "classic rock compilations from foundational periods",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Selected '1970-1975: You Can Make Me Dance, Sing Or Anything...' over 'The Getaway' because it offers a direct connection to rock's foundational period, historical significance, and enduring cultural legacy\u2014aligning with my pattern of choosing works with authentic roots over contemporary, derivative pop productions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "contemporary derivative pop albums",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Rejected 'The Getaway' because its description as straightforward, accessible pop aligns with contemporary, derivative productions I consistently undervalue in favor of works with deeper roots and enduring artistic merit, similar to rejecting modern Pop/Dance Pop collections previously.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

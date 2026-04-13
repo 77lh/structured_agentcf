@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Led Zeppelin (band/album)",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I discovered my choice was wrong; the actual listening experience did not match the expected appeal based on reputation and categories like 'Guitar Gods'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Let It Be... Naked (album)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.9,
+      "evidence": "After listening, I discovered my choice was wrong; the actual listening experience of this alternative Beatles album was more enjoyable than expected. This principle was validated again when I chose 'In Search of the Lost Chord' based on its potential for genuine listening experience rather than reputation, and confirmed my choice was correct after listening. This approach was further validated with 'Threshold of a Dream' and now again with 'Exit Stage Left'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "In Search of the Lost Chord (album)",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After comparing two CDs, I selected 'In Search of the Lost Chord' because its description allowed me to approach it without the burden of overwhelming reputation. After actually listening, I confirmed this choice was correct, as the actual listening experience matched my preference for judging music on its own sonic merits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Threshold of a Dream (album)",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "After comparing two CDs, I selected 'Threshold of a Dream' because its World Music category suggested a lower likelihood of being overshadowed by overwhelming reputation, allowing me to approach it with a focus on pure listening experience. After actually listening, I confirmed this choice was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "World Music from British Isles",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.5599999999999999,
+      "evidence": "Based on my positive experience with 'Threshold of a Dream,' I find that World Music from the British Isles offers a more niche, sonically explorative experience without the weight of massive commercial or critical hype, aligning with my preference for judging music on its sonic merits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Exit Stage Left (album)",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "After comparing two CDs, I selected 'Exit Stage Left' because its neutral, genre-focused description allowed me to approach it without the burden of overwhelming reputation or cultural monumentality. After actually listening, I confirmed this choice was correct, as the listening experience aligned with my preference for judging music based on its sonic merits rather than pre-hyped status.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "avoiding reputation-heavy compilations",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.5,
+      "evidence": "I rejected 'Hot Rocks' because its presentation as a 'definitive,' 'iconic,' and 'culturally monumental' compilation conflicts with my preference for avoiding the pressure of reputation when listening. However, my recent wrong choice with 'Hatful of Rain' and subsequent discovery that the rejected U2 compilation might have been better suggests that avoiding reputation-heavy works is not always a reliable heuristic for genuine listening enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Del Amitri (band/compilation)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "After comparing two CDs, I selected 'Hatful of Rain' because its neutral, genre-focused description suggested it would allow me to approach it without the burden of overwhelming reputation. However, after actually listening, I discovered my choice was wrong; the actual listening experience did not match the expected appeal based on its description as 'guitar-driven pop-rock hits' and 'well-crafted songwriting'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "U2 (band/compilation)",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "After rejecting a U2 compilation because it was described as 'iconic' and came with the band's monumental cultural reputation, I discovered through comparison that my choice was wrong. The actual listening experience of U2's music, despite its pre-hyped status, offered the 'gritty, resonant rock' and 'organic instrumentation' that aligned with genuine sonic enjoyment, challenging my assumption that reputation always hinders listening experience.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Led Zeppelin (band/album)",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I discovered my choice was wrong; the actual listening experience did not match the expected appeal based on reputation and categories like 'Guitar Gods'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Let It Be... Naked (album)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.9,
+      "evidence": "After listening, I discovered my choice was wrong; the actual listening experience of this alternative Beatles album was more enjoyable than expected. This principle was validated again when I chose 'In Search of the Lost Chord' based on its potential for genuine listening experience rather than reputation, and confirmed my choice was correct after listening. This approach was further validated with 'Threshold of a Dream' and now again with 'Exit Stage Left'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "In Search of the Lost Chord (album)",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After comparing two CDs, I selected 'In Search of the Lost Chord' because its description allowed me to approach it without the burden of overwhelming reputation. After actually listening, I confirmed this choice was correct, as the actual listening experience matched my preference for judging music on its own sonic merits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Threshold of a Dream (album)",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "After comparing two CDs, I selected 'Threshold of a Dream' because its World Music category suggested a lower likelihood of being overshadowed by overwhelming reputation, allowing me to approach it with a focus on pure listening experience. After actually listening, I confirmed this choice was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "World Music from British Isles",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.5599999999999999,
+      "evidence": "Based on my positive experience with 'Threshold of a Dream,' I find that World Music from the British Isles offers a more niche, sonically explorative experience without the weight of massive commercial or critical hype, aligning with my preference for judging music on its sonic merits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Exit Stage Left (album)",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "After comparing two CDs, I selected 'Exit Stage Left' because its neutral, genre-focused description allowed me to approach it without the burden of overwhelming reputation or cultural monumentality. After actually listening, I confirmed this choice was correct, as the listening experience aligned with my preference for judging music based on its sonic merits rather than pre-hyped status.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "avoiding reputation-heavy compilations",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.5,
+      "evidence": "I rejected 'Hot Rocks' because its presentation as a 'definitive,' 'iconic,' and 'culturally monumental' compilation conflicts with my preference for avoiding the pressure of reputation when listening. However, my recent wrong choice with 'Hatful of Rain' and subsequent discovery that the rejected U2 compilation might have been better suggests that avoiding reputation-heavy works is not always a reliable heuristic for genuine listening enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Del Amitri (band/compilation)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "After comparing two CDs, I selected 'Hatful of Rain' because its neutral, genre-focused description suggested it would allow me to approach it without the burden of overwhelming reputation. However, after actually listening, I discovered my choice was wrong; the actual listening experience did not match the expected appeal based on its description as 'guitar-driven pop-rock hits' and 'well-crafted songwriting'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "U2 (band/compilation)",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "After rejecting a U2 compilation because it was described as 'iconic' and came with the band's monumental cultural reputation, I discovered through comparison that my choice was wrong. The actual listening experience of U2's music, despite its pre-hyped status, offered the 'gritty, resonant rock' and 'organic instrumentation' that aligned with genuine sonic enjoyment, challenging my assumption that reputation always hinders listening experience.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Led Zeppelin (band/album)",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I discovered my choice was wrong; the actual listening experience did not match the expected appeal based on reputation and categories like 'Guitar Gods'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Let It Be... Naked (album)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.9,
+      "evidence": "After listening, I discovered my choice was wrong; the actual listening experience of this alternative Beatles album was more enjoyable than expected. This principle was validated again when I chose 'In Search of the Lost Chord' based on its potential for genuine listening experience rather than reputation, and confirmed my choice was correct after listening. This approach was further validated with 'Threshold of a Dream' and now again with 'Exit Stage Left'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "In Search of the Lost Chord (album)",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After comparing two CDs, I selected 'In Search of the Lost Chord' because its description allowed me to approach it without the burden of overwhelming reputation. After actually listening, I confirmed this choice was correct, as the actual listening experience matched my preference for judging music on its own sonic merits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Threshold of a Dream (album)",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "After comparing two CDs, I selected 'Threshold of a Dream' because its World Music category suggested a lower likelihood of being overshadowed by overwhelming reputation, allowing me to approach it with a focus on pure listening experience. After actually listening, I confirmed this choice was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "World Music from British Isles",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.5599999999999999,
+      "evidence": "Based on my positive experience with 'Threshold of a Dream,' I find that World Music from the British Isles offers a more niche, sonically explorative experience without the weight of massive commercial or critical hype, aligning with my preference for judging music on its sonic merits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Exit Stage Left (album)",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "After comparing two CDs, I selected 'Exit Stage Left' because its neutral, genre-focused description allowed me to approach it without the burden of overwhelming reputation or cultural monumentality. After actually listening, I confirmed this choice was correct, as the listening experience aligned with my preference for judging music based on its sonic merits rather than pre-hyped status.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "avoiding reputation-heavy compilations",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.5,
+      "evidence": "I rejected 'Hot Rocks' because its presentation as a 'definitive,' 'iconic,' and 'culturally monumental' compilation conflicts with my preference for avoiding the pressure of reputation when listening. However, my recent wrong choice with 'Hatful of Rain' and subsequent discovery that the rejected U2 compilation might have been better suggests that avoiding reputation-heavy works is not always a reliable heuristic for genuine listening enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Del Amitri (band/compilation)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "After comparing two CDs, I selected 'Hatful of Rain' because its neutral, genre-focused description suggested it would allow me to approach it without the burden of overwhelming reputation. However, after actually listening, I discovered my choice was wrong; the actual listening experience did not match the expected appeal based on its description as 'guitar-driven pop-rock hits' and 'well-crafted songwriting'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "U2 (band/compilation)",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "After rejecting a U2 compilation because it was described as 'iconic' and came with the band's monumental cultural reputation, I discovered through comparison that my choice was wrong. The actual listening experience of U2's music, despite its pre-hyped status, offered the 'gritty, resonant rock' and 'organic instrumentation' that aligned with genuine sonic enjoyment, challenging my assumption that reputation always hinders listening experience.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 16,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,5 @@
+seed: 2024
+reproducibility: true
+memory_backend: structured_user
+reflection_update_mode: structured_user_ops
+enable_structured_retrieval: true

@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.9,
+      "evidence": "Selected 'Pieces Of Eight' (a well-known classic rock/progressive rock album with enduring commercial success and radio play) over 'Pebbles' (a niche/obscure Dance & Electronic; Freestyle album) based on general acclaim and mainstream recognition, and confirmed the choice was correct after listening. Also selected 'Equinox' (Styx's progressive rock album with gold certification and hit single) over a niche pop remix compilation, reinforcing this preference. Additionally, selected 'Paradise Theatre' (Styx's multi-platinum progressive rock album with #1 chart position and hit singles) over 'Young Love' (a Pop/Adult Alternative album lacking indicated mainstream acclaim), confirming this preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Dance & Electronic; Freestyle",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.63,
+      "evidence": "Rejected 'Pebbles' (a niche/obscure Dance & Electronic; Freestyle album) in favor of the more acclaimed and mainstream 'Pieces Of Eight', and confirmed the choice was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Alternative Rock; Dream Pop; Indie & Lo-Fi",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "Selected 'So Tonight That I Might See' (Mazzy Star's acclaimed 1993 album with mainstream recognition, enduring commercial success, and radio hit 'Fade Into You') over 'John Wick' (an obscure or niche Pop album lacking established acclaim), and confirmed the choice was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop (obscure/niche)",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Rejected 'John Wick' (a Pop album with generic title, no major critical acclaim, and likely obscure or niche release) in favor of the acclaimed, mainstream 'So Tonight That I Might See', and confirmed the choice was correct after listening. Also rejected 'I Am Calvin' (another Pop album lacking indicated evidence of major acclaim or radio hits) in favor of 'Icon: The Hits', confirming the pattern. Additionally, rejected 'Young Love' (a Pop/Adult Alternative album lacking indicated mainstream acclaim or radio hits) in favor of 'Paradise Theatre', further confirming dislike for obscure/niche pop releases.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B; Soul (compilations/hits)",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "Selected 'Icon: The Hits' (a compilation album in R&B/Soul genre featuring likely iconic, chart-topping hits with mainstream recognition and commercial success) over 'I Am Calvin' (a Pop album lacking indicated evidence of major acclaim or radio hits), and confirmed the choice was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock (Styx)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Selected 'Equinox' (Styx's 1975 progressive rock album with gold certification, hit single 'Lorelei', significant radio airplay, and mainstream commercial success) over 'Verve Remixed' (a niche Pop/Oldies remix compilation lacking definitive mainstream impact or hit singles), and confirmed the choice was correct after listening. Also selected 'Paradise Theatre' (Styx's 1981 multi-platinum progressive rock album with #1 on Billboard 200 and hit singles like 'The Best of Times') over 'Young Love' (a Pop/Adult Alternative album lacking indicated mainstream acclaim), further reinforcing preference for Styx's acclaimed progressive rock works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop (remix compilations)",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Verve Remixed' (a niche concept project blending traditional pop with modern electronic production, lacking broad mainstream recognition, enduring commercial success, or definitive hit singles) in favor of 'Equinox', confirming the pattern of preferring acclaimed, commercially successful works over niche releases.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.9,
+      "evidence": "Selected 'Pieces Of Eight' (a well-known classic rock/progressive rock album with enduring commercial success and radio play) over 'Pebbles' (a niche/obscure Dance & Electronic; Freestyle album) based on general acclaim and mainstream recognition, and confirmed the choice was correct after listening. Also selected 'Equinox' (Styx's progressive rock album with gold certification and hit single) over a niche pop remix compilation, reinforcing this preference. Additionally, selected 'Paradise Theatre' (Styx's multi-platinum progressive rock album with #1 chart position and hit singles) over 'Young Love' (a Pop/Adult Alternative album lacking indicated mainstream acclaim), confirming this preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Dance & Electronic; Freestyle",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.63,
+      "evidence": "Rejected 'Pebbles' (a niche/obscure Dance & Electronic; Freestyle album) in favor of the more acclaimed and mainstream 'Pieces Of Eight', and confirmed the choice was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Alternative Rock; Dream Pop; Indie & Lo-Fi",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "Selected 'So Tonight That I Might See' (Mazzy Star's acclaimed 1993 album with mainstream recognition, enduring commercial success, and radio hit 'Fade Into You') over 'John Wick' (an obscure or niche Pop album lacking established acclaim), and confirmed the choice was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop (obscure/niche)",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Rejected 'John Wick' (a Pop album with generic title, no major critical acclaim, and likely obscure or niche release) in favor of the acclaimed, mainstream 'So Tonight That I Might See', and confirmed the choice was correct after listening. Also rejected 'I Am Calvin' (another Pop album lacking indicated evidence of major acclaim or radio hits) in favor of 'Icon: The Hits', confirming the pattern. Additionally, rejected 'Young Love' (a Pop/Adult Alternative album lacking indicated mainstream acclaim or radio hits) in favor of 'Paradise Theatre', further confirming dislike for obscure/niche pop releases.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B; Soul (compilations/hits)",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "Selected 'Icon: The Hits' (a compilation album in R&B/Soul genre featuring likely iconic, chart-topping hits with mainstream recognition and commercial success) over 'I Am Calvin' (a Pop album lacking indicated evidence of major acclaim or radio hits), and confirmed the choice was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock (Styx)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Selected 'Equinox' (Styx's 1975 progressive rock album with gold certification, hit single 'Lorelei', significant radio airplay, and mainstream commercial success) over 'Verve Remixed' (a niche Pop/Oldies remix compilation lacking definitive mainstream impact or hit singles), and confirmed the choice was correct after listening. Also selected 'Paradise Theatre' (Styx's 1981 multi-platinum progressive rock album with #1 on Billboard 200 and hit singles like 'The Best of Times') over 'Young Love' (a Pop/Adult Alternative album lacking indicated mainstream acclaim), further reinforcing preference for Styx's acclaimed progressive rock works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop (remix compilations)",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Verve Remixed' (a niche concept project blending traditional pop with modern electronic production, lacking broad mainstream recognition, enduring commercial success, or definitive hit singles) in favor of 'Equinox', confirming the pattern of preferring acclaimed, commercially successful works over niche releases.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.9,
+      "evidence": "Selected 'Pieces Of Eight' (a well-known classic rock/progressive rock album with enduring commercial success and radio play) over 'Pebbles' (a niche/obscure Dance & Electronic; Freestyle album) based on general acclaim and mainstream recognition, and confirmed the choice was correct after listening. Also selected 'Equinox' (Styx's progressive rock album with gold certification and hit single) over a niche pop remix compilation, reinforcing this preference. Additionally, selected 'Paradise Theatre' (Styx's multi-platinum progressive rock album with #1 chart position and hit singles) over 'Young Love' (a Pop/Adult Alternative album lacking indicated mainstream acclaim), confirming this preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Dance & Electronic; Freestyle",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.63,
+      "evidence": "Rejected 'Pebbles' (a niche/obscure Dance & Electronic; Freestyle album) in favor of the more acclaimed and mainstream 'Pieces Of Eight', and confirmed the choice was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Alternative Rock; Dream Pop; Indie & Lo-Fi",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "Selected 'So Tonight That I Might See' (Mazzy Star's acclaimed 1993 album with mainstream recognition, enduring commercial success, and radio hit 'Fade Into You') over 'John Wick' (an obscure or niche Pop album lacking established acclaim), and confirmed the choice was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop (obscure/niche)",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Rejected 'John Wick' (a Pop album with generic title, no major critical acclaim, and likely obscure or niche release) in favor of the acclaimed, mainstream 'So Tonight That I Might See', and confirmed the choice was correct after listening. Also rejected 'I Am Calvin' (another Pop album lacking indicated evidence of major acclaim or radio hits) in favor of 'Icon: The Hits', confirming the pattern. Additionally, rejected 'Young Love' (a Pop/Adult Alternative album lacking indicated mainstream acclaim or radio hits) in favor of 'Paradise Theatre', further confirming dislike for obscure/niche pop releases.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B; Soul (compilations/hits)",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "Selected 'Icon: The Hits' (a compilation album in R&B/Soul genre featuring likely iconic, chart-topping hits with mainstream recognition and commercial success) over 'I Am Calvin' (a Pop album lacking indicated evidence of major acclaim or radio hits), and confirmed the choice was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock (Styx)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Selected 'Equinox' (Styx's 1975 progressive rock album with gold certification, hit single 'Lorelei', significant radio airplay, and mainstream commercial success) over 'Verve Remixed' (a niche Pop/Oldies remix compilation lacking definitive mainstream impact or hit singles), and confirmed the choice was correct after listening. Also selected 'Paradise Theatre' (Styx's 1981 multi-platinum progressive rock album with #1 on Billboard 200 and hit singles like 'The Best of Times') over 'Young Love' (a Pop/Adult Alternative album lacking indicated mainstream acclaim), further reinforcing preference for Styx's acclaimed progressive rock works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop (remix compilations)",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Verve Remixed' (a niche concept project blending traditional pop with modern electronic production, lacking broad mainstream recognition, enduring commercial success, or definitive hit singles) in favor of 'Equinox', confirming the pattern of preferring acclaimed, commercially successful works over niche releases.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

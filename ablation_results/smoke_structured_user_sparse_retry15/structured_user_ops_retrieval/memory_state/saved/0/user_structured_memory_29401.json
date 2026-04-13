@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classical; Chamber Music",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Rudolf Serkin Plays Schubert' was wrong, indicating a dislike for this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Alternative",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.16000000000000003,
+      "evidence": "After listening, I discovered my choice of 'Mariah Carey - Greatest Hits' over 'Paranoid' was wrong, indicating my preference for Pop/Adult Contemporary over Classic Rock is weaker than previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Blues; Regional Blues; Texas Blues",
+      "attitude": "like",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered my choice was wrong, implying I actually enjoy 'The Essential Stevie Ray Vaughan and Double Trouble' more than 'Magik 6-Live In Amsterdam', and this preference for compilations over studio albums was reinforced by disliking 'Monsters Of Rock'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Dance & Electronic; Electronica",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered my choice was wrong, indicating I do not enjoy 'Magik 6-Live In Amsterdam' as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR); Studio Albums",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered my choice of 'Monsters Of Rock' was wrong, indicating I do not enjoy landmark studio albums in Classic Rock/AOR as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Compilation Albums; Greatest Hits",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Mariah Carey - Greatest Hits' over 'Paranoid' was wrong, indicating I may not enjoy compilation/greatest hits albums as much as previously thought, despite earlier preferences. This was confirmed when I correctly chose 'El Camino' over 'Sounds of Summer' (a greatest-hits compilation).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Rock; Garage Rock Revival; Studio Albums",
+      "attitude": "like",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "After listening, I confirmed my choice of 'El Camino' over 'Sounds of Summer' was correct. I enjoyed its polished, radio-friendly blend of blues-rock riffs and pop hooks, and its energetic, accessible rock style.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classical; Chamber Music",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Rudolf Serkin Plays Schubert' was wrong, indicating a dislike for this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Alternative",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.16000000000000003,
+      "evidence": "After listening, I discovered my choice of 'Mariah Carey - Greatest Hits' over 'Paranoid' was wrong, indicating my preference for Pop/Adult Contemporary over Classic Rock is weaker than previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Blues; Regional Blues; Texas Blues",
+      "attitude": "like",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered my choice was wrong, implying I actually enjoy 'The Essential Stevie Ray Vaughan and Double Trouble' more than 'Magik 6-Live In Amsterdam', and this preference for compilations over studio albums was reinforced by disliking 'Monsters Of Rock'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Dance & Electronic; Electronica",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered my choice was wrong, indicating I do not enjoy 'Magik 6-Live In Amsterdam' as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR); Studio Albums",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered my choice of 'Monsters Of Rock' was wrong, indicating I do not enjoy landmark studio albums in Classic Rock/AOR as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Compilation Albums; Greatest Hits",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Mariah Carey - Greatest Hits' over 'Paranoid' was wrong, indicating I may not enjoy compilation/greatest hits albums as much as previously thought, despite earlier preferences. This was confirmed when I correctly chose 'El Camino' over 'Sounds of Summer' (a greatest-hits compilation).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Rock; Garage Rock Revival; Studio Albums",
+      "attitude": "like",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "After listening, I confirmed my choice of 'El Camino' over 'Sounds of Summer' was correct. I enjoyed its polished, radio-friendly blend of blues-rock riffs and pop hooks, and its energetic, accessible rock style.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classical; Chamber Music",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Rudolf Serkin Plays Schubert' was wrong, indicating a dislike for this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Alternative",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.16000000000000003,
+      "evidence": "After listening, I discovered my choice of 'Mariah Carey - Greatest Hits' over 'Paranoid' was wrong, indicating my preference for Pop/Adult Contemporary over Classic Rock is weaker than previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Blues; Regional Blues; Texas Blues",
+      "attitude": "like",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered my choice was wrong, implying I actually enjoy 'The Essential Stevie Ray Vaughan and Double Trouble' more than 'Magik 6-Live In Amsterdam', and this preference for compilations over studio albums was reinforced by disliking 'Monsters Of Rock'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Dance & Electronic; Electronica",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered my choice was wrong, indicating I do not enjoy 'Magik 6-Live In Amsterdam' as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR); Studio Albums",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered my choice of 'Monsters Of Rock' was wrong, indicating I do not enjoy landmark studio albums in Classic Rock/AOR as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Compilation Albums; Greatest Hits",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Mariah Carey - Greatest Hits' over 'Paranoid' was wrong, indicating I may not enjoy compilation/greatest hits albums as much as previously thought, despite earlier preferences. This was confirmed when I correctly chose 'El Camino' over 'Sounds of Summer' (a greatest-hits compilation).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Rock; Garage Rock Revival; Studio Albums",
+      "attitude": "like",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "After listening, I confirmed my choice of 'El Camino' over 'Sounds of Summer' was correct. I enjoyed its polished, radio-friendly blend of blues-rock riffs and pop hooks, and its energetic, accessible rock style.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

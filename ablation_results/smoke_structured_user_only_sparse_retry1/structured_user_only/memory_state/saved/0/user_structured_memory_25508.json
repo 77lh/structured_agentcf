@@ -1,0 +1,119 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My recent listening has affirmed a strong appreciation for anthemic, guitar-driven rock with a live-band urgency and less-polished production clarity, where raw musical craftsmanship and cohesive songwriting create a powerful, direct impact",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has affirmed a strong appreciation for anthemic, guitar-driven rock with a live-band urgency and less-polished production clarity, where raw musical craftsmanship and cohesive songwriting create a powerful, direct impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "This newfound preference complements my longstanding attraction to progressive and progressive metal genres for their conceptual depth, exploratory nature, and polished complexity",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This newfound preference complements my longstanding attraction to progressive and progressive metal genres for their conceptual depth, exploratory nature, and polished complexity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "continue to value music with mystical themes, rich textural instrumentation flute and strings, and cohesive album-oriented journeys that offer layered, immersive experiences",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I continue to value music with mystical themes, rich textural instrumentation like flute and strings, and cohesive album-oriented journeys that offer layered, immersive experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "consistently introspective jangle-pop and folk-rock collections that prioritize lyrical focus and an authentic edge over dynamic energy, as well as any straightforward formats lacking in grand, anthemic scale or textural diversity",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I consistently dislike introspective jangle-pop and folk-rock collections that prioritize lyrical focus and an authentic edge over dynamic energy, as well as any straightforward formats lacking in grand, anthemic scale or textural diversity.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My recent listening has affirmed a strong appreciation for anthemic, guitar-driven rock with a live-band urgency and less-polished production clarity, where raw musical craftsmanship and cohesive songwriting create a powerful, direct impact",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has affirmed a strong appreciation for anthemic, guitar-driven rock with a live-band urgency and less-polished production clarity, where raw musical craftsmanship and cohesive songwriting create a powerful, direct impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "This newfound preference complements my longstanding attraction to progressive and progressive metal genres for their conceptual depth, exploratory nature, and polished complexity",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This newfound preference complements my longstanding attraction to progressive and progressive metal genres for their conceptual depth, exploratory nature, and polished complexity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "continue to value music with mystical themes, rich textural instrumentation flute and strings, and cohesive album-oriented journeys that offer layered, immersive experiences",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I continue to value music with mystical themes, rich textural instrumentation like flute and strings, and cohesive album-oriented journeys that offer layered, immersive experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "consistently introspective jangle-pop and folk-rock collections that prioritize lyrical focus and an authentic edge over dynamic energy, as well as any straightforward formats lacking in grand, anthemic scale or textural diversity",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I consistently dislike introspective jangle-pop and folk-rock collections that prioritize lyrical focus and an authentic edge over dynamic energy, as well as any straightforward formats lacking in grand, anthemic scale or textural diversity.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My recent listening has affirmed a strong appreciation for anthemic, guitar-driven rock with a live-band urgency and less-polished production clarity, where raw musical craftsmanship and cohesive songwriting create a powerful, direct impact",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has affirmed a strong appreciation for anthemic, guitar-driven rock with a live-band urgency and less-polished production clarity, where raw musical craftsmanship and cohesive songwriting create a powerful, direct impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "This newfound preference complements my longstanding attraction to progressive and progressive metal genres for their conceptual depth, exploratory nature, and polished complexity",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This newfound preference complements my longstanding attraction to progressive and progressive metal genres for their conceptual depth, exploratory nature, and polished complexity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "continue to value music with mystical themes, rich textural instrumentation flute and strings, and cohesive album-oriented journeys that offer layered, immersive experiences",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I continue to value music with mystical themes, rich textural instrumentation like flute and strings, and cohesive album-oriented journeys that offer layered, immersive experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "consistently introspective jangle-pop and folk-rock collections that prioritize lyrical focus and an authentic edge over dynamic energy, as well as any straightforward formats lacking in grand, anthemic scale or textural diversity",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I consistently dislike introspective jangle-pop and folk-rock collections that prioritize lyrical focus and an authentic edge over dynamic energy, as well as any straightforward formats lacking in grand, anthemic scale or textural diversity.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 19,
+  "last_raw_text": "My recent listening has affirmed a strong appreciation for anthemic, guitar-driven rock with a live-band urgency and less-polished production clarity, where raw musical craftsmanship and cohesive songwriting create a powerful, direct impact. This newfound preference complements my longstanding attraction to progressive and progressive metal genres for their conceptual depth, exploratory nature, and polished complexity. I continue to value music with mystical themes, rich textural instrumentation like flute and strings, and cohesive album-oriented journeys that offer layered, immersive experiences. I consistently dislike introspective jangle-pop and folk-rock collections that prioritize lyrical focus and an authentic edge over dynamic energy, as well as any straightforward formats lacking in grand, anthemic scale or textural diversity."
+}

@@ -1,0 +1,173 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) genres",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.95,
+      "evidence": "Selected 'Together Through Life' (Classic Rock/AOR) over 'Valotte' (Pop) because Classic Rock/AOR aligns with album-oriented listening and cohesive artistic expression valued in CD collecting. Confirmed by selecting 'Modern Times' (Classic Rock/AOR) over 'Falling Into You' (Pop/Adult Contemporary) for its cohesive blend of blues, rock, and folk with consistent mood and narrative maturity. Further confirmed by selecting 'Fork In The Road' (Classic Rock/AOR) over 'Return to Forever' (Pop) because Classic Rock/AOR provides reliable album-oriented listening and cohesive artistic expression, even when pop albums promise thematic depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop genre for mainstream, single-oriented albums",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.9,
+      "evidence": "Rejected 'Valotte' (Pop) as potentially less suited for deep, immersive CD experience due to possible single-oriented nature over album-length artistic cohesion. Confirmed by rejecting 'Falling Into You' (Pop/Adult Contemporary) for its hit-driven structure and lack of tightly woven thematic arc compared to album-centric Classic Rock/AOR works. Further confirmed by rejecting 'Return to Forever' (Pop) despite its promise of thematic depth and immersive experience, due to skepticism toward pop genre's ability to deliver consistent narrative maturity and album-centric craftsmanship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Progressive Rock genre for conceptual depth and album-length narrative cohesion",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "Selected 'Snakes and Arrows' (Progressive Rock) over 'Streetlights' (Classic Rock/AOR) because Progressive Rock promises deeper artistic cohesion, immersive experience, and complete album journeys with thematic development.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Bob Dylan's late-career Classic Rock/AOR albums",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.7200000000000001,
+      "evidence": "Selected 'Modern Times' (Classic Rock/AOR) over 'Falling Into You' (Pop/Adult Contemporary) because Dylan's album demonstrates lyrical depth, cohesive blend of blues/rock/folk, and album-centric craftsmanship that rewards immersive, start-to-finish listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock compilations with cohesive thematic curation",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "Selected 'Guitar Gods' compilation (Rock) over 'Grinderman 2' (Pop) because the compilation's focused curation around guitar virtuosity creates a unified, immersive listening experience with consistent artistic principle, aligning with album-centric values despite being a compilation.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) genres",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.95,
+      "evidence": "Selected 'Together Through Life' (Classic Rock/AOR) over 'Valotte' (Pop) because Classic Rock/AOR aligns with album-oriented listening and cohesive artistic expression valued in CD collecting. Confirmed by selecting 'Modern Times' (Classic Rock/AOR) over 'Falling Into You' (Pop/Adult Contemporary) for its cohesive blend of blues, rock, and folk with consistent mood and narrative maturity. Further confirmed by selecting 'Fork In The Road' (Classic Rock/AOR) over 'Return to Forever' (Pop) because Classic Rock/AOR provides reliable album-oriented listening and cohesive artistic expression, even when pop albums promise thematic depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop genre for mainstream, single-oriented albums",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.9,
+      "evidence": "Rejected 'Valotte' (Pop) as potentially less suited for deep, immersive CD experience due to possible single-oriented nature over album-length artistic cohesion. Confirmed by rejecting 'Falling Into You' (Pop/Adult Contemporary) for its hit-driven structure and lack of tightly woven thematic arc compared to album-centric Classic Rock/AOR works. Further confirmed by rejecting 'Return to Forever' (Pop) despite its promise of thematic depth and immersive experience, due to skepticism toward pop genre's ability to deliver consistent narrative maturity and album-centric craftsmanship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Progressive Rock genre for conceptual depth and album-length narrative cohesion",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "Selected 'Snakes and Arrows' (Progressive Rock) over 'Streetlights' (Classic Rock/AOR) because Progressive Rock promises deeper artistic cohesion, immersive experience, and complete album journeys with thematic development.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Bob Dylan's late-career Classic Rock/AOR albums",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.7200000000000001,
+      "evidence": "Selected 'Modern Times' (Classic Rock/AOR) over 'Falling Into You' (Pop/Adult Contemporary) because Dylan's album demonstrates lyrical depth, cohesive blend of blues/rock/folk, and album-centric craftsmanship that rewards immersive, start-to-finish listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock compilations with cohesive thematic curation",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "Selected 'Guitar Gods' compilation (Rock) over 'Grinderman 2' (Pop) because the compilation's focused curation around guitar virtuosity creates a unified, immersive listening experience with consistent artistic principle, aligning with album-centric values despite being a compilation.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) genres",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.95,
+      "evidence": "Selected 'Together Through Life' (Classic Rock/AOR) over 'Valotte' (Pop) because Classic Rock/AOR aligns with album-oriented listening and cohesive artistic expression valued in CD collecting. Confirmed by selecting 'Modern Times' (Classic Rock/AOR) over 'Falling Into You' (Pop/Adult Contemporary) for its cohesive blend of blues, rock, and folk with consistent mood and narrative maturity. Further confirmed by selecting 'Fork In The Road' (Classic Rock/AOR) over 'Return to Forever' (Pop) because Classic Rock/AOR provides reliable album-oriented listening and cohesive artistic expression, even when pop albums promise thematic depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop genre for mainstream, single-oriented albums",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.9,
+      "evidence": "Rejected 'Valotte' (Pop) as potentially less suited for deep, immersive CD experience due to possible single-oriented nature over album-length artistic cohesion. Confirmed by rejecting 'Falling Into You' (Pop/Adult Contemporary) for its hit-driven structure and lack of tightly woven thematic arc compared to album-centric Classic Rock/AOR works. Further confirmed by rejecting 'Return to Forever' (Pop) despite its promise of thematic depth and immersive experience, due to skepticism toward pop genre's ability to deliver consistent narrative maturity and album-centric craftsmanship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Progressive Rock genre for conceptual depth and album-length narrative cohesion",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "Selected 'Snakes and Arrows' (Progressive Rock) over 'Streetlights' (Classic Rock/AOR) because Progressive Rock promises deeper artistic cohesion, immersive experience, and complete album journeys with thematic development.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Bob Dylan's late-career Classic Rock/AOR albums",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.7200000000000001,
+      "evidence": "Selected 'Modern Times' (Classic Rock/AOR) over 'Falling Into You' (Pop/Adult Contemporary) because Dylan's album demonstrates lyrical depth, cohesive blend of blues/rock/folk, and album-centric craftsmanship that rewards immersive, start-to-finish listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock compilations with cohesive thematic curation",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "Selected 'Guitar Gods' compilation (Rock) over 'Grinderman 2' (Pop) because the compilation's focused curation around guitar virtuosity creates a unified, immersive listening experience with consistent artistic principle, aligning with album-centric values despite being a compilation.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 11,
+  "memory_id_counter": 6,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

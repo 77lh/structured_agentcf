@@ -1,0 +1,173 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "My newest appreciation is for melodic, well-crafted Pop and Adult Alternative music that emphasizes emotional directness, polished songcraft, and contemporary production, as confirmed by my enjoyment of 'Young '",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My newest appreciation is for melodic, well-crafted Pop and Adult Alternative music that emphasizes emotional directness, polished songcraft, and contemporary production, as confirmed by my enjoyment of 'Young Love'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "This complements my established preference for minimalist pop with an abstract or digitally-native presentation",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my established preference for minimalist pop with an abstract or digitally-native presentation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "also retain my enjoyment of dynamic modern rock and metal with conceptual depth",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also retain my enjoyment of dynamic modern rock and metal with conceptual depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "distinctly music centered on raw energy and gritty aesthetics, whether in Blues Rock or Hip-Hop, finding such unrefined power at odds with polished songcraft",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I distinctly dislike music centered on raw energy and gritty aesthetics, whether in Blues Rock or Hip-Hop, finding such unrefined power at odds with polished songcraft.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "continue to 1980s-style hard rock, anthemic heavy metal for its dated production, and simplistic oldies compilations",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I continue to dislike 1980s-style hard rock, anthemic heavy metal for its dated production, and simplistic oldies compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m25",
+      "entity_or_aspect": "Generic music lacking a clear, compelling identity remains unappealing",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Generic music lacking a clear, compelling identity remains unappealing.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "My newest appreciation is for melodic, well-crafted Pop and Adult Alternative music that emphasizes emotional directness, polished songcraft, and contemporary production, as confirmed by my enjoyment of 'Young '",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My newest appreciation is for melodic, well-crafted Pop and Adult Alternative music that emphasizes emotional directness, polished songcraft, and contemporary production, as confirmed by my enjoyment of 'Young Love'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "This complements my established preference for minimalist pop with an abstract or digitally-native presentation",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my established preference for minimalist pop with an abstract or digitally-native presentation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "also retain my enjoyment of dynamic modern rock and metal with conceptual depth",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also retain my enjoyment of dynamic modern rock and metal with conceptual depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "distinctly music centered on raw energy and gritty aesthetics, whether in Blues Rock or Hip-Hop, finding such unrefined power at odds with polished songcraft",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I distinctly dislike music centered on raw energy and gritty aesthetics, whether in Blues Rock or Hip-Hop, finding such unrefined power at odds with polished songcraft.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "continue to 1980s-style hard rock, anthemic heavy metal for its dated production, and simplistic oldies compilations",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I continue to dislike 1980s-style hard rock, anthemic heavy metal for its dated production, and simplistic oldies compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m25",
+      "entity_or_aspect": "Generic music lacking a clear, compelling identity remains unappealing",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Generic music lacking a clear, compelling identity remains unappealing.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "My newest appreciation is for melodic, well-crafted Pop and Adult Alternative music that emphasizes emotional directness, polished songcraft, and contemporary production, as confirmed by my enjoyment of 'Young '",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My newest appreciation is for melodic, well-crafted Pop and Adult Alternative music that emphasizes emotional directness, polished songcraft, and contemporary production, as confirmed by my enjoyment of 'Young Love'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "This complements my established preference for minimalist pop with an abstract or digitally-native presentation",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my established preference for minimalist pop with an abstract or digitally-native presentation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "also retain my enjoyment of dynamic modern rock and metal with conceptual depth",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also retain my enjoyment of dynamic modern rock and metal with conceptual depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "distinctly music centered on raw energy and gritty aesthetics, whether in Blues Rock or Hip-Hop, finding such unrefined power at odds with polished songcraft",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I distinctly dislike music centered on raw energy and gritty aesthetics, whether in Blues Rock or Hip-Hop, finding such unrefined power at odds with polished songcraft.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "continue to 1980s-style hard rock, anthemic heavy metal for its dated production, and simplistic oldies compilations",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I continue to dislike 1980s-style hard rock, anthemic heavy metal for its dated production, and simplistic oldies compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m25",
+      "entity_or_aspect": "Generic music lacking a clear, compelling identity remains unappealing",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Generic music lacking a clear, compelling identity remains unappealing.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 25,
+  "last_raw_text": "My newest appreciation is for melodic, well-crafted Pop and Adult Alternative music that emphasizes emotional directness, polished songcraft, and contemporary production, as confirmed by my enjoyment of 'Young Love'. This complements my established preference for minimalist pop with an abstract or digitally-native presentation. I also retain my enjoyment of dynamic modern rock and metal with conceptual depth. I distinctly dislike music centered on raw energy and gritty aesthetics, whether in Blues Rock or Hip-Hop, finding such unrefined power at odds with polished songcraft. I continue to dislike 1980s-style hard rock, anthemic heavy metal for its dated production, and simplistic oldies compilations. Generic music lacking a clear, compelling identity remains unappealing."
+}

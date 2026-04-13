@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Hope & Glory' (Classic Rock/AOR) and a Metal/Pop Metal CD, I discovered my initial choice was wrong, indicating I do not prefer Classic Rock/AOR as much as I expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal and Pop Metal",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening to both CDs, I found my initial rejection of the Metal/Pop Metal CD was incorrect, suggesting I actually prefer Metal/Pop Metal over Classic Rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Alternative Rock; Post-Punk; and related guitar-driven modern rock genres",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "After comparing 'Rattle & Hum' and 'The Best Of 1980-1990', I selected the compilation for its genre representation; further confirmed by choosing Pearl Jam's 'No Code' (Alternative Rock) over Vangelis' 'Albedo 0.39' (Progressive Electronic), and by selecting Pearl Jam's 'Rearviewmirror: Greatest Hits 1991-2003' over 'Ultimate Santana', reinforcing my consistent preference for Alternative Rock and related guitar-driven styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "U2's 'The Best Of 1980-1990' compilation",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.8,
+      "evidence": "Chose this over 'Rattle & Hum' because it offers a more definitive and cohesive collection of U2's iconic 1980s sound, which better represents the Alternative Rock/Post-Punk category shared by both albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Alternative Rock (specifically Pearl Jam's 'No Code')",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "After comparing 'Albedo 0.39' (Rock; Progressive; Electronic) and 'No Code' (Alternative Rock), I selected and confirmed 'No Code' because its genre directly matches my documented preference for Alternative Rock/Post-Punk; this preference was further validated by choosing Pearl Jam's 'Rearviewmirror: Greatest Hits 1991-2003' compilation over a genre-blending album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Progressive; Electronic (specifically Vangelis' 'Albedo 0.39')",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After comparing 'Albedo 0.39' and 'No Code', I rejected 'Albedo 0.39' because its progressive electronic style does not align with my stated preferences for Alternative Rock/Post-Punk or Metal/Pop Metal, confirming I do not favor experimental or synth-based rock over guitar-driven alternative rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pearl Jam's 'Rearviewmirror: Greatest Hits 1991-2003' compilation",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "After comparing 'Ultimate Santana' and 'Rearviewmirror: Greatest Hits 1991-2003', I selected and confirmed Pearl Jam's compilation because it directly corresponds to my stated genre preference (Alternative Rock), my preference for cohesive era-defining compilations, and my dislike for experimental genre-blending.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "cohesive, era-specific greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.8,
+      "evidence": "My choice of 'Rearviewmirror: Greatest Hits 1991-2003' over 'Ultimate Santana' reinforces my documented preference for precisely curated compilations from defined eras that offer cohesive listening experiences, as previously shown with U2's 'The Best Of 1980-1990'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "experimental, genre-blending albums that mix traditional styles",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "I rejected 'Ultimate Santana' because its core feature\u2014genre-blending diversity across Blues, Rock, Latin, and World music\u2014is antithetical to my established taste for focused, modern, guitar-centric rock, similar to my rejection of Vangelis' experimental electronic style.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Hope & Glory' (Classic Rock/AOR) and a Metal/Pop Metal CD, I discovered my initial choice was wrong, indicating I do not prefer Classic Rock/AOR as much as I expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal and Pop Metal",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening to both CDs, I found my initial rejection of the Metal/Pop Metal CD was incorrect, suggesting I actually prefer Metal/Pop Metal over Classic Rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Alternative Rock; Post-Punk; and related guitar-driven modern rock genres",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "After comparing 'Rattle & Hum' and 'The Best Of 1980-1990', I selected the compilation for its genre representation; further confirmed by choosing Pearl Jam's 'No Code' (Alternative Rock) over Vangelis' 'Albedo 0.39' (Progressive Electronic), and by selecting Pearl Jam's 'Rearviewmirror: Greatest Hits 1991-2003' over 'Ultimate Santana', reinforcing my consistent preference for Alternative Rock and related guitar-driven styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "U2's 'The Best Of 1980-1990' compilation",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.8,
+      "evidence": "Chose this over 'Rattle & Hum' because it offers a more definitive and cohesive collection of U2's iconic 1980s sound, which better represents the Alternative Rock/Post-Punk category shared by both albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Alternative Rock (specifically Pearl Jam's 'No Code')",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "After comparing 'Albedo 0.39' (Rock; Progressive; Electronic) and 'No Code' (Alternative Rock), I selected and confirmed 'No Code' because its genre directly matches my documented preference for Alternative Rock/Post-Punk; this preference was further validated by choosing Pearl Jam's 'Rearviewmirror: Greatest Hits 1991-2003' compilation over a genre-blending album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Progressive; Electronic (specifically Vangelis' 'Albedo 0.39')",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After comparing 'Albedo 0.39' and 'No Code', I rejected 'Albedo 0.39' because its progressive electronic style does not align with my stated preferences for Alternative Rock/Post-Punk or Metal/Pop Metal, confirming I do not favor experimental or synth-based rock over guitar-driven alternative rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pearl Jam's 'Rearviewmirror: Greatest Hits 1991-2003' compilation",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "After comparing 'Ultimate Santana' and 'Rearviewmirror: Greatest Hits 1991-2003', I selected and confirmed Pearl Jam's compilation because it directly corresponds to my stated genre preference (Alternative Rock), my preference for cohesive era-defining compilations, and my dislike for experimental genre-blending.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "cohesive, era-specific greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.8,
+      "evidence": "My choice of 'Rearviewmirror: Greatest Hits 1991-2003' over 'Ultimate Santana' reinforces my documented preference for precisely curated compilations from defined eras that offer cohesive listening experiences, as previously shown with U2's 'The Best Of 1980-1990'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "experimental, genre-blending albums that mix traditional styles",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "I rejected 'Ultimate Santana' because its core feature\u2014genre-blending diversity across Blues, Rock, Latin, and World music\u2014is antithetical to my established taste for focused, modern, guitar-centric rock, similar to my rejection of Vangelis' experimental electronic style.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Hope & Glory' (Classic Rock/AOR) and a Metal/Pop Metal CD, I discovered my initial choice was wrong, indicating I do not prefer Classic Rock/AOR as much as I expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal and Pop Metal",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening to both CDs, I found my initial rejection of the Metal/Pop Metal CD was incorrect, suggesting I actually prefer Metal/Pop Metal over Classic Rock/AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Alternative Rock; Post-Punk; and related guitar-driven modern rock genres",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "After comparing 'Rattle & Hum' and 'The Best Of 1980-1990', I selected the compilation for its genre representation; further confirmed by choosing Pearl Jam's 'No Code' (Alternative Rock) over Vangelis' 'Albedo 0.39' (Progressive Electronic), and by selecting Pearl Jam's 'Rearviewmirror: Greatest Hits 1991-2003' over 'Ultimate Santana', reinforcing my consistent preference for Alternative Rock and related guitar-driven styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "U2's 'The Best Of 1980-1990' compilation",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.8,
+      "evidence": "Chose this over 'Rattle & Hum' because it offers a more definitive and cohesive collection of U2's iconic 1980s sound, which better represents the Alternative Rock/Post-Punk category shared by both albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Alternative Rock (specifically Pearl Jam's 'No Code')",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "After comparing 'Albedo 0.39' (Rock; Progressive; Electronic) and 'No Code' (Alternative Rock), I selected and confirmed 'No Code' because its genre directly matches my documented preference for Alternative Rock/Post-Punk; this preference was further validated by choosing Pearl Jam's 'Rearviewmirror: Greatest Hits 1991-2003' compilation over a genre-blending album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Progressive; Electronic (specifically Vangelis' 'Albedo 0.39')",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After comparing 'Albedo 0.39' and 'No Code', I rejected 'Albedo 0.39' because its progressive electronic style does not align with my stated preferences for Alternative Rock/Post-Punk or Metal/Pop Metal, confirming I do not favor experimental or synth-based rock over guitar-driven alternative rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pearl Jam's 'Rearviewmirror: Greatest Hits 1991-2003' compilation",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "After comparing 'Ultimate Santana' and 'Rearviewmirror: Greatest Hits 1991-2003', I selected and confirmed Pearl Jam's compilation because it directly corresponds to my stated genre preference (Alternative Rock), my preference for cohesive era-defining compilations, and my dislike for experimental genre-blending.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "cohesive, era-specific greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.8,
+      "evidence": "My choice of 'Rearviewmirror: Greatest Hits 1991-2003' over 'Ultimate Santana' reinforces my documented preference for precisely curated compilations from defined eras that offer cohesive listening experiences, as previously shown with U2's 'The Best Of 1980-1990'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "experimental, genre-blending albums that mix traditional styles",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "I rejected 'Ultimate Santana' because its core feature\u2014genre-blending diversity across Blues, Rock, Latin, and World music\u2014is antithetical to my established taste for focused, modern, guitar-centric rock, similar to my rejection of Vangelis' experimental electronic style.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 13,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

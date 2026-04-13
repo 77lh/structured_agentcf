@@ -1,0 +1,119 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My recent experience has solidified my preference for modern alternative and indie rock that masterfully blends psychedelic pop and synth-driven new wave with immediate melodic hooks, polished production, and emotionally direct songwriting",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent experience has solidified my preference for modern alternative and indie rock that masterfully blends psychedelic pop and synth-driven new wave with immediate melodic hooks, polished production, and emotionally direct songwriting.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "This complements my long-standing affinity for distinct stylistic identity in post-punk and new wave, as well as my newfound appreciation for the melodic accessibility found in polished, sentimental pop",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my long-standing affinity for distinct stylistic identity in post-punk and new wave, as well as my newfound appreciation for the melodic accessibility found in polished, sentimental pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "continue to value complex, guitar-centric foundations in rock music",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I continue to value complex, guitar-centric foundations in rock music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "However, strongly music that is rooted in a dense, blues-rock heritage and prioritizes a purely album-oriented, tradition-rooted cohesion from the 1970s hard rock and AOR canon, as find it typically lacks the immediate melodic appeal and vocal polish seek",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "However, I strongly dislike music that is rooted in a dense, blues-rock heritage and prioritizes a purely album-oriented, tradition-rooted cohesion from the 1970s hard rock and AOR canon, as I find it typically lacks the immediate melodic appeal and vocal polish I seek.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My recent experience has solidified my preference for modern alternative and indie rock that masterfully blends psychedelic pop and synth-driven new wave with immediate melodic hooks, polished production, and emotionally direct songwriting",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent experience has solidified my preference for modern alternative and indie rock that masterfully blends psychedelic pop and synth-driven new wave with immediate melodic hooks, polished production, and emotionally direct songwriting.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "This complements my long-standing affinity for distinct stylistic identity in post-punk and new wave, as well as my newfound appreciation for the melodic accessibility found in polished, sentimental pop",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my long-standing affinity for distinct stylistic identity in post-punk and new wave, as well as my newfound appreciation for the melodic accessibility found in polished, sentimental pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "continue to value complex, guitar-centric foundations in rock music",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I continue to value complex, guitar-centric foundations in rock music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "However, strongly music that is rooted in a dense, blues-rock heritage and prioritizes a purely album-oriented, tradition-rooted cohesion from the 1970s hard rock and AOR canon, as find it typically lacks the immediate melodic appeal and vocal polish seek",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "However, I strongly dislike music that is rooted in a dense, blues-rock heritage and prioritizes a purely album-oriented, tradition-rooted cohesion from the 1970s hard rock and AOR canon, as I find it typically lacks the immediate melodic appeal and vocal polish I seek.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My recent experience has solidified my preference for modern alternative and indie rock that masterfully blends psychedelic pop and synth-driven new wave with immediate melodic hooks, polished production, and emotionally direct songwriting",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent experience has solidified my preference for modern alternative and indie rock that masterfully blends psychedelic pop and synth-driven new wave with immediate melodic hooks, polished production, and emotionally direct songwriting.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "This complements my long-standing affinity for distinct stylistic identity in post-punk and new wave, as well as my newfound appreciation for the melodic accessibility found in polished, sentimental pop",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my long-standing affinity for distinct stylistic identity in post-punk and new wave, as well as my newfound appreciation for the melodic accessibility found in polished, sentimental pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "continue to value complex, guitar-centric foundations in rock music",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I continue to value complex, guitar-centric foundations in rock music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "However, strongly music that is rooted in a dense, blues-rock heritage and prioritizes a purely album-oriented, tradition-rooted cohesion from the 1970s hard rock and AOR canon, as find it typically lacks the immediate melodic appeal and vocal polish seek",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "However, I strongly dislike music that is rooted in a dense, blues-rock heritage and prioritizes a purely album-oriented, tradition-rooted cohesion from the 1970s hard rock and AOR canon, as I find it typically lacks the immediate melodic appeal and vocal polish I seek.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 19,
+  "last_raw_text": "My recent experience has solidified my preference for modern alternative and indie rock that masterfully blends psychedelic pop and synth-driven new wave with immediate melodic hooks, polished production, and emotionally direct songwriting. This complements my long-standing affinity for distinct stylistic identity in post-punk and new wave, as well as my newfound appreciation for the melodic accessibility found in polished, sentimental pop. I continue to value complex, guitar-centric foundations in rock music. However, I strongly dislike music that is rooted in a dense, blues-rock heritage and prioritizes a purely album-oriented, tradition-rooted cohesion from the 1970s hard rock and AOR canon, as I find it typically lacks the immediate melodic appeal and vocal polish I seek."
+}

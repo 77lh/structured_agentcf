@@ -1,0 +1,146 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My recent listening has revealed a newfound appreciation for the narrative and performative energy of comedy and spoken word, particularly stand-up comedy that offers a direct, character-driven experience",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has revealed a newfound appreciation for the narrative and performative energy of comedy and spoken word, particularly stand-up comedy that offers a direct, character-driven experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "This complements my long-standing enjoyment of the direct, song-focused energy of classic rock and Album-Oriented Rock, which showcases raw vocal character and tight, melodic guitar work within a concise format",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my long-standing enjoyment of the direct, song-focused energy of classic rock and Album-Oriented Rock, which showcases raw vocal character and tight, melodic guitar work within a concise format.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "also still value the ornate arrangements of Baroque Pop and the gritty, improvisational spirit of Blues Rock for their instrumental character",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also still value the ornate arrangements of Baroque Pop and the gritty, improvisational spirit of Blues Rock for their instrumental character.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "music that feels overly polished, sonically one-dimensional, or emotionally monochromatic, which now find can lack the engaging character and spontaneity seek",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I dislike music that feels overly polished, sonically one-dimensional, or emotionally monochromatic, which I now find can lack the engaging character and spontaneity I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "continue to overly complex, meandering compositions that lack immediate hooks",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I continue to dislike overly complex, meandering compositions that lack immediate hooks.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My recent listening has revealed a newfound appreciation for the narrative and performative energy of comedy and spoken word, particularly stand-up comedy that offers a direct, character-driven experience",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has revealed a newfound appreciation for the narrative and performative energy of comedy and spoken word, particularly stand-up comedy that offers a direct, character-driven experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "This complements my long-standing enjoyment of the direct, song-focused energy of classic rock and Album-Oriented Rock, which showcases raw vocal character and tight, melodic guitar work within a concise format",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my long-standing enjoyment of the direct, song-focused energy of classic rock and Album-Oriented Rock, which showcases raw vocal character and tight, melodic guitar work within a concise format.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "also still value the ornate arrangements of Baroque Pop and the gritty, improvisational spirit of Blues Rock for their instrumental character",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also still value the ornate arrangements of Baroque Pop and the gritty, improvisational spirit of Blues Rock for their instrumental character.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "music that feels overly polished, sonically one-dimensional, or emotionally monochromatic, which now find can lack the engaging character and spontaneity seek",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I dislike music that feels overly polished, sonically one-dimensional, or emotionally monochromatic, which I now find can lack the engaging character and spontaneity I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "continue to overly complex, meandering compositions that lack immediate hooks",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I continue to dislike overly complex, meandering compositions that lack immediate hooks.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My recent listening has revealed a newfound appreciation for the narrative and performative energy of comedy and spoken word, particularly stand-up comedy that offers a direct, character-driven experience",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has revealed a newfound appreciation for the narrative and performative energy of comedy and spoken word, particularly stand-up comedy that offers a direct, character-driven experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "This complements my long-standing enjoyment of the direct, song-focused energy of classic rock and Album-Oriented Rock, which showcases raw vocal character and tight, melodic guitar work within a concise format",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my long-standing enjoyment of the direct, song-focused energy of classic rock and Album-Oriented Rock, which showcases raw vocal character and tight, melodic guitar work within a concise format.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "also still value the ornate arrangements of Baroque Pop and the gritty, improvisational spirit of Blues Rock for their instrumental character",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also still value the ornate arrangements of Baroque Pop and the gritty, improvisational spirit of Blues Rock for their instrumental character.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "music that feels overly polished, sonically one-dimensional, or emotionally monochromatic, which now find can lack the engaging character and spontaneity seek",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I dislike music that feels overly polished, sonically one-dimensional, or emotionally monochromatic, which I now find can lack the engaging character and spontaneity I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "continue to overly complex, meandering compositions that lack immediate hooks",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I continue to dislike overly complex, meandering compositions that lack immediate hooks.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 20,
+  "last_raw_text": "My recent listening has revealed a newfound appreciation for the narrative and performative energy of comedy and spoken word, particularly stand-up comedy that offers a direct, character-driven experience. This complements my long-standing enjoyment of the direct, song-focused energy of classic rock and Album-Oriented Rock, which showcases raw vocal character and tight, melodic guitar work within a concise format. I also still value the ornate arrangements of Baroque Pop and the gritty, improvisational spirit of Blues Rock for their instrumental character. I dislike music that feels overly polished, sonically one-dimensional, or emotionally monochromatic, which I now find can lack the engaging character and spontaneity I seek. I continue to dislike overly complex, meandering compositions that lack immediate hooks."
+}

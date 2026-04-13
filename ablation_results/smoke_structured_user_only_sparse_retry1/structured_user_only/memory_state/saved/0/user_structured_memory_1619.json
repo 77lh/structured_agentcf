@@ -1,0 +1,146 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My recent listening has reinforced a deep appreciation for the expansive, organic soundscapes of seminal 1960s psychedelic folk, as exemplified by The Incredible String Band",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has reinforced a deep appreciation for the expansive, organic soundscapes of seminal 1960s psychedelic folk, as exemplified by The Incredible String Band.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "value their compositionally adventurous, album-length journeys marked by eclectic instrumentation, lyrical depth, and profound gravitas",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I value their compositionally adventurous, album-length journeys marked by eclectic instrumentation, lyrical depth, and profound gravitas.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "This complements my longstanding preference for live albums within Classic Rock and British Invasion that capture authentic historical moments and improvisational brilliance, as well as my high regard for the cohesive, journey-like experience of full-length classic rock and psychedelic rock albums",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my longstanding preference for live albums within Classic Rock and British Invasion that capture authentic historical moments and improvisational brilliance, as well as my high regard for the cohesive, journey-like experience of full-length classic rock and psychedelic rock albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "continue to compilation albums like 'Greatest Hits' for disrupting narrative immersion",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I continue to dislike compilation albums like 'Greatest Hits' for disrupting narrative immersion.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "also strongly music that prioritizes technical virtuosity and immediate instrumental impact at the expense of emotive depth, narrative cohesion, and organic musical exploration",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also strongly dislike music that prioritizes technical virtuosity and immediate instrumental impact at the expense of emotive depth, narrative cohesion, and organic musical exploration.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My recent listening has reinforced a deep appreciation for the expansive, organic soundscapes of seminal 1960s psychedelic folk, as exemplified by The Incredible String Band",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has reinforced a deep appreciation for the expansive, organic soundscapes of seminal 1960s psychedelic folk, as exemplified by The Incredible String Band.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "value their compositionally adventurous, album-length journeys marked by eclectic instrumentation, lyrical depth, and profound gravitas",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I value their compositionally adventurous, album-length journeys marked by eclectic instrumentation, lyrical depth, and profound gravitas.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "This complements my longstanding preference for live albums within Classic Rock and British Invasion that capture authentic historical moments and improvisational brilliance, as well as my high regard for the cohesive, journey-like experience of full-length classic rock and psychedelic rock albums",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my longstanding preference for live albums within Classic Rock and British Invasion that capture authentic historical moments and improvisational brilliance, as well as my high regard for the cohesive, journey-like experience of full-length classic rock and psychedelic rock albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "continue to compilation albums like 'Greatest Hits' for disrupting narrative immersion",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I continue to dislike compilation albums like 'Greatest Hits' for disrupting narrative immersion.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "also strongly music that prioritizes technical virtuosity and immediate instrumental impact at the expense of emotive depth, narrative cohesion, and organic musical exploration",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also strongly dislike music that prioritizes technical virtuosity and immediate instrumental impact at the expense of emotive depth, narrative cohesion, and organic musical exploration.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My recent listening has reinforced a deep appreciation for the expansive, organic soundscapes of seminal 1960s psychedelic folk, as exemplified by The Incredible String Band",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has reinforced a deep appreciation for the expansive, organic soundscapes of seminal 1960s psychedelic folk, as exemplified by The Incredible String Band.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "value their compositionally adventurous, album-length journeys marked by eclectic instrumentation, lyrical depth, and profound gravitas",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I value their compositionally adventurous, album-length journeys marked by eclectic instrumentation, lyrical depth, and profound gravitas.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "This complements my longstanding preference for live albums within Classic Rock and British Invasion that capture authentic historical moments and improvisational brilliance, as well as my high regard for the cohesive, journey-like experience of full-length classic rock and psychedelic rock albums",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my longstanding preference for live albums within Classic Rock and British Invasion that capture authentic historical moments and improvisational brilliance, as well as my high regard for the cohesive, journey-like experience of full-length classic rock and psychedelic rock albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "continue to compilation albums like 'Greatest Hits' for disrupting narrative immersion",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I continue to dislike compilation albums like 'Greatest Hits' for disrupting narrative immersion.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "also strongly music that prioritizes technical virtuosity and immediate instrumental impact at the expense of emotive depth, narrative cohesion, and organic musical exploration",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also strongly dislike music that prioritizes technical virtuosity and immediate instrumental impact at the expense of emotive depth, narrative cohesion, and organic musical exploration.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 20,
+  "last_raw_text": "My recent listening has reinforced a deep appreciation for the expansive, organic soundscapes of seminal 1960s psychedelic folk, as exemplified by The Incredible String Band. I value their compositionally adventurous, album-length journeys marked by eclectic instrumentation, lyrical depth, and profound gravitas. This complements my longstanding preference for live albums within Classic Rock and British Invasion that capture authentic historical moments and improvisational brilliance, as well as my high regard for the cohesive, journey-like experience of full-length classic rock and psychedelic rock albums. I continue to dislike compilation albums like 'Greatest Hits' for disrupting narrative immersion. I also strongly dislike music that prioritizes technical virtuosity and immediate instrumental impact at the expense of emotive depth, narrative cohesion, and organic musical exploration."
+}

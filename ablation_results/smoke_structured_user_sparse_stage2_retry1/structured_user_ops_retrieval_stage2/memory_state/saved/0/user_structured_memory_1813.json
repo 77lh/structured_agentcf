@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; American Alternative",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Dragline' was wrong, indicating a dislike for this genre despite its assumed broad appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Glam",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.2,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for the rejected 'Gett Off / Violet / Gangster Glam / Jizz' CD in this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for the rejected 'Ladies & Gentlemen, The Best of George Michael' CD in this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Rap & Hip-Hop; Pop Rap",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Blood Moon: Year Of The Wolf' was wrong, indicating a dislike for this genre despite its assumed edgy appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Progressive Rock; 1980s Compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.765,
+      "evidence": "After listening, I confirmed my choice of 'Turn It On Again: The Hits' was correct, showing preference for artist-focused, era-specific anthologies over generic hits packages.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Latin Music; Latin Pop",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "After listening, I confirmed rejecting 'Greatest Hits, Vol. 2' was correct, indicating dislike for straightforward genre compilations lacking curated depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Dance & Electronic; Disco (live performances)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "After listening, I confirmed my choice of 'The Jacksons: Live' was correct, showing appreciation for live disco/dance albums that present iconic artists' work in dynamic, era-specific concert contexts.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Niche world music albums promising deep cultural discovery",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After listening, I confirmed rejecting the niche world music album was correct, indicating that while such albums promise discovery, they lack the artist-focused, era-specific anthology framework I prefer and risk being challenging rather than enjoyable.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Soundtracks; Movie Scores",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for the rejected soundtrack/movie score CD over 'Peachtree Road'.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; American Alternative",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Dragline' was wrong, indicating a dislike for this genre despite its assumed broad appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Glam",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.2,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for the rejected 'Gett Off / Violet / Gangster Glam / Jizz' CD in this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for the rejected 'Ladies & Gentlemen, The Best of George Michael' CD in this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Rap & Hip-Hop; Pop Rap",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Blood Moon: Year Of The Wolf' was wrong, indicating a dislike for this genre despite its assumed edgy appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Progressive Rock; 1980s Compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.765,
+      "evidence": "After listening, I confirmed my choice of 'Turn It On Again: The Hits' was correct, showing preference for artist-focused, era-specific anthologies over generic hits packages.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Latin Music; Latin Pop",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "After listening, I confirmed rejecting 'Greatest Hits, Vol. 2' was correct, indicating dislike for straightforward genre compilations lacking curated depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Dance & Electronic; Disco (live performances)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "After listening, I confirmed my choice of 'The Jacksons: Live' was correct, showing appreciation for live disco/dance albums that present iconic artists' work in dynamic, era-specific concert contexts.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Niche world music albums promising deep cultural discovery",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After listening, I confirmed rejecting the niche world music album was correct, indicating that while such albums promise discovery, they lack the artist-focused, era-specific anthology framework I prefer and risk being challenging rather than enjoyable.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Soundtracks; Movie Scores",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for the rejected soundtrack/movie score CD over 'Peachtree Road'.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; American Alternative",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Dragline' was wrong, indicating a dislike for this genre despite its assumed broad appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Glam",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.2,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for the rejected 'Gett Off / Violet / Gangster Glam / Jizz' CD in this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for the rejected 'Ladies & Gentlemen, The Best of George Michael' CD in this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Rap & Hip-Hop; Pop Rap",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Blood Moon: Year Of The Wolf' was wrong, indicating a dislike for this genre despite its assumed edgy appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Progressive Rock; 1980s Compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.765,
+      "evidence": "After listening, I confirmed my choice of 'Turn It On Again: The Hits' was correct, showing preference for artist-focused, era-specific anthologies over generic hits packages.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Latin Music; Latin Pop",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "After listening, I confirmed rejecting 'Greatest Hits, Vol. 2' was correct, indicating dislike for straightforward genre compilations lacking curated depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Dance & Electronic; Disco (live performances)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "After listening, I confirmed my choice of 'The Jacksons: Live' was correct, showing appreciation for live disco/dance albums that present iconic artists' work in dynamic, era-specific concert contexts.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Niche world music albums promising deep cultural discovery",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After listening, I confirmed rejecting the niche world music album was correct, indicating that while such albums promise discovery, they lack the artist-focused, era-specific anthology framework I prefer and risk being challenging rather than enjoyable.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Soundtracks; Movie Scores",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for the rejected soundtrack/movie score CD over 'Peachtree Road'.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 13,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

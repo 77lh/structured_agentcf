@@ -1,0 +1,119 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My musical taste is firmly rooted in aggressive, guitar-driven rock with theatrical energy and cohesive album curation, as exemplified by my enjoyment of Alice Cooper's character-driven shock rock and hard-edged classic rock sound",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My musical taste is firmly rooted in aggressive, guitar-driven rock with theatrical energy and cohesive album curation, as exemplified by my enjoyment of Alice Cooper's character-driven shock rock and hard-edged classic rock sound.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "This core preference exists alongside my appreciation for mainstream pop compilations like the 'Now!' series, which offer nostalgic variety and catchy, era-specific hits",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This core preference exists alongside my appreciation for mainstream pop compilations like the 'Now!' series, which offer nostalgic variety and catchy, era-specific hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "also maintain a long-standing taste for the instrumental intensity of thrash metal Metallica and the dynamic, progressive structures of bands Styx",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also maintain a long-standing taste for the instrumental intensity of thrash metal like Metallica and the dynamic, progressive structures of bands like Styx.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "strongly sophisticated adult contemporary pop that prioritizes vocal refinement and subtle songcraft over direct hooks, as well as compilations of timeless, rhythm-driven oldies and doo-wop that focus on inherent danceability and broad, cross-generational appeal over personality and edge",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I strongly dislike sophisticated adult contemporary pop that prioritizes vocal refinement and subtle songcraft over direct hooks, as well as compilations of timeless, rhythm-driven oldies and doo-wop that focus on inherent danceability and broad, cross-generational appeal over personality and edge.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My musical taste is firmly rooted in aggressive, guitar-driven rock with theatrical energy and cohesive album curation, as exemplified by my enjoyment of Alice Cooper's character-driven shock rock and hard-edged classic rock sound",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My musical taste is firmly rooted in aggressive, guitar-driven rock with theatrical energy and cohesive album curation, as exemplified by my enjoyment of Alice Cooper's character-driven shock rock and hard-edged classic rock sound.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "This core preference exists alongside my appreciation for mainstream pop compilations like the 'Now!' series, which offer nostalgic variety and catchy, era-specific hits",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This core preference exists alongside my appreciation for mainstream pop compilations like the 'Now!' series, which offer nostalgic variety and catchy, era-specific hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "also maintain a long-standing taste for the instrumental intensity of thrash metal Metallica and the dynamic, progressive structures of bands Styx",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also maintain a long-standing taste for the instrumental intensity of thrash metal like Metallica and the dynamic, progressive structures of bands like Styx.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "strongly sophisticated adult contemporary pop that prioritizes vocal refinement and subtle songcraft over direct hooks, as well as compilations of timeless, rhythm-driven oldies and doo-wop that focus on inherent danceability and broad, cross-generational appeal over personality and edge",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I strongly dislike sophisticated adult contemporary pop that prioritizes vocal refinement and subtle songcraft over direct hooks, as well as compilations of timeless, rhythm-driven oldies and doo-wop that focus on inherent danceability and broad, cross-generational appeal over personality and edge.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My musical taste is firmly rooted in aggressive, guitar-driven rock with theatrical energy and cohesive album curation, as exemplified by my enjoyment of Alice Cooper's character-driven shock rock and hard-edged classic rock sound",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My musical taste is firmly rooted in aggressive, guitar-driven rock with theatrical energy and cohesive album curation, as exemplified by my enjoyment of Alice Cooper's character-driven shock rock and hard-edged classic rock sound.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "This core preference exists alongside my appreciation for mainstream pop compilations like the 'Now!' series, which offer nostalgic variety and catchy, era-specific hits",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This core preference exists alongside my appreciation for mainstream pop compilations like the 'Now!' series, which offer nostalgic variety and catchy, era-specific hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "also maintain a long-standing taste for the instrumental intensity of thrash metal Metallica and the dynamic, progressive structures of bands Styx",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also maintain a long-standing taste for the instrumental intensity of thrash metal like Metallica and the dynamic, progressive structures of bands like Styx.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "strongly sophisticated adult contemporary pop that prioritizes vocal refinement and subtle songcraft over direct hooks, as well as compilations of timeless, rhythm-driven oldies and doo-wop that focus on inherent danceability and broad, cross-generational appeal over personality and edge",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I strongly dislike sophisticated adult contemporary pop that prioritizes vocal refinement and subtle songcraft over direct hooks, as well as compilations of timeless, rhythm-driven oldies and doo-wop that focus on inherent danceability and broad, cross-generational appeal over personality and edge.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 19,
+  "last_raw_text": "My musical taste is firmly rooted in aggressive, guitar-driven rock with theatrical energy and cohesive album curation, as exemplified by my enjoyment of Alice Cooper's character-driven shock rock and hard-edged classic rock sound. This core preference exists alongside my appreciation for mainstream pop compilations like the 'Now!' series, which offer nostalgic variety and catchy, era-specific hits. I also maintain a long-standing taste for the instrumental intensity of thrash metal like Metallica and the dynamic, progressive structures of bands like Styx. I strongly dislike sophisticated adult contemporary pop that prioritizes vocal refinement and subtle songcraft over direct hooks, as well as compilations of timeless, rhythm-driven oldies and doo-wop that focus on inherent danceability and broad, cross-generational appeal over personality and edge."
+}

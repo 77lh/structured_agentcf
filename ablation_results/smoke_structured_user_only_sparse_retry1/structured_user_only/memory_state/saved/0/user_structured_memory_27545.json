@@ -1,0 +1,119 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "My musical identity is firmly rooted in the raw, narrative-driven energy and intricate complexity of hardcore/gangsta rap and gritty East Coast hip-hop, a preference powerfully reaffirmed by my enjoyment of a definitive 'Greatest Hits' compilation from this genre",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My musical identity is firmly rooted in the raw, narrative-driven energy and intricate complexity of hardcore/gangsta rap and gritty East Coast hip-hop, a preference powerfully reaffirmed by my enjoyment of a definitive 'Greatest Hits' compilation from this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "This core taste is complemented by an appreciation for progressive rock's conceptual depth and structural ambition, and now explicitly extends to include the rhythmic intensity, vocal groove, and contemporary edge of R&B and Contemporary R&B, particularly when it carries a raw, explicit narrative quality",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This core taste is complemented by an appreciation for progressive rock's conceptual depth and structural ambition, and now explicitly extends to include the rhythmic intensity, vocal groove, and contemporary edge of R&B and Contemporary R&B, particularly when it carries a raw, explicit narrative quality.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "consistently mainstream pop and adult alternative",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I consistently dislike mainstream pop and adult alternative.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "find melodic, harmony-driven genres classic rock, folk-rock, jangle-pop, and psychedelic rock\u2014exemplified by introspective, piano-driven singer-songwriter material and Album-Oriented Rock (AOR)\u2014to be unengaging, as they lack the rhythmic urgency and structural innovation seek",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I find melodic, harmony-driven genres like classic rock, folk-rock, jangle-pop, and psychedelic rock\u2014exemplified by introspective, piano-driven singer-songwriter material and Album-Oriented Rock (AOR)\u2014to be unengaging, as they lack the rhythmic urgency and structural innovation I seek.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "My musical identity is firmly rooted in the raw, narrative-driven energy and intricate complexity of hardcore/gangsta rap and gritty East Coast hip-hop, a preference powerfully reaffirmed by my enjoyment of a definitive 'Greatest Hits' compilation from this genre",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My musical identity is firmly rooted in the raw, narrative-driven energy and intricate complexity of hardcore/gangsta rap and gritty East Coast hip-hop, a preference powerfully reaffirmed by my enjoyment of a definitive 'Greatest Hits' compilation from this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "This core taste is complemented by an appreciation for progressive rock's conceptual depth and structural ambition, and now explicitly extends to include the rhythmic intensity, vocal groove, and contemporary edge of R&B and Contemporary R&B, particularly when it carries a raw, explicit narrative quality",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This core taste is complemented by an appreciation for progressive rock's conceptual depth and structural ambition, and now explicitly extends to include the rhythmic intensity, vocal groove, and contemporary edge of R&B and Contemporary R&B, particularly when it carries a raw, explicit narrative quality.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "consistently mainstream pop and adult alternative",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I consistently dislike mainstream pop and adult alternative.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "find melodic, harmony-driven genres classic rock, folk-rock, jangle-pop, and psychedelic rock\u2014exemplified by introspective, piano-driven singer-songwriter material and Album-Oriented Rock (AOR)\u2014to be unengaging, as they lack the rhythmic urgency and structural innovation seek",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I find melodic, harmony-driven genres like classic rock, folk-rock, jangle-pop, and psychedelic rock\u2014exemplified by introspective, piano-driven singer-songwriter material and Album-Oriented Rock (AOR)\u2014to be unengaging, as they lack the rhythmic urgency and structural innovation I seek.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "My musical identity is firmly rooted in the raw, narrative-driven energy and intricate complexity of hardcore/gangsta rap and gritty East Coast hip-hop, a preference powerfully reaffirmed by my enjoyment of a definitive 'Greatest Hits' compilation from this genre",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My musical identity is firmly rooted in the raw, narrative-driven energy and intricate complexity of hardcore/gangsta rap and gritty East Coast hip-hop, a preference powerfully reaffirmed by my enjoyment of a definitive 'Greatest Hits' compilation from this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "This core taste is complemented by an appreciation for progressive rock's conceptual depth and structural ambition, and now explicitly extends to include the rhythmic intensity, vocal groove, and contemporary edge of R&B and Contemporary R&B, particularly when it carries a raw, explicit narrative quality",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This core taste is complemented by an appreciation for progressive rock's conceptual depth and structural ambition, and now explicitly extends to include the rhythmic intensity, vocal groove, and contemporary edge of R&B and Contemporary R&B, particularly when it carries a raw, explicit narrative quality.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "consistently mainstream pop and adult alternative",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I consistently dislike mainstream pop and adult alternative.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "find melodic, harmony-driven genres classic rock, folk-rock, jangle-pop, and psychedelic rock\u2014exemplified by introspective, piano-driven singer-songwriter material and Album-Oriented Rock (AOR)\u2014to be unengaging, as they lack the rhythmic urgency and structural innovation seek",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I find melodic, harmony-driven genres like classic rock, folk-rock, jangle-pop, and psychedelic rock\u2014exemplified by introspective, piano-driven singer-songwriter material and Album-Oriented Rock (AOR)\u2014to be unengaging, as they lack the rhythmic urgency and structural innovation I seek.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 20,
+  "last_raw_text": "My musical identity is firmly rooted in the raw, narrative-driven energy and intricate complexity of hardcore/gangsta rap and gritty East Coast hip-hop, a preference powerfully reaffirmed by my enjoyment of a definitive 'Greatest Hits' compilation from this genre. This core taste is complemented by an appreciation for progressive rock's conceptual depth and structural ambition, and now explicitly extends to include the rhythmic intensity, vocal groove, and contemporary edge of R&B and Contemporary R&B, particularly when it carries a raw, explicit narrative quality. I consistently dislike mainstream pop and adult alternative. I find melodic, harmony-driven genres like classic rock, folk-rock, jangle-pop, and psychedelic rock\u2014exemplified by introspective, piano-driven singer-songwriter material and Album-Oriented Rock (AOR)\u2014to be unengaging, as they lack the rhythmic urgency and structural innovation I seek."
+}

@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Adult Alternative",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.5,
+      "evidence": "After listening, I discovered I was wrong to choose 'The Best of Cranberries' over 'Peachtree Road', and also wrong to choose 'Play' over 'A Thousand Different Ways'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I discovered I was wrong to choose 'The Best of Cranberries' over 'Peachtree Road'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "ambient electronic soundscapes with subtle melodic motifs",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered I was wrong to choose 'Play' over 'A Thousand Different Ways'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Adult Contemporary cover song albums",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.48,
+      "evidence": "After listening, I discovered I was wrong to choose 'Play' over 'A Thousand Different Ways'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Indie Rock; Alternative Rock studio albums",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "After comparing and listening, I selected 'I Am Not Afraid Of You And I Will Beat Your Ass' (Yo La Tengo's indie rock studio album) over an unclear Folk Rock candidate, but I was wrong to choose 'Pieces Of Eight' over 'Face The Promise', indicating my preference for cohesive studio works may not apply to all genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "compilation or 'best of' albums in Rock genres",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.5599999999999999,
+      "evidence": "My rejection of the first candidate (with unclear title but Folk Rock category) reinforces my pattern of regretting compilation choices like 'The Best of Cranberries', preferring instead substantive studio albums like Yo La Tengo's 'I Am Not Afraid Of You And I Will Beat Your Ass'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Progressive Rock; Classic Rock studio albums",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered I was wrong to choose 'Pieces Of Eight' over 'Face The Promise'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Rock; Country Rock albums",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered I was wrong to choose 'Pieces Of Eight' over 'Face The Promise'.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Adult Alternative",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.5,
+      "evidence": "After listening, I discovered I was wrong to choose 'The Best of Cranberries' over 'Peachtree Road', and also wrong to choose 'Play' over 'A Thousand Different Ways'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I discovered I was wrong to choose 'The Best of Cranberries' over 'Peachtree Road'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "ambient electronic soundscapes with subtle melodic motifs",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered I was wrong to choose 'Play' over 'A Thousand Different Ways'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Adult Contemporary cover song albums",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.48,
+      "evidence": "After listening, I discovered I was wrong to choose 'Play' over 'A Thousand Different Ways'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Indie Rock; Alternative Rock studio albums",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "After comparing and listening, I selected 'I Am Not Afraid Of You And I Will Beat Your Ass' (Yo La Tengo's indie rock studio album) over an unclear Folk Rock candidate, but I was wrong to choose 'Pieces Of Eight' over 'Face The Promise', indicating my preference for cohesive studio works may not apply to all genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "compilation or 'best of' albums in Rock genres",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.5599999999999999,
+      "evidence": "My rejection of the first candidate (with unclear title but Folk Rock category) reinforces my pattern of regretting compilation choices like 'The Best of Cranberries', preferring instead substantive studio albums like Yo La Tengo's 'I Am Not Afraid Of You And I Will Beat Your Ass'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Progressive Rock; Classic Rock studio albums",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered I was wrong to choose 'Pieces Of Eight' over 'Face The Promise'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Rock; Country Rock albums",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered I was wrong to choose 'Pieces Of Eight' over 'Face The Promise'.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Adult Alternative",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.5,
+      "evidence": "After listening, I discovered I was wrong to choose 'The Best of Cranberries' over 'Peachtree Road', and also wrong to choose 'Play' over 'A Thousand Different Ways'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I discovered I was wrong to choose 'The Best of Cranberries' over 'Peachtree Road'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "ambient electronic soundscapes with subtle melodic motifs",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered I was wrong to choose 'Play' over 'A Thousand Different Ways'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Adult Contemporary cover song albums",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.48,
+      "evidence": "After listening, I discovered I was wrong to choose 'Play' over 'A Thousand Different Ways'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Indie Rock; Alternative Rock studio albums",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "After comparing and listening, I selected 'I Am Not Afraid Of You And I Will Beat Your Ass' (Yo La Tengo's indie rock studio album) over an unclear Folk Rock candidate, but I was wrong to choose 'Pieces Of Eight' over 'Face The Promise', indicating my preference for cohesive studio works may not apply to all genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "compilation or 'best of' albums in Rock genres",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.5599999999999999,
+      "evidence": "My rejection of the first candidate (with unclear title but Folk Rock category) reinforces my pattern of regretting compilation choices like 'The Best of Cranberries', preferring instead substantive studio albums like Yo La Tengo's 'I Am Not Afraid Of You And I Will Beat Your Ass'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Progressive Rock; Classic Rock studio albums",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered I was wrong to choose 'Pieces Of Eight' over 'Face The Promise'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Rock; Country Rock albums",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered I was wrong to choose 'Pieces Of Eight' over 'Face The Promise'.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

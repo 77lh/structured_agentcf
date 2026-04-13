@@ -1,0 +1,308 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "The Doors - Greatest Hits Elektra",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.85,
+      "evidence": "Selected over 'Magical Mystery Tour' because it serves as a comprehensive entry point to a legendary band's work with broader introduction to iconic hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.75,
+      "evidence": "Chose The Doors' greatest hits collection for its representative nature and value as an entry point for a CD enthusiast exploring music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "American psychedelic rock with proto-punk elements",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.25,
+      "evidence": "Previously selected The Doors' darker, blues-infused psychedelic rock sound over British Invasion psychedelic pop/rock, but after listening to both 'Disintegration' and '1962-1966', this preference appears less strong than initially stated. Further confirmed by choosing '1967-1970 The Blue Album' over a blues-focused Clapton album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "British Invasion compilations",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.85,
+      "evidence": "After listening to '1962-1966' (The Beatles compilation), I discovered I actually enjoy this British Invasion sound. This was reinforced by choosing '1967-1970 The Blue Album' over a blues album and 'ICON - Badfinger Timeless...The Musical Legacy' over a World Music album, showing a clear and consistent preference for British Invasion compilations and progression.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "gothic rock albums",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening to 'Disintegration' by The Cure, I found its gothic, atmospheric sound less appealing than expected based on my stated preference for darker rock music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "The Beatles' later period compilations (1967-1970)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "Chose '1967-1970 The Blue Album' over Eric Clapton's blues album because it extends my enjoyment of The Beatles' evolution into their more ambitious, psychedelic-progressive period, serving as a comprehensive entry point to iconic hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "pure blues albums",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Eric Clapton - One More Car One More Rider' because my enjoyment of blues elements was always in the context of psychedelic or rock fusion, not standalone blues genres. Confirmed by choosing 'Ultimate Collection' (Contemporary Blues) over Christmas music only because it was the less mismatched option, not due to genuine preference for pure blues.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "holiday/Christmas music",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "Rejected 'What Christmas Means' because holiday music lies completely outside my expressed musical interests centered around rock evolution, British Invasion, and psychedelic-progressive sounds.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "British Invasion-derived rock/pop bands (late 1960s/early 1970s)",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Chose 'ICON - Badfinger Timeless...The Musical Legacy' over a niche World Music album because Badfinger directly emerges from the British Invasion and Beatles-influenced era, bridging British Invasion melodic sensibilities with power-pop and rock sounds that align with my enjoyment of British rock evolution.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "niche World Music albums",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Face the Music' because while it relates geographically to British music, its intricate, regionally focused World Music genre falls outside my stated preferences for rock evolution and British Invasion pop/rock, lacking the direct connection to guitar-based, song-oriented progression I enjoy.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "The Doors - Greatest Hits Elektra",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.85,
+      "evidence": "Selected over 'Magical Mystery Tour' because it serves as a comprehensive entry point to a legendary band's work with broader introduction to iconic hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.75,
+      "evidence": "Chose The Doors' greatest hits collection for its representative nature and value as an entry point for a CD enthusiast exploring music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "American psychedelic rock with proto-punk elements",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.25,
+      "evidence": "Previously selected The Doors' darker, blues-infused psychedelic rock sound over British Invasion psychedelic pop/rock, but after listening to both 'Disintegration' and '1962-1966', this preference appears less strong than initially stated. Further confirmed by choosing '1967-1970 The Blue Album' over a blues-focused Clapton album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "British Invasion compilations",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.85,
+      "evidence": "After listening to '1962-1966' (The Beatles compilation), I discovered I actually enjoy this British Invasion sound. This was reinforced by choosing '1967-1970 The Blue Album' over a blues album and 'ICON - Badfinger Timeless...The Musical Legacy' over a World Music album, showing a clear and consistent preference for British Invasion compilations and progression.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "gothic rock albums",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening to 'Disintegration' by The Cure, I found its gothic, atmospheric sound less appealing than expected based on my stated preference for darker rock music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "The Beatles' later period compilations (1967-1970)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "Chose '1967-1970 The Blue Album' over Eric Clapton's blues album because it extends my enjoyment of The Beatles' evolution into their more ambitious, psychedelic-progressive period, serving as a comprehensive entry point to iconic hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "pure blues albums",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Eric Clapton - One More Car One More Rider' because my enjoyment of blues elements was always in the context of psychedelic or rock fusion, not standalone blues genres. Confirmed by choosing 'Ultimate Collection' (Contemporary Blues) over Christmas music only because it was the less mismatched option, not due to genuine preference for pure blues.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "holiday/Christmas music",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "Rejected 'What Christmas Means' because holiday music lies completely outside my expressed musical interests centered around rock evolution, British Invasion, and psychedelic-progressive sounds.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "British Invasion-derived rock/pop bands (late 1960s/early 1970s)",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Chose 'ICON - Badfinger Timeless...The Musical Legacy' over a niche World Music album because Badfinger directly emerges from the British Invasion and Beatles-influenced era, bridging British Invasion melodic sensibilities with power-pop and rock sounds that align with my enjoyment of British rock evolution.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "niche World Music albums",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Face the Music' because while it relates geographically to British music, its intricate, regionally focused World Music genre falls outside my stated preferences for rock evolution and British Invasion pop/rock, lacking the direct connection to guitar-based, song-oriented progression I enjoy.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "The Doors - Greatest Hits Elektra",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.85,
+      "evidence": "Selected over 'Magical Mystery Tour' because it serves as a comprehensive entry point to a legendary band's work with broader introduction to iconic hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.75,
+      "evidence": "Chose The Doors' greatest hits collection for its representative nature and value as an entry point for a CD enthusiast exploring music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "American psychedelic rock with proto-punk elements",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.25,
+      "evidence": "Previously selected The Doors' darker, blues-infused psychedelic rock sound over British Invasion psychedelic pop/rock, but after listening to both 'Disintegration' and '1962-1966', this preference appears less strong than initially stated. Further confirmed by choosing '1967-1970 The Blue Album' over a blues-focused Clapton album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "British Invasion compilations",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.85,
+      "evidence": "After listening to '1962-1966' (The Beatles compilation), I discovered I actually enjoy this British Invasion sound. This was reinforced by choosing '1967-1970 The Blue Album' over a blues album and 'ICON - Badfinger Timeless...The Musical Legacy' over a World Music album, showing a clear and consistent preference for British Invasion compilations and progression.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "gothic rock albums",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening to 'Disintegration' by The Cure, I found its gothic, atmospheric sound less appealing than expected based on my stated preference for darker rock music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "The Beatles' later period compilations (1967-1970)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "Chose '1967-1970 The Blue Album' over Eric Clapton's blues album because it extends my enjoyment of The Beatles' evolution into their more ambitious, psychedelic-progressive period, serving as a comprehensive entry point to iconic hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "pure blues albums",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Eric Clapton - One More Car One More Rider' because my enjoyment of blues elements was always in the context of psychedelic or rock fusion, not standalone blues genres. Confirmed by choosing 'Ultimate Collection' (Contemporary Blues) over Christmas music only because it was the less mismatched option, not due to genuine preference for pure blues.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "holiday/Christmas music",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "Rejected 'What Christmas Means' because holiday music lies completely outside my expressed musical interests centered around rock evolution, British Invasion, and psychedelic-progressive sounds.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "British Invasion-derived rock/pop bands (late 1960s/early 1970s)",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Chose 'ICON - Badfinger Timeless...The Musical Legacy' over a niche World Music album because Badfinger directly emerges from the British Invasion and Beatles-influenced era, bridging British Invasion melodic sensibilities with power-pop and rock sounds that align with my enjoyment of British rock evolution.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "niche World Music albums",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Face the Music' because while it relates geographically to British music, its intricate, regionally focused World Music genre falls outside my stated preferences for rock evolution and British Invasion pop/rock, lacking the direct connection to guitar-based, song-oriented progression I enjoy.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 18,
+  "memory_id_counter": 11,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

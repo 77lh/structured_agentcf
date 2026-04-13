@@ -1,0 +1,308 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Led Zeppelin (band/album)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "After listening, discovered my choice based on cultural impact was wrong; the actual listening experience did not meet expectations derived from common knowledge. This pattern is reinforced by the 'Hot Rocks' experience, though exceptions exist like 'Threshold of a Dream'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Let It Be... Naked (album)",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, found this album more enjoyable than expected, despite initially rejecting it as a niche variation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "The Beatles Yesterday and Today (album)",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening, found this compilation more enjoyable than expected despite initially rejecting it based on its description emphasizing historical significance over listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "In Search of the Lost Chord (album)",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.35,
+      "evidence": "After listening, discovered my choice based on avoiding 'cultural impact' metrics was wrong; the actual listening experience of this progressive rock album did not meet my expectations despite its neutral description. However, 'Exit Stage Left' shows progressive rock can be enjoyable when chosen without cultural impact bias. The 'Hatful of Rain' experience further complicates this pattern.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Fork In The Road (album)",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered my choice based on avoiding cultural significance metrics was wrong; the actual listening experience of this Classic Rock/AOR album did not meet my expectations despite its neutral genre description.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Threshold of a Dream (album)",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "After listening, found this World Music album more enjoyable than expected despite initially rejecting it based on its categorization suggesting cultural significance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Exit Stage Left (album)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "After listening, found this progressive/progressive metal album more enjoyable than expected, confirming that choices based on neutral descriptions without cultural impact framing can lead to satisfying listening experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Hot Rocks (album)",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.52,
+      "evidence": "After listening, discovered my choice based on avoiding culturally iconic descriptions was correct; the actual listening experience of this classic rock compilation did not meet expectations derived from its 'definitive' and 'iconic' framing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Hatful of Rain: Best of Del Amitri (album)",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.6,
+      "evidence": "After listening, discovered my choice based on avoiding cultural impact framing was wrong; the actual listening experience of this single-artist compilation did not meet my expectations despite its description emphasizing artistic continuity and cohesive flow.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "definitive hits compilations with broad multi-generational appeal",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.55,
+      "evidence": "After listening to the rejected definitive hits compilation, found it more enjoyable than expected despite its description emphasizing iconic status and accessibility, suggesting my aversion to such framing may be overly simplistic.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Led Zeppelin (band/album)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "After listening, discovered my choice based on cultural impact was wrong; the actual listening experience did not meet expectations derived from common knowledge. This pattern is reinforced by the 'Hot Rocks' experience, though exceptions exist like 'Threshold of a Dream'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Let It Be... Naked (album)",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, found this album more enjoyable than expected, despite initially rejecting it as a niche variation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "The Beatles Yesterday and Today (album)",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening, found this compilation more enjoyable than expected despite initially rejecting it based on its description emphasizing historical significance over listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "In Search of the Lost Chord (album)",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.35,
+      "evidence": "After listening, discovered my choice based on avoiding 'cultural impact' metrics was wrong; the actual listening experience of this progressive rock album did not meet my expectations despite its neutral description. However, 'Exit Stage Left' shows progressive rock can be enjoyable when chosen without cultural impact bias. The 'Hatful of Rain' experience further complicates this pattern.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Fork In The Road (album)",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered my choice based on avoiding cultural significance metrics was wrong; the actual listening experience of this Classic Rock/AOR album did not meet my expectations despite its neutral genre description.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Threshold of a Dream (album)",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "After listening, found this World Music album more enjoyable than expected despite initially rejecting it based on its categorization suggesting cultural significance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Exit Stage Left (album)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "After listening, found this progressive/progressive metal album more enjoyable than expected, confirming that choices based on neutral descriptions without cultural impact framing can lead to satisfying listening experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Hot Rocks (album)",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.52,
+      "evidence": "After listening, discovered my choice based on avoiding culturally iconic descriptions was correct; the actual listening experience of this classic rock compilation did not meet expectations derived from its 'definitive' and 'iconic' framing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Hatful of Rain: Best of Del Amitri (album)",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.6,
+      "evidence": "After listening, discovered my choice based on avoiding cultural impact framing was wrong; the actual listening experience of this single-artist compilation did not meet my expectations despite its description emphasizing artistic continuity and cohesive flow.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "definitive hits compilations with broad multi-generational appeal",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.55,
+      "evidence": "After listening to the rejected definitive hits compilation, found it more enjoyable than expected despite its description emphasizing iconic status and accessibility, suggesting my aversion to such framing may be overly simplistic.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Led Zeppelin (band/album)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "After listening, discovered my choice based on cultural impact was wrong; the actual listening experience did not meet expectations derived from common knowledge. This pattern is reinforced by the 'Hot Rocks' experience, though exceptions exist like 'Threshold of a Dream'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Let It Be... Naked (album)",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, found this album more enjoyable than expected, despite initially rejecting it as a niche variation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "The Beatles Yesterday and Today (album)",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening, found this compilation more enjoyable than expected despite initially rejecting it based on its description emphasizing historical significance over listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "In Search of the Lost Chord (album)",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.35,
+      "evidence": "After listening, discovered my choice based on avoiding 'cultural impact' metrics was wrong; the actual listening experience of this progressive rock album did not meet my expectations despite its neutral description. However, 'Exit Stage Left' shows progressive rock can be enjoyable when chosen without cultural impact bias. The 'Hatful of Rain' experience further complicates this pattern.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Fork In The Road (album)",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered my choice based on avoiding cultural significance metrics was wrong; the actual listening experience of this Classic Rock/AOR album did not meet my expectations despite its neutral genre description.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Threshold of a Dream (album)",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "After listening, found this World Music album more enjoyable than expected despite initially rejecting it based on its categorization suggesting cultural significance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Exit Stage Left (album)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "After listening, found this progressive/progressive metal album more enjoyable than expected, confirming that choices based on neutral descriptions without cultural impact framing can lead to satisfying listening experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Hot Rocks (album)",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.52,
+      "evidence": "After listening, discovered my choice based on avoiding culturally iconic descriptions was correct; the actual listening experience of this classic rock compilation did not meet expectations derived from its 'definitive' and 'iconic' framing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Hatful of Rain: Best of Del Amitri (album)",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.6,
+      "evidence": "After listening, discovered my choice based on avoiding cultural impact framing was wrong; the actual listening experience of this single-artist compilation did not meet my expectations despite its description emphasizing artistic continuity and cohesive flow.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "definitive hits compilations with broad multi-generational appeal",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.55,
+      "evidence": "After listening to the rejected definitive hits compilation, found it more enjoyable than expected despite its description emphasizing iconic status and accessibility, suggesting my aversion to such framing may be overly simplistic.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 18,
+  "memory_id_counter": 11,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

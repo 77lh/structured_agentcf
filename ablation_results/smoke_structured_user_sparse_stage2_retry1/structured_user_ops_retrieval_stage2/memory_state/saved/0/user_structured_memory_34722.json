@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.1,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "CDs with valid, recognizable titles",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.95,
+      "evidence": "Chose 'God Shuffled His Feet' over an invalid HTML fragment, and chose 'Van Halen' over '1982-1992', both reinforcing a strong preference for actual, identifiable music with meaningful titles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "CDs with titles that are HTML fragments or data errors",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.9,
+      "evidence": "Rejected a candidate with title '<span class=\"a-size-medium a-color-secondary a-text-normal\"' due to it being non-existent, but the choice was wrong, reinforcing a dislike for such invalid entries.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "CDs with distinct artistic identity and recognizable titles",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.85,
+      "evidence": "Chose 'Van Halen' over '1982-1992' because 'Van Halen' is a concrete, well-known musical entity with a distinct artistic identity, while '1982-1992' has a vague, numerical title that lacks clear artistic recognition. This was reinforced by choosing 'Vault: Def Leppard Greatest Hits' over 'Songs in the Attic', and further confirmed by choosing 'Styx: Greatest Hits' over '20th Century Masters: The Best of the 60s, Volume 1'. However, I chose 'Turn It On Again: The Hits' over 'Bon Jovi: This Left Feels Right - Live' based on similar reasoning but discovered my choice was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "CDs with purely numerical or date-based titles",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "Rejected '1982-1992' due to its impersonal, non-descriptive title that could refer to a compilation or period rather than a specific, recognizable work, resembling the kind of ambiguous entry I dislike. This was reinforced by rejecting '20th Century Masters: The Best of the 60s, Volume 1' for similar reasons\u2014its vague, decade-spanning compilation title lacks a clear artistic identity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "CDs that are definitive greatest hits collections",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.68,
+      "evidence": "Chose 'Vault: Def Leppard Greatest Hits' over 'Songs in the Attic' because it presents as a definitive, cohesive greatest hits package of a concrete, iconic rock act, which parallels the decisiveness shown in choosing 'Van Halen'. This preference was further validated by choosing 'Styx: Greatest Hits' over a broad compilation, confirming my inclination toward artist-specific greatest hits collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "CDs that strongly align with a specific, preferred genre (AOR) without blending in other genre elements",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.5599999999999999,
+      "evidence": "Chose 'Vault: Def Leppard Greatest Hits' because it is explicitly tailored for AOR enthusiasts and emphasizes a rejection of genre-blending (country-blues) in favor of a focused, hit-driven rock experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "CDs that offer artistically ambitious, substantial music with stylistic depth and complexity",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "Chose 'Styx: Greatest Hits' over '20th Century Masters: The Best of the 60s, Volume 1' because Styx delivers powerful, melodically rich anthems with intricate arrangements and soaring vocals, offering the stylistic depth and engaging complexity that appeals to those who enjoy substantial, artistically ambitious music beyond simple pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "CDs that are broad, decade-spanning compilations with vague, non-artist-specific titles",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "Rejected '20th Century Masters: The Best of the 60s, Volume 1' because it is a broad, decade-spanning compilation with a vague, numerical title that lacks a clear artistic identity, resembling the impersonal, thematic packaging of previously rejected entries like '1982-1992'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "CDs that are live reinterpretation albums rather than definitive hits collections",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Bon Jovi: This Left Feels Right - Live' in favor of 'Turn It On Again: The Hits' based on my preference for definitive collections, but discovered my choice was wrong, indicating I may have misjudged live reinterpretation albums.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.1,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "CDs with valid, recognizable titles",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.95,
+      "evidence": "Chose 'God Shuffled His Feet' over an invalid HTML fragment, and chose 'Van Halen' over '1982-1992', both reinforcing a strong preference for actual, identifiable music with meaningful titles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "CDs with titles that are HTML fragments or data errors",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.9,
+      "evidence": "Rejected a candidate with title '<span class=\"a-size-medium a-color-secondary a-text-normal\"' due to it being non-existent, but the choice was wrong, reinforcing a dislike for such invalid entries.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "CDs with distinct artistic identity and recognizable titles",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.85,
+      "evidence": "Chose 'Van Halen' over '1982-1992' because 'Van Halen' is a concrete, well-known musical entity with a distinct artistic identity, while '1982-1992' has a vague, numerical title that lacks clear artistic recognition. This was reinforced by choosing 'Vault: Def Leppard Greatest Hits' over 'Songs in the Attic', and further confirmed by choosing 'Styx: Greatest Hits' over '20th Century Masters: The Best of the 60s, Volume 1'. However, I chose 'Turn It On Again: The Hits' over 'Bon Jovi: This Left Feels Right - Live' based on similar reasoning but discovered my choice was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "CDs with purely numerical or date-based titles",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "Rejected '1982-1992' due to its impersonal, non-descriptive title that could refer to a compilation or period rather than a specific, recognizable work, resembling the kind of ambiguous entry I dislike. This was reinforced by rejecting '20th Century Masters: The Best of the 60s, Volume 1' for similar reasons\u2014its vague, decade-spanning compilation title lacks a clear artistic identity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "CDs that are definitive greatest hits collections",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.68,
+      "evidence": "Chose 'Vault: Def Leppard Greatest Hits' over 'Songs in the Attic' because it presents as a definitive, cohesive greatest hits package of a concrete, iconic rock act, which parallels the decisiveness shown in choosing 'Van Halen'. This preference was further validated by choosing 'Styx: Greatest Hits' over a broad compilation, confirming my inclination toward artist-specific greatest hits collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "CDs that strongly align with a specific, preferred genre (AOR) without blending in other genre elements",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.5599999999999999,
+      "evidence": "Chose 'Vault: Def Leppard Greatest Hits' because it is explicitly tailored for AOR enthusiasts and emphasizes a rejection of genre-blending (country-blues) in favor of a focused, hit-driven rock experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "CDs that offer artistically ambitious, substantial music with stylistic depth and complexity",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "Chose 'Styx: Greatest Hits' over '20th Century Masters: The Best of the 60s, Volume 1' because Styx delivers powerful, melodically rich anthems with intricate arrangements and soaring vocals, offering the stylistic depth and engaging complexity that appeals to those who enjoy substantial, artistically ambitious music beyond simple pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "CDs that are broad, decade-spanning compilations with vague, non-artist-specific titles",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "Rejected '20th Century Masters: The Best of the 60s, Volume 1' because it is a broad, decade-spanning compilation with a vague, numerical title that lacks a clear artistic identity, resembling the impersonal, thematic packaging of previously rejected entries like '1982-1992'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "CDs that are live reinterpretation albums rather than definitive hits collections",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Bon Jovi: This Left Feels Right - Live' in favor of 'Turn It On Again: The Hits' based on my preference for definitive collections, but discovered my choice was wrong, indicating I may have misjudged live reinterpretation albums.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.1,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "CDs with valid, recognizable titles",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.95,
+      "evidence": "Chose 'God Shuffled His Feet' over an invalid HTML fragment, and chose 'Van Halen' over '1982-1992', both reinforcing a strong preference for actual, identifiable music with meaningful titles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "CDs with titles that are HTML fragments or data errors",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.9,
+      "evidence": "Rejected a candidate with title '<span class=\"a-size-medium a-color-secondary a-text-normal\"' due to it being non-existent, but the choice was wrong, reinforcing a dislike for such invalid entries.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "CDs with distinct artistic identity and recognizable titles",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.85,
+      "evidence": "Chose 'Van Halen' over '1982-1992' because 'Van Halen' is a concrete, well-known musical entity with a distinct artistic identity, while '1982-1992' has a vague, numerical title that lacks clear artistic recognition. This was reinforced by choosing 'Vault: Def Leppard Greatest Hits' over 'Songs in the Attic', and further confirmed by choosing 'Styx: Greatest Hits' over '20th Century Masters: The Best of the 60s, Volume 1'. However, I chose 'Turn It On Again: The Hits' over 'Bon Jovi: This Left Feels Right - Live' based on similar reasoning but discovered my choice was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "CDs with purely numerical or date-based titles",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "Rejected '1982-1992' due to its impersonal, non-descriptive title that could refer to a compilation or period rather than a specific, recognizable work, resembling the kind of ambiguous entry I dislike. This was reinforced by rejecting '20th Century Masters: The Best of the 60s, Volume 1' for similar reasons\u2014its vague, decade-spanning compilation title lacks a clear artistic identity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "CDs that are definitive greatest hits collections",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.68,
+      "evidence": "Chose 'Vault: Def Leppard Greatest Hits' over 'Songs in the Attic' because it presents as a definitive, cohesive greatest hits package of a concrete, iconic rock act, which parallels the decisiveness shown in choosing 'Van Halen'. This preference was further validated by choosing 'Styx: Greatest Hits' over a broad compilation, confirming my inclination toward artist-specific greatest hits collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "CDs that strongly align with a specific, preferred genre (AOR) without blending in other genre elements",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.5599999999999999,
+      "evidence": "Chose 'Vault: Def Leppard Greatest Hits' because it is explicitly tailored for AOR enthusiasts and emphasizes a rejection of genre-blending (country-blues) in favor of a focused, hit-driven rock experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "CDs that offer artistically ambitious, substantial music with stylistic depth and complexity",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "Chose 'Styx: Greatest Hits' over '20th Century Masters: The Best of the 60s, Volume 1' because Styx delivers powerful, melodically rich anthems with intricate arrangements and soaring vocals, offering the stylistic depth and engaging complexity that appeals to those who enjoy substantial, artistically ambitious music beyond simple pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "CDs that are broad, decade-spanning compilations with vague, non-artist-specific titles",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "Rejected '20th Century Masters: The Best of the 60s, Volume 1' because it is a broad, decade-spanning compilation with a vague, numerical title that lacks a clear artistic identity, resembling the impersonal, thematic packaging of previously rejected entries like '1982-1992'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "CDs that are live reinterpretation albums rather than definitive hits collections",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Bon Jovi: This Left Feels Right - Live' in favor of 'Turn It On Again: The Hits' based on my preference for definitive collections, but discovered my choice was wrong, indicating I may have misjudged live reinterpretation albums.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 19,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

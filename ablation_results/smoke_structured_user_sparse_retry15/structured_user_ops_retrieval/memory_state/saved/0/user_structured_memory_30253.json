@@ -1,0 +1,200 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.504,
+      "evidence": "After listening, I discovered that 'The Very Best Of Fleetwood Mac' did not align with my taste, despite its broad popularity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Alternative Rock; Hardcore & Punk; Punk",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I found that 'Rock Steady' was more enjoyable than expected, indicating a preference for its genre focus.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "New Wave & Post-Punk",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.9,
+      "evidence": "I selected 'Rattle and Hum' (categorized as Alternative Rock; New Wave & Post-Punk; Post-Punk) over 'Human' (Pop) and confirmed my enjoyment after listening. I also selected 'Rattle & Hum' over 'Animal' (Pop; Dance Pop) and confirmed my choice was correct. Additionally, I selected a raw, introspective Alternative Rock album over 'Journey - Departure', reinforcing my preference for post-punk/alternative rock over both mainstream pop and polished mainstream rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Mainstream Pop",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.9,
+      "evidence": "I rejected 'Human' (Pop) in favor of 'Rattle and Hum', disliked 'The Very Best Of Fleetwood Mac', rejected 'Michael Jackson's This Is It' (Pop; Dance Pop), and now rejected 'Animal' (Pop; Dance Pop), confirming a consistent and strong pattern of avoiding mainstream pop despite its popularity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock; Rock Guitarists; Guitar Gods",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "I selected 'Women & Children First' (categorized as Rock; Rock Guitarists; Guitar Gods) over 'Michael Jackson's This Is It' (Pop; Dance Pop) and confirmed my enjoyment after listening, reinforcing my preference for guitar-driven rock over mainstream pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Alternative Rock; Singer-Songwriter; Introspective Lyrics",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "I selected a cherished Alternative Rock album featuring raw, singer-songwriter authenticity and introspective lyrics over 'Journey - Departure' (Classic Rock/AOR) and confirmed my choice was correct after listening, reinforcing my preference for substantive storytelling and authentic alternative rock over more polished mainstream rock.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.504,
+      "evidence": "After listening, I discovered that 'The Very Best Of Fleetwood Mac' did not align with my taste, despite its broad popularity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Alternative Rock; Hardcore & Punk; Punk",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I found that 'Rock Steady' was more enjoyable than expected, indicating a preference for its genre focus.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "New Wave & Post-Punk",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.9,
+      "evidence": "I selected 'Rattle and Hum' (categorized as Alternative Rock; New Wave & Post-Punk; Post-Punk) over 'Human' (Pop) and confirmed my enjoyment after listening. I also selected 'Rattle & Hum' over 'Animal' (Pop; Dance Pop) and confirmed my choice was correct. Additionally, I selected a raw, introspective Alternative Rock album over 'Journey - Departure', reinforcing my preference for post-punk/alternative rock over both mainstream pop and polished mainstream rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Mainstream Pop",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.9,
+      "evidence": "I rejected 'Human' (Pop) in favor of 'Rattle and Hum', disliked 'The Very Best Of Fleetwood Mac', rejected 'Michael Jackson's This Is It' (Pop; Dance Pop), and now rejected 'Animal' (Pop; Dance Pop), confirming a consistent and strong pattern of avoiding mainstream pop despite its popularity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock; Rock Guitarists; Guitar Gods",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "I selected 'Women & Children First' (categorized as Rock; Rock Guitarists; Guitar Gods) over 'Michael Jackson's This Is It' (Pop; Dance Pop) and confirmed my enjoyment after listening, reinforcing my preference for guitar-driven rock over mainstream pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Alternative Rock; Singer-Songwriter; Introspective Lyrics",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "I selected a cherished Alternative Rock album featuring raw, singer-songwriter authenticity and introspective lyrics over 'Journey - Departure' (Classic Rock/AOR) and confirmed my choice was correct after listening, reinforcing my preference for substantive storytelling and authentic alternative rock over more polished mainstream rock.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.504,
+      "evidence": "After listening, I discovered that 'The Very Best Of Fleetwood Mac' did not align with my taste, despite its broad popularity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Alternative Rock; Hardcore & Punk; Punk",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I found that 'Rock Steady' was more enjoyable than expected, indicating a preference for its genre focus.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "New Wave & Post-Punk",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.9,
+      "evidence": "I selected 'Rattle and Hum' (categorized as Alternative Rock; New Wave & Post-Punk; Post-Punk) over 'Human' (Pop) and confirmed my enjoyment after listening. I also selected 'Rattle & Hum' over 'Animal' (Pop; Dance Pop) and confirmed my choice was correct. Additionally, I selected a raw, introspective Alternative Rock album over 'Journey - Departure', reinforcing my preference for post-punk/alternative rock over both mainstream pop and polished mainstream rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Mainstream Pop",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.9,
+      "evidence": "I rejected 'Human' (Pop) in favor of 'Rattle and Hum', disliked 'The Very Best Of Fleetwood Mac', rejected 'Michael Jackson's This Is It' (Pop; Dance Pop), and now rejected 'Animal' (Pop; Dance Pop), confirming a consistent and strong pattern of avoiding mainstream pop despite its popularity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock; Rock Guitarists; Guitar Gods",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "I selected 'Women & Children First' (categorized as Rock; Rock Guitarists; Guitar Gods) over 'Michael Jackson's This Is It' (Pop; Dance Pop) and confirmed my enjoyment after listening, reinforcing my preference for guitar-driven rock over mainstream pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Alternative Rock; Singer-Songwriter; Introspective Lyrics",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "I selected a cherished Alternative Rock album featuring raw, singer-songwriter authenticity and introspective lyrics over 'Journey - Departure' (Classic Rock/AOR) and confirmed my choice was correct after listening, reinforcing my preference for substantive storytelling and authentic alternative rock over more polished mainstream rock.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 13,
+  "memory_id_counter": 7,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

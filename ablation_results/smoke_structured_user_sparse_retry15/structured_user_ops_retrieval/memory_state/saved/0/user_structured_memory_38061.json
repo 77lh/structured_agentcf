@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) genres",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.85,
+      "evidence": "Selected 'Don't Fear The Reaper: The Best Of Blue \u00d6yster Cult' over an R&B/Funk CD, citing its iconic status, cultural impact, and broad appeal within rock music history.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.6,
+      "evidence": "My preference for greatest hits compilations is context-dependent. While I value them for curated selections, I've learned they shouldn't automatically trump seminal studio albums. Choosing 'The Very Best of Canned Heat' over '25' demonstrates they remain valuable when they provide access to foundational music in genres aligned with my tastes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Blue \u00d6yster Cult",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "Selected their 'Best Of' CD, describing the band as 'central to the Classic Rock and Album-Oriented Rock (AOR) genres' and their work as having 'lasting cultural impact.'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "CDs with clear, iconic presentation and titles",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.336,
+      "evidence": "Rejected a CD with an unclear, technical title fragment, stating a preference for 'well-defined, historically significant releases' and 'well-produced, iconic albums.' However, after choosing 'Fragile remastered' over an alternative rock CD with an unclear title and discovering this was wrong, my reliance on title clarity as an indicator of quality or alignment with my tastes appears to be less reliable.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "The Rolling Stones",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "After choosing 'The Byrds - Greatest Hits' over 'Sticky Fingers' and discovering this was wrong, I recognize that The Rolling Stones' studio albums, particularly 'Sticky Fingers,' hold significant value despite not being greatest hits compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Iconic studio albums with cultural impact",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.5599999999999999,
+      "evidence": "After rejecting 'Sticky Fingers' (a landmark Rolling Stones album) in favor of a greatest hits compilation and discovering this was wrong, I recognize that certain studio albums can be as valuable as greatest hits collections when they have iconic status and lasting cultural impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Alternative Rock; American Alternative; New Wave & Post-Punk",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "After choosing 'Fragile remastered' over an alternative rock CD and discovering this was wrong, I recognize that I have an appreciation for music in the 'Alternative Rock; American Alternative' category that I had not previously acknowledged in my self-introduction. This was further confirmed when I correctly chose 'Turbo' (Alternative Rock; New Wave & Post-Punk; New Wave) over a definitive Haydn symphonies set, prioritizing genre alignment over abstract heuristics like title clarity or historical significance in non-preferred genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Blues; Electric Blues",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "Chose 'The Very Best of Canned Heat' over '25' because Electric Blues is a foundational genre for rock music I appreciate, serving as a direct precursor to rock 'n' roll and hard rock, aligning with my rock-oriented taste profile.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Canned Heat",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "Selected 'The Very Best of Canned Heat' over a contemporary pop album, recognizing the band's historical significance in blues-rock and the value of their greatest hits compilation for providing curated access to their essential tracks.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) genres",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.85,
+      "evidence": "Selected 'Don't Fear The Reaper: The Best Of Blue \u00d6yster Cult' over an R&B/Funk CD, citing its iconic status, cultural impact, and broad appeal within rock music history.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.6,
+      "evidence": "My preference for greatest hits compilations is context-dependent. While I value them for curated selections, I've learned they shouldn't automatically trump seminal studio albums. Choosing 'The Very Best of Canned Heat' over '25' demonstrates they remain valuable when they provide access to foundational music in genres aligned with my tastes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Blue \u00d6yster Cult",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "Selected their 'Best Of' CD, describing the band as 'central to the Classic Rock and Album-Oriented Rock (AOR) genres' and their work as having 'lasting cultural impact.'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "CDs with clear, iconic presentation and titles",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.336,
+      "evidence": "Rejected a CD with an unclear, technical title fragment, stating a preference for 'well-defined, historically significant releases' and 'well-produced, iconic albums.' However, after choosing 'Fragile remastered' over an alternative rock CD with an unclear title and discovering this was wrong, my reliance on title clarity as an indicator of quality or alignment with my tastes appears to be less reliable.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "The Rolling Stones",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "After choosing 'The Byrds - Greatest Hits' over 'Sticky Fingers' and discovering this was wrong, I recognize that The Rolling Stones' studio albums, particularly 'Sticky Fingers,' hold significant value despite not being greatest hits compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Iconic studio albums with cultural impact",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.5599999999999999,
+      "evidence": "After rejecting 'Sticky Fingers' (a landmark Rolling Stones album) in favor of a greatest hits compilation and discovering this was wrong, I recognize that certain studio albums can be as valuable as greatest hits collections when they have iconic status and lasting cultural impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Alternative Rock; American Alternative; New Wave & Post-Punk",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "After choosing 'Fragile remastered' over an alternative rock CD and discovering this was wrong, I recognize that I have an appreciation for music in the 'Alternative Rock; American Alternative' category that I had not previously acknowledged in my self-introduction. This was further confirmed when I correctly chose 'Turbo' (Alternative Rock; New Wave & Post-Punk; New Wave) over a definitive Haydn symphonies set, prioritizing genre alignment over abstract heuristics like title clarity or historical significance in non-preferred genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Blues; Electric Blues",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "Chose 'The Very Best of Canned Heat' over '25' because Electric Blues is a foundational genre for rock music I appreciate, serving as a direct precursor to rock 'n' roll and hard rock, aligning with my rock-oriented taste profile.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Canned Heat",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "Selected 'The Very Best of Canned Heat' over a contemporary pop album, recognizing the band's historical significance in blues-rock and the value of their greatest hits compilation for providing curated access to their essential tracks.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) genres",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.85,
+      "evidence": "Selected 'Don't Fear The Reaper: The Best Of Blue \u00d6yster Cult' over an R&B/Funk CD, citing its iconic status, cultural impact, and broad appeal within rock music history.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.6,
+      "evidence": "My preference for greatest hits compilations is context-dependent. While I value them for curated selections, I've learned they shouldn't automatically trump seminal studio albums. Choosing 'The Very Best of Canned Heat' over '25' demonstrates they remain valuable when they provide access to foundational music in genres aligned with my tastes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Blue \u00d6yster Cult",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "Selected their 'Best Of' CD, describing the band as 'central to the Classic Rock and Album-Oriented Rock (AOR) genres' and their work as having 'lasting cultural impact.'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "CDs with clear, iconic presentation and titles",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.336,
+      "evidence": "Rejected a CD with an unclear, technical title fragment, stating a preference for 'well-defined, historically significant releases' and 'well-produced, iconic albums.' However, after choosing 'Fragile remastered' over an alternative rock CD with an unclear title and discovering this was wrong, my reliance on title clarity as an indicator of quality or alignment with my tastes appears to be less reliable.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "The Rolling Stones",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "After choosing 'The Byrds - Greatest Hits' over 'Sticky Fingers' and discovering this was wrong, I recognize that The Rolling Stones' studio albums, particularly 'Sticky Fingers,' hold significant value despite not being greatest hits compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Iconic studio albums with cultural impact",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.5599999999999999,
+      "evidence": "After rejecting 'Sticky Fingers' (a landmark Rolling Stones album) in favor of a greatest hits compilation and discovering this was wrong, I recognize that certain studio albums can be as valuable as greatest hits collections when they have iconic status and lasting cultural impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Alternative Rock; American Alternative; New Wave & Post-Punk",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "After choosing 'Fragile remastered' over an alternative rock CD and discovering this was wrong, I recognize that I have an appreciation for music in the 'Alternative Rock; American Alternative' category that I had not previously acknowledged in my self-introduction. This was further confirmed when I correctly chose 'Turbo' (Alternative Rock; New Wave & Post-Punk; New Wave) over a definitive Haydn symphonies set, prioritizing genre alignment over abstract heuristics like title clarity or historical significance in non-preferred genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Blues; Electric Blues",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "Chose 'The Very Best of Canned Heat' over '25' because Electric Blues is a foundational genre for rock music I appreciate, serving as a direct precursor to rock 'n' roll and hard rock, aligning with my rock-oriented taste profile.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Canned Heat",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "Selected 'The Very Best of Canned Heat' over a contemporary pop album, recognizing the band's historical significance in blues-rock and the value of their greatest hits compilation for providing curated access to their essential tracks.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 17,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "compilation albums in general (including classic rock and pop) - but may accept them when the alternative is an ambiguous, atmospheric narrative-driven album",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "After listening to 'The Best of the 70's: 20th Century Masters Millennium Collection', I discovered my choice was wrong, and I later rejected '5 Classic Albums' for similar compilation-related concerns. However, I chose '20th Century Masters' over a critically acclaimed soundtrack because compilations, while not ideal, are less risky than deeply atmospheric, narrative-driven albums that don't align with my preference for straightforward listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "pop and adult contemporary music",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening to both CDs, I realized I should have chosen 'Free Yourself' instead.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "contemporary, accessible, and unambiguous listening experiences",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.85,
+      "evidence": "I selected 'Fantasia' over 'Here, My Dear' because I lean toward contemporary, accessible music after disappointment with a past compilation, and confirmed this choice was correct. I also chose 'Unbreakable' for its clear, straightforward title and focused experience. Additionally, I rejected a critically acclaimed soundtrack in favor of '20th Century Masters' because I prioritize unambiguous, straightforward listening experiences over atmospheric, mood-focused albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "classic R&B albums with heavy emotional narratives (but not all R&B/Soul)",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.55,
+      "evidence": "I rejected 'Here, My Dear' because its intense, classic R&B narrative might not match my preference for straightforward, contemporary experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "greatest hits compilations of classic rock artists",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.6,
+      "evidence": "After listening to 'Tom Petty & The Heartbreakers: Greatest Hits', I discovered my choice was wrong compared to 'Game Changer'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "contemporary R&B/Soul albums with straightforward production",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Game Changer', I discovered it was the better choice over 'Tom Petty & The Heartbreakers: Greatest Hits'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "straightforward, focused single-artist pop albums with clear titles",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "I selected 'Unbreakable' over '5 Classic Albums' because it offers a direct, focused Pop album experience without the potential pitfalls of a compilation, aligning with my preference for unambiguous choices.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "pop compilation albums (even well-curated ones)",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.52,
+      "evidence": "I rejected '5 Classic Albums' because its compilation format risks reminding me of past disappointments and does not align with my recent preference for direct, unambiguous single-artist albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "deeply atmospheric, narrative-driven soundtracks or albums that prioritize mood over clear musical structure",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "I rejected a critically acclaimed soundtrack described as 'immersive, narrative-driven' and 'prioritizing mood over mainstream rock' in favor of '20th Century Masters' because such atmospheric, ambiguous experiences don't align with my preference for straightforward, contemporary, and accessible listening.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "compilation albums in general (including classic rock and pop) - but may accept them when the alternative is an ambiguous, atmospheric narrative-driven album",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "After listening to 'The Best of the 70's: 20th Century Masters Millennium Collection', I discovered my choice was wrong, and I later rejected '5 Classic Albums' for similar compilation-related concerns. However, I chose '20th Century Masters' over a critically acclaimed soundtrack because compilations, while not ideal, are less risky than deeply atmospheric, narrative-driven albums that don't align with my preference for straightforward listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "pop and adult contemporary music",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening to both CDs, I realized I should have chosen 'Free Yourself' instead.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "contemporary, accessible, and unambiguous listening experiences",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.85,
+      "evidence": "I selected 'Fantasia' over 'Here, My Dear' because I lean toward contemporary, accessible music after disappointment with a past compilation, and confirmed this choice was correct. I also chose 'Unbreakable' for its clear, straightforward title and focused experience. Additionally, I rejected a critically acclaimed soundtrack in favor of '20th Century Masters' because I prioritize unambiguous, straightforward listening experiences over atmospheric, mood-focused albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "classic R&B albums with heavy emotional narratives (but not all R&B/Soul)",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.55,
+      "evidence": "I rejected 'Here, My Dear' because its intense, classic R&B narrative might not match my preference for straightforward, contemporary experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "greatest hits compilations of classic rock artists",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.6,
+      "evidence": "After listening to 'Tom Petty & The Heartbreakers: Greatest Hits', I discovered my choice was wrong compared to 'Game Changer'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "contemporary R&B/Soul albums with straightforward production",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Game Changer', I discovered it was the better choice over 'Tom Petty & The Heartbreakers: Greatest Hits'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "straightforward, focused single-artist pop albums with clear titles",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "I selected 'Unbreakable' over '5 Classic Albums' because it offers a direct, focused Pop album experience without the potential pitfalls of a compilation, aligning with my preference for unambiguous choices.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "pop compilation albums (even well-curated ones)",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.52,
+      "evidence": "I rejected '5 Classic Albums' because its compilation format risks reminding me of past disappointments and does not align with my recent preference for direct, unambiguous single-artist albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "deeply atmospheric, narrative-driven soundtracks or albums that prioritize mood over clear musical structure",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "I rejected a critically acclaimed soundtrack described as 'immersive, narrative-driven' and 'prioritizing mood over mainstream rock' in favor of '20th Century Masters' because such atmospheric, ambiguous experiences don't align with my preference for straightforward, contemporary, and accessible listening.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "compilation albums in general (including classic rock and pop) - but may accept them when the alternative is an ambiguous, atmospheric narrative-driven album",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.6,
+      "evidence": "After listening to 'The Best of the 70's: 20th Century Masters Millennium Collection', I discovered my choice was wrong, and I later rejected '5 Classic Albums' for similar compilation-related concerns. However, I chose '20th Century Masters' over a critically acclaimed soundtrack because compilations, while not ideal, are less risky than deeply atmospheric, narrative-driven albums that don't align with my preference for straightforward listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "pop and adult contemporary music",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening to both CDs, I realized I should have chosen 'Free Yourself' instead.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "contemporary, accessible, and unambiguous listening experiences",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.85,
+      "evidence": "I selected 'Fantasia' over 'Here, My Dear' because I lean toward contemporary, accessible music after disappointment with a past compilation, and confirmed this choice was correct. I also chose 'Unbreakable' for its clear, straightforward title and focused experience. Additionally, I rejected a critically acclaimed soundtrack in favor of '20th Century Masters' because I prioritize unambiguous, straightforward listening experiences over atmospheric, mood-focused albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "classic R&B albums with heavy emotional narratives (but not all R&B/Soul)",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.55,
+      "evidence": "I rejected 'Here, My Dear' because its intense, classic R&B narrative might not match my preference for straightforward, contemporary experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "greatest hits compilations of classic rock artists",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.6,
+      "evidence": "After listening to 'Tom Petty & The Heartbreakers: Greatest Hits', I discovered my choice was wrong compared to 'Game Changer'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "contemporary R&B/Soul albums with straightforward production",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Game Changer', I discovered it was the better choice over 'Tom Petty & The Heartbreakers: Greatest Hits'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "straightforward, focused single-artist pop albums with clear titles",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "I selected 'Unbreakable' over '5 Classic Albums' because it offers a direct, focused Pop album experience without the potential pitfalls of a compilation, aligning with my preference for unambiguous choices.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "pop compilation albums (even well-curated ones)",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.52,
+      "evidence": "I rejected '5 Classic Albums' because its compilation format risks reminding me of past disappointments and does not align with my recent preference for direct, unambiguous single-artist albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "deeply atmospheric, narrative-driven soundtracks or albums that prioritize mood over clear musical structure",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "I rejected a critically acclaimed soundtrack described as 'immersive, narrative-driven' and 'prioritizing mood over mainstream rock' in favor of '20th Century Masters' because such atmospheric, ambiguous experiences don't align with my preference for straightforward, contemporary, and accessible listening.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 17,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

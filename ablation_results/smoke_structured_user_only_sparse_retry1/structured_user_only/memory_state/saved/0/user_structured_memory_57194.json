@@ -1,0 +1,146 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "My recent selection of 'Best of Kansas' reinforces my core preference for definitive greatest hits compilations from American Classic Rock and AOR acts, specifically those delivering anthemic, arena-ready, and melodically powerful songs with guaranteed high replay value",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent selection of 'Best of Kansas' reinforces my core preference for definitive greatest hits compilations from American Classic Rock and AOR acts, specifically those delivering anthemic, arena-ready, and melodically powerful songs with guaranteed high replay value.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "This builds upon my established enjoyment of cohesive, crowd-pleasing collections Styx's and Foreigner's hits, which offer a concentrated set of memorable tracks",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This builds upon my established enjoyment of cohesive, crowd-pleasing collections like Styx's and Foreigner's hits, which offer a concentrated set of memorable tracks.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "strongly these curated ' Best Of' formats",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I strongly prefer these curated 'Very Best Of' formats.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "tend to dislike single studio albums that prioritize intricate progressive complexity and also live albums focused on deeper cuts rather than major hits, as they lack the immediate, broad appeal seek",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I tend to dislike single studio albums that prioritize intricate progressive complexity and I also avoid live albums focused on deeper cuts rather than major hits, as they lack the immediate, broad appeal I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "continue to reject niche genre blends Blues or American country-pop, as well as generic Pop",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I continue to reject niche genre blends like Blues or American country-pop, as well as generic Pop.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "My recent selection of 'Best of Kansas' reinforces my core preference for definitive greatest hits compilations from American Classic Rock and AOR acts, specifically those delivering anthemic, arena-ready, and melodically powerful songs with guaranteed high replay value",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent selection of 'Best of Kansas' reinforces my core preference for definitive greatest hits compilations from American Classic Rock and AOR acts, specifically those delivering anthemic, arena-ready, and melodically powerful songs with guaranteed high replay value.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "This builds upon my established enjoyment of cohesive, crowd-pleasing collections Styx's and Foreigner's hits, which offer a concentrated set of memorable tracks",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This builds upon my established enjoyment of cohesive, crowd-pleasing collections like Styx's and Foreigner's hits, which offer a concentrated set of memorable tracks.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "strongly these curated ' Best Of' formats",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I strongly prefer these curated 'Very Best Of' formats.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "tend to dislike single studio albums that prioritize intricate progressive complexity and also live albums focused on deeper cuts rather than major hits, as they lack the immediate, broad appeal seek",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I tend to dislike single studio albums that prioritize intricate progressive complexity and I also avoid live albums focused on deeper cuts rather than major hits, as they lack the immediate, broad appeal I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "continue to reject niche genre blends Blues or American country-pop, as well as generic Pop",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I continue to reject niche genre blends like Blues or American country-pop, as well as generic Pop.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "My recent selection of 'Best of Kansas' reinforces my core preference for definitive greatest hits compilations from American Classic Rock and AOR acts, specifically those delivering anthemic, arena-ready, and melodically powerful songs with guaranteed high replay value",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent selection of 'Best of Kansas' reinforces my core preference for definitive greatest hits compilations from American Classic Rock and AOR acts, specifically those delivering anthemic, arena-ready, and melodically powerful songs with guaranteed high replay value.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "This builds upon my established enjoyment of cohesive, crowd-pleasing collections Styx's and Foreigner's hits, which offer a concentrated set of memorable tracks",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This builds upon my established enjoyment of cohesive, crowd-pleasing collections like Styx's and Foreigner's hits, which offer a concentrated set of memorable tracks.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "strongly these curated ' Best Of' formats",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I strongly prefer these curated 'Very Best Of' formats.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "tend to dislike single studio albums that prioritize intricate progressive complexity and also live albums focused on deeper cuts rather than major hits, as they lack the immediate, broad appeal seek",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I tend to dislike single studio albums that prioritize intricate progressive complexity and I also avoid live albums focused on deeper cuts rather than major hits, as they lack the immediate, broad appeal I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "continue to reject niche genre blends Blues or American country-pop, as well as generic Pop",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I continue to reject niche genre blends like Blues or American country-pop, as well as generic Pop.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 24,
+  "last_raw_text": "My recent selection of 'Best of Kansas' reinforces my core preference for definitive greatest hits compilations from American Classic Rock and AOR acts, specifically those delivering anthemic, arena-ready, and melodically powerful songs with guaranteed high replay value. This builds upon my established enjoyment of cohesive, crowd-pleasing collections like Styx's and Foreigner's hits, which offer a concentrated set of memorable tracks. I strongly prefer these curated 'Very Best Of' formats. I tend to dislike single studio albums that prioritize intricate progressive complexity and I also avoid live albums focused on deeper cuts rather than major hits, as they lack the immediate, broad appeal I seek. I continue to reject niche genre blends like Blues or American country-pop, as well as generic Pop."
+}

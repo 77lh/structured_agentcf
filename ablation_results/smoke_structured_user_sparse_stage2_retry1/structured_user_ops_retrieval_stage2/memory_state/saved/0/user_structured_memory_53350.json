@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Dance & Electronic; Trance music",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'In Search of Sunrise 2', I discovered my choice was wrong, indicating I don't actually enjoy this genre as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "After discovering my initial choice was wrong, I realized I should have chosen '10 From 6', suggesting a preference for this genre over trance/electronic. Confirmed by choosing 'The Very Best of Chicago: Only the Beginning' (Classic Rock/AOR compilation) over contemporary pop. Further confirmed by choosing 'Joe Dirt - Music From The Motion Picture' (Classic Rock; AOR) over 'Diver Down' (Rock Guitarists).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Greatest Hits Compilations",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Chose 'The Very Best of Chicago: Only the Beginning' (a greatest hits compilation) over a contemporary studio album, mirroring the format preference for '10 From 6' (also a greatest hits compilation).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Soft Rock/AOR and Singer-Songwriter styles",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.9,
+      "evidence": "Confirmed preference for melodic, song-oriented soft rock/AOR by choosing Chicago's compilation, which aligns with the stated preference for Bread's '10 From 6'. Further confirmed by rejecting guitar-centric hard rock ('Diver Down') in favor of a classic rock/AOR compilation soundtrack ('Joe Dirt - Music From The Motion Picture'). Also confirmed by choosing 'The Best of James Taylor' (Singer-Songwriter/Contemporary Folk) over R&B/Funk, showing extension of preference to similar melodic, vocal-focused styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Greatest Hits' (Country; Today's Country), I discovered my choice was wrong, indicating I actually enjoy this genre more than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock/AOR Compilation Soundtracks",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "Chose 'Joe Dirt - Music From The Motion Picture' (a classic rock/AOR compilation soundtrack) over 'Diver Down' (a guitar-centric hard rock studio album), confirming preference for accessible, song-based classic rock compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Singer-Songwriter/Contemporary Folk (e.g., James Taylor)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Chose 'The Best of James Taylor' over an R&B/Funk compilation, confirming preference for melodic, vocal-driven, song-oriented music that aligns with soft rock/AOR sensibilities.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Dance & Electronic; Trance music",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'In Search of Sunrise 2', I discovered my choice was wrong, indicating I don't actually enjoy this genre as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "After discovering my initial choice was wrong, I realized I should have chosen '10 From 6', suggesting a preference for this genre over trance/electronic. Confirmed by choosing 'The Very Best of Chicago: Only the Beginning' (Classic Rock/AOR compilation) over contemporary pop. Further confirmed by choosing 'Joe Dirt - Music From The Motion Picture' (Classic Rock; AOR) over 'Diver Down' (Rock Guitarists).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Greatest Hits Compilations",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Chose 'The Very Best of Chicago: Only the Beginning' (a greatest hits compilation) over a contemporary studio album, mirroring the format preference for '10 From 6' (also a greatest hits compilation).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Soft Rock/AOR and Singer-Songwriter styles",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.9,
+      "evidence": "Confirmed preference for melodic, song-oriented soft rock/AOR by choosing Chicago's compilation, which aligns with the stated preference for Bread's '10 From 6'. Further confirmed by rejecting guitar-centric hard rock ('Diver Down') in favor of a classic rock/AOR compilation soundtrack ('Joe Dirt - Music From The Motion Picture'). Also confirmed by choosing 'The Best of James Taylor' (Singer-Songwriter/Contemporary Folk) over R&B/Funk, showing extension of preference to similar melodic, vocal-focused styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Greatest Hits' (Country; Today's Country), I discovered my choice was wrong, indicating I actually enjoy this genre more than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock/AOR Compilation Soundtracks",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "Chose 'Joe Dirt - Music From The Motion Picture' (a classic rock/AOR compilation soundtrack) over 'Diver Down' (a guitar-centric hard rock studio album), confirming preference for accessible, song-based classic rock compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Singer-Songwriter/Contemporary Folk (e.g., James Taylor)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Chose 'The Best of James Taylor' over an R&B/Funk compilation, confirming preference for melodic, vocal-driven, song-oriented music that aligns with soft rock/AOR sensibilities.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Dance & Electronic; Trance music",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'In Search of Sunrise 2', I discovered my choice was wrong, indicating I don't actually enjoy this genre as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "After discovering my initial choice was wrong, I realized I should have chosen '10 From 6', suggesting a preference for this genre over trance/electronic. Confirmed by choosing 'The Very Best of Chicago: Only the Beginning' (Classic Rock/AOR compilation) over contemporary pop. Further confirmed by choosing 'Joe Dirt - Music From The Motion Picture' (Classic Rock; AOR) over 'Diver Down' (Rock Guitarists).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Greatest Hits Compilations",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Chose 'The Very Best of Chicago: Only the Beginning' (a greatest hits compilation) over a contemporary studio album, mirroring the format preference for '10 From 6' (also a greatest hits compilation).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Soft Rock/AOR and Singer-Songwriter styles",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.9,
+      "evidence": "Confirmed preference for melodic, song-oriented soft rock/AOR by choosing Chicago's compilation, which aligns with the stated preference for Bread's '10 From 6'. Further confirmed by rejecting guitar-centric hard rock ('Diver Down') in favor of a classic rock/AOR compilation soundtrack ('Joe Dirt - Music From The Motion Picture'). Also confirmed by choosing 'The Best of James Taylor' (Singer-Songwriter/Contemporary Folk) over R&B/Funk, showing extension of preference to similar melodic, vocal-focused styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Greatest Hits' (Country; Today's Country), I discovered my choice was wrong, indicating I actually enjoy this genre more than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock/AOR Compilation Soundtracks",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "Chose 'Joe Dirt - Music From The Motion Picture' (a classic rock/AOR compilation soundtrack) over 'Diver Down' (a guitar-centric hard rock studio album), confirming preference for accessible, song-based classic rock compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Singer-Songwriter/Contemporary Folk (e.g., James Taylor)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Chose 'The Best of James Taylor' over an R&B/Funk compilation, confirming preference for melodic, vocal-driven, song-oriented music that aligns with soft rock/AOR sensibilities.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 13,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

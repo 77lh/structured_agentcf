@@ -1,0 +1,308 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Ozzy Osbourne's music",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.63,
+      "evidence": "Selected 'Ozzy Osbourne - Live & Loud' over a lesser-known Classic Rock/Glam CD because of its iconic status and proven appeal, but learned that format alone (compilation vs. single album) doesn't guarantee satisfaction.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "live albums by major rock/metal artists",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.6400000000000001,
+      "evidence": "Chose Ozzy Osbourne's live album due to its broader listener base and enduring appeal, which enhanced the CD listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "niche or lesser-known rock releases with unconventional titles",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.675,
+      "evidence": "Rejected 'Gett Off / Violet / Gangster Glam / Jizz' due to its limited mainstream recognition and lack of proven appeal compared to established artists.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "hits compilations lacking performance cohesion",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "Discovered that 'Turn It On Again: The Hits' initially lacked complete listening experience, but learned that well-curated, definitive compilations with explicit period focus can provide satisfying cohesion when they are 'complete, trustworthy collections'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "single iconic studio albums by major rock artists",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.6000000000000001,
+      "evidence": "Realized after listening that the Led Zeppelin album (presumably Led Zeppelin IV) would have provided a more cohesive and artistically complete experience than the hits compilation, despite initial reasoning favoring breadth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "live albums by established blues/rock legends",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.72,
+      "evidence": "Selected 'Eric Clapton - One More Car One More Rider' over 'Jagged Little Pill' because the live format from an iconic artist (Eric Clapton) aligned with my positive experience with Ozzy Osbourne's 'Live & Loud', offering a dynamic, cohesive performance experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "live compilations by iconic guitarists from specific eras",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.78,
+      "evidence": "Selected 'Crossroads 2' over 'Amaryllis' because it's a live compilation from Eric Clapton (a 'Guitar God') focused on the Seventies, offering proven appeal, dynamic performance, and artistic cohesion that satisfied my listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "studio albums by non-iconic pop metal artists",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.68,
+      "evidence": "Rejected 'Amaryllis' despite its dynamic guitar-driven energy because it lacked the established iconic status and live format that consistently leads to my satisfaction, representing a risk similar to choosing lesser-known works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "definitive rock compilations with explicit period focus",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.73,
+      "evidence": "Selected 'Turn It On Again: The Hits' over raw East Coast hip-hop because its 'definitive Rock compilation' status with 'well-curated format' and 'complete, trustworthy collection' directly addressed prior critique of compilations, aligning with preference for cohesive, period-specific experiences from established genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "raw hip-hop albums with unconventional presentation",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.75,
+      "evidence": "Rejected raw East Coast hip-hop album because it represents the type of risk I avoid: no history with hip-hop, 'unconventional presentation', and appeal based on 'lyrical depth over mainstream pop accessibility' contradicts my preference for proven mainstream appeal and iconic status in rock.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Ozzy Osbourne's music",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.63,
+      "evidence": "Selected 'Ozzy Osbourne - Live & Loud' over a lesser-known Classic Rock/Glam CD because of its iconic status and proven appeal, but learned that format alone (compilation vs. single album) doesn't guarantee satisfaction.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "live albums by major rock/metal artists",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.6400000000000001,
+      "evidence": "Chose Ozzy Osbourne's live album due to its broader listener base and enduring appeal, which enhanced the CD listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "niche or lesser-known rock releases with unconventional titles",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.675,
+      "evidence": "Rejected 'Gett Off / Violet / Gangster Glam / Jizz' due to its limited mainstream recognition and lack of proven appeal compared to established artists.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "hits compilations lacking performance cohesion",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "Discovered that 'Turn It On Again: The Hits' initially lacked complete listening experience, but learned that well-curated, definitive compilations with explicit period focus can provide satisfying cohesion when they are 'complete, trustworthy collections'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "single iconic studio albums by major rock artists",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.6000000000000001,
+      "evidence": "Realized after listening that the Led Zeppelin album (presumably Led Zeppelin IV) would have provided a more cohesive and artistically complete experience than the hits compilation, despite initial reasoning favoring breadth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "live albums by established blues/rock legends",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.72,
+      "evidence": "Selected 'Eric Clapton - One More Car One More Rider' over 'Jagged Little Pill' because the live format from an iconic artist (Eric Clapton) aligned with my positive experience with Ozzy Osbourne's 'Live & Loud', offering a dynamic, cohesive performance experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "live compilations by iconic guitarists from specific eras",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.78,
+      "evidence": "Selected 'Crossroads 2' over 'Amaryllis' because it's a live compilation from Eric Clapton (a 'Guitar God') focused on the Seventies, offering proven appeal, dynamic performance, and artistic cohesion that satisfied my listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "studio albums by non-iconic pop metal artists",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.68,
+      "evidence": "Rejected 'Amaryllis' despite its dynamic guitar-driven energy because it lacked the established iconic status and live format that consistently leads to my satisfaction, representing a risk similar to choosing lesser-known works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "definitive rock compilations with explicit period focus",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.73,
+      "evidence": "Selected 'Turn It On Again: The Hits' over raw East Coast hip-hop because its 'definitive Rock compilation' status with 'well-curated format' and 'complete, trustworthy collection' directly addressed prior critique of compilations, aligning with preference for cohesive, period-specific experiences from established genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "raw hip-hop albums with unconventional presentation",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.75,
+      "evidence": "Rejected raw East Coast hip-hop album because it represents the type of risk I avoid: no history with hip-hop, 'unconventional presentation', and appeal based on 'lyrical depth over mainstream pop accessibility' contradicts my preference for proven mainstream appeal and iconic status in rock.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Ozzy Osbourne's music",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.63,
+      "evidence": "Selected 'Ozzy Osbourne - Live & Loud' over a lesser-known Classic Rock/Glam CD because of its iconic status and proven appeal, but learned that format alone (compilation vs. single album) doesn't guarantee satisfaction.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "live albums by major rock/metal artists",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.6400000000000001,
+      "evidence": "Chose Ozzy Osbourne's live album due to its broader listener base and enduring appeal, which enhanced the CD listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "niche or lesser-known rock releases with unconventional titles",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.675,
+      "evidence": "Rejected 'Gett Off / Violet / Gangster Glam / Jizz' due to its limited mainstream recognition and lack of proven appeal compared to established artists.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "hits compilations lacking performance cohesion",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "Discovered that 'Turn It On Again: The Hits' initially lacked complete listening experience, but learned that well-curated, definitive compilations with explicit period focus can provide satisfying cohesion when they are 'complete, trustworthy collections'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "single iconic studio albums by major rock artists",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.6000000000000001,
+      "evidence": "Realized after listening that the Led Zeppelin album (presumably Led Zeppelin IV) would have provided a more cohesive and artistically complete experience than the hits compilation, despite initial reasoning favoring breadth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "live albums by established blues/rock legends",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.72,
+      "evidence": "Selected 'Eric Clapton - One More Car One More Rider' over 'Jagged Little Pill' because the live format from an iconic artist (Eric Clapton) aligned with my positive experience with Ozzy Osbourne's 'Live & Loud', offering a dynamic, cohesive performance experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "live compilations by iconic guitarists from specific eras",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.78,
+      "evidence": "Selected 'Crossroads 2' over 'Amaryllis' because it's a live compilation from Eric Clapton (a 'Guitar God') focused on the Seventies, offering proven appeal, dynamic performance, and artistic cohesion that satisfied my listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "studio albums by non-iconic pop metal artists",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.68,
+      "evidence": "Rejected 'Amaryllis' despite its dynamic guitar-driven energy because it lacked the established iconic status and live format that consistently leads to my satisfaction, representing a risk similar to choosing lesser-known works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "definitive rock compilations with explicit period focus",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.73,
+      "evidence": "Selected 'Turn It On Again: The Hits' over raw East Coast hip-hop because its 'definitive Rock compilation' status with 'well-curated format' and 'complete, trustworthy collection' directly addressed prior critique of compilations, aligning with preference for cohesive, period-specific experiences from established genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "raw hip-hop albums with unconventional presentation",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.75,
+      "evidence": "Rejected raw East Coast hip-hop album because it represents the type of risk I avoid: no history with hip-hop, 'unconventional presentation', and appeal based on 'lyrical depth over mainstream pop accessibility' contradicts my preference for proven mainstream appeal and iconic status in rock.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 18,
+  "memory_id_counter": 11,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

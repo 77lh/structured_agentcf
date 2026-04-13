@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "After listening to 'Kinda Kinks Mono' (Classic Rock) and 'Dark Horse' (Metal; Pop Metal), I discovered my initial choice was wrong. Further confirmation from listening to 'Chrome Dreams II' (Classic Rock; AOR) shows consistent dislike for Classic Rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal; Pop Metal",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.5599999999999999,
+      "evidence": "Despite initially selecting 'Kinda Kinks Mono' based on general assumptions, actual listening revealed I prefer 'Dark Horse' and its associated genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.6,
+      "evidence": "After listening to 'Chrome Dreams II' (Classic Rock; AOR) and 'Roadsinger To Warm You Through The Night' (Folk; Contemporary Folk), I discovered my choice was wrong, indicating I prefer the latter's style over AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Folk; Contemporary Folk",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Roadsinger To Warm You Through The Night' (Folk; Contemporary Folk) and 'Chrome Dreams II' (Classic Rock; AOR), I discovered my initial choice was wrong, indicating I prefer the former's style. Further confirmed by preferring 'Reality Killed the Video Star' (World Music; Caribbean & Cuba; Cuba) over comedy and 'Michael' (R&B; Soul) over Classic Rock, showing consistent inclination toward acoustic, melodic, culturally rooted music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "World Music; Caribbean & Cuba; Cuba",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "After comparing 'Big Bambu' (Comedy & Spoken Word; Stand-Up Comedy) and 'Reality Killed the Video Star' (World Music; Caribbean & Cuba; Cuba), I selected the latter. Actual listening confirmed this choice aligns with my preference for culturally rich, non-rock music similar to Folk. This pattern extends to preferring R&B/Soul over Classic Rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "R&B; Soul",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "After comparing 'Jimi Hendrix, Axis: Bold As Love' (Classic Rock; Psychedelic Rock) and 'Michael' (R&B; Soul), I selected the latter. Actual listening confirmed this choice aligns with my preference for non-rock, culturally rich, and melodic music similar to Folk and World Music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Alternative Rock; Indie & Lo-Fi; Indie Rock",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.55,
+      "evidence": "After comparing a Rap/Hip-Hop album and 'Different Gear, Still Speeding' (Alternative Rock; Indie & Lo-Fi; Indie Rock), I selected the latter. Actual listening confirmed this choice aligns with my preference for melodic, less mainstream rock sensibilities that overlap with my appreciation for acoustic and contemporary folk styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Rap & Hip-Hop; Pop Rap",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.5,
+      "evidence": "After comparing a Rap/Hip-Hop album and 'Different Gear, Still Speeding' (Alternative Rock; Indie & Lo-Fi; Indie Rock), I rejected the former. Actual listening confirmed it lacks the acoustic, melodic, and culturally rooted qualities I favor in Folk, World Music, and R&B/Soul.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "After listening to 'Kinda Kinks Mono' (Classic Rock) and 'Dark Horse' (Metal; Pop Metal), I discovered my initial choice was wrong. Further confirmation from listening to 'Chrome Dreams II' (Classic Rock; AOR) shows consistent dislike for Classic Rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal; Pop Metal",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.5599999999999999,
+      "evidence": "Despite initially selecting 'Kinda Kinks Mono' based on general assumptions, actual listening revealed I prefer 'Dark Horse' and its associated genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.6,
+      "evidence": "After listening to 'Chrome Dreams II' (Classic Rock; AOR) and 'Roadsinger To Warm You Through The Night' (Folk; Contemporary Folk), I discovered my choice was wrong, indicating I prefer the latter's style over AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Folk; Contemporary Folk",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Roadsinger To Warm You Through The Night' (Folk; Contemporary Folk) and 'Chrome Dreams II' (Classic Rock; AOR), I discovered my initial choice was wrong, indicating I prefer the former's style. Further confirmed by preferring 'Reality Killed the Video Star' (World Music; Caribbean & Cuba; Cuba) over comedy and 'Michael' (R&B; Soul) over Classic Rock, showing consistent inclination toward acoustic, melodic, culturally rooted music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "World Music; Caribbean & Cuba; Cuba",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "After comparing 'Big Bambu' (Comedy & Spoken Word; Stand-Up Comedy) and 'Reality Killed the Video Star' (World Music; Caribbean & Cuba; Cuba), I selected the latter. Actual listening confirmed this choice aligns with my preference for culturally rich, non-rock music similar to Folk. This pattern extends to preferring R&B/Soul over Classic Rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "R&B; Soul",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "After comparing 'Jimi Hendrix, Axis: Bold As Love' (Classic Rock; Psychedelic Rock) and 'Michael' (R&B; Soul), I selected the latter. Actual listening confirmed this choice aligns with my preference for non-rock, culturally rich, and melodic music similar to Folk and World Music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Alternative Rock; Indie & Lo-Fi; Indie Rock",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.55,
+      "evidence": "After comparing a Rap/Hip-Hop album and 'Different Gear, Still Speeding' (Alternative Rock; Indie & Lo-Fi; Indie Rock), I selected the latter. Actual listening confirmed this choice aligns with my preference for melodic, less mainstream rock sensibilities that overlap with my appreciation for acoustic and contemporary folk styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Rap & Hip-Hop; Pop Rap",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.5,
+      "evidence": "After comparing a Rap/Hip-Hop album and 'Different Gear, Still Speeding' (Alternative Rock; Indie & Lo-Fi; Indie Rock), I rejected the former. Actual listening confirmed it lacks the acoustic, melodic, and culturally rooted qualities I favor in Folk, World Music, and R&B/Soul.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "After listening to 'Kinda Kinks Mono' (Classic Rock) and 'Dark Horse' (Metal; Pop Metal), I discovered my initial choice was wrong. Further confirmation from listening to 'Chrome Dreams II' (Classic Rock; AOR) shows consistent dislike for Classic Rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal; Pop Metal",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.5599999999999999,
+      "evidence": "Despite initially selecting 'Kinda Kinks Mono' based on general assumptions, actual listening revealed I prefer 'Dark Horse' and its associated genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.6,
+      "evidence": "After listening to 'Chrome Dreams II' (Classic Rock; AOR) and 'Roadsinger To Warm You Through The Night' (Folk; Contemporary Folk), I discovered my choice was wrong, indicating I prefer the latter's style over AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Folk; Contemporary Folk",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Roadsinger To Warm You Through The Night' (Folk; Contemporary Folk) and 'Chrome Dreams II' (Classic Rock; AOR), I discovered my initial choice was wrong, indicating I prefer the former's style. Further confirmed by preferring 'Reality Killed the Video Star' (World Music; Caribbean & Cuba; Cuba) over comedy and 'Michael' (R&B; Soul) over Classic Rock, showing consistent inclination toward acoustic, melodic, culturally rooted music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "World Music; Caribbean & Cuba; Cuba",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "After comparing 'Big Bambu' (Comedy & Spoken Word; Stand-Up Comedy) and 'Reality Killed the Video Star' (World Music; Caribbean & Cuba; Cuba), I selected the latter. Actual listening confirmed this choice aligns with my preference for culturally rich, non-rock music similar to Folk. This pattern extends to preferring R&B/Soul over Classic Rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "R&B; Soul",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "After comparing 'Jimi Hendrix, Axis: Bold As Love' (Classic Rock; Psychedelic Rock) and 'Michael' (R&B; Soul), I selected the latter. Actual listening confirmed this choice aligns with my preference for non-rock, culturally rich, and melodic music similar to Folk and World Music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Alternative Rock; Indie & Lo-Fi; Indie Rock",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.55,
+      "evidence": "After comparing a Rap/Hip-Hop album and 'Different Gear, Still Speeding' (Alternative Rock; Indie & Lo-Fi; Indie Rock), I selected the latter. Actual listening confirmed this choice aligns with my preference for melodic, less mainstream rock sensibilities that overlap with my appreciation for acoustic and contemporary folk styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Rap & Hip-Hop; Pop Rap",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.5,
+      "evidence": "After comparing a Rap/Hip-Hop album and 'Different Gear, Still Speeding' (Alternative Rock; Indie & Lo-Fi; Indie Rock), I rejected the former. Actual listening confirmed it lacks the acoustic, melodic, and culturally rooted qualities I favor in Folk, World Music, and R&B/Soul.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

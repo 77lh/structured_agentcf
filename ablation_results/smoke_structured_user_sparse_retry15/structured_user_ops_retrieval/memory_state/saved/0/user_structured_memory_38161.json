@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "classic pop/oldies compilation albums",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.39199999999999996,
+      "evidence": "Chose 'Best of Bobby Vinton' over modern pop album 'Unorthodox Jukebox' based on assumed preference for classic, nostalgic compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "mainstream commercial pop/dance pop compilations",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.95,
+      "evidence": "Rejected 'Greatest Hits - History, Vol. 1' (Pop; Dance Pop) in favor of Southern Soul masterpiece, confirming consistent dislike for mainstream pop compilations lacking interpretive depth and emotional substance. Also rejected 'HIStory: Past, Present, & Future, Book I' (Pop; Dance Pop) in favor of cohesive artist-driven studio album, reinforcing dislike for mainstream pop compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "blues rock genre",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.9,
+      "evidence": "Selected 'Don't Explain' (Blues Rock) over 'Unbreakable' (Pop) and Southern Soul over Pop/Dance Pop compilation, confirming strong preference for classic, established genres with timeless quality and emotional depth over mainstream pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "world music compilations with culturally distinct discoveries",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "After listening, discovered the rejected 'world music' CD actually offered culturally distinct substance despite initial description as mainstream pop-rock fusion.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Southern Soul genre with gospel-tinged, emotionally rich performances",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "Selected Southern Soul masterpiece over 'Greatest Hits - History, Vol. 1' because it aligns with preference for classic, established styles with emotional depth, interpretive artistry, and reimagining of classic songs with profound feeling.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "reflective, interpretive approaches to classic songs reimagined through R&B/soul lens",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "Chose Southern Soul CD specifically for its emotionally rich, gospel-tinged performances that reimagine classic songs with profound feeling, confirming preference for interpretive depth over mainstream compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "cohesive artist-driven studio albums over compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Chose cohesive, artist-driven studio album that defies narrow genre labels over 'HIStory: Past, Present, & Future, Book I' (Pop; Dance Pop compilation), confirming preference for authentic personal expression, emotional raw journeys, and rejection of mainstream compilation formats.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "genre-defying authentic personal expression",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "Selected artist-driven studio album that defies narrow genre labels and prioritizes authentic personal expression over conventional mainstream expectations, aligning with preference for emotional depth and interpretive artistry over commercial packaging.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "classic pop/oldies compilation albums",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.39199999999999996,
+      "evidence": "Chose 'Best of Bobby Vinton' over modern pop album 'Unorthodox Jukebox' based on assumed preference for classic, nostalgic compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "mainstream commercial pop/dance pop compilations",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.95,
+      "evidence": "Rejected 'Greatest Hits - History, Vol. 1' (Pop; Dance Pop) in favor of Southern Soul masterpiece, confirming consistent dislike for mainstream pop compilations lacking interpretive depth and emotional substance. Also rejected 'HIStory: Past, Present, & Future, Book I' (Pop; Dance Pop) in favor of cohesive artist-driven studio album, reinforcing dislike for mainstream pop compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "blues rock genre",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.9,
+      "evidence": "Selected 'Don't Explain' (Blues Rock) over 'Unbreakable' (Pop) and Southern Soul over Pop/Dance Pop compilation, confirming strong preference for classic, established genres with timeless quality and emotional depth over mainstream pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "world music compilations with culturally distinct discoveries",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "After listening, discovered the rejected 'world music' CD actually offered culturally distinct substance despite initial description as mainstream pop-rock fusion.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Southern Soul genre with gospel-tinged, emotionally rich performances",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "Selected Southern Soul masterpiece over 'Greatest Hits - History, Vol. 1' because it aligns with preference for classic, established styles with emotional depth, interpretive artistry, and reimagining of classic songs with profound feeling.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "reflective, interpretive approaches to classic songs reimagined through R&B/soul lens",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "Chose Southern Soul CD specifically for its emotionally rich, gospel-tinged performances that reimagine classic songs with profound feeling, confirming preference for interpretive depth over mainstream compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "cohesive artist-driven studio albums over compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Chose cohesive, artist-driven studio album that defies narrow genre labels over 'HIStory: Past, Present, & Future, Book I' (Pop; Dance Pop compilation), confirming preference for authentic personal expression, emotional raw journeys, and rejection of mainstream compilation formats.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "genre-defying authentic personal expression",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "Selected artist-driven studio album that defies narrow genre labels and prioritizes authentic personal expression over conventional mainstream expectations, aligning with preference for emotional depth and interpretive artistry over commercial packaging.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "classic pop/oldies compilation albums",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.39199999999999996,
+      "evidence": "Chose 'Best of Bobby Vinton' over modern pop album 'Unorthodox Jukebox' based on assumed preference for classic, nostalgic compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "mainstream commercial pop/dance pop compilations",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.95,
+      "evidence": "Rejected 'Greatest Hits - History, Vol. 1' (Pop; Dance Pop) in favor of Southern Soul masterpiece, confirming consistent dislike for mainstream pop compilations lacking interpretive depth and emotional substance. Also rejected 'HIStory: Past, Present, & Future, Book I' (Pop; Dance Pop) in favor of cohesive artist-driven studio album, reinforcing dislike for mainstream pop compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "blues rock genre",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.9,
+      "evidence": "Selected 'Don't Explain' (Blues Rock) over 'Unbreakable' (Pop) and Southern Soul over Pop/Dance Pop compilation, confirming strong preference for classic, established genres with timeless quality and emotional depth over mainstream pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "world music compilations with culturally distinct discoveries",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "After listening, discovered the rejected 'world music' CD actually offered culturally distinct substance despite initial description as mainstream pop-rock fusion.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Southern Soul genre with gospel-tinged, emotionally rich performances",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "Selected Southern Soul masterpiece over 'Greatest Hits - History, Vol. 1' because it aligns with preference for classic, established styles with emotional depth, interpretive artistry, and reimagining of classic songs with profound feeling.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "reflective, interpretive approaches to classic songs reimagined through R&B/soul lens",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "Chose Southern Soul CD specifically for its emotionally rich, gospel-tinged performances that reimagine classic songs with profound feeling, confirming preference for interpretive depth over mainstream compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "cohesive artist-driven studio albums over compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Chose cohesive, artist-driven studio album that defies narrow genre labels over 'HIStory: Past, Present, & Future, Book I' (Pop; Dance Pop compilation), confirming preference for authentic personal expression, emotional raw journeys, and rejection of mainstream compilation formats.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "genre-defying authentic personal expression",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "Selected artist-driven studio album that defies narrow genre labels and prioritizes authentic personal expression over conventional mainstream expectations, aligning with preference for emotional depth and interpretive artistry over commercial packaging.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

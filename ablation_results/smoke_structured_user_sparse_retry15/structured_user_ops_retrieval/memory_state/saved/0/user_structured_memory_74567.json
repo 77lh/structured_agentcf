@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.95,
+      "evidence": "I enjoy listening to CDs very much, but my preferences are more specific than initially stated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "World Music / British Isles music",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.42,
+      "evidence": "After selecting 'Greatest Hits, Vol. 1' based on its description, I discovered I did not enjoy it as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Cohesive studio albums from the 1970s with thematic depth",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "After selecting 'Hotel California' (1976 classic rock studio album) over 'Tapestry' (1971 pop album) based on my preference for 1970s music and album cohesion, I discovered I actually preferred 'Tapestry'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Introspective, piano-based pop/adult contemporary music from early 1970s",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.45,
+      "evidence": "After listening to both, I discovered I preferred 'Tapestry' (1971) over 'Hotel California', but this preference does not generalize to all Carole King's work or similar styles as shown by my disappointment when choosing 'Tapestry' over 'Tom Petty & The Heartbreakers: Greatest Hits'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Making selection decisions based on genre labels alone",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6400000000000001,
+      "evidence": "I incorrectly chose 'Hotel California' over 'Tapestry' based on genre categorization (classic rock vs pop) rather than actual musical content, leading to wrong preference prediction.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Greatest Hits compilations in vocal pop",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.48999999999999994,
+      "evidence": "After selecting 'Greatest Hits - Chapter One' based on its vocal pop category and my positive experience with 'Tapestry', I discovered I did not enjoy it as much as expected, indicating my preference is more specific than just vocal pop genre labels.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Greatest Hits compilations in classic rock/AOR",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.44999999999999996,
+      "evidence": "After choosing 'Tapestry' over 'Tom Petty & The Heartbreakers: Greatest Hits' based on my previous preferences, I discovered I actually enjoyed the Tom Petty compilation more, indicating appreciation for well-curated classic rock greatest hits collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Making selection decisions based on past specific album preferences",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "I incorrectly chose 'Tapestry' over 'Tom Petty & The Heartbreakers: Greatest Hits' by overgeneralizing from my preference for 'Tapestry' over 'Hotel California', leading to wrong preference prediction.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Classic rock compilations from specific artists/eras",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.65,
+      "evidence": "After selecting '1970-1975: You Can Make Me Dance, Sing Or Anything...' based on my preference for classic rock greatest hits collections, I discovered I did not enjoy it as much as expected, indicating my preference for classic rock compilations is more specific than previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Contemporary country music",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.55,
+      "evidence": "After rejecting 'Ripcord' based on its 'Country; Today's Country' category and assuming it wouldn't align with my tastes, I discovered upon listening that I actually enjoyed it more than the classic rock compilation I chose, indicating an unexpected appreciation for modern country.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.95,
+      "evidence": "I enjoy listening to CDs very much, but my preferences are more specific than initially stated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "World Music / British Isles music",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.42,
+      "evidence": "After selecting 'Greatest Hits, Vol. 1' based on its description, I discovered I did not enjoy it as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Cohesive studio albums from the 1970s with thematic depth",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "After selecting 'Hotel California' (1976 classic rock studio album) over 'Tapestry' (1971 pop album) based on my preference for 1970s music and album cohesion, I discovered I actually preferred 'Tapestry'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Introspective, piano-based pop/adult contemporary music from early 1970s",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.45,
+      "evidence": "After listening to both, I discovered I preferred 'Tapestry' (1971) over 'Hotel California', but this preference does not generalize to all Carole King's work or similar styles as shown by my disappointment when choosing 'Tapestry' over 'Tom Petty & The Heartbreakers: Greatest Hits'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Making selection decisions based on genre labels alone",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6400000000000001,
+      "evidence": "I incorrectly chose 'Hotel California' over 'Tapestry' based on genre categorization (classic rock vs pop) rather than actual musical content, leading to wrong preference prediction.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Greatest Hits compilations in vocal pop",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.48999999999999994,
+      "evidence": "After selecting 'Greatest Hits - Chapter One' based on its vocal pop category and my positive experience with 'Tapestry', I discovered I did not enjoy it as much as expected, indicating my preference is more specific than just vocal pop genre labels.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Greatest Hits compilations in classic rock/AOR",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.44999999999999996,
+      "evidence": "After choosing 'Tapestry' over 'Tom Petty & The Heartbreakers: Greatest Hits' based on my previous preferences, I discovered I actually enjoyed the Tom Petty compilation more, indicating appreciation for well-curated classic rock greatest hits collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Making selection decisions based on past specific album preferences",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "I incorrectly chose 'Tapestry' over 'Tom Petty & The Heartbreakers: Greatest Hits' by overgeneralizing from my preference for 'Tapestry' over 'Hotel California', leading to wrong preference prediction.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Classic rock compilations from specific artists/eras",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.65,
+      "evidence": "After selecting '1970-1975: You Can Make Me Dance, Sing Or Anything...' based on my preference for classic rock greatest hits collections, I discovered I did not enjoy it as much as expected, indicating my preference for classic rock compilations is more specific than previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Contemporary country music",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.55,
+      "evidence": "After rejecting 'Ripcord' based on its 'Country; Today's Country' category and assuming it wouldn't align with my tastes, I discovered upon listening that I actually enjoyed it more than the classic rock compilation I chose, indicating an unexpected appreciation for modern country.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.95,
+      "evidence": "I enjoy listening to CDs very much, but my preferences are more specific than initially stated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "World Music / British Isles music",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.42,
+      "evidence": "After selecting 'Greatest Hits, Vol. 1' based on its description, I discovered I did not enjoy it as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Cohesive studio albums from the 1970s with thematic depth",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "After selecting 'Hotel California' (1976 classic rock studio album) over 'Tapestry' (1971 pop album) based on my preference for 1970s music and album cohesion, I discovered I actually preferred 'Tapestry'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Introspective, piano-based pop/adult contemporary music from early 1970s",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.45,
+      "evidence": "After listening to both, I discovered I preferred 'Tapestry' (1971) over 'Hotel California', but this preference does not generalize to all Carole King's work or similar styles as shown by my disappointment when choosing 'Tapestry' over 'Tom Petty & The Heartbreakers: Greatest Hits'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Making selection decisions based on genre labels alone",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6400000000000001,
+      "evidence": "I incorrectly chose 'Hotel California' over 'Tapestry' based on genre categorization (classic rock vs pop) rather than actual musical content, leading to wrong preference prediction.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Greatest Hits compilations in vocal pop",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.48999999999999994,
+      "evidence": "After selecting 'Greatest Hits - Chapter One' based on its vocal pop category and my positive experience with 'Tapestry', I discovered I did not enjoy it as much as expected, indicating my preference is more specific than just vocal pop genre labels.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Greatest Hits compilations in classic rock/AOR",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.44999999999999996,
+      "evidence": "After choosing 'Tapestry' over 'Tom Petty & The Heartbreakers: Greatest Hits' based on my previous preferences, I discovered I actually enjoyed the Tom Petty compilation more, indicating appreciation for well-curated classic rock greatest hits collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Making selection decisions based on past specific album preferences",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "I incorrectly chose 'Tapestry' over 'Tom Petty & The Heartbreakers: Greatest Hits' by overgeneralizing from my preference for 'Tapestry' over 'Hotel California', leading to wrong preference prediction.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Classic rock compilations from specific artists/eras",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.65,
+      "evidence": "After selecting '1970-1975: You Can Make Me Dance, Sing Or Anything...' based on my preference for classic rock greatest hits collections, I discovered I did not enjoy it as much as expected, indicating my preference for classic rock compilations is more specific than previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Contemporary country music",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.55,
+      "evidence": "After rejecting 'Ripcord' based on its 'Country; Today's Country' category and assuming it wouldn't align with my tastes, I discovered upon listening that I actually enjoyed it more than the classic rock compilation I chose, indicating an unexpected appreciation for modern country.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 18,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

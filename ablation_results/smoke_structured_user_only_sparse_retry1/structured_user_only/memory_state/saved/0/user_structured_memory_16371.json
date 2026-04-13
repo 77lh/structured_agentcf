@@ -1,0 +1,92 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My recent listening has reinforced my strong affinity for the melodic richness, rhythmic sophistication, and emotive vocal delivery found in R&B and Funk, which provide both danceable energy and deep emotional resonance",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has reinforced my strong affinity for the melodic richness, rhythmic sophistication, and emotive vocal delivery found in R&B and Funk, which provide both danceable energy and deep emotional resonance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "Historically, have consistently enjoyed authentic, narrative-driven roots music Classic Country and the Nashville Sound, the vibrant rhythms of 1980s Motown and Disco, and the intricate compositions of progressive rock",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Historically, I have consistently enjoyed authentic, narrative-driven roots music like Classic Country and the Nashville Sound, the vibrant rhythms of 1980s Motown and Disco, and the intricate compositions of progressive rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "music that feels overly raw or sonically limited, such as some traditional folk from the British Isles and certain traditional Blues, as well as repetitive electronic genres like trance and unadventurous classic rock compilations",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I dislike music that feels overly raw or sonically limited, such as some traditional folk from the British Isles and certain traditional Blues, as well as repetitive electronic genres like trance and unadventurous classic rock compilations.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My recent listening has reinforced my strong affinity for the melodic richness, rhythmic sophistication, and emotive vocal delivery found in R&B and Funk, which provide both danceable energy and deep emotional resonance",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has reinforced my strong affinity for the melodic richness, rhythmic sophistication, and emotive vocal delivery found in R&B and Funk, which provide both danceable energy and deep emotional resonance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "Historically, have consistently enjoyed authentic, narrative-driven roots music Classic Country and the Nashville Sound, the vibrant rhythms of 1980s Motown and Disco, and the intricate compositions of progressive rock",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Historically, I have consistently enjoyed authentic, narrative-driven roots music like Classic Country and the Nashville Sound, the vibrant rhythms of 1980s Motown and Disco, and the intricate compositions of progressive rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "music that feels overly raw or sonically limited, such as some traditional folk from the British Isles and certain traditional Blues, as well as repetitive electronic genres like trance and unadventurous classic rock compilations",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I dislike music that feels overly raw or sonically limited, such as some traditional folk from the British Isles and certain traditional Blues, as well as repetitive electronic genres like trance and unadventurous classic rock compilations.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My recent listening has reinforced my strong affinity for the melodic richness, rhythmic sophistication, and emotive vocal delivery found in R&B and Funk, which provide both danceable energy and deep emotional resonance",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has reinforced my strong affinity for the melodic richness, rhythmic sophistication, and emotive vocal delivery found in R&B and Funk, which provide both danceable energy and deep emotional resonance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "Historically, have consistently enjoyed authentic, narrative-driven roots music Classic Country and the Nashville Sound, the vibrant rhythms of 1980s Motown and Disco, and the intricate compositions of progressive rock",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Historically, I have consistently enjoyed authentic, narrative-driven roots music like Classic Country and the Nashville Sound, the vibrant rhythms of 1980s Motown and Disco, and the intricate compositions of progressive rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "music that feels overly raw or sonically limited, such as some traditional folk from the British Isles and certain traditional Blues, as well as repetitive electronic genres like trance and unadventurous classic rock compilations",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I dislike music that feels overly raw or sonically limited, such as some traditional folk from the British Isles and certain traditional Blues, as well as repetitive electronic genres like trance and unadventurous classic rock compilations.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 18,
+  "last_raw_text": "My recent listening has reinforced my strong affinity for the melodic richness, rhythmic sophistication, and emotive vocal delivery found in R&B and Funk, which provide both danceable energy and deep emotional resonance. Historically, I have consistently enjoyed authentic, narrative-driven roots music like Classic Country and the Nashville Sound, the vibrant rhythms of 1980s Motown and Disco, and the intricate compositions of progressive rock. I dislike music that feels overly raw or sonically limited, such as some traditional folk from the British Isles and certain traditional Blues, as well as repetitive electronic genres like trance and unadventurous classic rock compilations."
+}

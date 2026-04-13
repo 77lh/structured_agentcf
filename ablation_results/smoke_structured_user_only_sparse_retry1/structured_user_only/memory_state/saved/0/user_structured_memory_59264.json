@@ -1,0 +1,146 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "My foundational preference is for pioneering, guitar-centric classic rock where virtuosic playing serves ambitious songcraft, as perfectly exemplified by Jimi Hendrix's *Axis: Bold As Love*, which delivers raw power, dynamic vocals, and immense textural weight",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My foundational preference is for pioneering, guitar-centric classic rock where virtuosic playing serves ambitious songcraft, as perfectly exemplified by Jimi Hendrix's *Axis: Bold As Love*, which delivers raw power, dynamic vocals, and immense textural weight.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "This recent choice reaffirms my core taste for cohesive artistic visions built on instrumental innovation and depth",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This recent choice reaffirms my core taste for cohesive artistic visions built on instrumental innovation and depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "Historically, this aligns with my appreciation for masterfully balanced, melodic rock The Beatles' *Abbey Road* and the dense, riff-driven intensity of alternative metal such as Soundgarden's *Superunknown*",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Historically, this aligns with my appreciation for masterfully balanced, melodic rock like The Beatles' *Abbey Road* and the dense, riff-driven intensity of alternative metal such as Soundgarden's *Superunknown*.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "consistently music that prioritizes broad eclecticism or curated variety over a deep, focused narrative",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I consistently dislike music that prioritizes broad eclecticism or curated variety over a deep, focused narrative.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "specifically reject overly polished, anthemic mainstream styles, as heard in AOR radio-rock, which lack the compositional depth, aggressive guitar-driven intensity, and authentic artistic vision seek",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I specifically reject overly polished, anthemic mainstream styles, as heard in AOR radio-rock, which lack the compositional depth, aggressive guitar-driven intensity, and authentic artistic vision I seek.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "My foundational preference is for pioneering, guitar-centric classic rock where virtuosic playing serves ambitious songcraft, as perfectly exemplified by Jimi Hendrix's *Axis: Bold As Love*, which delivers raw power, dynamic vocals, and immense textural weight",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My foundational preference is for pioneering, guitar-centric classic rock where virtuosic playing serves ambitious songcraft, as perfectly exemplified by Jimi Hendrix's *Axis: Bold As Love*, which delivers raw power, dynamic vocals, and immense textural weight.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "This recent choice reaffirms my core taste for cohesive artistic visions built on instrumental innovation and depth",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This recent choice reaffirms my core taste for cohesive artistic visions built on instrumental innovation and depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "Historically, this aligns with my appreciation for masterfully balanced, melodic rock The Beatles' *Abbey Road* and the dense, riff-driven intensity of alternative metal such as Soundgarden's *Superunknown*",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Historically, this aligns with my appreciation for masterfully balanced, melodic rock like The Beatles' *Abbey Road* and the dense, riff-driven intensity of alternative metal such as Soundgarden's *Superunknown*.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "consistently music that prioritizes broad eclecticism or curated variety over a deep, focused narrative",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I consistently dislike music that prioritizes broad eclecticism or curated variety over a deep, focused narrative.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "specifically reject overly polished, anthemic mainstream styles, as heard in AOR radio-rock, which lack the compositional depth, aggressive guitar-driven intensity, and authentic artistic vision seek",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I specifically reject overly polished, anthemic mainstream styles, as heard in AOR radio-rock, which lack the compositional depth, aggressive guitar-driven intensity, and authentic artistic vision I seek.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "My foundational preference is for pioneering, guitar-centric classic rock where virtuosic playing serves ambitious songcraft, as perfectly exemplified by Jimi Hendrix's *Axis: Bold As Love*, which delivers raw power, dynamic vocals, and immense textural weight",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My foundational preference is for pioneering, guitar-centric classic rock where virtuosic playing serves ambitious songcraft, as perfectly exemplified by Jimi Hendrix's *Axis: Bold As Love*, which delivers raw power, dynamic vocals, and immense textural weight.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "This recent choice reaffirms my core taste for cohesive artistic visions built on instrumental innovation and depth",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This recent choice reaffirms my core taste for cohesive artistic visions built on instrumental innovation and depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "Historically, this aligns with my appreciation for masterfully balanced, melodic rock The Beatles' *Abbey Road* and the dense, riff-driven intensity of alternative metal such as Soundgarden's *Superunknown*",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Historically, this aligns with my appreciation for masterfully balanced, melodic rock like The Beatles' *Abbey Road* and the dense, riff-driven intensity of alternative metal such as Soundgarden's *Superunknown*.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "consistently music that prioritizes broad eclecticism or curated variety over a deep, focused narrative",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I consistently dislike music that prioritizes broad eclecticism or curated variety over a deep, focused narrative.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "specifically reject overly polished, anthemic mainstream styles, as heard in AOR radio-rock, which lack the compositional depth, aggressive guitar-driven intensity, and authentic artistic vision seek",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I specifically reject overly polished, anthemic mainstream styles, as heard in AOR radio-rock, which lack the compositional depth, aggressive guitar-driven intensity, and authentic artistic vision I seek.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 21,
+  "last_raw_text": "My foundational preference is for pioneering, guitar-centric classic rock where virtuosic playing serves ambitious songcraft, as perfectly exemplified by Jimi Hendrix's *Axis: Bold As Love*, which delivers raw power, dynamic vocals, and immense textural weight. This recent choice reaffirms my core taste for cohesive artistic visions built on instrumental innovation and depth. Historically, this aligns with my appreciation for masterfully balanced, melodic rock like The Beatles' *Abbey Road* and the dense, riff-driven intensity of alternative metal such as Soundgarden's *Superunknown*. I consistently dislike music that prioritizes broad eclecticism or curated variety over a deep, focused narrative. I specifically reject overly polished, anthemic mainstream styles, as heard in AOR radio-rock, which lack the compositional depth, aggressive guitar-driven intensity, and authentic artistic vision I seek."
+}

@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.98,
+      "evidence": "Selected 'James Gang - Greatest Hits' over a live blues album, explaining that greatest hits collections offer curated selections of an artist's best work with high concentration of accessible songs. Also chose 'The Drifters - All-Time Greatest Hits' over a contemporary pop album, reinforcing preference for compilations of timeless, well-known tracks. Confirmed this preference by selecting 'Linda Ronstadt: Greatest Hits' over a comedy album, explaining it matches my explicit preference for career-spanning compilations of an artist's most essential tracks. Selected 'America - The Complete Greatest Hits' over contemporary pop single 'Hung Up', explicitly stating it matches my preference for curated collections of an artist's most popular, enduring, and accessible songs from their peak career period.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock/Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "Chose 'James Gang - Greatest Hits' (Classic Rock/AOR) over 'Eric Clapton - One More Car One More Rider' (Blues/Contemporary Blues), finding it more universally appealing without stated genre preferences. Selected 'America - The Complete Greatest Hits' (Classic Rock compilation) over contemporary pop single 'Hung Up', reinforcing preference for classic rock compilations described as 'quintessential,' 'iconic,' and having 'immense cross-generational appeal.'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic pop/doo-wop greatest hits",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Chose 'The Drifters - All-Time Greatest Hits' over 'Attitude' (Pop/Teen Pop), explaining that greatest hits collections offer concentrated doses of classic, time-tested hits like 'Under the Boardwalk' and 'Save the Last Dance for Me' that are widely accessible and polished.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Time-tested, career-spanning compilations over contemporary single albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.85,
+      "evidence": "Rejected 'Attitude' (a single studio album with newer material) in favor of 'The Drifters - All-Time Greatest Hits', explicitly stating preference for curated, career-spanning selections that capture an artist's essential work over albums focused on less familiar contemporary material. Rejected contemporary pop single 'Hung Up' in favor of 'America - The Complete Greatest Hits', explaining that single contemporary tracks lack the curated, career-spanning quality I seek and represent the kind of modern, genre-specific release I have previously passed over in favor of classic compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "World Music compilations with authentic cultural discovery",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After listening, discovered enjoyment of the vibrant World Music 'Greatest Hits' collection from Britain despite initial rejection, appreciating its detailed curation and authentic cultural discovery over standard pop packages.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Folk/Contemporary Folk greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Selected 'Linda Ronstadt: Greatest Hits' over 'Big Bambu' (comedy album), explaining it aligns with my preference for curated collections of an artist's most popular and enduring songs from their peak career period, spanning multiple albums and highlighting accessible, well-crafted hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock greatest hits compilations with cross-generational appeal",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.85,
+      "evidence": "Selected 'America - The Complete Greatest Hits' over contemporary pop single 'Hung Up', explaining it is the exact type of product I have consistently favored\u2014a comprehensive greatest hits album from a classic rock act, described as 'quintessential,' 'iconic,' and having 'immense cross-generational appeal,' promising a concentrated dose of well-crafted, enduring songs.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.98,
+      "evidence": "Selected 'James Gang - Greatest Hits' over a live blues album, explaining that greatest hits collections offer curated selections of an artist's best work with high concentration of accessible songs. Also chose 'The Drifters - All-Time Greatest Hits' over a contemporary pop album, reinforcing preference for compilations of timeless, well-known tracks. Confirmed this preference by selecting 'Linda Ronstadt: Greatest Hits' over a comedy album, explaining it matches my explicit preference for career-spanning compilations of an artist's most essential tracks. Selected 'America - The Complete Greatest Hits' over contemporary pop single 'Hung Up', explicitly stating it matches my preference for curated collections of an artist's most popular, enduring, and accessible songs from their peak career period.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock/Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "Chose 'James Gang - Greatest Hits' (Classic Rock/AOR) over 'Eric Clapton - One More Car One More Rider' (Blues/Contemporary Blues), finding it more universally appealing without stated genre preferences. Selected 'America - The Complete Greatest Hits' (Classic Rock compilation) over contemporary pop single 'Hung Up', reinforcing preference for classic rock compilations described as 'quintessential,' 'iconic,' and having 'immense cross-generational appeal.'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic pop/doo-wop greatest hits",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Chose 'The Drifters - All-Time Greatest Hits' over 'Attitude' (Pop/Teen Pop), explaining that greatest hits collections offer concentrated doses of classic, time-tested hits like 'Under the Boardwalk' and 'Save the Last Dance for Me' that are widely accessible and polished.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Time-tested, career-spanning compilations over contemporary single albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.85,
+      "evidence": "Rejected 'Attitude' (a single studio album with newer material) in favor of 'The Drifters - All-Time Greatest Hits', explicitly stating preference for curated, career-spanning selections that capture an artist's essential work over albums focused on less familiar contemporary material. Rejected contemporary pop single 'Hung Up' in favor of 'America - The Complete Greatest Hits', explaining that single contemporary tracks lack the curated, career-spanning quality I seek and represent the kind of modern, genre-specific release I have previously passed over in favor of classic compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "World Music compilations with authentic cultural discovery",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After listening, discovered enjoyment of the vibrant World Music 'Greatest Hits' collection from Britain despite initial rejection, appreciating its detailed curation and authentic cultural discovery over standard pop packages.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Folk/Contemporary Folk greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Selected 'Linda Ronstadt: Greatest Hits' over 'Big Bambu' (comedy album), explaining it aligns with my preference for curated collections of an artist's most popular and enduring songs from their peak career period, spanning multiple albums and highlighting accessible, well-crafted hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock greatest hits compilations with cross-generational appeal",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.85,
+      "evidence": "Selected 'America - The Complete Greatest Hits' over contemporary pop single 'Hung Up', explaining it is the exact type of product I have consistently favored\u2014a comprehensive greatest hits album from a classic rock act, described as 'quintessential,' 'iconic,' and having 'immense cross-generational appeal,' promising a concentrated dose of well-crafted, enduring songs.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.98,
+      "evidence": "Selected 'James Gang - Greatest Hits' over a live blues album, explaining that greatest hits collections offer curated selections of an artist's best work with high concentration of accessible songs. Also chose 'The Drifters - All-Time Greatest Hits' over a contemporary pop album, reinforcing preference for compilations of timeless, well-known tracks. Confirmed this preference by selecting 'Linda Ronstadt: Greatest Hits' over a comedy album, explaining it matches my explicit preference for career-spanning compilations of an artist's most essential tracks. Selected 'America - The Complete Greatest Hits' over contemporary pop single 'Hung Up', explicitly stating it matches my preference for curated collections of an artist's most popular, enduring, and accessible songs from their peak career period.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock/Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "Chose 'James Gang - Greatest Hits' (Classic Rock/AOR) over 'Eric Clapton - One More Car One More Rider' (Blues/Contemporary Blues), finding it more universally appealing without stated genre preferences. Selected 'America - The Complete Greatest Hits' (Classic Rock compilation) over contemporary pop single 'Hung Up', reinforcing preference for classic rock compilations described as 'quintessential,' 'iconic,' and having 'immense cross-generational appeal.'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic pop/doo-wop greatest hits",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Chose 'The Drifters - All-Time Greatest Hits' over 'Attitude' (Pop/Teen Pop), explaining that greatest hits collections offer concentrated doses of classic, time-tested hits like 'Under the Boardwalk' and 'Save the Last Dance for Me' that are widely accessible and polished.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Time-tested, career-spanning compilations over contemporary single albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.85,
+      "evidence": "Rejected 'Attitude' (a single studio album with newer material) in favor of 'The Drifters - All-Time Greatest Hits', explicitly stating preference for curated, career-spanning selections that capture an artist's essential work over albums focused on less familiar contemporary material. Rejected contemporary pop single 'Hung Up' in favor of 'America - The Complete Greatest Hits', explaining that single contemporary tracks lack the curated, career-spanning quality I seek and represent the kind of modern, genre-specific release I have previously passed over in favor of classic compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "World Music compilations with authentic cultural discovery",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "After listening, discovered enjoyment of the vibrant World Music 'Greatest Hits' collection from Britain despite initial rejection, appreciating its detailed curation and authentic cultural discovery over standard pop packages.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Folk/Contemporary Folk greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Selected 'Linda Ronstadt: Greatest Hits' over 'Big Bambu' (comedy album), explaining it aligns with my preference for curated collections of an artist's most popular and enduring songs from their peak career period, spanning multiple albums and highlighting accessible, well-crafted hits.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock greatest hits compilations with cross-generational appeal",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.85,
+      "evidence": "Selected 'America - The Complete Greatest Hits' over contemporary pop single 'Hung Up', explaining it is the exact type of product I have consistently favored\u2014a comprehensive greatest hits album from a classic rock act, described as 'quintessential,' 'iconic,' and having 'immense cross-generational appeal,' promising a concentrated dose of well-crafted, enduring songs.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

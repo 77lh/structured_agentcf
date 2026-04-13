@@ -1,0 +1,173 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "My taste is firmly anchored in modern Pop, particularly music connected to contemporary narratives, as found in soundtracks and inspired-by compilations",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My taste is firmly anchored in modern Pop, particularly music connected to contemporary narratives, as found in soundtracks and inspired-by compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "This complements my long-standing appreciation for the personal songwriting in Adult Alternative and the intricate compositions of progressive rock",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my long-standing appreciation for the personal songwriting in Adult Alternative and the intricate compositions of progressive rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "selective within rock, actively avoiding straightforward, riff-oriented genres",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I am selective within rock, actively avoiding straightforward, riff-oriented genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "This includes glam metal, Classic Rock, and Album-Oriented Rock (AOR), which find unappealing",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This includes glam metal, Classic Rock, and Album-Oriented Rock (AOR), which I find unappealing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "also maintain a clear for genres rooted in traditional, raw blues, live recordings that emphasize a historical essence, and the core elements of R&B and Soul",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also maintain a clear dislike for genres rooted in traditional, raw blues, live recordings that emphasize a historical essence, and the core elements of R&B and Soul.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m25",
+      "entity_or_aspect": "Remastered or classic albums that highlight these rejected styles do not resonate with my preferences",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Remastered or classic albums that highlight these rejected styles do not resonate with my preferences.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "My taste is firmly anchored in modern Pop, particularly music connected to contemporary narratives, as found in soundtracks and inspired-by compilations",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My taste is firmly anchored in modern Pop, particularly music connected to contemporary narratives, as found in soundtracks and inspired-by compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "This complements my long-standing appreciation for the personal songwriting in Adult Alternative and the intricate compositions of progressive rock",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my long-standing appreciation for the personal songwriting in Adult Alternative and the intricate compositions of progressive rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "selective within rock, actively avoiding straightforward, riff-oriented genres",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I am selective within rock, actively avoiding straightforward, riff-oriented genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "This includes glam metal, Classic Rock, and Album-Oriented Rock (AOR), which find unappealing",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This includes glam metal, Classic Rock, and Album-Oriented Rock (AOR), which I find unappealing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "also maintain a clear for genres rooted in traditional, raw blues, live recordings that emphasize a historical essence, and the core elements of R&B and Soul",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also maintain a clear dislike for genres rooted in traditional, raw blues, live recordings that emphasize a historical essence, and the core elements of R&B and Soul.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m25",
+      "entity_or_aspect": "Remastered or classic albums that highlight these rejected styles do not resonate with my preferences",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Remastered or classic albums that highlight these rejected styles do not resonate with my preferences.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "My taste is firmly anchored in modern Pop, particularly music connected to contemporary narratives, as found in soundtracks and inspired-by compilations",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My taste is firmly anchored in modern Pop, particularly music connected to contemporary narratives, as found in soundtracks and inspired-by compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "This complements my long-standing appreciation for the personal songwriting in Adult Alternative and the intricate compositions of progressive rock",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my long-standing appreciation for the personal songwriting in Adult Alternative and the intricate compositions of progressive rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "selective within rock, actively avoiding straightforward, riff-oriented genres",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I am selective within rock, actively avoiding straightforward, riff-oriented genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "This includes glam metal, Classic Rock, and Album-Oriented Rock (AOR), which find unappealing",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This includes glam metal, Classic Rock, and Album-Oriented Rock (AOR), which I find unappealing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "also maintain a clear for genres rooted in traditional, raw blues, live recordings that emphasize a historical essence, and the core elements of R&B and Soul",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also maintain a clear dislike for genres rooted in traditional, raw blues, live recordings that emphasize a historical essence, and the core elements of R&B and Soul.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m25",
+      "entity_or_aspect": "Remastered or classic albums that highlight these rejected styles do not resonate with my preferences",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Remastered or classic albums that highlight these rejected styles do not resonate with my preferences.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 25,
+  "last_raw_text": "My taste is firmly anchored in modern Pop, particularly music connected to contemporary narratives, as found in soundtracks and inspired-by compilations. This complements my long-standing appreciation for the personal songwriting in Adult Alternative and the intricate compositions of progressive rock. I am selective within rock, actively avoiding straightforward, riff-oriented genres. This includes glam metal, Classic Rock, and Album-Oriented Rock (AOR), which I find unappealing. I also maintain a clear dislike for genres rooted in traditional, raw blues, live recordings that emphasize a historical essence, and the core elements of R&B and Soul. Remastered or classic albums that highlight these rejected styles do not resonate with my preferences."
+}

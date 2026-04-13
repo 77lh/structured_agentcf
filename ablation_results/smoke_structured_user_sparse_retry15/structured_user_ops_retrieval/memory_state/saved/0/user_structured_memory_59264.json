@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Country; Classic Country; Nashville Sound",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I found 'Inspirational Favorites' less enjoyable than expected, indicating a potential dislike for this specific country style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal; Alternative Metal",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.9,
+      "evidence": "After listening, I discovered I enjoyed 'Soundgarden - Badmotorfinger' more than anticipated, suggesting a preference for this intense, alternative metal style. This was confirmed when I chose and enjoyed 'Superunknown' (also by Soundgarden) over a world music album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Soundgarden",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "I enjoyed both 'Badmotorfinger' and 'Superunknown' by Soundgarden, confirming my appreciation for this band's specific style of alternative metal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "The Beatles",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Firehouse' and 'Abbey Road', I selected and enjoyed 'Abbey Road' for its progressive musical journey, ambitious song structures, and cohesive artistic vision\u2014qualities that resonate with my appreciation for substantive, album-oriented listening experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Progressive Rock; Album-Oriented Rock",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.85,
+      "evidence": "My choice of 'Abbey Road' and now 'Axis: Bold As Love' confirms my strong preference for cohesive studio albums with progressive influences and artistic integrity over compilations or disjointed collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Jimi Hendrix",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "I chose 'Jimi Hendrix, Axis: Bold As Love' over a Queen compilation and again over 'Hi Infidelity' because it offers a cohesive, innovative studio album experience with psychedelic rock experimentation and unified artistic vision\u2014aligning with my preference for deep, album-oriented journeys.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Psychedelic Rock",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "Selected Jimi Hendrix's psychedelic rock album for its experimental textures, ambitious compositions, and musical adventurousness, which correlate with the progressive influences I value.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Cohesive Studio Albums over Compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.95,
+      "evidence": "Rejected a Queen greatest hits compilation in favor of a complete Jimi Hendrix studio album, and rejected 'Hi Infidelity' (a hit-oriented studio album) for 'Axis: Bold As Love', demonstrating my clear preference for unified artistic statements and album-oriented listening experiences over collections of individual hits or commercially-focused albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Artistic Cohesion over Commercial Success",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "Chose 'Axis: Bold As Love' (artistically cohesive psychedelic rock) over 'Hi Infidelity' (massive mainstream success with hit singles), confirming I value unified artistic vision and album journeys more than chart performance or commercial dominance.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Country; Classic Country; Nashville Sound",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I found 'Inspirational Favorites' less enjoyable than expected, indicating a potential dislike for this specific country style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal; Alternative Metal",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.9,
+      "evidence": "After listening, I discovered I enjoyed 'Soundgarden - Badmotorfinger' more than anticipated, suggesting a preference for this intense, alternative metal style. This was confirmed when I chose and enjoyed 'Superunknown' (also by Soundgarden) over a world music album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Soundgarden",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "I enjoyed both 'Badmotorfinger' and 'Superunknown' by Soundgarden, confirming my appreciation for this band's specific style of alternative metal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "The Beatles",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Firehouse' and 'Abbey Road', I selected and enjoyed 'Abbey Road' for its progressive musical journey, ambitious song structures, and cohesive artistic vision\u2014qualities that resonate with my appreciation for substantive, album-oriented listening experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Progressive Rock; Album-Oriented Rock",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.85,
+      "evidence": "My choice of 'Abbey Road' and now 'Axis: Bold As Love' confirms my strong preference for cohesive studio albums with progressive influences and artistic integrity over compilations or disjointed collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Jimi Hendrix",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "I chose 'Jimi Hendrix, Axis: Bold As Love' over a Queen compilation and again over 'Hi Infidelity' because it offers a cohesive, innovative studio album experience with psychedelic rock experimentation and unified artistic vision\u2014aligning with my preference for deep, album-oriented journeys.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Psychedelic Rock",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "Selected Jimi Hendrix's psychedelic rock album for its experimental textures, ambitious compositions, and musical adventurousness, which correlate with the progressive influences I value.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Cohesive Studio Albums over Compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.95,
+      "evidence": "Rejected a Queen greatest hits compilation in favor of a complete Jimi Hendrix studio album, and rejected 'Hi Infidelity' (a hit-oriented studio album) for 'Axis: Bold As Love', demonstrating my clear preference for unified artistic statements and album-oriented listening experiences over collections of individual hits or commercially-focused albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Artistic Cohesion over Commercial Success",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "Chose 'Axis: Bold As Love' (artistically cohesive psychedelic rock) over 'Hi Infidelity' (massive mainstream success with hit singles), confirming I value unified artistic vision and album journeys more than chart performance or commercial dominance.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Country; Classic Country; Nashville Sound",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I found 'Inspirational Favorites' less enjoyable than expected, indicating a potential dislike for this specific country style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal; Alternative Metal",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.9,
+      "evidence": "After listening, I discovered I enjoyed 'Soundgarden - Badmotorfinger' more than anticipated, suggesting a preference for this intense, alternative metal style. This was confirmed when I chose and enjoyed 'Superunknown' (also by Soundgarden) over a world music album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Soundgarden",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "I enjoyed both 'Badmotorfinger' and 'Superunknown' by Soundgarden, confirming my appreciation for this band's specific style of alternative metal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "The Beatles",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Firehouse' and 'Abbey Road', I selected and enjoyed 'Abbey Road' for its progressive musical journey, ambitious song structures, and cohesive artistic vision\u2014qualities that resonate with my appreciation for substantive, album-oriented listening experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Progressive Rock; Album-Oriented Rock",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.85,
+      "evidence": "My choice of 'Abbey Road' and now 'Axis: Bold As Love' confirms my strong preference for cohesive studio albums with progressive influences and artistic integrity over compilations or disjointed collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Jimi Hendrix",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "I chose 'Jimi Hendrix, Axis: Bold As Love' over a Queen compilation and again over 'Hi Infidelity' because it offers a cohesive, innovative studio album experience with psychedelic rock experimentation and unified artistic vision\u2014aligning with my preference for deep, album-oriented journeys.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Psychedelic Rock",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "Selected Jimi Hendrix's psychedelic rock album for its experimental textures, ambitious compositions, and musical adventurousness, which correlate with the progressive influences I value.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Cohesive Studio Albums over Compilations",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.95,
+      "evidence": "Rejected a Queen greatest hits compilation in favor of a complete Jimi Hendrix studio album, and rejected 'Hi Infidelity' (a hit-oriented studio album) for 'Axis: Bold As Love', demonstrating my clear preference for unified artistic statements and album-oriented listening experiences over collections of individual hits or commercially-focused albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Artistic Cohesion over Commercial Success",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "Chose 'Axis: Bold As Love' (artistically cohesive psychedelic rock) over 'Hi Infidelity' (massive mainstream success with hit singles), confirming I value unified artistic vision and album journeys more than chart performance or commercial dominance.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

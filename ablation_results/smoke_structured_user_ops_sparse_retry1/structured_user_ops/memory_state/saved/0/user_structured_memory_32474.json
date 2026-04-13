@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Country; Classic Country; Nashville Sound",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.765,
+      "evidence": "After listening, I discovered my choice of 'The Essential Jim Ed Brown & The Browns' was wrong, indicating a dislike for this genre or compilation. Additionally, I rejected 'Slow Me Down' because it is categorized as 'Country', confirming my dislike for the country genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "R&B; Soul; Memphis Soul",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for 'The Best of The Bar-Kays' and its genre over the country option.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Gospel; Christian Pop & Contemporary",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Slow Me Down' (Country) and 'WOW Gospel 2014' (Christian; Pop & Contemporary), I selected and enjoyed 'WOW Gospel 2014', confirming a preference for this genre over country.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Funk; R&B; Soul",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I discovered my choice of 'Special Forces' was wrong, implying a preference for 'Pickin' Up the Pieces: The Best of Average White Band 1974-1980' and its funk/R&B/soul content over the classic rock option. This was reinforced by rejecting 'Greatest Hits' (classic rock) in favor of 'Jody Watley - Greatest Hits' (Pop; Dance Pop).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "World Music; Europe; British Isles; Britain",
+      "attitude": "neutral",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered that despite the 'World Music' categorization, I enjoyed the funk/R&B content of 'Pickin' Up the Pieces: The Best of Average White Band 1974-1980', indicating that genre content matters more than regional categorization labels.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Dance Pop; R&B",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.72,
+      "evidence": "After comparing 'Greatest Hits' (classic rock) and 'Jody Watley - Greatest Hits' (Pop; Dance Pop), I selected and enjoyed 'Jody Watley - Greatest Hits', confirming a preference for pop and dance pop over classic rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock; AOR",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.68,
+      "evidence": "After comparing 'Greatest Hits' (classic rock) and 'Jody Watley - Greatest Hits' (Pop; Dance Pop), I rejected the classic rock compilation, indicating a dislike for classic rock when alternative pop/dance options are available.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Jazz; Smooth Jazz",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "After comparing 'The Best Of 1980-1990' (post-punk/rock) and 'Thunder' (Jazz; Smooth Jazz), I discovered my choice was wrong, indicating a preference for smooth jazz over this specific type of raw, guitar-driven rock.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Country; Classic Country; Nashville Sound",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.765,
+      "evidence": "After listening, I discovered my choice of 'The Essential Jim Ed Brown & The Browns' was wrong, indicating a dislike for this genre or compilation. Additionally, I rejected 'Slow Me Down' because it is categorized as 'Country', confirming my dislike for the country genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "R&B; Soul; Memphis Soul",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for 'The Best of The Bar-Kays' and its genre over the country option.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Gospel; Christian Pop & Contemporary",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Slow Me Down' (Country) and 'WOW Gospel 2014' (Christian; Pop & Contemporary), I selected and enjoyed 'WOW Gospel 2014', confirming a preference for this genre over country.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Funk; R&B; Soul",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I discovered my choice of 'Special Forces' was wrong, implying a preference for 'Pickin' Up the Pieces: The Best of Average White Band 1974-1980' and its funk/R&B/soul content over the classic rock option. This was reinforced by rejecting 'Greatest Hits' (classic rock) in favor of 'Jody Watley - Greatest Hits' (Pop; Dance Pop).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "World Music; Europe; British Isles; Britain",
+      "attitude": "neutral",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered that despite the 'World Music' categorization, I enjoyed the funk/R&B content of 'Pickin' Up the Pieces: The Best of Average White Band 1974-1980', indicating that genre content matters more than regional categorization labels.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Dance Pop; R&B",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.72,
+      "evidence": "After comparing 'Greatest Hits' (classic rock) and 'Jody Watley - Greatest Hits' (Pop; Dance Pop), I selected and enjoyed 'Jody Watley - Greatest Hits', confirming a preference for pop and dance pop over classic rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock; AOR",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.68,
+      "evidence": "After comparing 'Greatest Hits' (classic rock) and 'Jody Watley - Greatest Hits' (Pop; Dance Pop), I rejected the classic rock compilation, indicating a dislike for classic rock when alternative pop/dance options are available.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Jazz; Smooth Jazz",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "After comparing 'The Best Of 1980-1990' (post-punk/rock) and 'Thunder' (Jazz; Smooth Jazz), I discovered my choice was wrong, indicating a preference for smooth jazz over this specific type of raw, guitar-driven rock.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Country; Classic Country; Nashville Sound",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.765,
+      "evidence": "After listening, I discovered my choice of 'The Essential Jim Ed Brown & The Browns' was wrong, indicating a dislike for this genre or compilation. Additionally, I rejected 'Slow Me Down' because it is categorized as 'Country', confirming my dislike for the country genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "R&B; Soul; Memphis Soul",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for 'The Best of The Bar-Kays' and its genre over the country option.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Gospel; Christian Pop & Contemporary",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Slow Me Down' (Country) and 'WOW Gospel 2014' (Christian; Pop & Contemporary), I selected and enjoyed 'WOW Gospel 2014', confirming a preference for this genre over country.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Funk; R&B; Soul",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I discovered my choice of 'Special Forces' was wrong, implying a preference for 'Pickin' Up the Pieces: The Best of Average White Band 1974-1980' and its funk/R&B/soul content over the classic rock option. This was reinforced by rejecting 'Greatest Hits' (classic rock) in favor of 'Jody Watley - Greatest Hits' (Pop; Dance Pop).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "World Music; Europe; British Isles; Britain",
+      "attitude": "neutral",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered that despite the 'World Music' categorization, I enjoyed the funk/R&B content of 'Pickin' Up the Pieces: The Best of Average White Band 1974-1980', indicating that genre content matters more than regional categorization labels.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Dance Pop; R&B",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.72,
+      "evidence": "After comparing 'Greatest Hits' (classic rock) and 'Jody Watley - Greatest Hits' (Pop; Dance Pop), I selected and enjoyed 'Jody Watley - Greatest Hits', confirming a preference for pop and dance pop over classic rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock; AOR",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.68,
+      "evidence": "After comparing 'Greatest Hits' (classic rock) and 'Jody Watley - Greatest Hits' (Pop; Dance Pop), I rejected the classic rock compilation, indicating a dislike for classic rock when alternative pop/dance options are available.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Jazz; Smooth Jazz",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "After comparing 'The Best Of 1980-1990' (post-punk/rock) and 'Thunder' (Jazz; Smooth Jazz), I discovered my choice was wrong, indicating a preference for smooth jazz over this specific type of raw, guitar-driven rock.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 13,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Christian; Rock & Alternative",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.595,
+      "evidence": "After listening, I discovered I preferred 'Rock for the King' over 'Kinda Kinks Mono', and also preferred 'Beyond Belief' over 'Oracular Spectacular'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.384,
+      "evidence": "After listening, I discovered I did not enjoy 'Kinda Kinks Mono' as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Christian; Rock & Alternative",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.5249999999999999,
+      "evidence": "After listening, I discovered I preferred 'Beyond Belief' over 'Oracular Spectacular'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Alternative Rock; Indie & Lo-Fi; Indie Rock",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.52,
+      "evidence": "After listening, I discovered I did not enjoy 'Oracular Spectacular' as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Greatest Hits Compilations; AOR",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered I did not enjoy 'Vault: Def Leppard Greatest Hits' as expected, despite its description matching my previously inferred preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Raw/Punk/Alternative Rock",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered I preferred 'TOO LATE FOR LIVING' over 'Vault: Def Leppard Greatest Hits', and later rejected a polished Motown compilation in favor of 'Unseen Power', further confirming my taste includes raw or alternative rock styles over polished mainstream production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Christian; Pop & Contemporary",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.55,
+      "evidence": "After comparing a Motown compilation with 'Unseen Power', I selected and enjoyed 'Unseen Power', confirming Christian contemporary music can align with my taste for less polished production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Polished Studio Production; Accessible Pop Craft",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.68,
+      "evidence": "I rejected a vibrant Motown compilation described with 'polished studio production' and 'accessible songcraft', reinforcing my dislike of slick, mainstream production similar to 'Vault: Def Leppard Greatest Hits'.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Christian; Rock & Alternative",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.595,
+      "evidence": "After listening, I discovered I preferred 'Rock for the King' over 'Kinda Kinks Mono', and also preferred 'Beyond Belief' over 'Oracular Spectacular'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.384,
+      "evidence": "After listening, I discovered I did not enjoy 'Kinda Kinks Mono' as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Christian; Rock & Alternative",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.5249999999999999,
+      "evidence": "After listening, I discovered I preferred 'Beyond Belief' over 'Oracular Spectacular'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Alternative Rock; Indie & Lo-Fi; Indie Rock",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.52,
+      "evidence": "After listening, I discovered I did not enjoy 'Oracular Spectacular' as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Greatest Hits Compilations; AOR",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered I did not enjoy 'Vault: Def Leppard Greatest Hits' as expected, despite its description matching my previously inferred preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Raw/Punk/Alternative Rock",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered I preferred 'TOO LATE FOR LIVING' over 'Vault: Def Leppard Greatest Hits', and later rejected a polished Motown compilation in favor of 'Unseen Power', further confirming my taste includes raw or alternative rock styles over polished mainstream production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Christian; Pop & Contemporary",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.55,
+      "evidence": "After comparing a Motown compilation with 'Unseen Power', I selected and enjoyed 'Unseen Power', confirming Christian contemporary music can align with my taste for less polished production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Polished Studio Production; Accessible Pop Craft",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.68,
+      "evidence": "I rejected a vibrant Motown compilation described with 'polished studio production' and 'accessible songcraft', reinforcing my dislike of slick, mainstream production similar to 'Vault: Def Leppard Greatest Hits'.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Christian; Rock & Alternative",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.595,
+      "evidence": "After listening, I discovered I preferred 'Rock for the King' over 'Kinda Kinks Mono', and also preferred 'Beyond Belief' over 'Oracular Spectacular'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.384,
+      "evidence": "After listening, I discovered I did not enjoy 'Kinda Kinks Mono' as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Christian; Rock & Alternative",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.5249999999999999,
+      "evidence": "After listening, I discovered I preferred 'Beyond Belief' over 'Oracular Spectacular'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Alternative Rock; Indie & Lo-Fi; Indie Rock",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.52,
+      "evidence": "After listening, I discovered I did not enjoy 'Oracular Spectacular' as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Greatest Hits Compilations; AOR",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered I did not enjoy 'Vault: Def Leppard Greatest Hits' as expected, despite its description matching my previously inferred preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Raw/Punk/Alternative Rock",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered I preferred 'TOO LATE FOR LIVING' over 'Vault: Def Leppard Greatest Hits', and later rejected a polished Motown compilation in favor of 'Unseen Power', further confirming my taste includes raw or alternative rock styles over polished mainstream production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Christian; Pop & Contemporary",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.55,
+      "evidence": "After comparing a Motown compilation with 'Unseen Power', I selected and enjoyed 'Unseen Power', confirming Christian contemporary music can align with my taste for less polished production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Polished Studio Production; Accessible Pop Craft",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.68,
+      "evidence": "I rejected a vibrant Motown compilation described with 'polished studio production' and 'accessible songcraft', reinforcing my dislike of slick, mainstream production similar to 'Vault: Def Leppard Greatest Hits'.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 16,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

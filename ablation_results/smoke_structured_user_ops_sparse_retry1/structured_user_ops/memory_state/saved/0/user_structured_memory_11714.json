@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "original studio albums over compilation albums",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.5850000000000001,
+      "evidence": "Chose 'Firehouse' (studio album) over '5 Classic Albums' (compilation) because studio albums 'represent a complete artistic statement, offer cohesive listening experiences, and are more collectible', but later selected 'Greatest Hits, Vol. 1' (compilation) over a studio album alternative, indicating this preference is not absolute.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock and Glam genres",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "While I generally prefer Classic Rock and Glam genres, my selection of 'Abbey Road' (progressive rock) over a Classic Rock compilation suggests my preferences may be more nuanced than strict genre adherence.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "cohesive artistic vision in albums",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Rejected '5 Classic Albums' because compilations 'often lack a cohesive artistic vision and may prioritize broad appeal over depth', but later selected 'Greatest Hits, Vol. 1' (compilation) over 'The Best of the 80's' (compilation), indicating some compilations can offer sufficient cohesion when framed as definitive collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "genre specificity over genre exploration",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.45,
+      "evidence": "My choice of 'Abbey Road' (progressive rock) over a Classic Rock compilation indicates that while I may value other factors (like album cohesion) highly, my selection of '20th Century Masters: The Best of the 60s' (Classic/Psychedelic Rock compilation) over 'Honky Tonk Amnesia' (Country studio album) shows that genre alignment can be a decisive factor when the alternative is completely outside my preferred genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "iconic, cohesive studio albums even outside strict genre preferences",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "Chose 'Abbey Road' (progressive rock) over 'The Best of the 70's' (Classic Rock compilation) because its status as a definitive polished studio masterpiece with exceptional audio fidelity and cohesive artistic vision outweighed strict genre matching.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "definitive, artist-focused compilations over era-spanning multi-artist compilations",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "Selected 'Greatest Hits, Vol. 1' over 'The Best of the 80's: 20th Century Masters Millennium Collection' because the former offers a cohesive, hit-packed tracklist from a presumably singular artistic source, while the latter exemplifies broad, era-specific compilations with less unified vision.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "curated era-specific compilations within preferred genres over studio albums outside preferred genres",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.68,
+      "evidence": "Selected '20th Century Masters: The Best of the 60s' (Classic/Psychedelic Rock compilation) over 'Honky Tonk Amnesia' (Country studio album) because a well-curated compilation within my core genre preference provides more value than a cohesive studio album in a completely unrelated genre.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "original studio albums over compilation albums",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.5850000000000001,
+      "evidence": "Chose 'Firehouse' (studio album) over '5 Classic Albums' (compilation) because studio albums 'represent a complete artistic statement, offer cohesive listening experiences, and are more collectible', but later selected 'Greatest Hits, Vol. 1' (compilation) over a studio album alternative, indicating this preference is not absolute.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock and Glam genres",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "While I generally prefer Classic Rock and Glam genres, my selection of 'Abbey Road' (progressive rock) over a Classic Rock compilation suggests my preferences may be more nuanced than strict genre adherence.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "cohesive artistic vision in albums",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Rejected '5 Classic Albums' because compilations 'often lack a cohesive artistic vision and may prioritize broad appeal over depth', but later selected 'Greatest Hits, Vol. 1' (compilation) over 'The Best of the 80's' (compilation), indicating some compilations can offer sufficient cohesion when framed as definitive collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "genre specificity over genre exploration",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.45,
+      "evidence": "My choice of 'Abbey Road' (progressive rock) over a Classic Rock compilation indicates that while I may value other factors (like album cohesion) highly, my selection of '20th Century Masters: The Best of the 60s' (Classic/Psychedelic Rock compilation) over 'Honky Tonk Amnesia' (Country studio album) shows that genre alignment can be a decisive factor when the alternative is completely outside my preferred genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "iconic, cohesive studio albums even outside strict genre preferences",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "Chose 'Abbey Road' (progressive rock) over 'The Best of the 70's' (Classic Rock compilation) because its status as a definitive polished studio masterpiece with exceptional audio fidelity and cohesive artistic vision outweighed strict genre matching.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "definitive, artist-focused compilations over era-spanning multi-artist compilations",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "Selected 'Greatest Hits, Vol. 1' over 'The Best of the 80's: 20th Century Masters Millennium Collection' because the former offers a cohesive, hit-packed tracklist from a presumably singular artistic source, while the latter exemplifies broad, era-specific compilations with less unified vision.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "curated era-specific compilations within preferred genres over studio albums outside preferred genres",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.68,
+      "evidence": "Selected '20th Century Masters: The Best of the 60s' (Classic/Psychedelic Rock compilation) over 'Honky Tonk Amnesia' (Country studio album) because a well-curated compilation within my core genre preference provides more value than a cohesive studio album in a completely unrelated genre.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "original studio albums over compilation albums",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.5850000000000001,
+      "evidence": "Chose 'Firehouse' (studio album) over '5 Classic Albums' (compilation) because studio albums 'represent a complete artistic statement, offer cohesive listening experiences, and are more collectible', but later selected 'Greatest Hits, Vol. 1' (compilation) over a studio album alternative, indicating this preference is not absolute.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock and Glam genres",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "While I generally prefer Classic Rock and Glam genres, my selection of 'Abbey Road' (progressive rock) over a Classic Rock compilation suggests my preferences may be more nuanced than strict genre adherence.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "cohesive artistic vision in albums",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Rejected '5 Classic Albums' because compilations 'often lack a cohesive artistic vision and may prioritize broad appeal over depth', but later selected 'Greatest Hits, Vol. 1' (compilation) over 'The Best of the 80's' (compilation), indicating some compilations can offer sufficient cohesion when framed as definitive collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "genre specificity over genre exploration",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.45,
+      "evidence": "My choice of 'Abbey Road' (progressive rock) over a Classic Rock compilation indicates that while I may value other factors (like album cohesion) highly, my selection of '20th Century Masters: The Best of the 60s' (Classic/Psychedelic Rock compilation) over 'Honky Tonk Amnesia' (Country studio album) shows that genre alignment can be a decisive factor when the alternative is completely outside my preferred genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "iconic, cohesive studio albums even outside strict genre preferences",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "Chose 'Abbey Road' (progressive rock) over 'The Best of the 70's' (Classic Rock compilation) because its status as a definitive polished studio masterpiece with exceptional audio fidelity and cohesive artistic vision outweighed strict genre matching.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "definitive, artist-focused compilations over era-spanning multi-artist compilations",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "Selected 'Greatest Hits, Vol. 1' over 'The Best of the 80's: 20th Century Masters Millennium Collection' because the former offers a cohesive, hit-packed tracklist from a presumably singular artistic source, while the latter exemplifies broad, era-specific compilations with less unified vision.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "curated era-specific compilations within preferred genres over studio albums outside preferred genres",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.68,
+      "evidence": "Selected '20th Century Masters: The Best of the 60s' (Classic/Psychedelic Rock compilation) over 'Honky Tonk Amnesia' (Country studio album) because a well-curated compilation within my core genre preference provides more value than a cohesive studio album in a completely unrelated genre.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 16,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

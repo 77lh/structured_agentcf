@@ -1,0 +1,200 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "Chose '1962-1966' (The Beatles) over 'Christopher Cross' and 'Led Zeppelin II' over 'Fuse', consistently prioritizing works with profound historical significance, critical acclaim, and era-defining impact in rock music evolution.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.48,
+      "evidence": "Rejected 'Christopher Cross' in favor of the Classic Rock compilation, indicating a relative preference against this genre in this specific comparison.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "R&B; Funk",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.82,
+      "evidence": "Chose 'Rags To Rufus' over a modern pop CD, citing its historical significance and era-defining impact similar to the Beatles compilation. Also chose 'Greatest Hits' (R&B/Funk) over 'Reimagines Gershwin' because the genre carries historical weight, critical acclaim, and musical influence that align with my appreciation for works that shape musical history.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Hard Rock; Classic Rock; Guitar Virtuosos",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "Chose 'Led Zeppelin II' over 'Fuse' (Keith Urban) because it is a monumental, historically significant rock album with era-defining impact, featuring legendary guitar work and foundational influence on hard rock/heavy metal, aligning with my demonstrated appreciation for works that shape musical history.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Compilations; Greatest Hits collections",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "Chose 'Greatest Hits' (R&B/Funk) over 'Reimagines Gershwin' because such compilations often encapsulate era-defining tracks, legendary performances, and foundational grooves that shaped music history. Also chose 'Janis Joplin Greatest Hits' over 'Streetlights' because it collects era-defining tracks from a historically pivotal artist, aligning with my preference for compilations that capture monumental, genre-shaping work.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Blues-Rock; Female Vocal Pioneers",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.78,
+      "evidence": "Chose 'Janis Joplin Greatest Hits' over 'Streetlights' because Joplin's work broke gender barriers, influenced countless vocalists, and left an indelible mark on rock music as a defining figure of 1960s counterculture and blues-rock.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "Chose '1962-1966' (The Beatles) over 'Christopher Cross' and 'Led Zeppelin II' over 'Fuse', consistently prioritizing works with profound historical significance, critical acclaim, and era-defining impact in rock music evolution.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.48,
+      "evidence": "Rejected 'Christopher Cross' in favor of the Classic Rock compilation, indicating a relative preference against this genre in this specific comparison.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "R&B; Funk",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.82,
+      "evidence": "Chose 'Rags To Rufus' over a modern pop CD, citing its historical significance and era-defining impact similar to the Beatles compilation. Also chose 'Greatest Hits' (R&B/Funk) over 'Reimagines Gershwin' because the genre carries historical weight, critical acclaim, and musical influence that align with my appreciation for works that shape musical history.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Hard Rock; Classic Rock; Guitar Virtuosos",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "Chose 'Led Zeppelin II' over 'Fuse' (Keith Urban) because it is a monumental, historically significant rock album with era-defining impact, featuring legendary guitar work and foundational influence on hard rock/heavy metal, aligning with my demonstrated appreciation for works that shape musical history.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Compilations; Greatest Hits collections",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "Chose 'Greatest Hits' (R&B/Funk) over 'Reimagines Gershwin' because such compilations often encapsulate era-defining tracks, legendary performances, and foundational grooves that shaped music history. Also chose 'Janis Joplin Greatest Hits' over 'Streetlights' because it collects era-defining tracks from a historically pivotal artist, aligning with my preference for compilations that capture monumental, genre-shaping work.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Blues-Rock; Female Vocal Pioneers",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.78,
+      "evidence": "Chose 'Janis Joplin Greatest Hits' over 'Streetlights' because Joplin's work broke gender barriers, influenced countless vocalists, and left an indelible mark on rock music as a defining figure of 1960s counterculture and blues-rock.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "Chose '1962-1966' (The Beatles) over 'Christopher Cross' and 'Led Zeppelin II' over 'Fuse', consistently prioritizing works with profound historical significance, critical acclaim, and era-defining impact in rock music evolution.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.48,
+      "evidence": "Rejected 'Christopher Cross' in favor of the Classic Rock compilation, indicating a relative preference against this genre in this specific comparison.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "R&B; Funk",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.82,
+      "evidence": "Chose 'Rags To Rufus' over a modern pop CD, citing its historical significance and era-defining impact similar to the Beatles compilation. Also chose 'Greatest Hits' (R&B/Funk) over 'Reimagines Gershwin' because the genre carries historical weight, critical acclaim, and musical influence that align with my appreciation for works that shape musical history.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Hard Rock; Classic Rock; Guitar Virtuosos",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "Chose 'Led Zeppelin II' over 'Fuse' (Keith Urban) because it is a monumental, historically significant rock album with era-defining impact, featuring legendary guitar work and foundational influence on hard rock/heavy metal, aligning with my demonstrated appreciation for works that shape musical history.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Compilations; Greatest Hits collections",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "Chose 'Greatest Hits' (R&B/Funk) over 'Reimagines Gershwin' because such compilations often encapsulate era-defining tracks, legendary performances, and foundational grooves that shaped music history. Also chose 'Janis Joplin Greatest Hits' over 'Streetlights' because it collects era-defining tracks from a historically pivotal artist, aligning with my preference for compilations that capture monumental, genre-shaping work.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Blues-Rock; Female Vocal Pioneers",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.78,
+      "evidence": "Chose 'Janis Joplin Greatest Hits' over 'Streetlights' because Joplin's work broke gender barriers, influenced countless vocalists, and left an indelible mark on rock music as a defining figure of 1960s counterculture and blues-rock.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 11,
+  "memory_id_counter": 7,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

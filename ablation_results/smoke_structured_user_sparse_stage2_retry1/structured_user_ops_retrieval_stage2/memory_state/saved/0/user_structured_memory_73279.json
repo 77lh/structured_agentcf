@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.48,
+      "evidence": "After listening, I found 'Warm, In Your Coat' less appealing than expected based on genre descriptions, but this pattern may not generalize strongly across all genre-based assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.325,
+      "evidence": "After listening, I enjoyed 'Winds of Change' more than anticipated, contrary to my initial genre-based choice, but this experience doesn't guarantee similar outcomes with other albums described as substantive and curated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.52,
+      "evidence": "After listening, I found 'Tapestry' less appealing than expected despite its description emphasizing substantive, curated artistry and personal songwriting.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; Post-Punk",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "After listening, I enjoyed 'War' more than anticipated despite initial hesitation based on genre labels, discovering it offered substantive artistry and cultural resonance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.85,
+      "evidence": "After listening, I confirmed my rejection of 'Pictures at an Exhibition' was correct; its Progressive Rock categorization represented niche exploration that did not prioritize listening satisfaction, aligning with my previous negative experience with 'Styx: Greatest Hits' regarding overpromising descriptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "After listening, I enjoyed 'Magnetic' more than anticipated despite initial rejection based solely on its 'Pop' genre label without further detail about artistic substance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Greatest Hits compilations with curated flow and authentic energy",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "After listening, I confirmed 'Greatest Hits, Vol. 1' was a correct choice as it delivered the cohesive, artistically satisfying listen promised, with curated flow and authentic energy that prioritized listening satisfaction over niche exploration.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop albums with minimal descriptions",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "After listening, I enjoyed 'Dopamine' more than anticipated despite its simple 'Pop' categorization, similar to my positive experience with 'Magnetic', suggesting that some Pop albums can deliver satisfying listening experiences even with minimal descriptive detail.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Albums described as cohesive, artistically satisfying with curated flow",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.8,
+      "evidence": "After listening, I confirmed 'Greatest Hits, Vol. 1' matched its description of being surprisingly cohesive and artistically satisfying with curated flow, directly correlating with my preference for listening satisfaction over genre labels.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.48,
+      "evidence": "After listening, I found 'Warm, In Your Coat' less appealing than expected based on genre descriptions, but this pattern may not generalize strongly across all genre-based assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.325,
+      "evidence": "After listening, I enjoyed 'Winds of Change' more than anticipated, contrary to my initial genre-based choice, but this experience doesn't guarantee similar outcomes with other albums described as substantive and curated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.52,
+      "evidence": "After listening, I found 'Tapestry' less appealing than expected despite its description emphasizing substantive, curated artistry and personal songwriting.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; Post-Punk",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "After listening, I enjoyed 'War' more than anticipated despite initial hesitation based on genre labels, discovering it offered substantive artistry and cultural resonance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.85,
+      "evidence": "After listening, I confirmed my rejection of 'Pictures at an Exhibition' was correct; its Progressive Rock categorization represented niche exploration that did not prioritize listening satisfaction, aligning with my previous negative experience with 'Styx: Greatest Hits' regarding overpromising descriptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "After listening, I enjoyed 'Magnetic' more than anticipated despite initial rejection based solely on its 'Pop' genre label without further detail about artistic substance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Greatest Hits compilations with curated flow and authentic energy",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "After listening, I confirmed 'Greatest Hits, Vol. 1' was a correct choice as it delivered the cohesive, artistically satisfying listen promised, with curated flow and authentic energy that prioritized listening satisfaction over niche exploration.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop albums with minimal descriptions",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "After listening, I enjoyed 'Dopamine' more than anticipated despite its simple 'Pop' categorization, similar to my positive experience with 'Magnetic', suggesting that some Pop albums can deliver satisfying listening experiences even with minimal descriptive detail.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Albums described as cohesive, artistically satisfying with curated flow",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.8,
+      "evidence": "After listening, I confirmed 'Greatest Hits, Vol. 1' matched its description of being surprisingly cohesive and artistically satisfying with curated flow, directly correlating with my preference for listening satisfaction over genre labels.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.48,
+      "evidence": "After listening, I found 'Warm, In Your Coat' less appealing than expected based on genre descriptions, but this pattern may not generalize strongly across all genre-based assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.325,
+      "evidence": "After listening, I enjoyed 'Winds of Change' more than anticipated, contrary to my initial genre-based choice, but this experience doesn't guarantee similar outcomes with other albums described as substantive and curated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.52,
+      "evidence": "After listening, I found 'Tapestry' less appealing than expected despite its description emphasizing substantive, curated artistry and personal songwriting.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; Post-Punk",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "After listening, I enjoyed 'War' more than anticipated despite initial hesitation based on genre labels, discovering it offered substantive artistry and cultural resonance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock; Progressive; Progressive Rock",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.85,
+      "evidence": "After listening, I confirmed my rejection of 'Pictures at an Exhibition' was correct; its Progressive Rock categorization represented niche exploration that did not prioritize listening satisfaction, aligning with my previous negative experience with 'Styx: Greatest Hits' regarding overpromising descriptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "After listening, I enjoyed 'Magnetic' more than anticipated despite initial rejection based solely on its 'Pop' genre label without further detail about artistic substance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Greatest Hits compilations with curated flow and authentic energy",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "After listening, I confirmed 'Greatest Hits, Vol. 1' was a correct choice as it delivered the cohesive, artistically satisfying listen promised, with curated flow and authentic energy that prioritized listening satisfaction over niche exploration.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop albums with minimal descriptions",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "After listening, I enjoyed 'Dopamine' more than anticipated despite its simple 'Pop' categorization, similar to my positive experience with 'Magnetic', suggesting that some Pop albums can deliver satisfying listening experiences even with minimal descriptive detail.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Albums described as cohesive, artistically satisfying with curated flow",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.8,
+      "evidence": "After listening, I confirmed 'Greatest Hits, Vol. 1' matched its description of being surprisingly cohesive and artistically satisfying with curated flow, directly correlating with my preference for listening satisfaction over genre labels.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 17,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Blues Rock albums",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.42,
+      "evidence": "After listening, I found 'Don't Explain' less appealing than expected, suggesting I may not favor Blues Rock's typical cohesive, artist-driven style as assumed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "New Wave albums by specific artists",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "After listening, I enjoyed 'Pure '80s #1s' more than anticipated, and also found 'She's So Unusual' appealing, indicating an appreciation for New Wave music whether in compilation or artist album form.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Cyndi Lauper's 'She's So Unusual'",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "After listening, I found 'She's So Unusual' appealing despite initially selecting it based on genre assumptions, confirming my enjoyment of specific New Wave artist albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Bonnie Raitt's early work",
+      "attitude": "like",
+      "timestamp": 10,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered I enjoyed 'Bonnie Raitt' more than expected, and now also enjoyed 'Takin My Time' more than 'Street Talk', suggesting my appreciation for Bonnie Raitt's artist-driven rock albums is stronger than initially recognized.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock / Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Streetlights' and comparing it to 'Just Whitney', I confirmed my choice was correct. While I previously found 'Street Talk' less appealing than Bonnie Raitt's work, 'Streetlights' as Classic Rock/AOR aligns with my rock-oriented listening history and artist-driven preferences more than pop/adult contemporary.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Country music",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "I rejected 'In Pieces' because it represents a genre outside my expressed interests. My listening history shows engagement with rock subgenres but no exploration or enjoyment of Country, even when it emphasizes melodic storytelling and direct approach.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Steve Perry's 'Street Talk'",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "After listening, I found 'Street Talk' less appealing than expected compared to 'Takin My Time', suggesting my preference for polished, anthemic AOR may be weaker than my appreciation for Bonnie Raitt's blues-inflected artist-driven style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop / Adult Contemporary",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.55,
+      "evidence": "After listening to 'Just Whitney' and comparing it to 'Streetlights', I rejected the pop/adult contemporary CD as it lacks the rock-derived musicality I prefer, confirming this genre lies outside my demonstrated engagement with rock music despite potential for direct storytelling.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Blues Rock albums",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.42,
+      "evidence": "After listening, I found 'Don't Explain' less appealing than expected, suggesting I may not favor Blues Rock's typical cohesive, artist-driven style as assumed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "New Wave albums by specific artists",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "After listening, I enjoyed 'Pure '80s #1s' more than anticipated, and also found 'She's So Unusual' appealing, indicating an appreciation for New Wave music whether in compilation or artist album form.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Cyndi Lauper's 'She's So Unusual'",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "After listening, I found 'She's So Unusual' appealing despite initially selecting it based on genre assumptions, confirming my enjoyment of specific New Wave artist albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Bonnie Raitt's early work",
+      "attitude": "like",
+      "timestamp": 10,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered I enjoyed 'Bonnie Raitt' more than expected, and now also enjoyed 'Takin My Time' more than 'Street Talk', suggesting my appreciation for Bonnie Raitt's artist-driven rock albums is stronger than initially recognized.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock / Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Streetlights' and comparing it to 'Just Whitney', I confirmed my choice was correct. While I previously found 'Street Talk' less appealing than Bonnie Raitt's work, 'Streetlights' as Classic Rock/AOR aligns with my rock-oriented listening history and artist-driven preferences more than pop/adult contemporary.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Country music",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "I rejected 'In Pieces' because it represents a genre outside my expressed interests. My listening history shows engagement with rock subgenres but no exploration or enjoyment of Country, even when it emphasizes melodic storytelling and direct approach.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Steve Perry's 'Street Talk'",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "After listening, I found 'Street Talk' less appealing than expected compared to 'Takin My Time', suggesting my preference for polished, anthemic AOR may be weaker than my appreciation for Bonnie Raitt's blues-inflected artist-driven style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop / Adult Contemporary",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.55,
+      "evidence": "After listening to 'Just Whitney' and comparing it to 'Streetlights', I rejected the pop/adult contemporary CD as it lacks the rock-derived musicality I prefer, confirming this genre lies outside my demonstrated engagement with rock music despite potential for direct storytelling.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Blues Rock albums",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.42,
+      "evidence": "After listening, I found 'Don't Explain' less appealing than expected, suggesting I may not favor Blues Rock's typical cohesive, artist-driven style as assumed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "New Wave albums by specific artists",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "After listening, I enjoyed 'Pure '80s #1s' more than anticipated, and also found 'She's So Unusual' appealing, indicating an appreciation for New Wave music whether in compilation or artist album form.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Cyndi Lauper's 'She's So Unusual'",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "After listening, I found 'She's So Unusual' appealing despite initially selecting it based on genre assumptions, confirming my enjoyment of specific New Wave artist albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Bonnie Raitt's early work",
+      "attitude": "like",
+      "timestamp": 10,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered I enjoyed 'Bonnie Raitt' more than expected, and now also enjoyed 'Takin My Time' more than 'Street Talk', suggesting my appreciation for Bonnie Raitt's artist-driven rock albums is stronger than initially recognized.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock / Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Streetlights' and comparing it to 'Just Whitney', I confirmed my choice was correct. While I previously found 'Street Talk' less appealing than Bonnie Raitt's work, 'Streetlights' as Classic Rock/AOR aligns with my rock-oriented listening history and artist-driven preferences more than pop/adult contemporary.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Country music",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "I rejected 'In Pieces' because it represents a genre outside my expressed interests. My listening history shows engagement with rock subgenres but no exploration or enjoyment of Country, even when it emphasizes melodic storytelling and direct approach.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Steve Perry's 'Street Talk'",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "After listening, I found 'Street Talk' less appealing than expected compared to 'Takin My Time', suggesting my preference for polished, anthemic AOR may be weaker than my appreciation for Bonnie Raitt's blues-inflected artist-driven style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop / Adult Contemporary",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.55,
+      "evidence": "After listening to 'Just Whitney' and comparing it to 'Streetlights', I rejected the pop/adult contemporary CD as it lacks the rock-derived musicality I prefer, confirming this genre lies outside my demonstrated engagement with rock music despite potential for direct storytelling.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

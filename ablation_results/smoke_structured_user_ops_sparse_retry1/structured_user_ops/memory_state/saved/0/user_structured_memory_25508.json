@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Rock; Rock Guitarists; Guitar Gods",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Led Zeppelin' was wrong, indicating a dislike for its specific style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rock; Raw/Stripped-Down Production",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered my choice of 'Fork In The Road' was wrong, reinforcing my preference for the style of 'Let It Be... Naked' over polished Classic Rock/AOR. However, my rejection of the raw U2 compilation suggests my preference for 'rawness' may be more nuanced than previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Historical Significance in Music",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.6400000000000001,
+      "evidence": "Chose 'The Beatles Yesterday and Today' for its historical significance as a cornerstone of popular music, which aligns with my appreciation for enduring listening experiences as a CD enthusiast.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music; British Isles Folk/Traditional",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.5850000000000001,
+      "evidence": "After listening, I discovered my choice of 'Fork In The Road' was wrong, indicating an unexpected appreciation for 'Threshold of a Dream' and its British Isles folk/world music style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock; Progressive Rock; Progressive Metal",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.72,
+      "evidence": "Chose 'Exit Stage Left' over 'Hot Rocks' because its progressive style likely incorporates eclectic and folk-influenced elements, avoiding blues-based hard rock, and its live, energetic presentation aligns with preference for raw productions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Post-Punk; 1980s Rock",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered my choice of 'Hatful of Rain: Best of Del Amitri' was wrong, indicating a dislike for the raw, guitar-driven, unpolished post-punk style of U2's 1980s compilation despite its apparent alignment with my stated preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Rock; Cohesive Compilations; Melodic Songcraft",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.68,
+      "evidence": "After listening, I discovered my choice of 'Hatful of Rain: Best of Del Amitri' was wrong, indicating an unexpected appreciation for well-curated, cohesive compilations with consistent energy and melodic songcraft, despite initially prioritizing raw energy over production quality.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Rock; Rock Guitarists; Guitar Gods",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Led Zeppelin' was wrong, indicating a dislike for its specific style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rock; Raw/Stripped-Down Production",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered my choice of 'Fork In The Road' was wrong, reinforcing my preference for the style of 'Let It Be... Naked' over polished Classic Rock/AOR. However, my rejection of the raw U2 compilation suggests my preference for 'rawness' may be more nuanced than previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Historical Significance in Music",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.6400000000000001,
+      "evidence": "Chose 'The Beatles Yesterday and Today' for its historical significance as a cornerstone of popular music, which aligns with my appreciation for enduring listening experiences as a CD enthusiast.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music; British Isles Folk/Traditional",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.5850000000000001,
+      "evidence": "After listening, I discovered my choice of 'Fork In The Road' was wrong, indicating an unexpected appreciation for 'Threshold of a Dream' and its British Isles folk/world music style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock; Progressive Rock; Progressive Metal",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.72,
+      "evidence": "Chose 'Exit Stage Left' over 'Hot Rocks' because its progressive style likely incorporates eclectic and folk-influenced elements, avoiding blues-based hard rock, and its live, energetic presentation aligns with preference for raw productions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Post-Punk; 1980s Rock",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered my choice of 'Hatful of Rain: Best of Del Amitri' was wrong, indicating a dislike for the raw, guitar-driven, unpolished post-punk style of U2's 1980s compilation despite its apparent alignment with my stated preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Rock; Cohesive Compilations; Melodic Songcraft",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.68,
+      "evidence": "After listening, I discovered my choice of 'Hatful of Rain: Best of Del Amitri' was wrong, indicating an unexpected appreciation for well-curated, cohesive compilations with consistent energy and melodic songcraft, despite initially prioritizing raw energy over production quality.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Rock; Rock Guitarists; Guitar Gods",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Led Zeppelin' was wrong, indicating a dislike for its specific style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rock; Raw/Stripped-Down Production",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered my choice of 'Fork In The Road' was wrong, reinforcing my preference for the style of 'Let It Be... Naked' over polished Classic Rock/AOR. However, my rejection of the raw U2 compilation suggests my preference for 'rawness' may be more nuanced than previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Historical Significance in Music",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.6400000000000001,
+      "evidence": "Chose 'The Beatles Yesterday and Today' for its historical significance as a cornerstone of popular music, which aligns with my appreciation for enduring listening experiences as a CD enthusiast.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "World Music; British Isles Folk/Traditional",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.5850000000000001,
+      "evidence": "After listening, I discovered my choice of 'Fork In The Road' was wrong, indicating an unexpected appreciation for 'Threshold of a Dream' and its British Isles folk/world music style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock; Progressive Rock; Progressive Metal",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.72,
+      "evidence": "Chose 'Exit Stage Left' over 'Hot Rocks' because its progressive style likely incorporates eclectic and folk-influenced elements, avoiding blues-based hard rock, and its live, energetic presentation aligns with preference for raw productions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Post-Punk; 1980s Rock",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered my choice of 'Hatful of Rain: Best of Del Amitri' was wrong, indicating a dislike for the raw, guitar-driven, unpolished post-punk style of U2's 1980s compilation despite its apparent alignment with my stated preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Rock; Cohesive Compilations; Melodic Songcraft",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.68,
+      "evidence": "After listening, I discovered my choice of 'Hatful of Rain: Best of Del Amitri' was wrong, indicating an unexpected appreciation for well-curated, cohesive compilations with consistent energy and melodic songcraft, despite initially prioritizing raw energy over production quality.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 12,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

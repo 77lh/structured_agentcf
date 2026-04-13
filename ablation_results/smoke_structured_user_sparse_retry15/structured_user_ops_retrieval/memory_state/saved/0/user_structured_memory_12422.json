@@ -1,0 +1,308 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "pop greatest hits compilations from specific vocal pop artists",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "Chose 'Greatest Hits - Chapter One' over 'Cheek to Cheek' based on assumed broader appeal, but actual listening revealed a preference for the style of the latter. Confirmed by selecting 'Gary Puckett & the Union Gap - Greatest Hits' over a rap compilation because the artist's specific vocal pop style aligned with preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "jazz-pop standards or vocal duets",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, found 'Cheek to Cheek' more enjoyable than expected, indicating a liking for its specific sub-style within vocal pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "classic vocal pop from late-1960s/oldies era with dramatic orchestration",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.8,
+      "evidence": "Selected 'Gary Puckett & the Union Gap - Greatest Hits' (Pop; Oldies) over a rap compilation because its theatrical, melodic vocal pop style matched the specific classic vocal pop preference indicated by enjoyment of 'Cheek to Cheek'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "rap/hip-hop compilations",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.675,
+      "evidence": "Rejected 'Kurtis Blow Presents The History of Rap: Vol. 1' because the rap genre contrasts sharply with the melodic, sung vocal emphasis preferred in classic vocal pop like 'Cheek to Cheek' and Gary Puckett's style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "classic rock/folk-rock/1960s pop with melodic vocals and harmonies",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Selected 'The Byrds - Greatest Hits' over a metal compilation because The Byrds' harmonious, melodic vocal style and folk-rock roots share kinship with classic vocal pop preferences. Confirmed by selecting Peter & Gordon's 1960s British Invasion pop, which shares similar melodic and harmonious vocal qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "metal/pop metal compilations",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "Rejected 'From Fear to Eternity: The Best of 1990 - 2010' because metal's heavy guitar riffs and aggressive instrumentation contrast with preference for smooth, melodic vocal pop styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "1960s British Invasion pop with close-harmony singing and melodic songwriting",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.82,
+      "evidence": "Selected 'Peter & Gordon - Greatest Hits CEMA Special Markets' over 'Shaken & Stirred' because their 1960s British Invasion pop style with close-harmony singing and melodic vocals directly aligns with established preferences for classic vocal pop, similar to The Byrds and Gary Puckett. Further confirmed by selecting Dusty Springfield's compilation, which shares the same era and vocal-centric British pop tradition.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "alternative rock/new wave/post-punk compilations",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Shaken & Stirred' because its alternative rock/new wave/post-punk genres feature angular rhythms, synthesized sounds, and detached vocal styles that contrast with preferences for warm, harmonious, and vocally-centric melodic pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "1960s British pop/soul vocalists with emotive, melodic vocal styles",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.78,
+      "evidence": "Selected '20th Century Masters: The Best Of Dusty Springfield' over 'No Fixed Address' because Dusty Springfield's 1960s British pop/soul style with powerful, emotive vocals directly aligns with established preferences for classic vocal pop from the British Invasion era, similar to Peter & Gordon and The Byrds.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "vague or ambiguous modern pop compilations without clear vocal-centric classic style",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.6,
+      "evidence": "Rejected 'No Fixed Address' because its vague categorization and likely modern pop attributes (potentially from artists like Nickelback or Akon) do not confidently match specific preferences for 1960s-style harmonious vocal melodies and warmth, contrasting with established taste for classic vocal pop.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "pop greatest hits compilations from specific vocal pop artists",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "Chose 'Greatest Hits - Chapter One' over 'Cheek to Cheek' based on assumed broader appeal, but actual listening revealed a preference for the style of the latter. Confirmed by selecting 'Gary Puckett & the Union Gap - Greatest Hits' over a rap compilation because the artist's specific vocal pop style aligned with preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "jazz-pop standards or vocal duets",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, found 'Cheek to Cheek' more enjoyable than expected, indicating a liking for its specific sub-style within vocal pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "classic vocal pop from late-1960s/oldies era with dramatic orchestration",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.8,
+      "evidence": "Selected 'Gary Puckett & the Union Gap - Greatest Hits' (Pop; Oldies) over a rap compilation because its theatrical, melodic vocal pop style matched the specific classic vocal pop preference indicated by enjoyment of 'Cheek to Cheek'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "rap/hip-hop compilations",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.675,
+      "evidence": "Rejected 'Kurtis Blow Presents The History of Rap: Vol. 1' because the rap genre contrasts sharply with the melodic, sung vocal emphasis preferred in classic vocal pop like 'Cheek to Cheek' and Gary Puckett's style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "classic rock/folk-rock/1960s pop with melodic vocals and harmonies",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Selected 'The Byrds - Greatest Hits' over a metal compilation because The Byrds' harmonious, melodic vocal style and folk-rock roots share kinship with classic vocal pop preferences. Confirmed by selecting Peter & Gordon's 1960s British Invasion pop, which shares similar melodic and harmonious vocal qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "metal/pop metal compilations",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "Rejected 'From Fear to Eternity: The Best of 1990 - 2010' because metal's heavy guitar riffs and aggressive instrumentation contrast with preference for smooth, melodic vocal pop styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "1960s British Invasion pop with close-harmony singing and melodic songwriting",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.82,
+      "evidence": "Selected 'Peter & Gordon - Greatest Hits CEMA Special Markets' over 'Shaken & Stirred' because their 1960s British Invasion pop style with close-harmony singing and melodic vocals directly aligns with established preferences for classic vocal pop, similar to The Byrds and Gary Puckett. Further confirmed by selecting Dusty Springfield's compilation, which shares the same era and vocal-centric British pop tradition.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "alternative rock/new wave/post-punk compilations",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Shaken & Stirred' because its alternative rock/new wave/post-punk genres feature angular rhythms, synthesized sounds, and detached vocal styles that contrast with preferences for warm, harmonious, and vocally-centric melodic pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "1960s British pop/soul vocalists with emotive, melodic vocal styles",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.78,
+      "evidence": "Selected '20th Century Masters: The Best Of Dusty Springfield' over 'No Fixed Address' because Dusty Springfield's 1960s British pop/soul style with powerful, emotive vocals directly aligns with established preferences for classic vocal pop from the British Invasion era, similar to Peter & Gordon and The Byrds.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "vague or ambiguous modern pop compilations without clear vocal-centric classic style",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.6,
+      "evidence": "Rejected 'No Fixed Address' because its vague categorization and likely modern pop attributes (potentially from artists like Nickelback or Akon) do not confidently match specific preferences for 1960s-style harmonious vocal melodies and warmth, contrasting with established taste for classic vocal pop.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "pop greatest hits compilations from specific vocal pop artists",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "Chose 'Greatest Hits - Chapter One' over 'Cheek to Cheek' based on assumed broader appeal, but actual listening revealed a preference for the style of the latter. Confirmed by selecting 'Gary Puckett & the Union Gap - Greatest Hits' over a rap compilation because the artist's specific vocal pop style aligned with preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "jazz-pop standards or vocal duets",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, found 'Cheek to Cheek' more enjoyable than expected, indicating a liking for its specific sub-style within vocal pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "classic vocal pop from late-1960s/oldies era with dramatic orchestration",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.8,
+      "evidence": "Selected 'Gary Puckett & the Union Gap - Greatest Hits' (Pop; Oldies) over a rap compilation because its theatrical, melodic vocal pop style matched the specific classic vocal pop preference indicated by enjoyment of 'Cheek to Cheek'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "rap/hip-hop compilations",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.675,
+      "evidence": "Rejected 'Kurtis Blow Presents The History of Rap: Vol. 1' because the rap genre contrasts sharply with the melodic, sung vocal emphasis preferred in classic vocal pop like 'Cheek to Cheek' and Gary Puckett's style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "classic rock/folk-rock/1960s pop with melodic vocals and harmonies",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Selected 'The Byrds - Greatest Hits' over a metal compilation because The Byrds' harmonious, melodic vocal style and folk-rock roots share kinship with classic vocal pop preferences. Confirmed by selecting Peter & Gordon's 1960s British Invasion pop, which shares similar melodic and harmonious vocal qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "metal/pop metal compilations",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "Rejected 'From Fear to Eternity: The Best of 1990 - 2010' because metal's heavy guitar riffs and aggressive instrumentation contrast with preference for smooth, melodic vocal pop styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "1960s British Invasion pop with close-harmony singing and melodic songwriting",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.82,
+      "evidence": "Selected 'Peter & Gordon - Greatest Hits CEMA Special Markets' over 'Shaken & Stirred' because their 1960s British Invasion pop style with close-harmony singing and melodic vocals directly aligns with established preferences for classic vocal pop, similar to The Byrds and Gary Puckett. Further confirmed by selecting Dusty Springfield's compilation, which shares the same era and vocal-centric British pop tradition.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "alternative rock/new wave/post-punk compilations",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Shaken & Stirred' because its alternative rock/new wave/post-punk genres feature angular rhythms, synthesized sounds, and detached vocal styles that contrast with preferences for warm, harmonious, and vocally-centric melodic pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "1960s British pop/soul vocalists with emotive, melodic vocal styles",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.78,
+      "evidence": "Selected '20th Century Masters: The Best Of Dusty Springfield' over 'No Fixed Address' because Dusty Springfield's 1960s British pop/soul style with powerful, emotive vocals directly aligns with established preferences for classic vocal pop from the British Invasion era, similar to Peter & Gordon and The Byrds.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "vague or ambiguous modern pop compilations without clear vocal-centric classic style",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.6,
+      "evidence": "Rejected 'No Fixed Address' because its vague categorization and likely modern pop attributes (potentially from artists like Nickelback or Akon) do not confidently match specific preferences for 1960s-style harmonious vocal melodies and warmth, contrasting with established taste for classic vocal pop.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 11,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.9,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion (e.g., The Beatles)",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.55,
+      "evidence": "Previously chose '1962-1966' over 'Christopher Cross' based on cultural significance but later realized this was wrong. Recent selection of 'Led Zeppelin II' and 'Janis Joplin Greatest Hits' shows canonical works can be chosen when they offer genuine musical heritage, rhythmic vitality, and soulful expression\u2014not just canonical status.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary (e.g., Christopher Cross)",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.16000000000000003,
+      "evidence": "Rejected 'Christopher Cross' initially, but later realized this was misjudgment. Recent rejection of similar accessible modern pop compilation in favor of R&B/Funk suggests dislike may be more nuanced\u2014not all polished pop is unappealing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "R&B; Funk (e.g., Rufus featuring Chaka Khan)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Chose 'Rags To Rufus' over a vibrant modern pop compilation, finding it offered better balance of musical heritage and rhythmic vitality without defaulting to mainstream pop or classic rock. Also chose 'Greatest Hits' (R&B/Funk) over 'Reimagines Gershwin', confirming preference for R&B/Funk's inherent soulful, rhythm-driven qualities and cultural roots.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Soulful, rhythm-driven music with historical roots",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "Selected 'Rags To Rufus' (R&B/Funk) partly because it carries cultural significance while being rhythmically engaging\u2014correcting past tendency to overvalue canonical rock/pop at expense of other qualities. Confirmed by choosing 'Greatest Hits' (R&B/Funk) over jazz-infused classical reinterpretation, prioritizing rhythm-driven, historically rooted soul/funk/R&B over reflective, intellectually oriented listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Blues-Rock; Hard Rock (e.g., Led Zeppelin)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "Chose 'Led Zeppelin II' over modern country-pop 'Fuse', finding it offers musical heritage, rhythmic vitality, and artistic innovation without being mainstream pop\u2014aligning with preference for soulful, rhythm-driven music with historical roots.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Modern Pop-Country Fusion",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.4,
+      "evidence": "Rejected 'Fuse' (Keith Urban) as its polished, mainstream-oriented production resembles the accessible modern pop compilations previously rejected in favor of R&B/Funk, lacking deeper musical roots.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Greatest Hits compilations in soulful genres (R&B/Funk, Classic Rock)",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.8,
+      "evidence": "Chose 'Greatest Hits' (R&B/Funk) over 'Reimagines Gershwin' and 'Janis Joplin Greatest Hits' over 'Streetlights', consistently preferring compilations that collect culturally resonant, rhythmically engaging performances in soulful genres, offering accessible yet substantive musical heritage.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Greatest Hits compilations of historically significant rock artists",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.7,
+      "evidence": "Chose 'Janis Joplin Greatest Hits' over 'Streetlights', finding it directly aligns with preference for compilations that offer concentrated cultural impact, soulful delivery, and rhythmic vitality\u2014extending the logic previously applied to R&B/Funk compilations to canonical rock figures.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.9,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion (e.g., The Beatles)",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.55,
+      "evidence": "Previously chose '1962-1966' over 'Christopher Cross' based on cultural significance but later realized this was wrong. Recent selection of 'Led Zeppelin II' and 'Janis Joplin Greatest Hits' shows canonical works can be chosen when they offer genuine musical heritage, rhythmic vitality, and soulful expression\u2014not just canonical status.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary (e.g., Christopher Cross)",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.16000000000000003,
+      "evidence": "Rejected 'Christopher Cross' initially, but later realized this was misjudgment. Recent rejection of similar accessible modern pop compilation in favor of R&B/Funk suggests dislike may be more nuanced\u2014not all polished pop is unappealing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "R&B; Funk (e.g., Rufus featuring Chaka Khan)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Chose 'Rags To Rufus' over a vibrant modern pop compilation, finding it offered better balance of musical heritage and rhythmic vitality without defaulting to mainstream pop or classic rock. Also chose 'Greatest Hits' (R&B/Funk) over 'Reimagines Gershwin', confirming preference for R&B/Funk's inherent soulful, rhythm-driven qualities and cultural roots.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Soulful, rhythm-driven music with historical roots",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "Selected 'Rags To Rufus' (R&B/Funk) partly because it carries cultural significance while being rhythmically engaging\u2014correcting past tendency to overvalue canonical rock/pop at expense of other qualities. Confirmed by choosing 'Greatest Hits' (R&B/Funk) over jazz-infused classical reinterpretation, prioritizing rhythm-driven, historically rooted soul/funk/R&B over reflective, intellectually oriented listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Blues-Rock; Hard Rock (e.g., Led Zeppelin)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "Chose 'Led Zeppelin II' over modern country-pop 'Fuse', finding it offers musical heritage, rhythmic vitality, and artistic innovation without being mainstream pop\u2014aligning with preference for soulful, rhythm-driven music with historical roots.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Modern Pop-Country Fusion",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.4,
+      "evidence": "Rejected 'Fuse' (Keith Urban) as its polished, mainstream-oriented production resembles the accessible modern pop compilations previously rejected in favor of R&B/Funk, lacking deeper musical roots.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Greatest Hits compilations in soulful genres (R&B/Funk, Classic Rock)",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.8,
+      "evidence": "Chose 'Greatest Hits' (R&B/Funk) over 'Reimagines Gershwin' and 'Janis Joplin Greatest Hits' over 'Streetlights', consistently preferring compilations that collect culturally resonant, rhythmically engaging performances in soulful genres, offering accessible yet substantive musical heritage.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Greatest Hits compilations of historically significant rock artists",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.7,
+      "evidence": "Chose 'Janis Joplin Greatest Hits' over 'Streetlights', finding it directly aligns with preference for compilations that offer concentrated cultural impact, soulful delivery, and rhythmic vitality\u2014extending the logic previously applied to R&B/Funk compilations to canonical rock figures.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.9,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion (e.g., The Beatles)",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.55,
+      "evidence": "Previously chose '1962-1966' over 'Christopher Cross' based on cultural significance but later realized this was wrong. Recent selection of 'Led Zeppelin II' and 'Janis Joplin Greatest Hits' shows canonical works can be chosen when they offer genuine musical heritage, rhythmic vitality, and soulful expression\u2014not just canonical status.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary (e.g., Christopher Cross)",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.16000000000000003,
+      "evidence": "Rejected 'Christopher Cross' initially, but later realized this was misjudgment. Recent rejection of similar accessible modern pop compilation in favor of R&B/Funk suggests dislike may be more nuanced\u2014not all polished pop is unappealing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "R&B; Funk (e.g., Rufus featuring Chaka Khan)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Chose 'Rags To Rufus' over a vibrant modern pop compilation, finding it offered better balance of musical heritage and rhythmic vitality without defaulting to mainstream pop or classic rock. Also chose 'Greatest Hits' (R&B/Funk) over 'Reimagines Gershwin', confirming preference for R&B/Funk's inherent soulful, rhythm-driven qualities and cultural roots.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Soulful, rhythm-driven music with historical roots",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "Selected 'Rags To Rufus' (R&B/Funk) partly because it carries cultural significance while being rhythmically engaging\u2014correcting past tendency to overvalue canonical rock/pop at expense of other qualities. Confirmed by choosing 'Greatest Hits' (R&B/Funk) over jazz-infused classical reinterpretation, prioritizing rhythm-driven, historically rooted soul/funk/R&B over reflective, intellectually oriented listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Blues-Rock; Hard Rock (e.g., Led Zeppelin)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.65,
+      "evidence": "Chose 'Led Zeppelin II' over modern country-pop 'Fuse', finding it offers musical heritage, rhythmic vitality, and artistic innovation without being mainstream pop\u2014aligning with preference for soulful, rhythm-driven music with historical roots.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Modern Pop-Country Fusion",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.4,
+      "evidence": "Rejected 'Fuse' (Keith Urban) as its polished, mainstream-oriented production resembles the accessible modern pop compilations previously rejected in favor of R&B/Funk, lacking deeper musical roots.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Greatest Hits compilations in soulful genres (R&B/Funk, Classic Rock)",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.8,
+      "evidence": "Chose 'Greatest Hits' (R&B/Funk) over 'Reimagines Gershwin' and 'Janis Joplin Greatest Hits' over 'Streetlights', consistently preferring compilations that collect culturally resonant, rhythmically engaging performances in soulful genres, offering accessible yet substantive musical heritage.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Greatest Hits compilations of historically significant rock artists",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.7,
+      "evidence": "Chose 'Janis Joplin Greatest Hits' over 'Streetlights', finding it directly aligns with preference for compilations that offer concentrated cultural impact, soulful delivery, and rhythmic vitality\u2014extending the logic previously applied to R&B/Funk compilations to canonical rock figures.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 18,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

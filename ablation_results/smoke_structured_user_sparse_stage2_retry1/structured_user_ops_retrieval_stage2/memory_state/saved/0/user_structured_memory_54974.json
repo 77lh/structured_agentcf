@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "World Music compilations (regionally-focused, culturally rich)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.35,
+      "evidence": "Preference for world music compilations may be less strong than initially thought, as a classic R&B/funk compilation was preferred over contemporary pop-R&B in this instance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Mainstream rock/hard rock greatest hits compilations (specifically Def Leppard-style)",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.4,
+      "evidence": "Chose 'Vault: Def Leppard Greatest Hits' based on assumed universal appeal but found it less satisfying than the world music option. However, selected Styx 'Greatest Hits, Part II' over a dance/disco compilation, suggesting dislike is specific to certain rock styles rather than rock compilations generally.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Curated compilations (format preference)",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After comparing Styx 'Greatest Hits, Part II' (curated rock compilation) and 'Rhapsody In White' (dance/disco compilation), selected the curated Styx compilation despite initial genre concerns, indicating format preference over genre preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Contemporary pop-R&B with modern production and raw emotional authenticity",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "After listening, discovered that 'Fantasia' (contemporary pop-R&B) was less satisfying than expected, indicating a mismatch with its described modern, heartfelt appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic R&B/Funk compilations (e.g., Isaac Hayes-style)",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "After listening, found 'Ultimate Isaac Hayes: Can You Dig It' more enjoyable than anticipated, suggesting an appreciation for classic, lushly produced soul/funk compilations despite prior assumptions about dated sounds.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock/AOR compilations (specifically 'X'-style)",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.45,
+      "evidence": "Selected 'X' (Classic Rock; AOR) over 'Sixties Hits' (Country) based on prior positive experience with Styx, but after listening found the choice was wrong, indicating a dislike for this specific classic rock style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Country music compilations (specifically classic/retro country styles)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Sixties Hits' (Country; Today's Country) in favor of 'X', but after listening found the choice was wrong, suggesting an unexpected appreciation for this country compilation. Additionally, chose 'Honky Tonk Amnesia: The Hard Country Sound Of Moe Bandy' over a cornerstone singer-songwriter album and confirmed the choice was correct, indicating appreciation extends beyond just sixties country to include classic hard country sounds.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Substantive singer-songwriter albums with historical weight and artist-driven cohesion",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Rejected Albert Hammond's definitive studio album (described as cornerstone singer-songwriter work with enduring classics and historical weight) in favor of a hard country compilation, but after listening confirmed the country choice was correct, suggesting a stronger preference for authentic genre compilations over artist-driven cohesive albums in this instance.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "World Music compilations (regionally-focused, culturally rich)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.35,
+      "evidence": "Preference for world music compilations may be less strong than initially thought, as a classic R&B/funk compilation was preferred over contemporary pop-R&B in this instance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Mainstream rock/hard rock greatest hits compilations (specifically Def Leppard-style)",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.4,
+      "evidence": "Chose 'Vault: Def Leppard Greatest Hits' based on assumed universal appeal but found it less satisfying than the world music option. However, selected Styx 'Greatest Hits, Part II' over a dance/disco compilation, suggesting dislike is specific to certain rock styles rather than rock compilations generally.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Curated compilations (format preference)",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After comparing Styx 'Greatest Hits, Part II' (curated rock compilation) and 'Rhapsody In White' (dance/disco compilation), selected the curated Styx compilation despite initial genre concerns, indicating format preference over genre preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Contemporary pop-R&B with modern production and raw emotional authenticity",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "After listening, discovered that 'Fantasia' (contemporary pop-R&B) was less satisfying than expected, indicating a mismatch with its described modern, heartfelt appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic R&B/Funk compilations (e.g., Isaac Hayes-style)",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "After listening, found 'Ultimate Isaac Hayes: Can You Dig It' more enjoyable than anticipated, suggesting an appreciation for classic, lushly produced soul/funk compilations despite prior assumptions about dated sounds.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock/AOR compilations (specifically 'X'-style)",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.45,
+      "evidence": "Selected 'X' (Classic Rock; AOR) over 'Sixties Hits' (Country) based on prior positive experience with Styx, but after listening found the choice was wrong, indicating a dislike for this specific classic rock style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Country music compilations (specifically classic/retro country styles)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Sixties Hits' (Country; Today's Country) in favor of 'X', but after listening found the choice was wrong, suggesting an unexpected appreciation for this country compilation. Additionally, chose 'Honky Tonk Amnesia: The Hard Country Sound Of Moe Bandy' over a cornerstone singer-songwriter album and confirmed the choice was correct, indicating appreciation extends beyond just sixties country to include classic hard country sounds.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Substantive singer-songwriter albums with historical weight and artist-driven cohesion",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Rejected Albert Hammond's definitive studio album (described as cornerstone singer-songwriter work with enduring classics and historical weight) in favor of a hard country compilation, but after listening confirmed the country choice was correct, suggesting a stronger preference for authentic genre compilations over artist-driven cohesive albums in this instance.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "World Music compilations (regionally-focused, culturally rich)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.35,
+      "evidence": "Preference for world music compilations may be less strong than initially thought, as a classic R&B/funk compilation was preferred over contemporary pop-R&B in this instance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Mainstream rock/hard rock greatest hits compilations (specifically Def Leppard-style)",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.4,
+      "evidence": "Chose 'Vault: Def Leppard Greatest Hits' based on assumed universal appeal but found it less satisfying than the world music option. However, selected Styx 'Greatest Hits, Part II' over a dance/disco compilation, suggesting dislike is specific to certain rock styles rather than rock compilations generally.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Curated compilations (format preference)",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After comparing Styx 'Greatest Hits, Part II' (curated rock compilation) and 'Rhapsody In White' (dance/disco compilation), selected the curated Styx compilation despite initial genre concerns, indicating format preference over genre preference.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Contemporary pop-R&B with modern production and raw emotional authenticity",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "After listening, discovered that 'Fantasia' (contemporary pop-R&B) was less satisfying than expected, indicating a mismatch with its described modern, heartfelt appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic R&B/Funk compilations (e.g., Isaac Hayes-style)",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "After listening, found 'Ultimate Isaac Hayes: Can You Dig It' more enjoyable than anticipated, suggesting an appreciation for classic, lushly produced soul/funk compilations despite prior assumptions about dated sounds.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock/AOR compilations (specifically 'X'-style)",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.45,
+      "evidence": "Selected 'X' (Classic Rock; AOR) over 'Sixties Hits' (Country) based on prior positive experience with Styx, but after listening found the choice was wrong, indicating a dislike for this specific classic rock style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Country music compilations (specifically classic/retro country styles)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Sixties Hits' (Country; Today's Country) in favor of 'X', but after listening found the choice was wrong, suggesting an unexpected appreciation for this country compilation. Additionally, chose 'Honky Tonk Amnesia: The Hard Country Sound Of Moe Bandy' over a cornerstone singer-songwriter album and confirmed the choice was correct, indicating appreciation extends beyond just sixties country to include classic hard country sounds.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Substantive singer-songwriter albums with historical weight and artist-driven cohesion",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Rejected Albert Hammond's definitive studio album (described as cornerstone singer-songwriter work with enduring classics and historical weight) in favor of a hard country compilation, but after listening confirmed the country choice was correct, suggesting a stronger preference for authentic genre compilations over artist-driven cohesive albums in this instance.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 13,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

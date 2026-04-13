@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much, but my initial genre assumptions were incorrect.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "live albums with high-energy performances",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.17149999999999996,
+      "evidence": "Selected 'Ozzy Osbourne - Live & Loud' over 'After The Gold Rush' based on description, but subsequent wrong choices of 'No Code' and 'Vault: Def Leppard Greatest Hits' suggest my preference for high-energy performances is unreliable.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "studio albums with mellow, folk-influenced rock",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.48,
+      "evidence": "Rejected 'After The Gold Rush' despite its critical acclaim, then discovered this was a wrong choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "experimental alternative rock albums",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.45499999999999996,
+      "evidence": "Chose 'No Code' over 'The Classic Christmas Album' based on its description of experimental, gritty sound and raw energy, but discovered this was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "pop holiday compilations",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 0.6,
+      "evidence": "Rejected 'The Classic Christmas Album' in favor of 'No Code' but discovered this was wrong after listening to both.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "holiday/Christmas music compilations",
+      "attitude": "like",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "Rejected 'The Classic Christmas Album' twice but discovered this was wrong after listening to both 'No Code' and 'Vault: Def Leppard Greatest Hits'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Greatest Hits compilations of 80s rock bands",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "Chose 'Vault: Def Leppard Greatest Hits' over 'Classic Christmas Album' based on description of iconic rock anthems and AOR appeal, but discovered this was wrong after listening. Repeated this mistake by choosing 'Vault: Def Leppard Greatest Hits' over 'No Fixed Address' based on similar reasoning, confirming the dislike.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "folk/contemporary folk albums with acoustic instrumentation and introspective lyricism",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.55,
+      "evidence": "Chose 'Roadsinger To Warm You Through The Night' over 'Christmas Songs By Sinatra' based on its description of rich acoustic instrumentation and warm sonic palette as a deliberate departure from high-energy rock, but discovered this was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "pop albums with genre-blending elements",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.65,
+      "evidence": "Rejected 'No Fixed Address' (categorized as Pop) in favor of 'Vault: Def Leppard Greatest Hits' based on my stated preference for focused rock experiences, but discovered this was wrong after listening, suggesting I actually enjoy pop albums more than I anticipated.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much, but my initial genre assumptions were incorrect.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "live albums with high-energy performances",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.17149999999999996,
+      "evidence": "Selected 'Ozzy Osbourne - Live & Loud' over 'After The Gold Rush' based on description, but subsequent wrong choices of 'No Code' and 'Vault: Def Leppard Greatest Hits' suggest my preference for high-energy performances is unreliable.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "studio albums with mellow, folk-influenced rock",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.48,
+      "evidence": "Rejected 'After The Gold Rush' despite its critical acclaim, then discovered this was a wrong choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "experimental alternative rock albums",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.45499999999999996,
+      "evidence": "Chose 'No Code' over 'The Classic Christmas Album' based on its description of experimental, gritty sound and raw energy, but discovered this was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "pop holiday compilations",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 0.6,
+      "evidence": "Rejected 'The Classic Christmas Album' in favor of 'No Code' but discovered this was wrong after listening to both.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "holiday/Christmas music compilations",
+      "attitude": "like",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "Rejected 'The Classic Christmas Album' twice but discovered this was wrong after listening to both 'No Code' and 'Vault: Def Leppard Greatest Hits'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Greatest Hits compilations of 80s rock bands",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "Chose 'Vault: Def Leppard Greatest Hits' over 'Classic Christmas Album' based on description of iconic rock anthems and AOR appeal, but discovered this was wrong after listening. Repeated this mistake by choosing 'Vault: Def Leppard Greatest Hits' over 'No Fixed Address' based on similar reasoning, confirming the dislike.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "folk/contemporary folk albums with acoustic instrumentation and introspective lyricism",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.55,
+      "evidence": "Chose 'Roadsinger To Warm You Through The Night' over 'Christmas Songs By Sinatra' based on its description of rich acoustic instrumentation and warm sonic palette as a deliberate departure from high-energy rock, but discovered this was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "pop albums with genre-blending elements",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.65,
+      "evidence": "Rejected 'No Fixed Address' (categorized as Pop) in favor of 'Vault: Def Leppard Greatest Hits' based on my stated preference for focused rock experiences, but discovered this was wrong after listening, suggesting I actually enjoy pop albums more than I anticipated.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much, but my initial genre assumptions were incorrect.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "live albums with high-energy performances",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.17149999999999996,
+      "evidence": "Selected 'Ozzy Osbourne - Live & Loud' over 'After The Gold Rush' based on description, but subsequent wrong choices of 'No Code' and 'Vault: Def Leppard Greatest Hits' suggest my preference for high-energy performances is unreliable.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "studio albums with mellow, folk-influenced rock",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.48,
+      "evidence": "Rejected 'After The Gold Rush' despite its critical acclaim, then discovered this was a wrong choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "experimental alternative rock albums",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.45499999999999996,
+      "evidence": "Chose 'No Code' over 'The Classic Christmas Album' based on its description of experimental, gritty sound and raw energy, but discovered this was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "pop holiday compilations",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 0.6,
+      "evidence": "Rejected 'The Classic Christmas Album' in favor of 'No Code' but discovered this was wrong after listening to both.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "holiday/Christmas music compilations",
+      "attitude": "like",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "Rejected 'The Classic Christmas Album' twice but discovered this was wrong after listening to both 'No Code' and 'Vault: Def Leppard Greatest Hits'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Greatest Hits compilations of 80s rock bands",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "Chose 'Vault: Def Leppard Greatest Hits' over 'Classic Christmas Album' based on description of iconic rock anthems and AOR appeal, but discovered this was wrong after listening. Repeated this mistake by choosing 'Vault: Def Leppard Greatest Hits' over 'No Fixed Address' based on similar reasoning, confirming the dislike.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "folk/contemporary folk albums with acoustic instrumentation and introspective lyricism",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.55,
+      "evidence": "Chose 'Roadsinger To Warm You Through The Night' over 'Christmas Songs By Sinatra' based on its description of rich acoustic instrumentation and warm sonic palette as a deliberate departure from high-energy rock, but discovered this was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "pop albums with genre-blending elements",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.65,
+      "evidence": "Rejected 'No Fixed Address' (categorized as Pop) in favor of 'Vault: Def Leppard Greatest Hits' based on my stated preference for focused rock experiences, but discovered this was wrong after listening, suggesting I actually enjoy pop albums more than I anticipated.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 17,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

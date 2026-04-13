@@ -1,0 +1,146 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "My newfound appreciation includes the powerful, anthemic energy of Classic Rock and Album-Oriented Rock, particularly as presented in definitive greatest hits collections that capture an artist's iconic mainstream appeal",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My newfound appreciation includes the powerful, anthemic energy of Classic Rock and Album-Oriented Rock, particularly as presented in definitive greatest hits collections that capture an artist's iconic mainstream appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "This complements my long-standing passion for world music that delves deeply into European regional traditions, especially the authentic artistry of Spanish guitar, and culturally rich albums exploring heritage mariachi and Mexican folk",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my long-standing passion for world music that delves deeply into European regional traditions, especially the authentic artistry of Spanish guitar, and culturally rich albums exploring heritage like mariachi and Mexican folk.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "also Traditional Pop and Oldies for their focused exploration of specific historical eras, such as mid-20th-century American songcraft",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also enjoy Traditional Pop and Oldies for their focused exploration of specific historical eras, such as mid-20th-century American songcraft.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "broadly accessible works within the R&B and Soul genres that lack a clear, compelling melodic hook or anthemic quality, finding them less engaging despite their historical roots",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I dislike broadly accessible works within the R&B and Soul genres that lack a clear, compelling melodic hook or anthemic quality, finding them less engaging despite their historical roots.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "also large-scale musical theater soundtracks that prioritize dramatic orchestral spectacle over genuine cultural or regional exploration",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also dislike large-scale musical theater soundtracks that prioritize dramatic orchestral spectacle over genuine cultural or regional exploration.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "My newfound appreciation includes the powerful, anthemic energy of Classic Rock and Album-Oriented Rock, particularly as presented in definitive greatest hits collections that capture an artist's iconic mainstream appeal",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My newfound appreciation includes the powerful, anthemic energy of Classic Rock and Album-Oriented Rock, particularly as presented in definitive greatest hits collections that capture an artist's iconic mainstream appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "This complements my long-standing passion for world music that delves deeply into European regional traditions, especially the authentic artistry of Spanish guitar, and culturally rich albums exploring heritage mariachi and Mexican folk",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my long-standing passion for world music that delves deeply into European regional traditions, especially the authentic artistry of Spanish guitar, and culturally rich albums exploring heritage like mariachi and Mexican folk.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "also Traditional Pop and Oldies for their focused exploration of specific historical eras, such as mid-20th-century American songcraft",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also enjoy Traditional Pop and Oldies for their focused exploration of specific historical eras, such as mid-20th-century American songcraft.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "broadly accessible works within the R&B and Soul genres that lack a clear, compelling melodic hook or anthemic quality, finding them less engaging despite their historical roots",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I dislike broadly accessible works within the R&B and Soul genres that lack a clear, compelling melodic hook or anthemic quality, finding them less engaging despite their historical roots.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "also large-scale musical theater soundtracks that prioritize dramatic orchestral spectacle over genuine cultural or regional exploration",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also dislike large-scale musical theater soundtracks that prioritize dramatic orchestral spectacle over genuine cultural or regional exploration.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "My newfound appreciation includes the powerful, anthemic energy of Classic Rock and Album-Oriented Rock, particularly as presented in definitive greatest hits collections that capture an artist's iconic mainstream appeal",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My newfound appreciation includes the powerful, anthemic energy of Classic Rock and Album-Oriented Rock, particularly as presented in definitive greatest hits collections that capture an artist's iconic mainstream appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "This complements my long-standing passion for world music that delves deeply into European regional traditions, especially the authentic artistry of Spanish guitar, and culturally rich albums exploring heritage mariachi and Mexican folk",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my long-standing passion for world music that delves deeply into European regional traditions, especially the authentic artistry of Spanish guitar, and culturally rich albums exploring heritage like mariachi and Mexican folk.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "also Traditional Pop and Oldies for their focused exploration of specific historical eras, such as mid-20th-century American songcraft",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also enjoy Traditional Pop and Oldies for their focused exploration of specific historical eras, such as mid-20th-century American songcraft.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "broadly accessible works within the R&B and Soul genres that lack a clear, compelling melodic hook or anthemic quality, finding them less engaging despite their historical roots",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I dislike broadly accessible works within the R&B and Soul genres that lack a clear, compelling melodic hook or anthemic quality, finding them less engaging despite their historical roots.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "also large-scale musical theater soundtracks that prioritize dramatic orchestral spectacle over genuine cultural or regional exploration",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also dislike large-scale musical theater soundtracks that prioritize dramatic orchestral spectacle over genuine cultural or regional exploration.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 21,
+  "last_raw_text": "My newfound appreciation includes the powerful, anthemic energy of Classic Rock and Album-Oriented Rock, particularly as presented in definitive greatest hits collections that capture an artist's iconic mainstream appeal. This complements my long-standing passion for world music that delves deeply into European regional traditions, especially the authentic artistry of Spanish guitar, and culturally rich albums exploring heritage like mariachi and Mexican folk. I also enjoy Traditional Pop and Oldies for their focused exploration of specific historical eras, such as mid-20th-century American songcraft. I dislike broadly accessible works within the R&B and Soul genres that lack a clear, compelling melodic hook or anthemic quality, finding them less engaging despite their historical roots. I also dislike large-scale musical theater soundtracks that prioritize dramatic orchestral spectacle over genuine cultural or regional exploration."
+}

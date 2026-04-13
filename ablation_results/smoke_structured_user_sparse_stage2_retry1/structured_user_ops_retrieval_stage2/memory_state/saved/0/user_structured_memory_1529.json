@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "CD titles with dark or notorious connotations",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Infamous' based on its title suggesting notoriety, but discovered this was a wrong choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "assuming cultural origin from CD titles",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.5599999999999999,
+      "evidence": "Chose 'Von Den Elben' assuming German/European origin would mean unique sound, but this assumption proved incorrect.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop music with potentially distinctive cultural influences",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.252,
+      "evidence": "Initially selected 'Von Den Elben' for its potential cultural nuance in pop music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock albums with descriptive titles",
+      "attitude": "dislike",
+      "timestamp": 20,
+      "confidence": 0.4800000000000001,
+      "evidence": "Selected 'Kinda Kinks Mono' based on its descriptive title and Classic Rock category, but discovered this was a wrong choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "evaluating musical content directly rather than genre labels",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.98,
+      "evidence": "Made multiple errors by relying on titles, categories, and assumptions rather than direct musical evaluation, including with 'Oracular Spectacular', 'Beyond Belief', 'Vault: Def Leppard Greatest Hits', and now 'Motown 1980's 1'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Christian Rock albums with descriptive titles",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.52,
+      "evidence": "Rejected 'Beyond Belief' based on its descriptive title and Christian Rock category, but discovered this was a wrong choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Alternative/Indie Rock albums with abstract titles",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.48,
+      "evidence": "Selected 'Oracular Spectacular' based on its abstract title and Alternative/Indie Rock genre, but discovered this was a wrong choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Greatest Hits compilations with concrete titles",
+      "attitude": "dislike",
+      "timestamp": 21,
+      "confidence": 0.5599999999999999,
+      "evidence": "Selected 'Vault: Def Leppard Greatest Hits' based on its concrete, descriptive title and promise of focused artistic identity, but discovered this was a wrong choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "compilation albums with concrete, descriptive titles",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.65,
+      "evidence": "Selected 'Motown 1980's 1' based on its concrete, descriptive title and promise of focused artistic identity, but discovered this was a wrong choice after listening.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "CD titles with dark or notorious connotations",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Infamous' based on its title suggesting notoriety, but discovered this was a wrong choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "assuming cultural origin from CD titles",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.5599999999999999,
+      "evidence": "Chose 'Von Den Elben' assuming German/European origin would mean unique sound, but this assumption proved incorrect.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop music with potentially distinctive cultural influences",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.252,
+      "evidence": "Initially selected 'Von Den Elben' for its potential cultural nuance in pop music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock albums with descriptive titles",
+      "attitude": "dislike",
+      "timestamp": 20,
+      "confidence": 0.4800000000000001,
+      "evidence": "Selected 'Kinda Kinks Mono' based on its descriptive title and Classic Rock category, but discovered this was a wrong choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "evaluating musical content directly rather than genre labels",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.98,
+      "evidence": "Made multiple errors by relying on titles, categories, and assumptions rather than direct musical evaluation, including with 'Oracular Spectacular', 'Beyond Belief', 'Vault: Def Leppard Greatest Hits', and now 'Motown 1980's 1'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Christian Rock albums with descriptive titles",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.52,
+      "evidence": "Rejected 'Beyond Belief' based on its descriptive title and Christian Rock category, but discovered this was a wrong choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Alternative/Indie Rock albums with abstract titles",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.48,
+      "evidence": "Selected 'Oracular Spectacular' based on its abstract title and Alternative/Indie Rock genre, but discovered this was a wrong choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Greatest Hits compilations with concrete titles",
+      "attitude": "dislike",
+      "timestamp": 21,
+      "confidence": 0.5599999999999999,
+      "evidence": "Selected 'Vault: Def Leppard Greatest Hits' based on its concrete, descriptive title and promise of focused artistic identity, but discovered this was a wrong choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "compilation albums with concrete, descriptive titles",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.65,
+      "evidence": "Selected 'Motown 1980's 1' based on its concrete, descriptive title and promise of focused artistic identity, but discovered this was a wrong choice after listening.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "CD titles with dark or notorious connotations",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Infamous' based on its title suggesting notoriety, but discovered this was a wrong choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "assuming cultural origin from CD titles",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.5599999999999999,
+      "evidence": "Chose 'Von Den Elben' assuming German/European origin would mean unique sound, but this assumption proved incorrect.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop music with potentially distinctive cultural influences",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.252,
+      "evidence": "Initially selected 'Von Den Elben' for its potential cultural nuance in pop music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock albums with descriptive titles",
+      "attitude": "dislike",
+      "timestamp": 20,
+      "confidence": 0.4800000000000001,
+      "evidence": "Selected 'Kinda Kinks Mono' based on its descriptive title and Classic Rock category, but discovered this was a wrong choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "evaluating musical content directly rather than genre labels",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.98,
+      "evidence": "Made multiple errors by relying on titles, categories, and assumptions rather than direct musical evaluation, including with 'Oracular Spectacular', 'Beyond Belief', 'Vault: Def Leppard Greatest Hits', and now 'Motown 1980's 1'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Christian Rock albums with descriptive titles",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.52,
+      "evidence": "Rejected 'Beyond Belief' based on its descriptive title and Christian Rock category, but discovered this was a wrong choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Alternative/Indie Rock albums with abstract titles",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.48,
+      "evidence": "Selected 'Oracular Spectacular' based on its abstract title and Alternative/Indie Rock genre, but discovered this was a wrong choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Greatest Hits compilations with concrete titles",
+      "attitude": "dislike",
+      "timestamp": 21,
+      "confidence": 0.5599999999999999,
+      "evidence": "Selected 'Vault: Def Leppard Greatest Hits' based on its concrete, descriptive title and promise of focused artistic identity, but discovered this was a wrong choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "compilation albums with concrete, descriptive titles",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.65,
+      "evidence": "Selected 'Motown 1980's 1' based on its concrete, descriptive title and promise of focused artistic identity, but discovered this was a wrong choice after listening.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 21,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,92 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My newest appreciation is for focused Progressive Rock albums that prioritize cohesive artistic vision and studio craftsmanship over live spectacle, particularly enjoying works under the 'Phoenix' banner that explore the genre's intricate and conceptual depths",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My newest appreciation is for focused Progressive Rock albums that prioritize cohesive artistic vision and studio craftsmanship over live spectacle, particularly enjoying works under the 'Phoenix' banner that explore the genre's intricate and conceptual depths.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "Historically, have always favored era-defining mainstream rock, especially from the 1980s, including the theatrical scale of progressive rock Meat Loaf and broad-appeal albums such as REO Speedwagon's \"Hi Infidelity,\" as well as expertly curated, anthemic compilations from trusted series \"NOW",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Historically, I have always favored era-defining mainstream rock, especially from the 1980s, including the theatrical scale of progressive rock like Meat Loaf and broad-appeal albums such as REO Speedwagon's \"Hi Infidelity,\" as well as expertly curated, anthemic compilations from trusted series like \"NOW.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "\" landmark live recordings prized primarily for historical significance and improvisational depth, as they often lack the curated, polished anthemic quality seek, and have no interest in broad, genre-spanning pop anthologies that lack a clear rock core",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "\" I dislike landmark live recordings prized primarily for historical significance and improvisational depth, as they often lack the curated, polished anthemic quality I seek, and I have no interest in broad, genre-spanning pop anthologies that lack a clear rock core.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My newest appreciation is for focused Progressive Rock albums that prioritize cohesive artistic vision and studio craftsmanship over live spectacle, particularly enjoying works under the 'Phoenix' banner that explore the genre's intricate and conceptual depths",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My newest appreciation is for focused Progressive Rock albums that prioritize cohesive artistic vision and studio craftsmanship over live spectacle, particularly enjoying works under the 'Phoenix' banner that explore the genre's intricate and conceptual depths.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "Historically, have always favored era-defining mainstream rock, especially from the 1980s, including the theatrical scale of progressive rock Meat Loaf and broad-appeal albums such as REO Speedwagon's \"Hi Infidelity,\" as well as expertly curated, anthemic compilations from trusted series \"NOW",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Historically, I have always favored era-defining mainstream rock, especially from the 1980s, including the theatrical scale of progressive rock like Meat Loaf and broad-appeal albums such as REO Speedwagon's \"Hi Infidelity,\" as well as expertly curated, anthemic compilations from trusted series like \"NOW.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "\" landmark live recordings prized primarily for historical significance and improvisational depth, as they often lack the curated, polished anthemic quality seek, and have no interest in broad, genre-spanning pop anthologies that lack a clear rock core",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "\" I dislike landmark live recordings prized primarily for historical significance and improvisational depth, as they often lack the curated, polished anthemic quality I seek, and I have no interest in broad, genre-spanning pop anthologies that lack a clear rock core.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My newest appreciation is for focused Progressive Rock albums that prioritize cohesive artistic vision and studio craftsmanship over live spectacle, particularly enjoying works under the 'Phoenix' banner that explore the genre's intricate and conceptual depths",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My newest appreciation is for focused Progressive Rock albums that prioritize cohesive artistic vision and studio craftsmanship over live spectacle, particularly enjoying works under the 'Phoenix' banner that explore the genre's intricate and conceptual depths.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "Historically, have always favored era-defining mainstream rock, especially from the 1980s, including the theatrical scale of progressive rock Meat Loaf and broad-appeal albums such as REO Speedwagon's \"Hi Infidelity,\" as well as expertly curated, anthemic compilations from trusted series \"NOW",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Historically, I have always favored era-defining mainstream rock, especially from the 1980s, including the theatrical scale of progressive rock like Meat Loaf and broad-appeal albums such as REO Speedwagon's \"Hi Infidelity,\" as well as expertly curated, anthemic compilations from trusted series like \"NOW.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "\" landmark live recordings prized primarily for historical significance and improvisational depth, as they often lack the curated, polished anthemic quality seek, and have no interest in broad, genre-spanning pop anthologies that lack a clear rock core",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "\" I dislike landmark live recordings prized primarily for historical significance and improvisational depth, as they often lack the curated, polished anthemic quality I seek, and I have no interest in broad, genre-spanning pop anthologies that lack a clear rock core.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 20,
+  "last_raw_text": "My newest appreciation is for focused Progressive Rock albums that prioritize cohesive artistic vision and studio craftsmanship over live spectacle, particularly enjoying works under the 'Phoenix' banner that explore the genre's intricate and conceptual depths. Historically, I have always favored era-defining mainstream rock, especially from the 1980s, including the theatrical scale of progressive rock like Meat Loaf and broad-appeal albums such as REO Speedwagon's \"Hi Infidelity,\" as well as expertly curated, anthemic compilations from trusted series like \"NOW.\" I dislike landmark live recordings prized primarily for historical significance and improvisational depth, as they often lack the curated, polished anthemic quality I seek, and I have no interest in broad, genre-spanning pop anthologies that lack a clear rock core."
+}

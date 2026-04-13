@@ -1,0 +1,308 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "CD titles that are clear and marketable",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.1,
+      "evidence": "Chose 'Thunder' over an ambiguous HTML fragment title, but also rejected a well-described World Music compilation in favor of a simpler Christmas album title. However, after choosing 'Hag: The Best Of Merle Haggard' for its clear title over 'Rebellious Soul', found the choice was wrong upon actual listening. Further reinforced by choosing 'Ultimate Isaac Hayes: Can You Dig It' for its clear title over 'Love, Marriage & Divorce', but actual listening revealed the choice was wrong. Now reinforced again by choosing 'Dr. Hook - Greatest Hooks' for its clear title over 'I Am Calvin', but actual listening revealed the choice was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Smooth Jazz genre",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.6,
+      "evidence": "After listening, found 'Thunder' (Smooth Jazz) less satisfying than expected, indicating a mismatch with my taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "R&B; Funk genres",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "Rejected CD with 'R&B; Funk' categories due to poor title, but actual listening revealed I might enjoy these genres more. Further reinforced by rejecting 'Rebellious Soul' (R&B; Soul) in favor of a clear-titled country compilation, then discovering the choice was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Holiday & Wedding; Christmas genre",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Classic Christmas Album', found it more satisfying than expected despite initial concerns about it being too conventional.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "curated World Music compilations",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.44000000000000006,
+      "evidence": "Rejected a celebrated, curated World Music compilation from Britain based on description, but actual listening revealed it was less satisfying than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "R&B; Soul genre",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.85,
+      "evidence": "Rejected 'Rebellious Soul' (R&B; Soul) in favor of 'Hag: The Best Of Merle Haggard' based on title clarity and genre assumptions, but actual listening revealed the choice was wrong, indicating I likely enjoy R&B/Soul more than anticipated. Further reinforced by choosing 'Ultimate Isaac Hayes: Can You Dig It' over 'Love, Marriage & Divorce' (R&B; Soul), but actual listening revealed the choice was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Country; Classic Country; Bakersfield Sound genre",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "Chose 'Hag: The Best Of Merle Haggard' for its clear title and perceived authenticity in the Bakersfield Sound genre, but actual listening revealed the choice was wrong, indicating a mismatch with my taste for this specific country subgenre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "compilations with 'Ultimate' or 'Best Of' in title",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.55,
+      "evidence": "Chose 'Ultimate Isaac Hayes: Can You Dig It' for its clear, definitive title and description emphasizing meticulous curation and authenticity, but actual listening revealed the choice was wrong compared to 'Love, Marriage & Divorce'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Pop; Oldies genre",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.5,
+      "evidence": "Chose 'Dr. Hook - Greatest Hooks' (Pop; Oldies) over 'I Am Calvin' (Pop) based on title clarity, but actual listening revealed the choice was wrong, indicating a mismatch with my taste for this specific pop subgenre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "compilations with 'Greatest' in title",
+      "attitude": "dislike",
+      "timestamp": 19,
+      "confidence": 0.45,
+      "evidence": "Chose 'Dr. Hook - Greatest Hooks' for its clear, descriptive title promising catchy pop hits, but actual listening revealed the choice was wrong compared to 'I Am Calvin', indicating compilations with 'Greatest' in the title may not align with my preferences.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "CD titles that are clear and marketable",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.1,
+      "evidence": "Chose 'Thunder' over an ambiguous HTML fragment title, but also rejected a well-described World Music compilation in favor of a simpler Christmas album title. However, after choosing 'Hag: The Best Of Merle Haggard' for its clear title over 'Rebellious Soul', found the choice was wrong upon actual listening. Further reinforced by choosing 'Ultimate Isaac Hayes: Can You Dig It' for its clear title over 'Love, Marriage & Divorce', but actual listening revealed the choice was wrong. Now reinforced again by choosing 'Dr. Hook - Greatest Hooks' for its clear title over 'I Am Calvin', but actual listening revealed the choice was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Smooth Jazz genre",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.6,
+      "evidence": "After listening, found 'Thunder' (Smooth Jazz) less satisfying than expected, indicating a mismatch with my taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "R&B; Funk genres",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "Rejected CD with 'R&B; Funk' categories due to poor title, but actual listening revealed I might enjoy these genres more. Further reinforced by rejecting 'Rebellious Soul' (R&B; Soul) in favor of a clear-titled country compilation, then discovering the choice was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Holiday & Wedding; Christmas genre",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Classic Christmas Album', found it more satisfying than expected despite initial concerns about it being too conventional.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "curated World Music compilations",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.44000000000000006,
+      "evidence": "Rejected a celebrated, curated World Music compilation from Britain based on description, but actual listening revealed it was less satisfying than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "R&B; Soul genre",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.85,
+      "evidence": "Rejected 'Rebellious Soul' (R&B; Soul) in favor of 'Hag: The Best Of Merle Haggard' based on title clarity and genre assumptions, but actual listening revealed the choice was wrong, indicating I likely enjoy R&B/Soul more than anticipated. Further reinforced by choosing 'Ultimate Isaac Hayes: Can You Dig It' over 'Love, Marriage & Divorce' (R&B; Soul), but actual listening revealed the choice was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Country; Classic Country; Bakersfield Sound genre",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "Chose 'Hag: The Best Of Merle Haggard' for its clear title and perceived authenticity in the Bakersfield Sound genre, but actual listening revealed the choice was wrong, indicating a mismatch with my taste for this specific country subgenre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "compilations with 'Ultimate' or 'Best Of' in title",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.55,
+      "evidence": "Chose 'Ultimate Isaac Hayes: Can You Dig It' for its clear, definitive title and description emphasizing meticulous curation and authenticity, but actual listening revealed the choice was wrong compared to 'Love, Marriage & Divorce'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Pop; Oldies genre",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.5,
+      "evidence": "Chose 'Dr. Hook - Greatest Hooks' (Pop; Oldies) over 'I Am Calvin' (Pop) based on title clarity, but actual listening revealed the choice was wrong, indicating a mismatch with my taste for this specific pop subgenre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "compilations with 'Greatest' in title",
+      "attitude": "dislike",
+      "timestamp": 19,
+      "confidence": 0.45,
+      "evidence": "Chose 'Dr. Hook - Greatest Hooks' for its clear, descriptive title promising catchy pop hits, but actual listening revealed the choice was wrong compared to 'I Am Calvin', indicating compilations with 'Greatest' in the title may not align with my preferences.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "CD titles that are clear and marketable",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.1,
+      "evidence": "Chose 'Thunder' over an ambiguous HTML fragment title, but also rejected a well-described World Music compilation in favor of a simpler Christmas album title. However, after choosing 'Hag: The Best Of Merle Haggard' for its clear title over 'Rebellious Soul', found the choice was wrong upon actual listening. Further reinforced by choosing 'Ultimate Isaac Hayes: Can You Dig It' for its clear title over 'Love, Marriage & Divorce', but actual listening revealed the choice was wrong. Now reinforced again by choosing 'Dr. Hook - Greatest Hooks' for its clear title over 'I Am Calvin', but actual listening revealed the choice was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Smooth Jazz genre",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.6,
+      "evidence": "After listening, found 'Thunder' (Smooth Jazz) less satisfying than expected, indicating a mismatch with my taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "R&B; Funk genres",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "Rejected CD with 'R&B; Funk' categories due to poor title, but actual listening revealed I might enjoy these genres more. Further reinforced by rejecting 'Rebellious Soul' (R&B; Soul) in favor of a clear-titled country compilation, then discovering the choice was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Holiday & Wedding; Christmas genre",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Classic Christmas Album', found it more satisfying than expected despite initial concerns about it being too conventional.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "curated World Music compilations",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.44000000000000006,
+      "evidence": "Rejected a celebrated, curated World Music compilation from Britain based on description, but actual listening revealed it was less satisfying than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "R&B; Soul genre",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.85,
+      "evidence": "Rejected 'Rebellious Soul' (R&B; Soul) in favor of 'Hag: The Best Of Merle Haggard' based on title clarity and genre assumptions, but actual listening revealed the choice was wrong, indicating I likely enjoy R&B/Soul more than anticipated. Further reinforced by choosing 'Ultimate Isaac Hayes: Can You Dig It' over 'Love, Marriage & Divorce' (R&B; Soul), but actual listening revealed the choice was wrong.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Country; Classic Country; Bakersfield Sound genre",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "Chose 'Hag: The Best Of Merle Haggard' for its clear title and perceived authenticity in the Bakersfield Sound genre, but actual listening revealed the choice was wrong, indicating a mismatch with my taste for this specific country subgenre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "compilations with 'Ultimate' or 'Best Of' in title",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.55,
+      "evidence": "Chose 'Ultimate Isaac Hayes: Can You Dig It' for its clear, definitive title and description emphasizing meticulous curation and authenticity, but actual listening revealed the choice was wrong compared to 'Love, Marriage & Divorce'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Pop; Oldies genre",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.5,
+      "evidence": "Chose 'Dr. Hook - Greatest Hooks' (Pop; Oldies) over 'I Am Calvin' (Pop) based on title clarity, but actual listening revealed the choice was wrong, indicating a mismatch with my taste for this specific pop subgenre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "compilations with 'Greatest' in title",
+      "attitude": "dislike",
+      "timestamp": 19,
+      "confidence": 0.45,
+      "evidence": "Chose 'Dr. Hook - Greatest Hooks' for its clear, descriptive title promising catchy pop hits, but actual listening revealed the choice was wrong compared to 'I Am Calvin', indicating compilations with 'Greatest' in the title may not align with my preferences.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 19,
+  "memory_id_counter": 11,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

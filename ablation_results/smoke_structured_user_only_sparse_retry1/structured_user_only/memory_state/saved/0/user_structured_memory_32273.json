@@ -1,0 +1,119 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "My recent listening has revealed a newfound appreciation for modern, straightforward pop music that is not defined by specific sub-genres R&B or regional identity, as demonstrated by my enjoyment of ' Calvin'",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has revealed a newfound appreciation for modern, straightforward pop music that is not defined by specific sub-genres like R&B or regional identity, as demonstrated by my enjoyment of 'I Am Calvin'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "This complements my long-standing enjoyment of vibrant, engaging music with high replay value",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my long-standing enjoyment of vibrant, engaging music with high replay value.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "actively pop-rock or soft rock compilations from the 'Oldies' genre that rely on a dated, novelty-driven sound and lyrical style, finding them lacking in contemporary appeal",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I actively dislike pop-rock or soft rock compilations from the 'Oldies' genre that rely on a dated, novelty-driven sound and lyrical style, finding them lacking in contemporary appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "also continue to CDs that are overly cinematic, moody, or feature lengthy spoken-word arrangements, instrumental or Smooth Jazz subgenres, seasonal holiday music, and classic country's storytelling focus",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also continue to avoid CDs that are overly cinematic, moody, or feature lengthy spoken-word arrangements, instrumental or Smooth Jazz subgenres, seasonal holiday music, and classic country's storytelling focus.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "My recent listening has revealed a newfound appreciation for modern, straightforward pop music that is not defined by specific sub-genres R&B or regional identity, as demonstrated by my enjoyment of ' Calvin'",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has revealed a newfound appreciation for modern, straightforward pop music that is not defined by specific sub-genres like R&B or regional identity, as demonstrated by my enjoyment of 'I Am Calvin'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "This complements my long-standing enjoyment of vibrant, engaging music with high replay value",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my long-standing enjoyment of vibrant, engaging music with high replay value.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "actively pop-rock or soft rock compilations from the 'Oldies' genre that rely on a dated, novelty-driven sound and lyrical style, finding them lacking in contemporary appeal",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I actively dislike pop-rock or soft rock compilations from the 'Oldies' genre that rely on a dated, novelty-driven sound and lyrical style, finding them lacking in contemporary appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "also continue to CDs that are overly cinematic, moody, or feature lengthy spoken-word arrangements, instrumental or Smooth Jazz subgenres, seasonal holiday music, and classic country's storytelling focus",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also continue to avoid CDs that are overly cinematic, moody, or feature lengthy spoken-word arrangements, instrumental or Smooth Jazz subgenres, seasonal holiday music, and classic country's storytelling focus.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "My recent listening has revealed a newfound appreciation for modern, straightforward pop music that is not defined by specific sub-genres R&B or regional identity, as demonstrated by my enjoyment of ' Calvin'",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has revealed a newfound appreciation for modern, straightforward pop music that is not defined by specific sub-genres like R&B or regional identity, as demonstrated by my enjoyment of 'I Am Calvin'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "This complements my long-standing enjoyment of vibrant, engaging music with high replay value",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my long-standing enjoyment of vibrant, engaging music with high replay value.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "actively pop-rock or soft rock compilations from the 'Oldies' genre that rely on a dated, novelty-driven sound and lyrical style, finding them lacking in contemporary appeal",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I actively dislike pop-rock or soft rock compilations from the 'Oldies' genre that rely on a dated, novelty-driven sound and lyrical style, finding them lacking in contemporary appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "also continue to CDs that are overly cinematic, moody, or feature lengthy spoken-word arrangements, instrumental or Smooth Jazz subgenres, seasonal holiday music, and classic country's storytelling focus",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also continue to avoid CDs that are overly cinematic, moody, or feature lengthy spoken-word arrangements, instrumental or Smooth Jazz subgenres, seasonal holiday music, and classic country's storytelling focus.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 22,
+  "last_raw_text": "My recent listening has revealed a newfound appreciation for modern, straightforward pop music that is not defined by specific sub-genres like R&B or regional identity, as demonstrated by my enjoyment of 'I Am Calvin'. This complements my long-standing enjoyment of vibrant, engaging music with high replay value. I actively dislike pop-rock or soft rock compilations from the 'Oldies' genre that rely on a dated, novelty-driven sound and lyrical style, finding them lacking in contemporary appeal. I also continue to avoid CDs that are overly cinematic, moody, or feature lengthy spoken-word arrangements, instrumental or Smooth Jazz subgenres, seasonal holiday music, and classic country's storytelling focus."
+}

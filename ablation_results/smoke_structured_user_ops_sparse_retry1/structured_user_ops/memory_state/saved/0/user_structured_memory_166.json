@@ -1,0 +1,173 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "live recordings",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Recorded Live' (Classic Rock; British Invasion), I found it less enjoyable than expected, indicating a potential dislike for live recordings in that context.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "pop music",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.97,
+      "evidence": "After listening to 'Her Halo' (Pop), I found it more enjoyable than the live classic rock CD, suggesting a preference for pop over that specific live rock experience. This preference was reinforced when I chose 'Good Karma' (Pop) over a world music compilation, confirming my inclination toward pop music. I further confirmed this preference by selecting 'One Step Over The Line' (Pop) over 'Into The Fire' (Classic Rock; AOR). I also selected 'Loud Hailer' (Pop) over 'Vapor Trails' (Rock; Progressive; Progressive Metal), further strengthening my preference for pop. I also selected 'The Getaway' (Pop) over 'He !' (Classic Rock; British Invasion), reinforcing my consistent preference for pop music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "curated niche genre compilations (indie/lo-fi/world music)",
+      "attitude": "neutral",
+      "timestamp": 5,
+      "confidence": 0.6,
+      "evidence": "When presented with a vibrant world music compilation featuring globally-influenced indie and lo-fi tracks, I chose the pop CD 'Good Karma' instead, indicating no strong preference for such curated niche genre compilations over pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "classic rock (studio albums)",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.8,
+      "evidence": "I rejected 'Into The Fire' (Classic Rock; Album-Oriented Rock) in favor of a pop CD, indicating a consistent pattern of choosing pop over classic rock, even when the classic rock is a studio album rather than a live recording. I also rejected 'He !' (Classic Rock; British Invasion) in favor of pop, further confirming this pattern across different classic rock subgenres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "British Invasion classic rock",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Recorded Live' (Classic Rock; British Invasion), I found it less enjoyable than expected, and I also rejected 'He !' (Classic Rock; British Invasion) in favor of pop music, indicating a consistent dislike for British Invasion classic rock recordings.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "live recordings",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Recorded Live' (Classic Rock; British Invasion), I found it less enjoyable than expected, indicating a potential dislike for live recordings in that context.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "pop music",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.97,
+      "evidence": "After listening to 'Her Halo' (Pop), I found it more enjoyable than the live classic rock CD, suggesting a preference for pop over that specific live rock experience. This preference was reinforced when I chose 'Good Karma' (Pop) over a world music compilation, confirming my inclination toward pop music. I further confirmed this preference by selecting 'One Step Over The Line' (Pop) over 'Into The Fire' (Classic Rock; AOR). I also selected 'Loud Hailer' (Pop) over 'Vapor Trails' (Rock; Progressive; Progressive Metal), further strengthening my preference for pop. I also selected 'The Getaway' (Pop) over 'He !' (Classic Rock; British Invasion), reinforcing my consistent preference for pop music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "curated niche genre compilations (indie/lo-fi/world music)",
+      "attitude": "neutral",
+      "timestamp": 5,
+      "confidence": 0.6,
+      "evidence": "When presented with a vibrant world music compilation featuring globally-influenced indie and lo-fi tracks, I chose the pop CD 'Good Karma' instead, indicating no strong preference for such curated niche genre compilations over pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "classic rock (studio albums)",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.8,
+      "evidence": "I rejected 'Into The Fire' (Classic Rock; Album-Oriented Rock) in favor of a pop CD, indicating a consistent pattern of choosing pop over classic rock, even when the classic rock is a studio album rather than a live recording. I also rejected 'He !' (Classic Rock; British Invasion) in favor of pop, further confirming this pattern across different classic rock subgenres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "British Invasion classic rock",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Recorded Live' (Classic Rock; British Invasion), I found it less enjoyable than expected, and I also rejected 'He !' (Classic Rock; British Invasion) in favor of pop music, indicating a consistent dislike for British Invasion classic rock recordings.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "live recordings",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Recorded Live' (Classic Rock; British Invasion), I found it less enjoyable than expected, indicating a potential dislike for live recordings in that context.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "pop music",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.97,
+      "evidence": "After listening to 'Her Halo' (Pop), I found it more enjoyable than the live classic rock CD, suggesting a preference for pop over that specific live rock experience. This preference was reinforced when I chose 'Good Karma' (Pop) over a world music compilation, confirming my inclination toward pop music. I further confirmed this preference by selecting 'One Step Over The Line' (Pop) over 'Into The Fire' (Classic Rock; AOR). I also selected 'Loud Hailer' (Pop) over 'Vapor Trails' (Rock; Progressive; Progressive Metal), further strengthening my preference for pop. I also selected 'The Getaway' (Pop) over 'He !' (Classic Rock; British Invasion), reinforcing my consistent preference for pop music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "curated niche genre compilations (indie/lo-fi/world music)",
+      "attitude": "neutral",
+      "timestamp": 5,
+      "confidence": 0.6,
+      "evidence": "When presented with a vibrant world music compilation featuring globally-influenced indie and lo-fi tracks, I chose the pop CD 'Good Karma' instead, indicating no strong preference for such curated niche genre compilations over pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "classic rock (studio albums)",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.8,
+      "evidence": "I rejected 'Into The Fire' (Classic Rock; Album-Oriented Rock) in favor of a pop CD, indicating a consistent pattern of choosing pop over classic rock, even when the classic rock is a studio album rather than a live recording. I also rejected 'He !' (Classic Rock; British Invasion) in favor of pop, further confirming this pattern across different classic rock subgenres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "British Invasion classic rock",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Recorded Live' (Classic Rock; British Invasion), I found it less enjoyable than expected, and I also rejected 'He !' (Classic Rock; British Invasion) in favor of pop music, indicating a consistent dislike for British Invasion classic rock recordings.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 11,
+  "memory_id_counter": 6,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

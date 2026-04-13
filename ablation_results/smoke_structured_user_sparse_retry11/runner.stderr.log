@@ -1,0 +1,44 @@
+所在位置 行:4 字符: 62
++ $env:AGENTCF_API_KEY=[Environment]::GetEnvironmentVariable(''AGENTCF_ ...
++                                                              ~
+方法调用中缺少“)”。
+所在位置 行:4 字符: 62
++ ... KEY=[Environment]::GetEnvironmentVariable(''AGENTCF_API_KEY'',''User' ...
++                                                 ~~~~~~~~~~~~~~~~~
+表达式或语句中包含意外的标记“AGENTCF_API_KEY''”。
+所在位置 行:4 字符: 79
++ ... EY=[Environment]::GetEnvironmentVariable(''AGENTCF_API_KEY'',''User'' ...
++                                                                 ~
+参数列表中缺少参量。
+所在位置 行:4 字符: 88
++ ... Y=[Environment]::GetEnvironmentVariable(''AGENTCF_API_KEY'',''User'')
++                                                                         ~
+表达式或语句中包含意外的标记“)”。
+所在位置 行:5 字符: 61
++ $env:OPENAI_API_KEY=[Environment]::GetEnvironmentVariable(''OPENAI_AP ...
++                                                             ~
+方法调用中缺少“)”。
+所在位置 行:5 字符: 61
++ ... _KEY=[Environment]::GetEnvironmentVariable(''OPENAI_API_KEY'',''User' ...
++                                                  ~~~~~~~~~~~~~~~~
+表达式或语句中包含意外的标记“OPENAI_API_KEY''”。
+所在位置 行:5 字符: 77
++ ... KEY=[Environment]::GetEnvironmentVariable(''OPENAI_API_KEY'',''User'' ...
++                                                                 ~
+参数列表中缺少参量。
+所在位置 行:5 字符: 86
++ ... EY=[Environment]::GetEnvironmentVariable(''OPENAI_API_KEY'',''User'')
++                                                                         ~
+表达式或语句中包含意外的标记“)”。
+所在位置 行:6 字符: 55
++ $env:api_base=[Environment]::GetEnvironmentVariable(''api_base'',''Us ...
++                                                       ~
+方法调用中缺少“)”。
+所在位置 行:6 字符: 55
++ ... v:api_base=[Environment]::GetEnvironmentVariable(''api_base'',''User' ...
++                                                        ~~~~~~~~~~
+表达式或语句中包含意外的标记“api_base''”。
+并未报告所有分析错误。请更正报告的错误并重试。
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingEndParenthesisInMethodCall
+ 

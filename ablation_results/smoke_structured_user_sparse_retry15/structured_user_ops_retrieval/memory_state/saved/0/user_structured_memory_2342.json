@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "compilation albums featuring classic rock from specific eras",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.48999999999999994,
+      "evidence": "After listening to 'The Best of the 70's: 20th Century Masters Millennium Collection', I discovered my choice was wrong, indicating this type of compilation doesn't match my actual taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "classic R&B with emotional depth and conceptual cohesion",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.476,
+      "evidence": "Rejected 'Free Yourself' initially but discovered my choice was wrong after listening, suggesting I might actually enjoy this genre more than anticipated. Additionally, chose 'Here, My Dear' over 'Fantasia' based on this preference, but discovered my choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "pop and adult contemporary music with mainstream appeal",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Chose 'Here, My Dear' over 'Fantasia' based on perceived preference for classic R&B, but discovered my choice was wrong after listening, indicating I actually enjoy pop/adult contemporary more than expected. This was further confirmed by correctly choosing '20th Century Masters' (pop/oldies) over an instrumental soundtrack.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "single-artist greatest hits compilations in classic rock/pop-rock genres",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "Chose 'Tom Petty & The Heartbreakers: Greatest Hits' over 'Game Changer' based on perceived preference for pop/adult contemporary, but discovered my choice was wrong after listening, indicating this type of classic rock greatest hits compilation doesn't match my actual taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "contemporary R&B/soul albums with pop crossover appeal",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Game Changer' (R&B/Soul) in favor of 'Tom Petty & The Heartbreakers: Greatest Hits' but discovered my choice was wrong after listening, suggesting I might actually enjoy contemporary R&B/soul with pop elements more than anticipated, similar to my discovery with 'Free Yourself'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "straightforward contemporary pop albums (non-compilation, non-hybrid)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.72,
+      "evidence": "Correctly chose 'Unbreakable' (Pop) over a pop compilation of five classic albums, confirming preference for straightforward contemporary pop productions over retrospective multi-album collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "multi-album classic pop compilations",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.68,
+      "evidence": "Rejected a pop compilation of five classic albums in favor of 'Unbreakable', continuing pattern of avoiding retrospective compilations (similar to dislike of classic rock greatest hits compilations).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "pop vocal music from mid-20th century (oldies/doo wop)",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Correctly chose '20th Century Masters' (Pop; Oldies; Doo Wop) over a critically acclaimed instrumental jazz-noir soundtrack, confirming preference for melodic, vocal-harmony-driven pop music that aligns with my discovered taste for pop/adult contemporary.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "instrumental cinematic/jazz-noir scores",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "Rejected the Angelo Badalamenti soundtrack in favor of '20th Century Masters' and confirmed my choice was correct, indicating I prefer vocal-pop songcraft over atmospheric instrumental music despite critical acclaim.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "compilation albums featuring classic rock from specific eras",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.48999999999999994,
+      "evidence": "After listening to 'The Best of the 70's: 20th Century Masters Millennium Collection', I discovered my choice was wrong, indicating this type of compilation doesn't match my actual taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "classic R&B with emotional depth and conceptual cohesion",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.476,
+      "evidence": "Rejected 'Free Yourself' initially but discovered my choice was wrong after listening, suggesting I might actually enjoy this genre more than anticipated. Additionally, chose 'Here, My Dear' over 'Fantasia' based on this preference, but discovered my choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "pop and adult contemporary music with mainstream appeal",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Chose 'Here, My Dear' over 'Fantasia' based on perceived preference for classic R&B, but discovered my choice was wrong after listening, indicating I actually enjoy pop/adult contemporary more than expected. This was further confirmed by correctly choosing '20th Century Masters' (pop/oldies) over an instrumental soundtrack.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "single-artist greatest hits compilations in classic rock/pop-rock genres",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "Chose 'Tom Petty & The Heartbreakers: Greatest Hits' over 'Game Changer' based on perceived preference for pop/adult contemporary, but discovered my choice was wrong after listening, indicating this type of classic rock greatest hits compilation doesn't match my actual taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "contemporary R&B/soul albums with pop crossover appeal",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Game Changer' (R&B/Soul) in favor of 'Tom Petty & The Heartbreakers: Greatest Hits' but discovered my choice was wrong after listening, suggesting I might actually enjoy contemporary R&B/soul with pop elements more than anticipated, similar to my discovery with 'Free Yourself'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "straightforward contemporary pop albums (non-compilation, non-hybrid)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.72,
+      "evidence": "Correctly chose 'Unbreakable' (Pop) over a pop compilation of five classic albums, confirming preference for straightforward contemporary pop productions over retrospective multi-album collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "multi-album classic pop compilations",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.68,
+      "evidence": "Rejected a pop compilation of five classic albums in favor of 'Unbreakable', continuing pattern of avoiding retrospective compilations (similar to dislike of classic rock greatest hits compilations).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "pop vocal music from mid-20th century (oldies/doo wop)",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Correctly chose '20th Century Masters' (Pop; Oldies; Doo Wop) over a critically acclaimed instrumental jazz-noir soundtrack, confirming preference for melodic, vocal-harmony-driven pop music that aligns with my discovered taste for pop/adult contemporary.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "instrumental cinematic/jazz-noir scores",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "Rejected the Angelo Badalamenti soundtrack in favor of '20th Century Masters' and confirmed my choice was correct, indicating I prefer vocal-pop songcraft over atmospheric instrumental music despite critical acclaim.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "compilation albums featuring classic rock from specific eras",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.48999999999999994,
+      "evidence": "After listening to 'The Best of the 70's: 20th Century Masters Millennium Collection', I discovered my choice was wrong, indicating this type of compilation doesn't match my actual taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "classic R&B with emotional depth and conceptual cohesion",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.476,
+      "evidence": "Rejected 'Free Yourself' initially but discovered my choice was wrong after listening, suggesting I might actually enjoy this genre more than anticipated. Additionally, chose 'Here, My Dear' over 'Fantasia' based on this preference, but discovered my choice was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "pop and adult contemporary music with mainstream appeal",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "Chose 'Here, My Dear' over 'Fantasia' based on perceived preference for classic R&B, but discovered my choice was wrong after listening, indicating I actually enjoy pop/adult contemporary more than expected. This was further confirmed by correctly choosing '20th Century Masters' (pop/oldies) over an instrumental soundtrack.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "single-artist greatest hits compilations in classic rock/pop-rock genres",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "Chose 'Tom Petty & The Heartbreakers: Greatest Hits' over 'Game Changer' based on perceived preference for pop/adult contemporary, but discovered my choice was wrong after listening, indicating this type of classic rock greatest hits compilation doesn't match my actual taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "contemporary R&B/soul albums with pop crossover appeal",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Game Changer' (R&B/Soul) in favor of 'Tom Petty & The Heartbreakers: Greatest Hits' but discovered my choice was wrong after listening, suggesting I might actually enjoy contemporary R&B/soul with pop elements more than anticipated, similar to my discovery with 'Free Yourself'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "straightforward contemporary pop albums (non-compilation, non-hybrid)",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.72,
+      "evidence": "Correctly chose 'Unbreakable' (Pop) over a pop compilation of five classic albums, confirming preference for straightforward contemporary pop productions over retrospective multi-album collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "multi-album classic pop compilations",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.68,
+      "evidence": "Rejected a pop compilation of five classic albums in favor of 'Unbreakable', continuing pattern of avoiding retrospective compilations (similar to dislike of classic rock greatest hits compilations).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "pop vocal music from mid-20th century (oldies/doo wop)",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "Correctly chose '20th Century Masters' (Pop; Oldies; Doo Wop) over a critically acclaimed instrumental jazz-noir soundtrack, confirming preference for melodic, vocal-harmony-driven pop music that aligns with my discovered taste for pop/adult contemporary.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "instrumental cinematic/jazz-noir scores",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "Rejected the Angelo Badalamenti soundtrack in favor of '20th Century Masters' and confirmed my choice was correct, indicating I prefer vocal-pop songcraft over atmospheric instrumental music despite critical acclaim.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 17,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

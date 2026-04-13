@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much, but my genre preferences differ from what I initially assumed about collector preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Metal and Alternative Metal genres",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.4536,
+      "evidence": "Selected 'House of Gold & Bones Part One' based on assumptions about artistic ambition and collector appeal, but discovered after listening that it didn't match my actual taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Pop/Oldies with polished production and strong melodic hooks",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.58,
+      "evidence": "Chose 'The Best Of Gene Pitney' over 'Hard Road: The Mark 1 Studio Recordings 1968-69' and confirmed enjoyment after listening. However, my recent choice of 'Greatest Hits, Vol. 1' over 'Off the Wall' based on this preference led to incorrect prediction of actual listening enjoyment, suggesting my preference for classic pop may be narrower or more conditional than previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Country genre (Today's Country)",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Chose 'In Pieces' over 'Hedwig And The Angry Inch' and confirmed enjoyment after listening, mirroring previous pattern of appreciating initially underestimated conventional genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Broadway cast recordings and avant-garde musicals",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.5850000000000001,
+      "evidence": "Rejected 'Hedwig And The Angry Inch' due to caution about repeating previous mistake with 'House of Gold & Bones Part One' where artistic ambition/collector appeal didn't match actual taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) genres",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.72,
+      "evidence": "Chose 'Chicago 16 Expanded & Remastered' over 'Just Whitney' and confirmed enjoyment after listening, finding its polished, songwriting-driven rock with strong melodic hooks and instrumental prowess aligns with my taste, and the remastered collector appeal is a bonus to a known quantity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Best-of compilations and curated highlights from classic eras",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.55,
+      "evidence": "Selected 'The Best Of Gene Pitney' and enjoyed it, appreciating its curated format. However, my recent choice of 'Greatest Hits, Vol. 1' over 'Off the Wall' based on this preference led to incorrect prediction of actual listening enjoyment, suggesting my preference for compilations may be more genre-dependent or that descriptions of 'cohesive' compilations don't guarantee my enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Dance/Disco and polished rhythm-focused pop",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Off the Wall' based on my stated preferences for classic pop/rock, but discovered after listening that I actually enjoyed it more than 'Greatest Hits, Vol. 1'. This reveals an unacknowledged appreciation for expertly produced dance/disco with strong melodic hooks and polished production, similar to my enjoyment of classic pop but with different rhythmic focus.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Over-reliance on genre categorization when predicting enjoyment",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Off the Wall' because it was categorized as 'Dance & Electronic; Disco' which I assumed fell outside my preferences, but discovered I actually enjoyed it. This shows my tendency to dismiss music based on genre labels rather than actual musical qualities like production polish and melodic strength.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much, but my genre preferences differ from what I initially assumed about collector preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Metal and Alternative Metal genres",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.4536,
+      "evidence": "Selected 'House of Gold & Bones Part One' based on assumptions about artistic ambition and collector appeal, but discovered after listening that it didn't match my actual taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Pop/Oldies with polished production and strong melodic hooks",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.58,
+      "evidence": "Chose 'The Best Of Gene Pitney' over 'Hard Road: The Mark 1 Studio Recordings 1968-69' and confirmed enjoyment after listening. However, my recent choice of 'Greatest Hits, Vol. 1' over 'Off the Wall' based on this preference led to incorrect prediction of actual listening enjoyment, suggesting my preference for classic pop may be narrower or more conditional than previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Country genre (Today's Country)",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Chose 'In Pieces' over 'Hedwig And The Angry Inch' and confirmed enjoyment after listening, mirroring previous pattern of appreciating initially underestimated conventional genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Broadway cast recordings and avant-garde musicals",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.5850000000000001,
+      "evidence": "Rejected 'Hedwig And The Angry Inch' due to caution about repeating previous mistake with 'House of Gold & Bones Part One' where artistic ambition/collector appeal didn't match actual taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) genres",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.72,
+      "evidence": "Chose 'Chicago 16 Expanded & Remastered' over 'Just Whitney' and confirmed enjoyment after listening, finding its polished, songwriting-driven rock with strong melodic hooks and instrumental prowess aligns with my taste, and the remastered collector appeal is a bonus to a known quantity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Best-of compilations and curated highlights from classic eras",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.55,
+      "evidence": "Selected 'The Best Of Gene Pitney' and enjoyed it, appreciating its curated format. However, my recent choice of 'Greatest Hits, Vol. 1' over 'Off the Wall' based on this preference led to incorrect prediction of actual listening enjoyment, suggesting my preference for compilations may be more genre-dependent or that descriptions of 'cohesive' compilations don't guarantee my enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Dance/Disco and polished rhythm-focused pop",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Off the Wall' based on my stated preferences for classic pop/rock, but discovered after listening that I actually enjoyed it more than 'Greatest Hits, Vol. 1'. This reveals an unacknowledged appreciation for expertly produced dance/disco with strong melodic hooks and polished production, similar to my enjoyment of classic pop but with different rhythmic focus.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Over-reliance on genre categorization when predicting enjoyment",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Off the Wall' because it was categorized as 'Dance & Electronic; Disco' which I assumed fell outside my preferences, but discovered I actually enjoyed it. This shows my tendency to dismiss music based on genre labels rather than actual musical qualities like production polish and melodic strength.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much, but my genre preferences differ from what I initially assumed about collector preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Metal and Alternative Metal genres",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.4536,
+      "evidence": "Selected 'House of Gold & Bones Part One' based on assumptions about artistic ambition and collector appeal, but discovered after listening that it didn't match my actual taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Pop/Oldies with polished production and strong melodic hooks",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.58,
+      "evidence": "Chose 'The Best Of Gene Pitney' over 'Hard Road: The Mark 1 Studio Recordings 1968-69' and confirmed enjoyment after listening. However, my recent choice of 'Greatest Hits, Vol. 1' over 'Off the Wall' based on this preference led to incorrect prediction of actual listening enjoyment, suggesting my preference for classic pop may be narrower or more conditional than previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Country genre (Today's Country)",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Chose 'In Pieces' over 'Hedwig And The Angry Inch' and confirmed enjoyment after listening, mirroring previous pattern of appreciating initially underestimated conventional genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Broadway cast recordings and avant-garde musicals",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.5850000000000001,
+      "evidence": "Rejected 'Hedwig And The Angry Inch' due to caution about repeating previous mistake with 'House of Gold & Bones Part One' where artistic ambition/collector appeal didn't match actual taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR) genres",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.72,
+      "evidence": "Chose 'Chicago 16 Expanded & Remastered' over 'Just Whitney' and confirmed enjoyment after listening, finding its polished, songwriting-driven rock with strong melodic hooks and instrumental prowess aligns with my taste, and the remastered collector appeal is a bonus to a known quantity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Best-of compilations and curated highlights from classic eras",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.55,
+      "evidence": "Selected 'The Best Of Gene Pitney' and enjoyed it, appreciating its curated format. However, my recent choice of 'Greatest Hits, Vol. 1' over 'Off the Wall' based on this preference led to incorrect prediction of actual listening enjoyment, suggesting my preference for compilations may be more genre-dependent or that descriptions of 'cohesive' compilations don't guarantee my enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Dance/Disco and polished rhythm-focused pop",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Off the Wall' based on my stated preferences for classic pop/rock, but discovered after listening that I actually enjoyed it more than 'Greatest Hits, Vol. 1'. This reveals an unacknowledged appreciation for expertly produced dance/disco with strong melodic hooks and polished production, similar to my enjoyment of classic pop but with different rhythmic focus.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Over-reliance on genre categorization when predicting enjoyment",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Off the Wall' because it was categorized as 'Dance & Electronic; Disco' which I assumed fell outside my preferences, but discovered I actually enjoyed it. This shows my tendency to dismiss music based on genre labels rather than actual musical qualities like production polish and melodic strength.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 18,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

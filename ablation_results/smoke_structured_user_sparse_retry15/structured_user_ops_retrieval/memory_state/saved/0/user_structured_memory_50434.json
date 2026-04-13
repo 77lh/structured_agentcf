@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion (specifically The Beatles)",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.9,
+      "evidence": "Chose 'Magical Mystery Tour' over a soundtrack and found the choice correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Soundtracks; Movie Scores",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.5,
+      "evidence": "Rejected 'Blue Velvet Soundtrack' and found the choice correct, but chose 'Greatest Hits - History, Vol. 1' over 'Dead Presidents: Music From The Motion Picture' and found the choice wrong, indicating my dislike of soundtracks may not be consistent across all cases.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Southern Rock",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.6,
+      "evidence": "Chose 'Goodies' (Classic Rock; Southern Rock) over 'Pi' but found the choice wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "R&B; Funk soundtracks",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "Chose 'Greatest Hits - History, Vol. 1' over 'Dead Presidents: Music From The Motion Picture' and found the choice wrong, suggesting I may actually enjoy R&B/Funk soundtracks more than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop/Dance Pop compilations (specifically)",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "Chose 'Greatest Hits - History, Vol. 1' over 'Dead Presidents: Music From The Motion Picture' and found the choice wrong, indicating I may not enjoy Pop/Dance Pop compilations as much as anticipated; however, my preference for greatest hits compilations in general remains strong as confirmed by choosing 'Greatest Hits, Vol. 1' over 'Van Lear Rose'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "Chose 'Greatest Hits, Vol. 1' over 'Van Lear Rose' and found the choice correct after listening, confirming my consistent selection behavior toward hit-driven collections. Additionally, chose 'The Platinum Collection: Greatest Hits I II and III' over 'Night at Red Rocks VHS' and confirmed the choice was correct, reinforcing preference for greatest hits compilations even when categorized under World Music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Niche studio albums (genre-specific)",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Van Lear Rose' (classic country/Nashville Sound studio album) in favor of a greatest hits compilation and found the choice correct, indicating preference for accessible collections over genre-focused studio works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Greatest Hits compilations (including those categorized as World Music)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Chose 'The Platinum Collection: Greatest Hits I II and III' (categorized as World Music; Europe; British Isles; Britain) over 'Night at Red Rocks VHS' (live progressive rock) and confirmed the choice was correct, indicating that my preference for greatest hits compilations extends even when they are labeled under broader genres like World Music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Live Progressive Rock recordings",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Night at Red Rocks VHS' (intricate, extended live Progressive Rock) in favor of a greatest hits compilation and confirmed the choice was correct, indicating a lack of affinity for genre-specific live progressive rock recordings.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion (specifically The Beatles)",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.9,
+      "evidence": "Chose 'Magical Mystery Tour' over a soundtrack and found the choice correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Soundtracks; Movie Scores",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.5,
+      "evidence": "Rejected 'Blue Velvet Soundtrack' and found the choice correct, but chose 'Greatest Hits - History, Vol. 1' over 'Dead Presidents: Music From The Motion Picture' and found the choice wrong, indicating my dislike of soundtracks may not be consistent across all cases.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Southern Rock",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.6,
+      "evidence": "Chose 'Goodies' (Classic Rock; Southern Rock) over 'Pi' but found the choice wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "R&B; Funk soundtracks",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "Chose 'Greatest Hits - History, Vol. 1' over 'Dead Presidents: Music From The Motion Picture' and found the choice wrong, suggesting I may actually enjoy R&B/Funk soundtracks more than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop/Dance Pop compilations (specifically)",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "Chose 'Greatest Hits - History, Vol. 1' over 'Dead Presidents: Music From The Motion Picture' and found the choice wrong, indicating I may not enjoy Pop/Dance Pop compilations as much as anticipated; however, my preference for greatest hits compilations in general remains strong as confirmed by choosing 'Greatest Hits, Vol. 1' over 'Van Lear Rose'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "Chose 'Greatest Hits, Vol. 1' over 'Van Lear Rose' and found the choice correct after listening, confirming my consistent selection behavior toward hit-driven collections. Additionally, chose 'The Platinum Collection: Greatest Hits I II and III' over 'Night at Red Rocks VHS' and confirmed the choice was correct, reinforcing preference for greatest hits compilations even when categorized under World Music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Niche studio albums (genre-specific)",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Van Lear Rose' (classic country/Nashville Sound studio album) in favor of a greatest hits compilation and found the choice correct, indicating preference for accessible collections over genre-focused studio works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Greatest Hits compilations (including those categorized as World Music)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Chose 'The Platinum Collection: Greatest Hits I II and III' (categorized as World Music; Europe; British Isles; Britain) over 'Night at Red Rocks VHS' (live progressive rock) and confirmed the choice was correct, indicating that my preference for greatest hits compilations extends even when they are labeled under broader genres like World Music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Live Progressive Rock recordings",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Night at Red Rocks VHS' (intricate, extended live Progressive Rock) in favor of a greatest hits compilation and confirmed the choice was correct, indicating a lack of affinity for genre-specific live progressive rock recordings.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion (specifically The Beatles)",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.9,
+      "evidence": "Chose 'Magical Mystery Tour' over a soundtrack and found the choice correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Soundtracks; Movie Scores",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.5,
+      "evidence": "Rejected 'Blue Velvet Soundtrack' and found the choice correct, but chose 'Greatest Hits - History, Vol. 1' over 'Dead Presidents: Music From The Motion Picture' and found the choice wrong, indicating my dislike of soundtracks may not be consistent across all cases.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Southern Rock",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.6,
+      "evidence": "Chose 'Goodies' (Classic Rock; Southern Rock) over 'Pi' but found the choice wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "R&B; Funk soundtracks",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "Chose 'Greatest Hits - History, Vol. 1' over 'Dead Presidents: Music From The Motion Picture' and found the choice wrong, suggesting I may actually enjoy R&B/Funk soundtracks more than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop/Dance Pop compilations (specifically)",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "Chose 'Greatest Hits - History, Vol. 1' over 'Dead Presidents: Music From The Motion Picture' and found the choice wrong, indicating I may not enjoy Pop/Dance Pop compilations as much as anticipated; however, my preference for greatest hits compilations in general remains strong as confirmed by choosing 'Greatest Hits, Vol. 1' over 'Van Lear Rose'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "Chose 'Greatest Hits, Vol. 1' over 'Van Lear Rose' and found the choice correct after listening, confirming my consistent selection behavior toward hit-driven collections. Additionally, chose 'The Platinum Collection: Greatest Hits I II and III' over 'Night at Red Rocks VHS' and confirmed the choice was correct, reinforcing preference for greatest hits compilations even when categorized under World Music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Niche studio albums (genre-specific)",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Van Lear Rose' (classic country/Nashville Sound studio album) in favor of a greatest hits compilation and found the choice correct, indicating preference for accessible collections over genre-focused studio works.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Greatest Hits compilations (including those categorized as World Music)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Chose 'The Platinum Collection: Greatest Hits I II and III' (categorized as World Music; Europe; British Isles; Britain) over 'Night at Red Rocks VHS' (live progressive rock) and confirmed the choice was correct, indicating that my preference for greatest hits compilations extends even when they are labeled under broader genres like World Music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Live Progressive Rock recordings",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Night at Red Rocks VHS' (intricate, extended live Progressive Rock) in favor of a greatest hits compilation and confirmed the choice was correct, indicating a lack of affinity for genre-specific live progressive rock recordings.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 13,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

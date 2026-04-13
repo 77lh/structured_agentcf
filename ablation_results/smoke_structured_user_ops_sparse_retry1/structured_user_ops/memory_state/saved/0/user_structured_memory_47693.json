@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop music from the 1980s",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I found 'Valotte' less appealing than expected, suggesting I may not prefer 1980s Pop as much as I thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Oldies and 1960s era-specific compilations (including Baroque Pop)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "I discovered the Phil Spector compilation more enjoyable, indicating a potential preference for Oldies or era-specific compilations. After comparing an R&B/Funk gem with '20th Century Masters: The Millennium Collection - The Best of the 60s', I selected the 1960s Classic Rock/Psychedelic Rock compilation because it directly aligns with my enjoyment of era-specific compilations and falls within the 1960s rock realm distinct from disliked pop styles. I also chose 'Sounds of Summer: Very Best of The Beach Boys' (Pop; Oldies; Baroque Pop) over a modern Hard Rock album and confirmed enjoyment after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World music with Middle Eastern/Israeli influences",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.6000000000000001,
+      "evidence": "Chose 'Desert Wind' over Michael Jackson's pop album and confirmed enjoyment after listening, finding it offered a novel auditory journey distinct from disliked pop styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Clear, well-labeled CD presentations and curated retrospectives",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "Rejected an R&B/Funk CD partly due to its misleading HTML-style title, which suggests presentation issues that might frustrate someone who values clear labeling. Selected '20th Century Masters: The Millennium Collection - The Best of the 60s' partly because the series is known for clear, curated retrospectives, matching my preference for straightforward, thematic collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Dance & Electronic; Disco music",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Gold' (Dance & Electronic; Disco) and 'John Wesley Harding' (Classic Rock/AOR), I discovered I actually enjoyed the disco/electronic CD more than expected, despite my previous focus on 1960s rock compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock/AOR albums from specific artists or periods",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.44000000000000006,
+      "evidence": "Found 'John Wesley Harding' less appealing than anticipated when compared to disco/electronic music, suggesting my preference for Classic Rock may be more specific to compilations or certain subgenres rather than landmark albums across the genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Greatest hits compilations with clear 'Very Best of' or similar titles",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Selected 'Sounds of Summer: Very Best of The Beach Boys' partly because the 'Very Best of' title indicates a clear, straightforward retrospective, aligning with my appreciation for clear labeling and curated collections. This matches my previous preference for trusted series like '20th Century Masters'.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop music from the 1980s",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I found 'Valotte' less appealing than expected, suggesting I may not prefer 1980s Pop as much as I thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Oldies and 1960s era-specific compilations (including Baroque Pop)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "I discovered the Phil Spector compilation more enjoyable, indicating a potential preference for Oldies or era-specific compilations. After comparing an R&B/Funk gem with '20th Century Masters: The Millennium Collection - The Best of the 60s', I selected the 1960s Classic Rock/Psychedelic Rock compilation because it directly aligns with my enjoyment of era-specific compilations and falls within the 1960s rock realm distinct from disliked pop styles. I also chose 'Sounds of Summer: Very Best of The Beach Boys' (Pop; Oldies; Baroque Pop) over a modern Hard Rock album and confirmed enjoyment after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World music with Middle Eastern/Israeli influences",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.6000000000000001,
+      "evidence": "Chose 'Desert Wind' over Michael Jackson's pop album and confirmed enjoyment after listening, finding it offered a novel auditory journey distinct from disliked pop styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Clear, well-labeled CD presentations and curated retrospectives",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "Rejected an R&B/Funk CD partly due to its misleading HTML-style title, which suggests presentation issues that might frustrate someone who values clear labeling. Selected '20th Century Masters: The Millennium Collection - The Best of the 60s' partly because the series is known for clear, curated retrospectives, matching my preference for straightforward, thematic collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Dance & Electronic; Disco music",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Gold' (Dance & Electronic; Disco) and 'John Wesley Harding' (Classic Rock/AOR), I discovered I actually enjoyed the disco/electronic CD more than expected, despite my previous focus on 1960s rock compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock/AOR albums from specific artists or periods",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.44000000000000006,
+      "evidence": "Found 'John Wesley Harding' less appealing than anticipated when compared to disco/electronic music, suggesting my preference for Classic Rock may be more specific to compilations or certain subgenres rather than landmark albums across the genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Greatest hits compilations with clear 'Very Best of' or similar titles",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Selected 'Sounds of Summer: Very Best of The Beach Boys' partly because the 'Very Best of' title indicates a clear, straightforward retrospective, aligning with my appreciation for clear labeling and curated collections. This matches my previous preference for trusted series like '20th Century Masters'.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop music from the 1980s",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I found 'Valotte' less appealing than expected, suggesting I may not prefer 1980s Pop as much as I thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Oldies and 1960s era-specific compilations (including Baroque Pop)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "I discovered the Phil Spector compilation more enjoyable, indicating a potential preference for Oldies or era-specific compilations. After comparing an R&B/Funk gem with '20th Century Masters: The Millennium Collection - The Best of the 60s', I selected the 1960s Classic Rock/Psychedelic Rock compilation because it directly aligns with my enjoyment of era-specific compilations and falls within the 1960s rock realm distinct from disliked pop styles. I also chose 'Sounds of Summer: Very Best of The Beach Boys' (Pop; Oldies; Baroque Pop) over a modern Hard Rock album and confirmed enjoyment after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World music with Middle Eastern/Israeli influences",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.6000000000000001,
+      "evidence": "Chose 'Desert Wind' over Michael Jackson's pop album and confirmed enjoyment after listening, finding it offered a novel auditory journey distinct from disliked pop styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Clear, well-labeled CD presentations and curated retrospectives",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "Rejected an R&B/Funk CD partly due to its misleading HTML-style title, which suggests presentation issues that might frustrate someone who values clear labeling. Selected '20th Century Masters: The Millennium Collection - The Best of the 60s' partly because the series is known for clear, curated retrospectives, matching my preference for straightforward, thematic collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Dance & Electronic; Disco music",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Gold' (Dance & Electronic; Disco) and 'John Wesley Harding' (Classic Rock/AOR), I discovered I actually enjoyed the disco/electronic CD more than expected, despite my previous focus on 1960s rock compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock/AOR albums from specific artists or periods",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.44000000000000006,
+      "evidence": "Found 'John Wesley Harding' less appealing than anticipated when compared to disco/electronic music, suggesting my preference for Classic Rock may be more specific to compilations or certain subgenres rather than landmark albums across the genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Greatest hits compilations with clear 'Very Best of' or similar titles",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Selected 'Sounds of Summer: Very Best of The Beach Boys' partly because the 'Very Best of' title indicates a clear, straightforward retrospective, aligning with my appreciation for clear labeling and curated collections. This matches my previous preference for trusted series like '20th Century Masters'.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

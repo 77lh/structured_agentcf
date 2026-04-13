@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Adult Contemporary music",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "Chose 'If I Could Turn Back Time: Cher's Greatest Hits' based on assumed broad appeal but discovered it was a wrong choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country; Americana music",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Wrecking Ball' initially but discovered it was the preferable choice after listening to both.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Oldies; Traditional Pop collections with clear stylistic definition",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.4800000000000001,
+      "evidence": "Selected 'Bobby Darin The Hit Singles Collection' over 'Live at the Bass Performance Hall' and confirmed it was correct after listening; appreciated its defined era and style which reduced 'broad appeal' pitfall.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Live Pop recordings without specific performer/setlist context",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Live at the Bass Performance Hall' as it felt like a generic live Pop recording that might not distinguish itself upon listening, similar to disappointing Cher compilation experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Soundtracks; Television Soundtracks with narrative/period cohesion",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.4800000000000001,
+      "evidence": "Selected 'Outlander - The Series - Season One SoundTrack Collection' over 'Just Whitney' and confirmed it was correct after listening; appreciated its defined era, style, and thematic cohesion which reduced 'broad appeal' pitfall.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Blues albums with clear artist identity and stylistic definition",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered 'Fire Red Moon' was preferable to 'Ladies & Gentlemen: The Best of George Michael' despite initial rejection based on limited description.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "George Michael's pop anthology style",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "Selected 'Ladies & Gentlemen: The Best of George Michael' over 'Fire Red Moon' based on defined era/style reasoning but discovered it was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Greatest Hits compilations of famous rock bands",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "Selected 'Bon Jovi Greatest Hits - The Ultimate Collection' over 'Traveller' based on preference for defined era/iconic tracks but discovered it was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Contemporary Country albums with clear artist identity",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Traveller' initially but discovered it was preferable to 'Bon Jovi Greatest Hits - The Ultimate Collection' after listening to both.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Adult Contemporary music",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "Chose 'If I Could Turn Back Time: Cher's Greatest Hits' based on assumed broad appeal but discovered it was a wrong choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country; Americana music",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Wrecking Ball' initially but discovered it was the preferable choice after listening to both.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Oldies; Traditional Pop collections with clear stylistic definition",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.4800000000000001,
+      "evidence": "Selected 'Bobby Darin The Hit Singles Collection' over 'Live at the Bass Performance Hall' and confirmed it was correct after listening; appreciated its defined era and style which reduced 'broad appeal' pitfall.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Live Pop recordings without specific performer/setlist context",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Live at the Bass Performance Hall' as it felt like a generic live Pop recording that might not distinguish itself upon listening, similar to disappointing Cher compilation experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Soundtracks; Television Soundtracks with narrative/period cohesion",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.4800000000000001,
+      "evidence": "Selected 'Outlander - The Series - Season One SoundTrack Collection' over 'Just Whitney' and confirmed it was correct after listening; appreciated its defined era, style, and thematic cohesion which reduced 'broad appeal' pitfall.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Blues albums with clear artist identity and stylistic definition",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered 'Fire Red Moon' was preferable to 'Ladies & Gentlemen: The Best of George Michael' despite initial rejection based on limited description.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "George Michael's pop anthology style",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "Selected 'Ladies & Gentlemen: The Best of George Michael' over 'Fire Red Moon' based on defined era/style reasoning but discovered it was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Greatest Hits compilations of famous rock bands",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "Selected 'Bon Jovi Greatest Hits - The Ultimate Collection' over 'Traveller' based on preference for defined era/iconic tracks but discovered it was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Contemporary Country albums with clear artist identity",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Traveller' initially but discovered it was preferable to 'Bon Jovi Greatest Hits - The Ultimate Collection' after listening to both.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Adult Contemporary music",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "Chose 'If I Could Turn Back Time: Cher's Greatest Hits' based on assumed broad appeal but discovered it was a wrong choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country; Americana music",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Wrecking Ball' initially but discovered it was the preferable choice after listening to both.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Oldies; Traditional Pop collections with clear stylistic definition",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.4800000000000001,
+      "evidence": "Selected 'Bobby Darin The Hit Singles Collection' over 'Live at the Bass Performance Hall' and confirmed it was correct after listening; appreciated its defined era and style which reduced 'broad appeal' pitfall.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Live Pop recordings without specific performer/setlist context",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Live at the Bass Performance Hall' as it felt like a generic live Pop recording that might not distinguish itself upon listening, similar to disappointing Cher compilation experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Soundtracks; Television Soundtracks with narrative/period cohesion",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.4800000000000001,
+      "evidence": "Selected 'Outlander - The Series - Season One SoundTrack Collection' over 'Just Whitney' and confirmed it was correct after listening; appreciated its defined era, style, and thematic cohesion which reduced 'broad appeal' pitfall.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Blues albums with clear artist identity and stylistic definition",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered 'Fire Red Moon' was preferable to 'Ladies & Gentlemen: The Best of George Michael' despite initial rejection based on limited description.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "George Michael's pop anthology style",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "Selected 'Ladies & Gentlemen: The Best of George Michael' over 'Fire Red Moon' based on defined era/style reasoning but discovered it was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Greatest Hits compilations of famous rock bands",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "Selected 'Bon Jovi Greatest Hits - The Ultimate Collection' over 'Traveller' based on preference for defined era/iconic tracks but discovered it was wrong after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Contemporary Country albums with clear artist identity",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Traveller' initially but discovered it was preferable to 'Bon Jovi Greatest Hits - The Ultimate Collection' after listening to both.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

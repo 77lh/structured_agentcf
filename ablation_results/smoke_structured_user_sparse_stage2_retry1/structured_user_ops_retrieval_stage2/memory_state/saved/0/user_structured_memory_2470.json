@@ -1,0 +1,200 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.68,
+      "evidence": "After listening, I discovered my choice of 'She's So Unusual' was wrong, indicating a dislike for its genre. This was reinforced when I incorrectly chose R&B/Funk over Alternative Rock, suggesting my dispreference extends beyond just New Wave to include other non-traditional, energetic genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country; Classic Country; Nashville Sound",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for 'Inspirational Favorites' and its genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Country; Bakersfield Sound; Merle Haggard",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Greatest Hits by Pat Benatar' (Classic Rock/AOR) with 'Hag: The Best Of Merle Haggard' and listening to both, I confirmed my choice of Merle Haggard was correct. The storytelling, themes of personal struggle, redemption, and traditional values in classic country\u2014especially the Bakersfield Sound\u2014resonate more with the introspective, tradition-based qualities I appreciated in 'Inspirational Favorites' than the energetic, guitar-driven classic rock of Pat Benatar.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "After comparing and listening, I rejected 'Greatest Hits by Pat Benatar' because its classic rock/AOR style is too far removed from the inspirational and traditional genres I favor. Its high-energy, mainstream rock sound aligns more with the pop-influenced sound I disliked in 'She's So Unusual' (pop/new wave), confirming my dispreference for this genre. This was reinforced when I rejected 'America - The Complete Greatest Hits' (Classic Rock) in favor of classic country.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B; Funk; Soul",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "After listening to 'Smiling Faces: The Best Of Undisputed Truth' (R&B/Funk) and discovering my choice was wrong, I realized this genre's raw, energetic grooves and social commentary do not align with my preference for introspective, tradition-based music with themes of personal struggle and redemption.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Country; Outlaw Country; Nashville Sound",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "After comparing 'America - The Complete Greatest Hits' (Classic Rock) with 'Wanted! The Outlaws 1976-1996 20th Anniversary' and listening to both, I confirmed my choice of the country compilation was correct. The Outlaw theme strongly correlates with themes of personal struggle and redemption I value, and the Nashville Sound represents a foundational pillar of classic country storytelling and traditional musical values that align with my introspective preferences.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.68,
+      "evidence": "After listening, I discovered my choice of 'She's So Unusual' was wrong, indicating a dislike for its genre. This was reinforced when I incorrectly chose R&B/Funk over Alternative Rock, suggesting my dispreference extends beyond just New Wave to include other non-traditional, energetic genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country; Classic Country; Nashville Sound",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for 'Inspirational Favorites' and its genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Country; Bakersfield Sound; Merle Haggard",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Greatest Hits by Pat Benatar' (Classic Rock/AOR) with 'Hag: The Best Of Merle Haggard' and listening to both, I confirmed my choice of Merle Haggard was correct. The storytelling, themes of personal struggle, redemption, and traditional values in classic country\u2014especially the Bakersfield Sound\u2014resonate more with the introspective, tradition-based qualities I appreciated in 'Inspirational Favorites' than the energetic, guitar-driven classic rock of Pat Benatar.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "After comparing and listening, I rejected 'Greatest Hits by Pat Benatar' because its classic rock/AOR style is too far removed from the inspirational and traditional genres I favor. Its high-energy, mainstream rock sound aligns more with the pop-influenced sound I disliked in 'She's So Unusual' (pop/new wave), confirming my dispreference for this genre. This was reinforced when I rejected 'America - The Complete Greatest Hits' (Classic Rock) in favor of classic country.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B; Funk; Soul",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "After listening to 'Smiling Faces: The Best Of Undisputed Truth' (R&B/Funk) and discovering my choice was wrong, I realized this genre's raw, energetic grooves and social commentary do not align with my preference for introspective, tradition-based music with themes of personal struggle and redemption.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Country; Outlaw Country; Nashville Sound",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "After comparing 'America - The Complete Greatest Hits' (Classic Rock) with 'Wanted! The Outlaws 1976-1996 20th Anniversary' and listening to both, I confirmed my choice of the country compilation was correct. The Outlaw theme strongly correlates with themes of personal struggle and redemption I value, and the Nashville Sound represents a foundational pillar of classic country storytelling and traditional musical values that align with my introspective preferences.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.68,
+      "evidence": "After listening, I discovered my choice of 'She's So Unusual' was wrong, indicating a dislike for its genre. This was reinforced when I incorrectly chose R&B/Funk over Alternative Rock, suggesting my dispreference extends beyond just New Wave to include other non-traditional, energetic genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country; Classic Country; Nashville Sound",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for 'Inspirational Favorites' and its genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Country; Bakersfield Sound; Merle Haggard",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Greatest Hits by Pat Benatar' (Classic Rock/AOR) with 'Hag: The Best Of Merle Haggard' and listening to both, I confirmed my choice of Merle Haggard was correct. The storytelling, themes of personal struggle, redemption, and traditional values in classic country\u2014especially the Bakersfield Sound\u2014resonate more with the introspective, tradition-based qualities I appreciated in 'Inspirational Favorites' than the energetic, guitar-driven classic rock of Pat Benatar.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "After comparing and listening, I rejected 'Greatest Hits by Pat Benatar' because its classic rock/AOR style is too far removed from the inspirational and traditional genres I favor. Its high-energy, mainstream rock sound aligns more with the pop-influenced sound I disliked in 'She's So Unusual' (pop/new wave), confirming my dispreference for this genre. This was reinforced when I rejected 'America - The Complete Greatest Hits' (Classic Rock) in favor of classic country.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B; Funk; Soul",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "After listening to 'Smiling Faces: The Best Of Undisputed Truth' (R&B/Funk) and discovering my choice was wrong, I realized this genre's raw, energetic grooves and social commentary do not align with my preference for introspective, tradition-based music with themes of personal struggle and redemption.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Country; Outlaw Country; Nashville Sound",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "After comparing 'America - The Complete Greatest Hits' (Classic Rock) with 'Wanted! The Outlaws 1976-1996 20th Anniversary' and listening to both, I confirmed my choice of the country compilation was correct. The Outlaw theme strongly correlates with themes of personal struggle and redemption I value, and the Nashville Sound represents a foundational pillar of classic country storytelling and traditional musical values that align with my introspective preferences.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 11,
+  "memory_id_counter": 7,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,92 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "My recent listening has revealed a strong appreciation for the energetic, stylistically bold, and rhythmically inventive sounds of New Wave and Alternative Rock, enjoying their edgy character and playful, unconventional production",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has revealed a strong appreciation for the energetic, stylistically bold, and rhythmically inventive sounds of New Wave and Alternative Rock, enjoying their edgy character and playful, unconventional production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "This complements my past enjoyment of exploring vibrant, narrative-driven music from diverse origins, including British folk or pop-influenced world music, and my foundational preference for contemporary country-pop that blends genres like Pop, Country & Western, and Rock & Pop",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my past enjoyment of exploring vibrant, narrative-driven music from diverse origins, including British folk or pop-influenced world music, and my foundational preference for contemporary country-pop that blends genres like Pop, Country & Western, and Rock & Pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "have discovered a strong for overly polished, safe, and formulaic Adult Contemporary pop, finding its predictable melodic structures and emphasis on pure vocal sheen to be lacking in distinctive character and engaging texture",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I have discovered a strong dislike for overly polished, safe, and formulaic Adult Contemporary pop, finding its predictable melodic structures and emphasis on pure vocal sheen to be lacking in distinctive character and engaging texture.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "My recent listening has revealed a strong appreciation for the energetic, stylistically bold, and rhythmically inventive sounds of New Wave and Alternative Rock, enjoying their edgy character and playful, unconventional production",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has revealed a strong appreciation for the energetic, stylistically bold, and rhythmically inventive sounds of New Wave and Alternative Rock, enjoying their edgy character and playful, unconventional production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "This complements my past enjoyment of exploring vibrant, narrative-driven music from diverse origins, including British folk or pop-influenced world music, and my foundational preference for contemporary country-pop that blends genres like Pop, Country & Western, and Rock & Pop",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my past enjoyment of exploring vibrant, narrative-driven music from diverse origins, including British folk or pop-influenced world music, and my foundational preference for contemporary country-pop that blends genres like Pop, Country & Western, and Rock & Pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "have discovered a strong for overly polished, safe, and formulaic Adult Contemporary pop, finding its predictable melodic structures and emphasis on pure vocal sheen to be lacking in distinctive character and engaging texture",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I have discovered a strong dislike for overly polished, safe, and formulaic Adult Contemporary pop, finding its predictable melodic structures and emphasis on pure vocal sheen to be lacking in distinctive character and engaging texture.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "My recent listening has revealed a strong appreciation for the energetic, stylistically bold, and rhythmically inventive sounds of New Wave and Alternative Rock, enjoying their edgy character and playful, unconventional production",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has revealed a strong appreciation for the energetic, stylistically bold, and rhythmically inventive sounds of New Wave and Alternative Rock, enjoying their edgy character and playful, unconventional production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "This complements my past enjoyment of exploring vibrant, narrative-driven music from diverse origins, including British folk or pop-influenced world music, and my foundational preference for contemporary country-pop that blends genres like Pop, Country & Western, and Rock & Pop",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my past enjoyment of exploring vibrant, narrative-driven music from diverse origins, including British folk or pop-influenced world music, and my foundational preference for contemporary country-pop that blends genres like Pop, Country & Western, and Rock & Pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "have discovered a strong for overly polished, safe, and formulaic Adult Contemporary pop, finding its predictable melodic structures and emphasis on pure vocal sheen to be lacking in distinctive character and engaging texture",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I have discovered a strong dislike for overly polished, safe, and formulaic Adult Contemporary pop, finding its predictable melodic structures and emphasis on pure vocal sheen to be lacking in distinctive character and engaging texture.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 21,
+  "last_raw_text": "My recent listening has revealed a strong appreciation for the energetic, stylistically bold, and rhythmically inventive sounds of New Wave and Alternative Rock, enjoying their edgy character and playful, unconventional production. This complements my past enjoyment of exploring vibrant, narrative-driven music from diverse origins, including British folk or pop-influenced world music, and my foundational preference for contemporary country-pop that blends genres like Pop, Country & Western, and Rock & Pop. I have discovered a strong dislike for overly polished, safe, and formulaic Adult Contemporary pop, finding its predictable melodic structures and emphasis on pure vocal sheen to be lacking in distinctive character and engaging texture."
+}

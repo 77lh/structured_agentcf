@@ -1,0 +1,308 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "classic rock and album-oriented rock (AOR) genres",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "Chose 'Best of ZZ Top' over a soundtrack CD and 'Bon Jovi Greatest Hits' over electronic music, but discovered U2's anthemic rock is also appealing despite alternative categorization.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "compilation albums from well-known rock bands",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.75,
+      "evidence": "Selected 'Best of Zz Top' for its definitive collection and high-quality listening experience, validated post-listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "soundtracks and movie scores",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.6,
+      "evidence": "Rejected a soundtrack CD due to its unclear title and niche category, perceiving it as less appealing and more uncertain.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "progressive rock bands like Kansas",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Selected 'Best of Kansas' over a pop/oldies collection, confirming enjoyment of progressive rock within the classic rock spectrum, with bands having definitive hits and cultural impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "pop, oldies, and traditional pop collections",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.5599999999999999,
+      "evidence": "Rejected a pop/oldies/traditional pop collection in favor of 'Best of Kansas', noting that such genres appeal to those who dislike harder classic rock sounds - which contradicts my established preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "arena rock and anthemic classic rock bands",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "Selected 'Bon Jovi Greatest Hits - The Ultimate Collection' over 'World Power' because Bon Jovi's arena rock style with definitive hits and cultural impact aligns with my classic rock preferences, confirmed after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "dance and electronic music genres",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.52,
+      "evidence": "Rejected 'World Power' (Dance & Electronic; House) because it falls outside my established rock-oriented preferences, lacking the guitar-driven, anthemic quality I value in classic rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "U2's anthemic rock style and cultural impact",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "After listening to 'U218 Singles', discovered appreciation for U2's anthemic, culturally impactful rock style despite initial rejection based on alternative/post-punk categorization.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "single-artist compilations over multi-artist era compilations for 80s alternative/new wave",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.68,
+      "evidence": "After listening, discovered 'NOW That's What I Call The '80s' was disappointing compared to 'The Best of Howard Jones', indicating I may prefer focused artist collections over broad era compilations for this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Howard Jones's synth-pop/new wave style",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "After listening to both, found 'The Best of Howard Jones' more appealing than the NOW compilation, indicating appreciation for his specific 80s alternative/new wave sound.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "classic rock and album-oriented rock (AOR) genres",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "Chose 'Best of ZZ Top' over a soundtrack CD and 'Bon Jovi Greatest Hits' over electronic music, but discovered U2's anthemic rock is also appealing despite alternative categorization.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "compilation albums from well-known rock bands",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.75,
+      "evidence": "Selected 'Best of Zz Top' for its definitive collection and high-quality listening experience, validated post-listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "soundtracks and movie scores",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.6,
+      "evidence": "Rejected a soundtrack CD due to its unclear title and niche category, perceiving it as less appealing and more uncertain.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "progressive rock bands like Kansas",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Selected 'Best of Kansas' over a pop/oldies collection, confirming enjoyment of progressive rock within the classic rock spectrum, with bands having definitive hits and cultural impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "pop, oldies, and traditional pop collections",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.5599999999999999,
+      "evidence": "Rejected a pop/oldies/traditional pop collection in favor of 'Best of Kansas', noting that such genres appeal to those who dislike harder classic rock sounds - which contradicts my established preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "arena rock and anthemic classic rock bands",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "Selected 'Bon Jovi Greatest Hits - The Ultimate Collection' over 'World Power' because Bon Jovi's arena rock style with definitive hits and cultural impact aligns with my classic rock preferences, confirmed after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "dance and electronic music genres",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.52,
+      "evidence": "Rejected 'World Power' (Dance & Electronic; House) because it falls outside my established rock-oriented preferences, lacking the guitar-driven, anthemic quality I value in classic rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "U2's anthemic rock style and cultural impact",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "After listening to 'U218 Singles', discovered appreciation for U2's anthemic, culturally impactful rock style despite initial rejection based on alternative/post-punk categorization.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "single-artist compilations over multi-artist era compilations for 80s alternative/new wave",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.68,
+      "evidence": "After listening, discovered 'NOW That's What I Call The '80s' was disappointing compared to 'The Best of Howard Jones', indicating I may prefer focused artist collections over broad era compilations for this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Howard Jones's synth-pop/new wave style",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "After listening to both, found 'The Best of Howard Jones' more appealing than the NOW compilation, indicating appreciation for his specific 80s alternative/new wave sound.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "classic rock and album-oriented rock (AOR) genres",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.7,
+      "evidence": "Chose 'Best of ZZ Top' over a soundtrack CD and 'Bon Jovi Greatest Hits' over electronic music, but discovered U2's anthemic rock is also appealing despite alternative categorization.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "compilation albums from well-known rock bands",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.75,
+      "evidence": "Selected 'Best of Zz Top' for its definitive collection and high-quality listening experience, validated post-listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "soundtracks and movie scores",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.6,
+      "evidence": "Rejected a soundtrack CD due to its unclear title and niche category, perceiving it as less appealing and more uncertain.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "progressive rock bands like Kansas",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Selected 'Best of Kansas' over a pop/oldies collection, confirming enjoyment of progressive rock within the classic rock spectrum, with bands having definitive hits and cultural impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "pop, oldies, and traditional pop collections",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.5599999999999999,
+      "evidence": "Rejected a pop/oldies/traditional pop collection in favor of 'Best of Kansas', noting that such genres appeal to those who dislike harder classic rock sounds - which contradicts my established preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "arena rock and anthemic classic rock bands",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "Selected 'Bon Jovi Greatest Hits - The Ultimate Collection' over 'World Power' because Bon Jovi's arena rock style with definitive hits and cultural impact aligns with my classic rock preferences, confirmed after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "dance and electronic music genres",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.52,
+      "evidence": "Rejected 'World Power' (Dance & Electronic; House) because it falls outside my established rock-oriented preferences, lacking the guitar-driven, anthemic quality I value in classic rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "U2's anthemic rock style and cultural impact",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "After listening to 'U218 Singles', discovered appreciation for U2's anthemic, culturally impactful rock style despite initial rejection based on alternative/post-punk categorization.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "single-artist compilations over multi-artist era compilations for 80s alternative/new wave",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.68,
+      "evidence": "After listening, discovered 'NOW That's What I Call The '80s' was disappointing compared to 'The Best of Howard Jones', indicating I may prefer focused artist collections over broad era compilations for this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Howard Jones's synth-pop/new wave style",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.65,
+      "evidence": "After listening to both, found 'The Best of Howard Jones' more appealing than the NOW compilation, indicating appreciation for his specific 80s alternative/new wave sound.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 11,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

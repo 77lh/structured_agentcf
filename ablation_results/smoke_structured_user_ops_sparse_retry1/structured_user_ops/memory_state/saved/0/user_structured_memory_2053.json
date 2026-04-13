@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Vault: Def Leppard Greatest Hits', I discovered my choice was wrong, indicating I don't enjoy this genre as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.315,
+      "evidence": "I rejected a Pop CD based on title ambiguity, but after discovering my choice was wrong, I may actually prefer Pop music. However, after choosing 'The Traveling Wilburys Collection' (Pop; Adult Contemporary) over 'Love + War' (Pop) and discovering my choice was wrong, my preference for Pop appears more nuanced. Now after choosing 'NOW Classic Rock' (Pop) over 'Dodge and Burn' (Alternative Rock) and discovering my choice was wrong, my preference for Pop is even less clear. After choosing 'Unbreakable' (Pop) over 'Playlist: The Very Best of Rick Springfield Eco-Friendly' (Pop; Oldies; Bubblegum) and confirming my choice was correct, my preference for straightforward Pop appears more favorable.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Adult Contemporary",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.52,
+      "evidence": "After choosing 'The Traveling Wilburys Collection' (categorized as Pop; Adult Contemporary) over 'Love + War' (Pop) and discovering my choice was wrong, I found I don't enjoy the Adult Contemporary style as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "title ambiguity",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "I rejected 'Love + War' due to its vague title and lack of stylistic clarity, but after discovering my choice of 'The Traveling Wilburys Collection' was wrong, my aversion to title ambiguity appears to be leading me to incorrect choices. After choosing 'Unbreakable' (clear title) over 'Playlist: The Very Best of Rick Springfield Eco-Friendly' (complex, ambiguous title) and confirming my choice was correct, my strategy of avoiding title ambiguity appears validated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "NOW Classic Rock",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "After choosing 'NOW Classic Rock' (categorized as Pop) over 'Dodge and Burn' (Alternative Rock) and discovering my choice was wrong, I found I don't enjoy this specific Pop compilation despite its category.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "clear, straightforward titles",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "After choosing 'Unbreakable' (clear title) over 'Playlist: The Very Best of Rick Springfield Eco-Friendly' (complex, ambiguous title) and confirming my choice was correct, I prefer CDs with clear, straightforward titles that minimize mismatched expectations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Rock",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "After choosing '12\"ers' (Pop/Adult Contemporary) over '25' (Rock) and discovering my choice was wrong, I found I enjoy Rock music despite previously having no stated preference for it.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Vault: Def Leppard Greatest Hits', I discovered my choice was wrong, indicating I don't enjoy this genre as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.315,
+      "evidence": "I rejected a Pop CD based on title ambiguity, but after discovering my choice was wrong, I may actually prefer Pop music. However, after choosing 'The Traveling Wilburys Collection' (Pop; Adult Contemporary) over 'Love + War' (Pop) and discovering my choice was wrong, my preference for Pop appears more nuanced. Now after choosing 'NOW Classic Rock' (Pop) over 'Dodge and Burn' (Alternative Rock) and discovering my choice was wrong, my preference for Pop is even less clear. After choosing 'Unbreakable' (Pop) over 'Playlist: The Very Best of Rick Springfield Eco-Friendly' (Pop; Oldies; Bubblegum) and confirming my choice was correct, my preference for straightforward Pop appears more favorable.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Adult Contemporary",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.52,
+      "evidence": "After choosing 'The Traveling Wilburys Collection' (categorized as Pop; Adult Contemporary) over 'Love + War' (Pop) and discovering my choice was wrong, I found I don't enjoy the Adult Contemporary style as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "title ambiguity",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "I rejected 'Love + War' due to its vague title and lack of stylistic clarity, but after discovering my choice of 'The Traveling Wilburys Collection' was wrong, my aversion to title ambiguity appears to be leading me to incorrect choices. After choosing 'Unbreakable' (clear title) over 'Playlist: The Very Best of Rick Springfield Eco-Friendly' (complex, ambiguous title) and confirming my choice was correct, my strategy of avoiding title ambiguity appears validated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "NOW Classic Rock",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "After choosing 'NOW Classic Rock' (categorized as Pop) over 'Dodge and Burn' (Alternative Rock) and discovering my choice was wrong, I found I don't enjoy this specific Pop compilation despite its category.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "clear, straightforward titles",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "After choosing 'Unbreakable' (clear title) over 'Playlist: The Very Best of Rick Springfield Eco-Friendly' (complex, ambiguous title) and confirming my choice was correct, I prefer CDs with clear, straightforward titles that minimize mismatched expectations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Rock",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "After choosing '12\"ers' (Pop/Adult Contemporary) over '25' (Rock) and discovering my choice was wrong, I found I enjoy Rock music despite previously having no stated preference for it.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Vault: Def Leppard Greatest Hits', I discovered my choice was wrong, indicating I don't enjoy this genre as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.315,
+      "evidence": "I rejected a Pop CD based on title ambiguity, but after discovering my choice was wrong, I may actually prefer Pop music. However, after choosing 'The Traveling Wilburys Collection' (Pop; Adult Contemporary) over 'Love + War' (Pop) and discovering my choice was wrong, my preference for Pop appears more nuanced. Now after choosing 'NOW Classic Rock' (Pop) over 'Dodge and Burn' (Alternative Rock) and discovering my choice was wrong, my preference for Pop is even less clear. After choosing 'Unbreakable' (Pop) over 'Playlist: The Very Best of Rick Springfield Eco-Friendly' (Pop; Oldies; Bubblegum) and confirming my choice was correct, my preference for straightforward Pop appears more favorable.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Adult Contemporary",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.52,
+      "evidence": "After choosing 'The Traveling Wilburys Collection' (categorized as Pop; Adult Contemporary) over 'Love + War' (Pop) and discovering my choice was wrong, I found I don't enjoy the Adult Contemporary style as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "title ambiguity",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "I rejected 'Love + War' due to its vague title and lack of stylistic clarity, but after discovering my choice of 'The Traveling Wilburys Collection' was wrong, my aversion to title ambiguity appears to be leading me to incorrect choices. After choosing 'Unbreakable' (clear title) over 'Playlist: The Very Best of Rick Springfield Eco-Friendly' (complex, ambiguous title) and confirming my choice was correct, my strategy of avoiding title ambiguity appears validated.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "NOW Classic Rock",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "After choosing 'NOW Classic Rock' (categorized as Pop) over 'Dodge and Burn' (Alternative Rock) and discovering my choice was wrong, I found I don't enjoy this specific Pop compilation despite its category.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "clear, straightforward titles",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "After choosing 'Unbreakable' (clear title) over 'Playlist: The Very Best of Rick Springfield Eco-Friendly' (complex, ambiguous title) and confirming my choice was correct, I prefer CDs with clear, straightforward titles that minimize mismatched expectations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Rock",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "After choosing '12\"ers' (Pop/Adult Contemporary) over '25' (Rock) and discovering my choice was wrong, I found I enjoy Rock music despite previously having no stated preference for it.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

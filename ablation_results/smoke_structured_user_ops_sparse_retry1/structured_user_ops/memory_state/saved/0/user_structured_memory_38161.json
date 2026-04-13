@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "classic pop/oldies/traditional pop compilations",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I discovered my choice of 'Best of Bobby Vinton' was wrong, indicating a mismatch with my actual taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "modern pop with R&B/funk/rock influences",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my rejection of 'Unorthodox Jukebox' was wrong, suggesting I actually enjoy this style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "rock/blues rock",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.364,
+      "evidence": "After listening, I discovered my rejection of 'Don't Explain' was wrong, suggesting I actually enjoy rock/blues rock styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "world music/globally-influenced indie and lo-fi",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered my rejection of the vibrant world music compilation was wrong, suggesting I actually enjoy globally-influenced indie and lo-fi tracks that challenge narrow preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "gospel-infused Southern Soul/raw emotional R&B",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.8,
+      "evidence": "After listening, I discovered my choice of 'Very Best of Solomon Burke' was wrong, indicating a mismatch with my actual taste despite its raw emotional power. After listening, I confirmed my rejection of 'Taking The Long Way' was correct, reinforcing my dislike for raw, anti-polish narratives in country/soul genres that emphasize authenticity over production polish.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "polished/mainstream pop/dance pop compilations",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered my rejection of 'Greatest Hits - History, Vol. 1' was wrong, suggesting I actually enjoy this polished pop/dance pop style. After listening, I confirmed my choice of 'HIStory: Past, Present, & Future, Book I' was correct, reinforcing my preference for polished, innovative pop/dance pop with global influences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Michael Jackson's innovative pop/dance pop with global production",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "After listening, I confirmed my choice of 'HIStory: Past, Present, & Future, Book I' was correct. Its polished, dance-oriented pop style with innovative, globally-influenced production matches my discovered preferences for both polished pop/dance pop and challenging, globally-influenced artistry.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "classic pop/oldies/traditional pop compilations",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I discovered my choice of 'Best of Bobby Vinton' was wrong, indicating a mismatch with my actual taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "modern pop with R&B/funk/rock influences",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my rejection of 'Unorthodox Jukebox' was wrong, suggesting I actually enjoy this style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "rock/blues rock",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.364,
+      "evidence": "After listening, I discovered my rejection of 'Don't Explain' was wrong, suggesting I actually enjoy rock/blues rock styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "world music/globally-influenced indie and lo-fi",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered my rejection of the vibrant world music compilation was wrong, suggesting I actually enjoy globally-influenced indie and lo-fi tracks that challenge narrow preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "gospel-infused Southern Soul/raw emotional R&B",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.8,
+      "evidence": "After listening, I discovered my choice of 'Very Best of Solomon Burke' was wrong, indicating a mismatch with my actual taste despite its raw emotional power. After listening, I confirmed my rejection of 'Taking The Long Way' was correct, reinforcing my dislike for raw, anti-polish narratives in country/soul genres that emphasize authenticity over production polish.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "polished/mainstream pop/dance pop compilations",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered my rejection of 'Greatest Hits - History, Vol. 1' was wrong, suggesting I actually enjoy this polished pop/dance pop style. After listening, I confirmed my choice of 'HIStory: Past, Present, & Future, Book I' was correct, reinforcing my preference for polished, innovative pop/dance pop with global influences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Michael Jackson's innovative pop/dance pop with global production",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "After listening, I confirmed my choice of 'HIStory: Past, Present, & Future, Book I' was correct. Its polished, dance-oriented pop style with innovative, globally-influenced production matches my discovered preferences for both polished pop/dance pop and challenging, globally-influenced artistry.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "classic pop/oldies/traditional pop compilations",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening, I discovered my choice of 'Best of Bobby Vinton' was wrong, indicating a mismatch with my actual taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "modern pop with R&B/funk/rock influences",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my rejection of 'Unorthodox Jukebox' was wrong, suggesting I actually enjoy this style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "rock/blues rock",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.364,
+      "evidence": "After listening, I discovered my rejection of 'Don't Explain' was wrong, suggesting I actually enjoy rock/blues rock styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "world music/globally-influenced indie and lo-fi",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.6,
+      "evidence": "After listening, I discovered my rejection of the vibrant world music compilation was wrong, suggesting I actually enjoy globally-influenced indie and lo-fi tracks that challenge narrow preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "gospel-infused Southern Soul/raw emotional R&B",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.8,
+      "evidence": "After listening, I discovered my choice of 'Very Best of Solomon Burke' was wrong, indicating a mismatch with my actual taste despite its raw emotional power. After listening, I confirmed my rejection of 'Taking The Long Way' was correct, reinforcing my dislike for raw, anti-polish narratives in country/soul genres that emphasize authenticity over production polish.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "polished/mainstream pop/dance pop compilations",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered my rejection of 'Greatest Hits - History, Vol. 1' was wrong, suggesting I actually enjoy this polished pop/dance pop style. After listening, I confirmed my choice of 'HIStory: Past, Present, & Future, Book I' was correct, reinforcing my preference for polished, innovative pop/dance pop with global influences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Michael Jackson's innovative pop/dance pop with global production",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "After listening, I confirmed my choice of 'HIStory: Past, Present, & Future, Book I' was correct. Its polished, dance-oriented pop style with innovative, globally-influenced production matches my discovered preferences for both polished pop/dance pop and challenging, globally-influenced artistry.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 13,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

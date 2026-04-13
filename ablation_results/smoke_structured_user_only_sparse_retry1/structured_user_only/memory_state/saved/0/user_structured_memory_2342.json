@@ -1,0 +1,92 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m14",
+      "entity_or_aspect": "My recent enjoyment of '20th Century Masters' reveals a newfound appreciation for expertly curated compilations, particularly in Pop, Oldies, and Doo Wop, which offer a rich, historical journey through classic hits and vocal harmonies",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent enjoyment of '20th Century Masters' reveals a newfound appreciation for expertly curated compilations, particularly in Pop, Oldies, and Doo Wop, which offer a rich, historical journey through classic hits and vocal harmonies.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m15",
+      "entity_or_aspect": "This complements my established preference for modern, standalone albums in contemporary R&B, Soul, and Adult Contemporary that feature current sounds, broad appeal, and innovative production",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my established preference for modern, standalone albums in contemporary R&B, Soul, and Adult Contemporary that feature current sounds, broad appeal, and innovative production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "distinctly purely instrumental, atmospheric works like cinematic scores, which find lack engaging vocal delivery and the direct, culturally resonant connection seek, whether from a current hit or a timeless classic",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I distinctly dislike purely instrumental, atmospheric works like cinematic scores, which I find lack engaging vocal delivery and the direct, culturally resonant connection I seek, whether from a current hit or a timeless classic.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m14",
+      "entity_or_aspect": "My recent enjoyment of '20th Century Masters' reveals a newfound appreciation for expertly curated compilations, particularly in Pop, Oldies, and Doo Wop, which offer a rich, historical journey through classic hits and vocal harmonies",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent enjoyment of '20th Century Masters' reveals a newfound appreciation for expertly curated compilations, particularly in Pop, Oldies, and Doo Wop, which offer a rich, historical journey through classic hits and vocal harmonies.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m15",
+      "entity_or_aspect": "This complements my established preference for modern, standalone albums in contemporary R&B, Soul, and Adult Contemporary that feature current sounds, broad appeal, and innovative production",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my established preference for modern, standalone albums in contemporary R&B, Soul, and Adult Contemporary that feature current sounds, broad appeal, and innovative production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "distinctly purely instrumental, atmospheric works like cinematic scores, which find lack engaging vocal delivery and the direct, culturally resonant connection seek, whether from a current hit or a timeless classic",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I distinctly dislike purely instrumental, atmospheric works like cinematic scores, which I find lack engaging vocal delivery and the direct, culturally resonant connection I seek, whether from a current hit or a timeless classic.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m14",
+      "entity_or_aspect": "My recent enjoyment of '20th Century Masters' reveals a newfound appreciation for expertly curated compilations, particularly in Pop, Oldies, and Doo Wop, which offer a rich, historical journey through classic hits and vocal harmonies",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent enjoyment of '20th Century Masters' reveals a newfound appreciation for expertly curated compilations, particularly in Pop, Oldies, and Doo Wop, which offer a rich, historical journey through classic hits and vocal harmonies.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m15",
+      "entity_or_aspect": "This complements my established preference for modern, standalone albums in contemporary R&B, Soul, and Adult Contemporary that feature current sounds, broad appeal, and innovative production",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my established preference for modern, standalone albums in contemporary R&B, Soul, and Adult Contemporary that feature current sounds, broad appeal, and innovative production.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "distinctly purely instrumental, atmospheric works like cinematic scores, which find lack engaging vocal delivery and the direct, culturally resonant connection seek, whether from a current hit or a timeless classic",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I distinctly dislike purely instrumental, atmospheric works like cinematic scores, which I find lack engaging vocal delivery and the direct, culturally resonant connection I seek, whether from a current hit or a timeless classic.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 16,
+  "last_raw_text": "My recent enjoyment of '20th Century Masters' reveals a newfound appreciation for expertly curated compilations, particularly in Pop, Oldies, and Doo Wop, which offer a rich, historical journey through classic hits and vocal harmonies. This complements my established preference for modern, standalone albums in contemporary R&B, Soul, and Adult Contemporary that feature current sounds, broad appeal, and innovative production. I distinctly dislike purely instrumental, atmospheric works like cinematic scores, which I find lack engaging vocal delivery and the direct, culturally resonant connection I seek, whether from a current hit or a timeless classic."
+}

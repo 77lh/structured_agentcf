@@ -1,0 +1,119 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "a CD enthusiast who primarily seeks out multi-artist, era-defining compilations, such as \"The Best of the 80s\" or collections capturing the definitive sound of the 60s",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I am a CD enthusiast who primarily seeks out multi-artist, era-defining compilations, such as \"The Best of the 80s\" or collections capturing the definitive sound of the 60s.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "My core preference is for curated, hit-driven journeys designed to deliver the popular essence of a specific decade through accessible melodies and iconic, radio-friendly productions",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My core preference is for curated, hit-driven journeys designed to deliver the popular essence of a specific decade through accessible melodies and iconic, radio-friendly productions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My past appreciation for substantive collections remains, but strictly as a secondary interest",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My past appreciation for substantive collections remains, but strictly as a secondary interest.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "strongly single-artist compilations focused on a niche sub-genre or a specific artist's cohesive sound, as these prioritize deep-cut authenticity and a non-mainstream character over the broad, decade-spanning overview and immediate melodic engagement value",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I strongly dislike single-artist compilations focused on a niche sub-genre or a specific artist's cohesive sound, as these prioritize deep-cut authenticity and a non-mainstream character over the broad, decade-spanning overview and immediate melodic engagement I value most.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "a CD enthusiast who primarily seeks out multi-artist, era-defining compilations, such as \"The Best of the 80s\" or collections capturing the definitive sound of the 60s",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I am a CD enthusiast who primarily seeks out multi-artist, era-defining compilations, such as \"The Best of the 80s\" or collections capturing the definitive sound of the 60s.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "My core preference is for curated, hit-driven journeys designed to deliver the popular essence of a specific decade through accessible melodies and iconic, radio-friendly productions",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My core preference is for curated, hit-driven journeys designed to deliver the popular essence of a specific decade through accessible melodies and iconic, radio-friendly productions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My past appreciation for substantive collections remains, but strictly as a secondary interest",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My past appreciation for substantive collections remains, but strictly as a secondary interest.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "strongly single-artist compilations focused on a niche sub-genre or a specific artist's cohesive sound, as these prioritize deep-cut authenticity and a non-mainstream character over the broad, decade-spanning overview and immediate melodic engagement value",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I strongly dislike single-artist compilations focused on a niche sub-genre or a specific artist's cohesive sound, as these prioritize deep-cut authenticity and a non-mainstream character over the broad, decade-spanning overview and immediate melodic engagement I value most.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "a CD enthusiast who primarily seeks out multi-artist, era-defining compilations, such as \"The Best of the 80s\" or collections capturing the definitive sound of the 60s",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I am a CD enthusiast who primarily seeks out multi-artist, era-defining compilations, such as \"The Best of the 80s\" or collections capturing the definitive sound of the 60s.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "My core preference is for curated, hit-driven journeys designed to deliver the popular essence of a specific decade through accessible melodies and iconic, radio-friendly productions",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My core preference is for curated, hit-driven journeys designed to deliver the popular essence of a specific decade through accessible melodies and iconic, radio-friendly productions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My past appreciation for substantive collections remains, but strictly as a secondary interest",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My past appreciation for substantive collections remains, but strictly as a secondary interest.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "strongly single-artist compilations focused on a niche sub-genre or a specific artist's cohesive sound, as these prioritize deep-cut authenticity and a non-mainstream character over the broad, decade-spanning overview and immediate melodic engagement value",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I strongly dislike single-artist compilations focused on a niche sub-genre or a specific artist's cohesive sound, as these prioritize deep-cut authenticity and a non-mainstream character over the broad, decade-spanning overview and immediate melodic engagement I value most.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 19,
+  "last_raw_text": "I am a CD enthusiast who primarily seeks out multi-artist, era-defining compilations, such as \"The Best of the 80s\" or collections capturing the definitive sound of the 60s. My core preference is for curated, hit-driven journeys designed to deliver the popular essence of a specific decade through accessible melodies and iconic, radio-friendly productions. My past appreciation for substantive collections remains, but strictly as a secondary interest. I strongly dislike single-artist compilations focused on a niche sub-genre or a specific artist's cohesive sound, as these prioritize deep-cut authenticity and a non-mainstream character over the broad, decade-spanning overview and immediate melodic engagement I value most."
+}

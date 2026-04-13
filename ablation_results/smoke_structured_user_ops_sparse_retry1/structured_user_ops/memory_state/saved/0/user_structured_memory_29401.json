@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Adult Alternative music",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.336,
+      "evidence": "After listening, I discovered I enjoyed 'Recently' more than expected, indicating a preference for this genre, but this preference may not extend to all electronic or rhythm-driven music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classical; Chamber Music",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.5,
+      "evidence": "After listening, I found 'Rudolf Serkin Plays Schubert' less appealing than anticipated, suggesting a lower preference for this genre, but this dislike may not extend to all traditional or acoustic-based genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Blues; Texas Blues",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "After listening to 'El Camino', I further confirmed my preference for blues rock, extending beyond Texas Blues to include energetic, riff-driven blues-rock albums with raw, straightforward sound.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Dance & Electronic; Electronica",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.55,
+      "evidence": "After listening, I found 'Magik 6-Live In Amsterdam' less appealing than anticipated, suggesting a lower preference for this genre despite initial assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.4,
+      "evidence": "After listening, I found 'Monsters Of Rock' less appealing than anticipated, suggesting a lower preference for this genre despite its apparent alignment with blues rock. However, after listening to 'Paranoid' (Classic Rock/AOR), I discovered my initial assumption about disliking all Classic Rock/AOR was incorrect.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock; Heavy Metal",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Paranoid' by Black Sabbath, I discovered I enjoyed it more than expected, indicating a preference for certain Classic Rock/Heavy Metal works despite my previous experience with 'Monsters Of Rock'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Rock; Blues Rock",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "After listening to 'El Camino', I confirmed my preference for riff-driven, energetic blues-rock with raw, straightforward sound and immediate guitar-based satisfaction, aligning with my enjoyment of similar works like 'The Essential Stevie Ray Vaughan and Double Trouble'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Rock; Straightforward Guitar-Driven Energy",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "After listening to 'El Camino', I confirmed my preference for music with no-frills energy, massive hooks, and immediate satisfaction, avoiding overly complex or conceptually ambitious approaches.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Adult Alternative music",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.336,
+      "evidence": "After listening, I discovered I enjoyed 'Recently' more than expected, indicating a preference for this genre, but this preference may not extend to all electronic or rhythm-driven music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classical; Chamber Music",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.5,
+      "evidence": "After listening, I found 'Rudolf Serkin Plays Schubert' less appealing than anticipated, suggesting a lower preference for this genre, but this dislike may not extend to all traditional or acoustic-based genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Blues; Texas Blues",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "After listening to 'El Camino', I further confirmed my preference for blues rock, extending beyond Texas Blues to include energetic, riff-driven blues-rock albums with raw, straightforward sound.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Dance & Electronic; Electronica",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.55,
+      "evidence": "After listening, I found 'Magik 6-Live In Amsterdam' less appealing than anticipated, suggesting a lower preference for this genre despite initial assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.4,
+      "evidence": "After listening, I found 'Monsters Of Rock' less appealing than anticipated, suggesting a lower preference for this genre despite its apparent alignment with blues rock. However, after listening to 'Paranoid' (Classic Rock/AOR), I discovered my initial assumption about disliking all Classic Rock/AOR was incorrect.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock; Heavy Metal",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Paranoid' by Black Sabbath, I discovered I enjoyed it more than expected, indicating a preference for certain Classic Rock/Heavy Metal works despite my previous experience with 'Monsters Of Rock'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Rock; Blues Rock",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "After listening to 'El Camino', I confirmed my preference for riff-driven, energetic blues-rock with raw, straightforward sound and immediate guitar-based satisfaction, aligning with my enjoyment of similar works like 'The Essential Stevie Ray Vaughan and Double Trouble'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Rock; Straightforward Guitar-Driven Energy",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "After listening to 'El Camino', I confirmed my preference for music with no-frills energy, massive hooks, and immediate satisfaction, avoiding overly complex or conceptually ambitious approaches.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Adult Alternative music",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.336,
+      "evidence": "After listening, I discovered I enjoyed 'Recently' more than expected, indicating a preference for this genre, but this preference may not extend to all electronic or rhythm-driven music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classical; Chamber Music",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.5,
+      "evidence": "After listening, I found 'Rudolf Serkin Plays Schubert' less appealing than anticipated, suggesting a lower preference for this genre, but this dislike may not extend to all traditional or acoustic-based genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Blues; Texas Blues",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "After listening to 'El Camino', I further confirmed my preference for blues rock, extending beyond Texas Blues to include energetic, riff-driven blues-rock albums with raw, straightforward sound.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Dance & Electronic; Electronica",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.55,
+      "evidence": "After listening, I found 'Magik 6-Live In Amsterdam' less appealing than anticipated, suggesting a lower preference for this genre despite initial assumptions.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.4,
+      "evidence": "After listening, I found 'Monsters Of Rock' less appealing than anticipated, suggesting a lower preference for this genre despite its apparent alignment with blues rock. However, after listening to 'Paranoid' (Classic Rock/AOR), I discovered my initial assumption about disliking all Classic Rock/AOR was incorrect.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock; Heavy Metal",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Paranoid' by Black Sabbath, I discovered I enjoyed it more than expected, indicating a preference for certain Classic Rock/Heavy Metal works despite my previous experience with 'Monsters Of Rock'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Rock; Blues Rock",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "After listening to 'El Camino', I confirmed my preference for riff-driven, energetic blues-rock with raw, straightforward sound and immediate guitar-based satisfaction, aligning with my enjoyment of similar works like 'The Essential Stevie Ray Vaughan and Double Trouble'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Rock; Straightforward Guitar-Driven Energy",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "After listening to 'El Camino', I confirmed my preference for music with no-frills energy, massive hooks, and immediate satisfaction, avoiding overly complex or conceptually ambitious approaches.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 16,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

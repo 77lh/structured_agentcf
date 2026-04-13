@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.6,
+      "evidence": "While Classic Rock/AOR has timeless appeal, discovered that genre alone is not a perfect predictor of personal enjoyment; actual listening revealed Contemporary Blues live recordings can also offer substantive musical value.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Dance & Electronic; Disco",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.3136,
+      "evidence": "Rejected 'Billy Ocean's Greatest Hits' as disco-oriented work is more niche and period-specific, potentially limiting long-term replay value for a general CD enthusiast.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Blues; Contemporary Blues (live recordings)",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Greatest Hits Live', discovered that Contemporary Blues live recordings offer authentic energy and substantive musicianship that provide high replay value, contrary to initial assumption about niche appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "R&B; Soul; Blue-Eyed Soul; Pop/Oldies/Soft Rock (Greatest Hits compilations)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Simply Red 25 - The Greatest Hits' and 'The Best of Bread', discovered that well-curated greatest hits compilations across soul/R&B and Pop/Oldies/Soft Rock genres consistently offer accessible, emotionally resonant listening experiences with strong vocal performances, transcending genre-specific assumptions. However, after choosing 'Greatest Hits, Vol. 1' over a Rock/Folk Rock CD and discovering my choice was wrong, I learned that my preference for greatest hits compilations may be too rigid and doesn't always lead to optimal listening experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Oldies; Soft Rock (Greatest Hits compilations)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.63,
+      "evidence": "After listening to 'The Best of Bread', discovered that well-curated greatest hits compilations in Pop/Oldies/Soft Rock genres offer emotionally resonant listening with strong vocal performances and melodic songwriting, providing high replay value similar to soul/R&B compilations, confirming that genre alone doesn't predict enjoyment. However, after choosing 'Greatest Hits, Vol. 1' over a Rock/Folk Rock CD and discovering my choice was wrong, I learned that prioritizing compilation format over other factors can lead to suboptimal selections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Folk Rock",
+      "attitude": "neutral",
+      "timestamp": 14,
+      "confidence": 0.55,
+      "evidence": "After rejecting a Rock/Folk Rock CD in favor of 'Greatest Hits, Vol. 1' and discovering my choice was wrong, I learned that I should not dismiss Rock/Folk Rock albums based solely on format assumptions, as they may offer qualities I value like melodic songwriting and emotional resonance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Greatest Hits compilations (American music style)",
+      "attitude": "neutral",
+      "timestamp": 15,
+      "confidence": 0.6,
+      "evidence": "After choosing 'Greatest Hits, Vol. 1' described as 'familiar, accessible hits in a straightforward American music style' over a Rock/Folk Rock CD and discovering my choice was wrong, I learned that my preference for greatest hits compilations doesn't guarantee satisfaction, and format descriptions alone are insufficient for predicting enjoyment.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.6,
+      "evidence": "While Classic Rock/AOR has timeless appeal, discovered that genre alone is not a perfect predictor of personal enjoyment; actual listening revealed Contemporary Blues live recordings can also offer substantive musical value.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Dance & Electronic; Disco",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.3136,
+      "evidence": "Rejected 'Billy Ocean's Greatest Hits' as disco-oriented work is more niche and period-specific, potentially limiting long-term replay value for a general CD enthusiast.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Blues; Contemporary Blues (live recordings)",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Greatest Hits Live', discovered that Contemporary Blues live recordings offer authentic energy and substantive musicianship that provide high replay value, contrary to initial assumption about niche appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "R&B; Soul; Blue-Eyed Soul; Pop/Oldies/Soft Rock (Greatest Hits compilations)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Simply Red 25 - The Greatest Hits' and 'The Best of Bread', discovered that well-curated greatest hits compilations across soul/R&B and Pop/Oldies/Soft Rock genres consistently offer accessible, emotionally resonant listening experiences with strong vocal performances, transcending genre-specific assumptions. However, after choosing 'Greatest Hits, Vol. 1' over a Rock/Folk Rock CD and discovering my choice was wrong, I learned that my preference for greatest hits compilations may be too rigid and doesn't always lead to optimal listening experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Oldies; Soft Rock (Greatest Hits compilations)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.63,
+      "evidence": "After listening to 'The Best of Bread', discovered that well-curated greatest hits compilations in Pop/Oldies/Soft Rock genres offer emotionally resonant listening with strong vocal performances and melodic songwriting, providing high replay value similar to soul/R&B compilations, confirming that genre alone doesn't predict enjoyment. However, after choosing 'Greatest Hits, Vol. 1' over a Rock/Folk Rock CD and discovering my choice was wrong, I learned that prioritizing compilation format over other factors can lead to suboptimal selections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Folk Rock",
+      "attitude": "neutral",
+      "timestamp": 14,
+      "confidence": 0.55,
+      "evidence": "After rejecting a Rock/Folk Rock CD in favor of 'Greatest Hits, Vol. 1' and discovering my choice was wrong, I learned that I should not dismiss Rock/Folk Rock albums based solely on format assumptions, as they may offer qualities I value like melodic songwriting and emotional resonance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Greatest Hits compilations (American music style)",
+      "attitude": "neutral",
+      "timestamp": 15,
+      "confidence": 0.6,
+      "evidence": "After choosing 'Greatest Hits, Vol. 1' described as 'familiar, accessible hits in a straightforward American music style' over a Rock/Folk Rock CD and discovering my choice was wrong, I learned that my preference for greatest hits compilations doesn't guarantee satisfaction, and format descriptions alone are insufficient for predicting enjoyment.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.6,
+      "evidence": "While Classic Rock/AOR has timeless appeal, discovered that genre alone is not a perfect predictor of personal enjoyment; actual listening revealed Contemporary Blues live recordings can also offer substantive musical value.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Dance & Electronic; Disco",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.3136,
+      "evidence": "Rejected 'Billy Ocean's Greatest Hits' as disco-oriented work is more niche and period-specific, potentially limiting long-term replay value for a general CD enthusiast.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Blues; Contemporary Blues (live recordings)",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Greatest Hits Live', discovered that Contemporary Blues live recordings offer authentic energy and substantive musicianship that provide high replay value, contrary to initial assumption about niche appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "R&B; Soul; Blue-Eyed Soul; Pop/Oldies/Soft Rock (Greatest Hits compilations)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "After listening to 'Simply Red 25 - The Greatest Hits' and 'The Best of Bread', discovered that well-curated greatest hits compilations across soul/R&B and Pop/Oldies/Soft Rock genres consistently offer accessible, emotionally resonant listening experiences with strong vocal performances, transcending genre-specific assumptions. However, after choosing 'Greatest Hits, Vol. 1' over a Rock/Folk Rock CD and discovering my choice was wrong, I learned that my preference for greatest hits compilations may be too rigid and doesn't always lead to optimal listening experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Oldies; Soft Rock (Greatest Hits compilations)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.63,
+      "evidence": "After listening to 'The Best of Bread', discovered that well-curated greatest hits compilations in Pop/Oldies/Soft Rock genres offer emotionally resonant listening with strong vocal performances and melodic songwriting, providing high replay value similar to soul/R&B compilations, confirming that genre alone doesn't predict enjoyment. However, after choosing 'Greatest Hits, Vol. 1' over a Rock/Folk Rock CD and discovering my choice was wrong, I learned that prioritizing compilation format over other factors can lead to suboptimal selections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Folk Rock",
+      "attitude": "neutral",
+      "timestamp": 14,
+      "confidence": 0.55,
+      "evidence": "After rejecting a Rock/Folk Rock CD in favor of 'Greatest Hits, Vol. 1' and discovering my choice was wrong, I learned that I should not dismiss Rock/Folk Rock albums based solely on format assumptions, as they may offer qualities I value like melodic songwriting and emotional resonance.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Greatest Hits compilations (American music style)",
+      "attitude": "neutral",
+      "timestamp": 15,
+      "confidence": 0.6,
+      "evidence": "After choosing 'Greatest Hits, Vol. 1' described as 'familiar, accessible hits in a straightforward American music style' over a Rock/Folk Rock CD and discovering my choice was wrong, I learned that my preference for greatest hits compilations doesn't guarantee satisfaction, and format descriptions alone are insufficient for predicting enjoyment.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

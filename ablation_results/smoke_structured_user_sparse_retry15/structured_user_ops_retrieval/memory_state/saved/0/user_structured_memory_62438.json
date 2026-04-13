@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much, but my preferences are more specific than initially stated - I should have chosen the Country/Americana CD over the World Music compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "World Music / British Isles music",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Greatest Hits, Vol. 1' and discovering my choice was wrong, I realized I don't enjoy this specific genre as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country/Americana music",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.85,
+      "evidence": "After rejecting 'Your Man' but discovering my choice was wrong, I likely would have enjoyed this genre more than the World Music selection. After choosing 'Everything Is Fine' and confirming my choice was correct, I have direct positive experience with Country/Americana.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Southern Rock music",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.6000000000000001,
+      "evidence": "After listening to 'Rock N Roll Jesus Amended' and confirming my choice was correct, I found Southern Rock aligns with my preference for Americana-adjacent genres, as indicated by my regret over not choosing Country/Americana previously.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Broadway & Vocalists; Musicals",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "I rejected 'Hedwig And The Angry Inch: Original Cast Recording' because its theatrical, narrative-driven style does not match my preference for straightforward, genre-specific American music forms like Country/Americana and Southern Rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Oldies (dramatic/orchestral style)",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "I rejected 'The Best Of Gene Pitney' because its pop-oldies style with dramatic balladry and orchestral arrangements does not match my preference for straightforward, roots-based American genres like Country/Americana.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Blues-Rock / Rock / AOR music",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "After selecting 'Playlist: The Very Best Of The Jeff Healey Band' over an Adult Alternative pop album and discovering my choice was wrong, I realized that blues-rock/rock does not align with my preferences as much as I expected. This was further confirmed when I rejected 'Vault: Def Leppard Greatest Hits' (AOR/hard rock) and found my choice correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Adult Alternative music",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.55,
+      "evidence": "After rejecting the Adult Alternative pop album in favor of Jeff Healey Band's blues-rock and discovering my choice was wrong, I likely would have enjoyed the Adult Alternative style more, suggesting it may have elements that appeal to me despite my general avoidance of eclectic pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Greatest Hits compilations (hit-driven, familiar accessibility)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "After selecting 'Greatest Hits, Vol. 1' over 'Vault: Def Leppard Greatest Hits' and confirming my choice was correct, I found that hit-driven collections with familiar accessibility align with my preference for straightforward, genre-specific American music forms and my pattern of making choices based on confirmed positive experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "AOR / Hard Rock (guitar-centric, album-oriented rock)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "After rejecting 'Vault: Def Leppard Greatest Hits' and confirming my choice was correct, I found that AOR/hard rock's focus on driving rock anthems and immersive album continuity does not match my preference for straightforward, hit-driven accessibility and familiar American music forms like Country/Americana and Southern Rock.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much, but my preferences are more specific than initially stated - I should have chosen the Country/Americana CD over the World Music compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "World Music / British Isles music",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Greatest Hits, Vol. 1' and discovering my choice was wrong, I realized I don't enjoy this specific genre as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country/Americana music",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.85,
+      "evidence": "After rejecting 'Your Man' but discovering my choice was wrong, I likely would have enjoyed this genre more than the World Music selection. After choosing 'Everything Is Fine' and confirming my choice was correct, I have direct positive experience with Country/Americana.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Southern Rock music",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.6000000000000001,
+      "evidence": "After listening to 'Rock N Roll Jesus Amended' and confirming my choice was correct, I found Southern Rock aligns with my preference for Americana-adjacent genres, as indicated by my regret over not choosing Country/Americana previously.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Broadway & Vocalists; Musicals",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "I rejected 'Hedwig And The Angry Inch: Original Cast Recording' because its theatrical, narrative-driven style does not match my preference for straightforward, genre-specific American music forms like Country/Americana and Southern Rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Oldies (dramatic/orchestral style)",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "I rejected 'The Best Of Gene Pitney' because its pop-oldies style with dramatic balladry and orchestral arrangements does not match my preference for straightforward, roots-based American genres like Country/Americana.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Blues-Rock / Rock / AOR music",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "After selecting 'Playlist: The Very Best Of The Jeff Healey Band' over an Adult Alternative pop album and discovering my choice was wrong, I realized that blues-rock/rock does not align with my preferences as much as I expected. This was further confirmed when I rejected 'Vault: Def Leppard Greatest Hits' (AOR/hard rock) and found my choice correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Adult Alternative music",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.55,
+      "evidence": "After rejecting the Adult Alternative pop album in favor of Jeff Healey Band's blues-rock and discovering my choice was wrong, I likely would have enjoyed the Adult Alternative style more, suggesting it may have elements that appeal to me despite my general avoidance of eclectic pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Greatest Hits compilations (hit-driven, familiar accessibility)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "After selecting 'Greatest Hits, Vol. 1' over 'Vault: Def Leppard Greatest Hits' and confirming my choice was correct, I found that hit-driven collections with familiar accessibility align with my preference for straightforward, genre-specific American music forms and my pattern of making choices based on confirmed positive experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "AOR / Hard Rock (guitar-centric, album-oriented rock)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "After rejecting 'Vault: Def Leppard Greatest Hits' and confirming my choice was correct, I found that AOR/hard rock's focus on driving rock anthems and immersive album continuity does not match my preference for straightforward, hit-driven accessibility and familiar American music forms like Country/Americana and Southern Rock.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much, but my preferences are more specific than initially stated - I should have chosen the Country/Americana CD over the World Music compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "World Music / British Isles music",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'Greatest Hits, Vol. 1' and discovering my choice was wrong, I realized I don't enjoy this specific genre as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country/Americana music",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.85,
+      "evidence": "After rejecting 'Your Man' but discovering my choice was wrong, I likely would have enjoyed this genre more than the World Music selection. After choosing 'Everything Is Fine' and confirming my choice was correct, I have direct positive experience with Country/Americana.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Southern Rock music",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.6000000000000001,
+      "evidence": "After listening to 'Rock N Roll Jesus Amended' and confirming my choice was correct, I found Southern Rock aligns with my preference for Americana-adjacent genres, as indicated by my regret over not choosing Country/Americana previously.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Broadway & Vocalists; Musicals",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "I rejected 'Hedwig And The Angry Inch: Original Cast Recording' because its theatrical, narrative-driven style does not match my preference for straightforward, genre-specific American music forms like Country/Americana and Southern Rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Oldies (dramatic/orchestral style)",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "I rejected 'The Best Of Gene Pitney' because its pop-oldies style with dramatic balladry and orchestral arrangements does not match my preference for straightforward, roots-based American genres like Country/Americana.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Blues-Rock / Rock / AOR music",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "After selecting 'Playlist: The Very Best Of The Jeff Healey Band' over an Adult Alternative pop album and discovering my choice was wrong, I realized that blues-rock/rock does not align with my preferences as much as I expected. This was further confirmed when I rejected 'Vault: Def Leppard Greatest Hits' (AOR/hard rock) and found my choice correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Pop; Adult Alternative music",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.55,
+      "evidence": "After rejecting the Adult Alternative pop album in favor of Jeff Healey Band's blues-rock and discovering my choice was wrong, I likely would have enjoyed the Adult Alternative style more, suggesting it may have elements that appeal to me despite my general avoidance of eclectic pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Greatest Hits compilations (hit-driven, familiar accessibility)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "After selecting 'Greatest Hits, Vol. 1' over 'Vault: Def Leppard Greatest Hits' and confirming my choice was correct, I found that hit-driven collections with familiar accessibility align with my preference for straightforward, genre-specific American music forms and my pattern of making choices based on confirmed positive experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "AOR / Hard Rock (guitar-centric, album-oriented rock)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "After rejecting 'Vault: Def Leppard Greatest Hits' and confirming my choice was correct, I found that AOR/hard rock's focus on driving rock anthems and immersive album continuity does not match my preference for straightforward, hit-driven accessibility and familiar American music forms like Country/Americana and Southern Rock.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

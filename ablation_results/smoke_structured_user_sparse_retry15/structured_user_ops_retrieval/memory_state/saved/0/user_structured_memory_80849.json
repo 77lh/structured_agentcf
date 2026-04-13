@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "compilation albums / greatest hits collections",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.5120000000000001,
+      "evidence": "Selected 'Turn It On Again: The Hits' (a Genesis compilation) over 'Face The Music' (a Stylistics album), citing broader appeal and recognition of hits collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "rock / progressive rock music",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.3,
+      "evidence": "Chose a rock/progressive rock compilation over R&B/soul previously, but incorrect choices of 'Diver Down', 'Sleeping With The Past Remastered', and now 'Firehouse' demonstrate rock preference is extremely specific and unreliable based on genre descriptions alone.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Van Halen / Eddie Van Halen",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.6,
+      "evidence": "Chose 'Diver Down' based on rock/guitar preferences but discovered the choice was wrong after listening, indicating the specific artist/album didn't match expectations despite fitting genre categories.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "live albums with raw, authentic energy and masterful musicianship",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.5599999999999999,
+      "evidence": "Selected live contemporary blues album over pop singer-songwriter album, citing alignment with value for skilled musicianship, spontaneous performances, and high replay value despite genre differences from rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "polished, studio-driven pop music",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "Rejected 'One of the Boys' (pop/singer-songwriter) in favor of live blues album, indicating preference against polished studio productions that don't prioritize live, improvisational mastery.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Elton John / 'Sleeping With The Past'",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.55,
+      "evidence": "Chose 'Sleeping With The Past Remastered' over 'More Than Just A Dream' based on classic rock/AOR categorization, but discovered after listening that it didn't match expectations for substantive instrumental prowess or ambitious compositions despite fitting genre categories.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Fitz and The Tantrums / 'More Than Just A Dream'",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "After listening to both albums, discovered that 'More Than Just A Dream' (pop/adult alternative) actually provided more satisfying listening experience than expected, despite initial rejection based on pop categorization.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Firehouse (band/album)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "Selected 'Firehouse' over pop album based on description promising cohesive artistic vision, depth, and classic rock/glam categorization, but discovered after listening that it didn't deliver the substantive instrumental prowess or ambitious compositions expected.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "compilation albums / greatest hits collections",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.5120000000000001,
+      "evidence": "Selected 'Turn It On Again: The Hits' (a Genesis compilation) over 'Face The Music' (a Stylistics album), citing broader appeal and recognition of hits collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "rock / progressive rock music",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.3,
+      "evidence": "Chose a rock/progressive rock compilation over R&B/soul previously, but incorrect choices of 'Diver Down', 'Sleeping With The Past Remastered', and now 'Firehouse' demonstrate rock preference is extremely specific and unreliable based on genre descriptions alone.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Van Halen / Eddie Van Halen",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.6,
+      "evidence": "Chose 'Diver Down' based on rock/guitar preferences but discovered the choice was wrong after listening, indicating the specific artist/album didn't match expectations despite fitting genre categories.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "live albums with raw, authentic energy and masterful musicianship",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.5599999999999999,
+      "evidence": "Selected live contemporary blues album over pop singer-songwriter album, citing alignment with value for skilled musicianship, spontaneous performances, and high replay value despite genre differences from rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "polished, studio-driven pop music",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "Rejected 'One of the Boys' (pop/singer-songwriter) in favor of live blues album, indicating preference against polished studio productions that don't prioritize live, improvisational mastery.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Elton John / 'Sleeping With The Past'",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.55,
+      "evidence": "Chose 'Sleeping With The Past Remastered' over 'More Than Just A Dream' based on classic rock/AOR categorization, but discovered after listening that it didn't match expectations for substantive instrumental prowess or ambitious compositions despite fitting genre categories.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Fitz and The Tantrums / 'More Than Just A Dream'",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "After listening to both albums, discovered that 'More Than Just A Dream' (pop/adult alternative) actually provided more satisfying listening experience than expected, despite initial rejection based on pop categorization.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Firehouse (band/album)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "Selected 'Firehouse' over pop album based on description promising cohesive artistic vision, depth, and classic rock/glam categorization, but discovered after listening that it didn't deliver the substantive instrumental prowess or ambitious compositions expected.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "compilation albums / greatest hits collections",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.5120000000000001,
+      "evidence": "Selected 'Turn It On Again: The Hits' (a Genesis compilation) over 'Face The Music' (a Stylistics album), citing broader appeal and recognition of hits collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "rock / progressive rock music",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.3,
+      "evidence": "Chose a rock/progressive rock compilation over R&B/soul previously, but incorrect choices of 'Diver Down', 'Sleeping With The Past Remastered', and now 'Firehouse' demonstrate rock preference is extremely specific and unreliable based on genre descriptions alone.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Van Halen / Eddie Van Halen",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.6,
+      "evidence": "Chose 'Diver Down' based on rock/guitar preferences but discovered the choice was wrong after listening, indicating the specific artist/album didn't match expectations despite fitting genre categories.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "live albums with raw, authentic energy and masterful musicianship",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.5599999999999999,
+      "evidence": "Selected live contemporary blues album over pop singer-songwriter album, citing alignment with value for skilled musicianship, spontaneous performances, and high replay value despite genre differences from rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "polished, studio-driven pop music",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.65,
+      "evidence": "Rejected 'One of the Boys' (pop/singer-songwriter) in favor of live blues album, indicating preference against polished studio productions that don't prioritize live, improvisational mastery.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Elton John / 'Sleeping With The Past'",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.55,
+      "evidence": "Chose 'Sleeping With The Past Remastered' over 'More Than Just A Dream' based on classic rock/AOR categorization, but discovered after listening that it didn't match expectations for substantive instrumental prowess or ambitious compositions despite fitting genre categories.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Fitz and The Tantrums / 'More Than Just A Dream'",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "After listening to both albums, discovered that 'More Than Just A Dream' (pop/adult alternative) actually provided more satisfying listening experience than expected, despite initial rejection based on pop categorization.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Firehouse (band/album)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.65,
+      "evidence": "Selected 'Firehouse' over pop album based on description promising cohesive artistic vision, depth, and classic rock/glam categorization, but discovered after listening that it didn't deliver the substantive instrumental prowess or ambitious compositions expected.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

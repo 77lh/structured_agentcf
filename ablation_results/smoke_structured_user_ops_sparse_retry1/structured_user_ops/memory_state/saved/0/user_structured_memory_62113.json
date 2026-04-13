@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Poorly constructed Greatest Hits compilations",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "Chose 'Greatest Hits, Vol. 1' expecting reliable enjoyment but found the actual listening experience unsatisfactory. Selected 'Rearviewmirror: Greatest Hits 1991-2003' and found it satisfying, confirming that well-curated compilations can be enjoyable.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock/AOR studio albums",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.39199999999999996,
+      "evidence": "Rejected 'R.E.O./T.W.O.' initially, but after listening, discovered it was the more enjoyable choice.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Well-curated greatest hits compilations with cohesive artistic vision",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.88,
+      "evidence": "Selected 'Rearviewmirror: Greatest Hits 1991-2003' despite previous negative experience with 'Greatest Hits, Vol. 1', and found it delivered a satisfying listening experience due to its defined period and cohesive curation. Confirmed this preference by choosing 'Turn It On Again: The Hits' over 'John Denver's Greatest Hits' and finding the listening experience correct. Also chose a Blues album over 'The Greatest Hits' due to its specific, curated description.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop/Adult Alternative music",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.5599999999999999,
+      "evidence": "Chose 'Rearviewmirror: Greatest Hits 1991-2003' over comedy album and found the listening experience enjoyable, indicating preference for this musical category.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Clear, descriptive titles for compilations",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.65,
+      "evidence": "Chose 'Turn It On Again: The Hits' (described as 'explicitly clear, descriptive title') over 'John Denver's Greatest Hits' (generic title) and confirmed the choice was correct after listening. This aligns with initial rejection of 'R.E.O./T.W.O.' due to ambiguous title. Also rejected 'The Greatest Hits' due to its generic title, preferring a specifically described Blues album. However, chose 'Q: Are We Not Men? We Are Devo' over 'Let It Flow' based on title specificity but found the listening experience incorrect, indicating title descriptiveness alone is not a reliable predictor of enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Definitive, thorough overview compilations",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.78,
+      "evidence": "Selected 'Turn It On Again: The Hits' because it was described as a 'definitive Rock compilation' providing a 'thorough overview', and confirmed this preference was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Specifically described, cohesive studio albums regardless of genre",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.55,
+      "evidence": "Chose a Blues album described with 'raw, authentic emotion,' 'gritty instrumentation,' and 'cohesive and immersive experience' over 'The Greatest Hits' with its generic title. Found the Blues album delivered the defined, satisfying experience promised by its specific description. However, chose 'Q: Are We Not Men? We Are Devo' based on its specific description promising 'satirical, inventive, and energetically non-conformist experience' but found the actual listening experience incorrect, suggesting that detailed descriptions alone do not guarantee alignment with personal taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Progressive Rock genre",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.75,
+      "evidence": "After choosing 'Q: Are We Not Men? We Are Devo' over 'Let It Flow' and discovering the choice was wrong, I realized I should have selected the Progressive Rock album. The category 'Rock; Progressive; Progressive Rock' for 'Let It Flow' indicates it aligns with my established preference for Classic Rock/AOR (m3) and well-curated musical experiences (m4, m8).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Over-reliance on title descriptiveness",
+      "attitude": "dislike",
+      "timestamp": 19,
+      "confidence": 0.7,
+      "evidence": "Chose 'Q: Are We Not Men? We Are Devo' over 'Let It Flow' primarily because of its highly specific, provocative title and detailed description, but discovered after listening that this choice was incorrect. This shows that while I generally prefer descriptive titles, using them as the primary selection criterion can lead to incorrect choices when genre preferences or other factors are more important.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Poorly constructed Greatest Hits compilations",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "Chose 'Greatest Hits, Vol. 1' expecting reliable enjoyment but found the actual listening experience unsatisfactory. Selected 'Rearviewmirror: Greatest Hits 1991-2003' and found it satisfying, confirming that well-curated compilations can be enjoyable.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock/AOR studio albums",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.39199999999999996,
+      "evidence": "Rejected 'R.E.O./T.W.O.' initially, but after listening, discovered it was the more enjoyable choice.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Well-curated greatest hits compilations with cohesive artistic vision",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.88,
+      "evidence": "Selected 'Rearviewmirror: Greatest Hits 1991-2003' despite previous negative experience with 'Greatest Hits, Vol. 1', and found it delivered a satisfying listening experience due to its defined period and cohesive curation. Confirmed this preference by choosing 'Turn It On Again: The Hits' over 'John Denver's Greatest Hits' and finding the listening experience correct. Also chose a Blues album over 'The Greatest Hits' due to its specific, curated description.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop/Adult Alternative music",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.5599999999999999,
+      "evidence": "Chose 'Rearviewmirror: Greatest Hits 1991-2003' over comedy album and found the listening experience enjoyable, indicating preference for this musical category.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Clear, descriptive titles for compilations",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.65,
+      "evidence": "Chose 'Turn It On Again: The Hits' (described as 'explicitly clear, descriptive title') over 'John Denver's Greatest Hits' (generic title) and confirmed the choice was correct after listening. This aligns with initial rejection of 'R.E.O./T.W.O.' due to ambiguous title. Also rejected 'The Greatest Hits' due to its generic title, preferring a specifically described Blues album. However, chose 'Q: Are We Not Men? We Are Devo' over 'Let It Flow' based on title specificity but found the listening experience incorrect, indicating title descriptiveness alone is not a reliable predictor of enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Definitive, thorough overview compilations",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.78,
+      "evidence": "Selected 'Turn It On Again: The Hits' because it was described as a 'definitive Rock compilation' providing a 'thorough overview', and confirmed this preference was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Specifically described, cohesive studio albums regardless of genre",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.55,
+      "evidence": "Chose a Blues album described with 'raw, authentic emotion,' 'gritty instrumentation,' and 'cohesive and immersive experience' over 'The Greatest Hits' with its generic title. Found the Blues album delivered the defined, satisfying experience promised by its specific description. However, chose 'Q: Are We Not Men? We Are Devo' based on its specific description promising 'satirical, inventive, and energetically non-conformist experience' but found the actual listening experience incorrect, suggesting that detailed descriptions alone do not guarantee alignment with personal taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Progressive Rock genre",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.75,
+      "evidence": "After choosing 'Q: Are We Not Men? We Are Devo' over 'Let It Flow' and discovering the choice was wrong, I realized I should have selected the Progressive Rock album. The category 'Rock; Progressive; Progressive Rock' for 'Let It Flow' indicates it aligns with my established preference for Classic Rock/AOR (m3) and well-curated musical experiences (m4, m8).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Over-reliance on title descriptiveness",
+      "attitude": "dislike",
+      "timestamp": 19,
+      "confidence": 0.7,
+      "evidence": "Chose 'Q: Are We Not Men? We Are Devo' over 'Let It Flow' primarily because of its highly specific, provocative title and detailed description, but discovered after listening that this choice was incorrect. This shows that while I generally prefer descriptive titles, using them as the primary selection criterion can lead to incorrect choices when genre preferences or other factors are more important.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Poorly constructed Greatest Hits compilations",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "Chose 'Greatest Hits, Vol. 1' expecting reliable enjoyment but found the actual listening experience unsatisfactory. Selected 'Rearviewmirror: Greatest Hits 1991-2003' and found it satisfying, confirming that well-curated compilations can be enjoyable.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock/AOR studio albums",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.39199999999999996,
+      "evidence": "Rejected 'R.E.O./T.W.O.' initially, but after listening, discovered it was the more enjoyable choice.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Well-curated greatest hits compilations with cohesive artistic vision",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.88,
+      "evidence": "Selected 'Rearviewmirror: Greatest Hits 1991-2003' despite previous negative experience with 'Greatest Hits, Vol. 1', and found it delivered a satisfying listening experience due to its defined period and cohesive curation. Confirmed this preference by choosing 'Turn It On Again: The Hits' over 'John Denver's Greatest Hits' and finding the listening experience correct. Also chose a Blues album over 'The Greatest Hits' due to its specific, curated description.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop/Adult Alternative music",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.5599999999999999,
+      "evidence": "Chose 'Rearviewmirror: Greatest Hits 1991-2003' over comedy album and found the listening experience enjoyable, indicating preference for this musical category.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Clear, descriptive titles for compilations",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.65,
+      "evidence": "Chose 'Turn It On Again: The Hits' (described as 'explicitly clear, descriptive title') over 'John Denver's Greatest Hits' (generic title) and confirmed the choice was correct after listening. This aligns with initial rejection of 'R.E.O./T.W.O.' due to ambiguous title. Also rejected 'The Greatest Hits' due to its generic title, preferring a specifically described Blues album. However, chose 'Q: Are We Not Men? We Are Devo' over 'Let It Flow' based on title specificity but found the listening experience incorrect, indicating title descriptiveness alone is not a reliable predictor of enjoyment.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Definitive, thorough overview compilations",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.78,
+      "evidence": "Selected 'Turn It On Again: The Hits' because it was described as a 'definitive Rock compilation' providing a 'thorough overview', and confirmed this preference was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Specifically described, cohesive studio albums regardless of genre",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.55,
+      "evidence": "Chose a Blues album described with 'raw, authentic emotion,' 'gritty instrumentation,' and 'cohesive and immersive experience' over 'The Greatest Hits' with its generic title. Found the Blues album delivered the defined, satisfying experience promised by its specific description. However, chose 'Q: Are We Not Men? We Are Devo' based on its specific description promising 'satirical, inventive, and energetically non-conformist experience' but found the actual listening experience incorrect, suggesting that detailed descriptions alone do not guarantee alignment with personal taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Progressive Rock genre",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.75,
+      "evidence": "After choosing 'Q: Are We Not Men? We Are Devo' over 'Let It Flow' and discovering the choice was wrong, I realized I should have selected the Progressive Rock album. The category 'Rock; Progressive; Progressive Rock' for 'Let It Flow' indicates it aligns with my established preference for Classic Rock/AOR (m3) and well-curated musical experiences (m4, m8).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Over-reliance on title descriptiveness",
+      "attitude": "dislike",
+      "timestamp": 19,
+      "confidence": 0.7,
+      "evidence": "Chose 'Q: Are We Not Men? We Are Devo' over 'Let It Flow' primarily because of its highly specific, provocative title and detailed description, but discovered after listening that this choice was incorrect. This shows that while I generally prefer descriptive titles, using them as the primary selection criterion can lead to incorrect choices when genre preferences or other factors are more important.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 19,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

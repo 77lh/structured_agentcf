@@ -1,0 +1,308 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "compilation albums (e.g., greatest hits collections)",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.98,
+      "evidence": "After listening, I found 'Millennium Collection - 20th Century Masters' more enjoyable than expected, while 'Tapestry' was less appealing. This suggests I may have a latent preference for compilations or the specific genres in the compilation over the cohesive pop/adult contemporary style of 'Tapestry'. This preference was confirmed when I chose 'Vault: Def Leppard Greatest Hits' over 'Metallica (The Black Album)' and enjoyed it more. I also chose 'Best Of Both Worlds, The' over 'Actual Size' because it was a compilation album featuring multiple rock guitarists, which provided the varied, accessible experience I prefer. Most recently, I rejected 'Taking The Long Way' (a cohesive country album) in favor of 'Vapor Trails' because I prefer varied listening experiences over unified album-oriented statements. I also chose 'Devil's Got a New Disguise: The Very Best of Aerosmith' over a modern country compilation and confirmed my enjoyment after listening, further reinforcing my preference for compilation albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary (like 'Tapestry')",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.384,
+      "evidence": "Actual listening experience contradicted my initial choice based on acclaim; I enjoyed the rejected 'Millennium Collection' more, indicating a possible dislike for the specific style of 'Tapestry'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock; Arena Rock (like in 'Millennium Collection')",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.63,
+      "evidence": "I found the 'Millennium Collection' more enjoyable upon listening, suggesting a preference for these genres over the pop/adult contemporary of 'Tapestry'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave (in compilation format)",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "I chose 'Vault: Def Leppard Greatest Hits' (Alternative Rock; New Wave & Post-Punk; New Wave) over 'Metallica (The Black Album)' and confirmed my enjoyment after listening. This aligns with my preference for accessible, melodic rock in compilation format.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "cohesive, aggressive metal albums (like 'Metallica (The Black Album)')",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "I rejected 'Metallica (The Black Album)' in favor of a greatest hits compilation, explaining that its unified, heavy, aggressive thrash metal sound contradicts my preference for varied, accessible compilation experiences. This extends my dislike of cohesive album styles beyond just pop/adult contemporary.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Rock Guitarists; Guitar Gods (in compilation format)",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.8,
+      "evidence": "I chose 'Best Of Both Worlds, The' over 'Actual Size' because it was a compilation album featuring multiple rock guitarists, which provided the varied, accessible experience I prefer. After listening, I confirmed this choice was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "cohesive classic rock/glam albums (like 'Actual Size')",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "I rejected 'Actual Size' because its likely cohesive classic rock/glam style contradicts my dislike of unified album sounds, as seen in my rejection of 'Metallica (The Black Album)' and 'Tapestry'. This extends my dislike beyond just pop/adult contemporary and aggressive metal to include cohesive classic rock/glam albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Progressive Rock; Progressive Metal albums with diverse song structures",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "I chose 'Vapor Trails' (Rock; Progressive; Progressive Metal) over 'Taking The Long Way' because progressive albums often feature diverse song structures, thematic shifts, and instrumental variety that mimic the varied experience I enjoy in compilations. After listening, I confirmed this choice was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "cohesive, narrative-driven country albums",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.85,
+      "evidence": "I rejected 'Taking The Long Way' because its cohesive, personal, and narrative-driven country album format contradicts my preference for varied, accessible listening experiences. This extends my dislike of unified album styles beyond pop/adult contemporary, aggressive metal, and classic rock/glam to include cohesive country albums. I also rejected a modern country compilation (even though it was a compilation) because its description emphasized narrative-driven songs and cohesive modern country sound\u2014further confirming my dislike of cohesive, narrative-driven country styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR) greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.85,
+      "evidence": "I chose 'Devil's Got a New Disguise: The Very Best of Aerosmith' over a modern country compilation and confirmed my enjoyment after listening. This aligns with my previous enjoyment of 'Vault: Def Leppard Greatest Hits' and 'Best Of Both Worlds, The', showing a consistent preference for classic rock/AOR compilations that offer varied, accessible listening experiences across different tracks and styles.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "compilation albums (e.g., greatest hits collections)",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.98,
+      "evidence": "After listening, I found 'Millennium Collection - 20th Century Masters' more enjoyable than expected, while 'Tapestry' was less appealing. This suggests I may have a latent preference for compilations or the specific genres in the compilation over the cohesive pop/adult contemporary style of 'Tapestry'. This preference was confirmed when I chose 'Vault: Def Leppard Greatest Hits' over 'Metallica (The Black Album)' and enjoyed it more. I also chose 'Best Of Both Worlds, The' over 'Actual Size' because it was a compilation album featuring multiple rock guitarists, which provided the varied, accessible experience I prefer. Most recently, I rejected 'Taking The Long Way' (a cohesive country album) in favor of 'Vapor Trails' because I prefer varied listening experiences over unified album-oriented statements. I also chose 'Devil's Got a New Disguise: The Very Best of Aerosmith' over a modern country compilation and confirmed my enjoyment after listening, further reinforcing my preference for compilation albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary (like 'Tapestry')",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.384,
+      "evidence": "Actual listening experience contradicted my initial choice based on acclaim; I enjoyed the rejected 'Millennium Collection' more, indicating a possible dislike for the specific style of 'Tapestry'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock; Arena Rock (like in 'Millennium Collection')",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.63,
+      "evidence": "I found the 'Millennium Collection' more enjoyable upon listening, suggesting a preference for these genres over the pop/adult contemporary of 'Tapestry'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave (in compilation format)",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "I chose 'Vault: Def Leppard Greatest Hits' (Alternative Rock; New Wave & Post-Punk; New Wave) over 'Metallica (The Black Album)' and confirmed my enjoyment after listening. This aligns with my preference for accessible, melodic rock in compilation format.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "cohesive, aggressive metal albums (like 'Metallica (The Black Album)')",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "I rejected 'Metallica (The Black Album)' in favor of a greatest hits compilation, explaining that its unified, heavy, aggressive thrash metal sound contradicts my preference for varied, accessible compilation experiences. This extends my dislike of cohesive album styles beyond just pop/adult contemporary.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Rock Guitarists; Guitar Gods (in compilation format)",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.8,
+      "evidence": "I chose 'Best Of Both Worlds, The' over 'Actual Size' because it was a compilation album featuring multiple rock guitarists, which provided the varied, accessible experience I prefer. After listening, I confirmed this choice was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "cohesive classic rock/glam albums (like 'Actual Size')",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "I rejected 'Actual Size' because its likely cohesive classic rock/glam style contradicts my dislike of unified album sounds, as seen in my rejection of 'Metallica (The Black Album)' and 'Tapestry'. This extends my dislike beyond just pop/adult contemporary and aggressive metal to include cohesive classic rock/glam albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Progressive Rock; Progressive Metal albums with diverse song structures",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "I chose 'Vapor Trails' (Rock; Progressive; Progressive Metal) over 'Taking The Long Way' because progressive albums often feature diverse song structures, thematic shifts, and instrumental variety that mimic the varied experience I enjoy in compilations. After listening, I confirmed this choice was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "cohesive, narrative-driven country albums",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.85,
+      "evidence": "I rejected 'Taking The Long Way' because its cohesive, personal, and narrative-driven country album format contradicts my preference for varied, accessible listening experiences. This extends my dislike of unified album styles beyond pop/adult contemporary, aggressive metal, and classic rock/glam to include cohesive country albums. I also rejected a modern country compilation (even though it was a compilation) because its description emphasized narrative-driven songs and cohesive modern country sound\u2014further confirming my dislike of cohesive, narrative-driven country styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR) greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.85,
+      "evidence": "I chose 'Devil's Got a New Disguise: The Very Best of Aerosmith' over a modern country compilation and confirmed my enjoyment after listening. This aligns with my previous enjoyment of 'Vault: Def Leppard Greatest Hits' and 'Best Of Both Worlds, The', showing a consistent preference for classic rock/AOR compilations that offer varied, accessible listening experiences across different tracks and styles.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "compilation albums (e.g., greatest hits collections)",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.98,
+      "evidence": "After listening, I found 'Millennium Collection - 20th Century Masters' more enjoyable than expected, while 'Tapestry' was less appealing. This suggests I may have a latent preference for compilations or the specific genres in the compilation over the cohesive pop/adult contemporary style of 'Tapestry'. This preference was confirmed when I chose 'Vault: Def Leppard Greatest Hits' over 'Metallica (The Black Album)' and enjoyed it more. I also chose 'Best Of Both Worlds, The' over 'Actual Size' because it was a compilation album featuring multiple rock guitarists, which provided the varied, accessible experience I prefer. Most recently, I rejected 'Taking The Long Way' (a cohesive country album) in favor of 'Vapor Trails' because I prefer varied listening experiences over unified album-oriented statements. I also chose 'Devil's Got a New Disguise: The Very Best of Aerosmith' over a modern country compilation and confirmed my enjoyment after listening, further reinforcing my preference for compilation albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary (like 'Tapestry')",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.384,
+      "evidence": "Actual listening experience contradicted my initial choice based on acclaim; I enjoyed the rejected 'Millennium Collection' more, indicating a possible dislike for the specific style of 'Tapestry'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock; Arena Rock (like in 'Millennium Collection')",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.63,
+      "evidence": "I found the 'Millennium Collection' more enjoyable upon listening, suggesting a preference for these genres over the pop/adult contemporary of 'Tapestry'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave (in compilation format)",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "I chose 'Vault: Def Leppard Greatest Hits' (Alternative Rock; New Wave & Post-Punk; New Wave) over 'Metallica (The Black Album)' and confirmed my enjoyment after listening. This aligns with my preference for accessible, melodic rock in compilation format.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "cohesive, aggressive metal albums (like 'Metallica (The Black Album)')",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.65,
+      "evidence": "I rejected 'Metallica (The Black Album)' in favor of a greatest hits compilation, explaining that its unified, heavy, aggressive thrash metal sound contradicts my preference for varied, accessible compilation experiences. This extends my dislike of cohesive album styles beyond just pop/adult contemporary.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Rock Guitarists; Guitar Gods (in compilation format)",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.8,
+      "evidence": "I chose 'Best Of Both Worlds, The' over 'Actual Size' because it was a compilation album featuring multiple rock guitarists, which provided the varied, accessible experience I prefer. After listening, I confirmed this choice was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "cohesive classic rock/glam albums (like 'Actual Size')",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "I rejected 'Actual Size' because its likely cohesive classic rock/glam style contradicts my dislike of unified album sounds, as seen in my rejection of 'Metallica (The Black Album)' and 'Tapestry'. This extends my dislike beyond just pop/adult contemporary and aggressive metal to include cohesive classic rock/glam albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Progressive Rock; Progressive Metal albums with diverse song structures",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "I chose 'Vapor Trails' (Rock; Progressive; Progressive Metal) over 'Taking The Long Way' because progressive albums often feature diverse song structures, thematic shifts, and instrumental variety that mimic the varied experience I enjoy in compilations. After listening, I confirmed this choice was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "cohesive, narrative-driven country albums",
+      "attitude": "dislike",
+      "timestamp": 18,
+      "confidence": 0.85,
+      "evidence": "I rejected 'Taking The Long Way' because its cohesive, personal, and narrative-driven country album format contradicts my preference for varied, accessible listening experiences. This extends my dislike of unified album styles beyond pop/adult contemporary, aggressive metal, and classic rock/glam to include cohesive country albums. I also rejected a modern country compilation (even though it was a compilation) because its description emphasized narrative-driven songs and cohesive modern country sound\u2014further confirming my dislike of cohesive, narrative-driven country styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR) greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.85,
+      "evidence": "I chose 'Devil's Got a New Disguise: The Very Best of Aerosmith' over a modern country compilation and confirmed my enjoyment after listening. This aligns with my previous enjoyment of 'Vault: Def Leppard Greatest Hits' and 'Best Of Both Worlds, The', showing a consistent preference for classic rock/AOR compilations that offer varied, accessible listening experiences across different tracks and styles.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 19,
+  "memory_id_counter": 11,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "cohesive studio albums over compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.35,
+      "evidence": "After selecting 'Firehouse' and 'Grinderman 2' over compilations, listening revealed dissatisfaction. Now also selected 'Morning Constitutions' over 'Best of' compilation based on album-centric preference, but actual listening revealed this preference was again not accurate.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock/Glam from late 80s/early 90s",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.6,
+      "evidence": "Chose 'Firehouse' based on its era and genre appeal, but actual listening led to dissatisfaction.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Country and Nashville Sound compilations",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.48,
+      "evidence": "Rejected 'The Essential Jim Ed Brown & The Browns' initially, but listening revealed a preference for it. Confirmed by choosing and enjoying 'Country Sunshine: Rca Hit Singles 1963 - 1974' over a rock compilation. However, after selecting 'Spring Break...Checkin' Out' over 'Falling Into You' based on country genre preference, the listening experience revealed this preference was not accurate for all country music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Country compilations from 1960s-1970s",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "Selected and enjoyed 'Country Sunshine: Rca Hit Singles 1963 - 1974', confirming preference for this specific era and format of country music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Contemporary Country from certain eras",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.44000000000000006,
+      "evidence": "Selected 'Spring Break...Checkin' Out' over 'Falling Into You' based on documented country music preferences, but actual listening revealed dissatisfaction with this specific contemporary country album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop/Adult Contemporary ballads by artists like Celine Dion",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Falling Into You' initially based on genre assumptions, but after listening to both albums, discovered a preference for this style over the contemporary country album selected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "raw, experimental Pop/Rock albums like Grinderman 2",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "Selected 'Grinderman 2' over a 'Greatest Hits' compilation based on its described cohesive, album-centric approach with deep lyrical depth, but actual listening revealed dissatisfaction with this specific style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "comedy albums with acoustic country undertones",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.55,
+      "evidence": "Selected 'Morning Constitutions' over 'Best of' compilation based on preference for cohesive albums and country elements, but actual listening revealed dissatisfaction with this specific comedy/country hybrid style.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "cohesive studio albums over compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.35,
+      "evidence": "After selecting 'Firehouse' and 'Grinderman 2' over compilations, listening revealed dissatisfaction. Now also selected 'Morning Constitutions' over 'Best of' compilation based on album-centric preference, but actual listening revealed this preference was again not accurate.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock/Glam from late 80s/early 90s",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.6,
+      "evidence": "Chose 'Firehouse' based on its era and genre appeal, but actual listening led to dissatisfaction.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Country and Nashville Sound compilations",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.48,
+      "evidence": "Rejected 'The Essential Jim Ed Brown & The Browns' initially, but listening revealed a preference for it. Confirmed by choosing and enjoying 'Country Sunshine: Rca Hit Singles 1963 - 1974' over a rock compilation. However, after selecting 'Spring Break...Checkin' Out' over 'Falling Into You' based on country genre preference, the listening experience revealed this preference was not accurate for all country music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Country compilations from 1960s-1970s",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "Selected and enjoyed 'Country Sunshine: Rca Hit Singles 1963 - 1974', confirming preference for this specific era and format of country music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Contemporary Country from certain eras",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.44000000000000006,
+      "evidence": "Selected 'Spring Break...Checkin' Out' over 'Falling Into You' based on documented country music preferences, but actual listening revealed dissatisfaction with this specific contemporary country album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop/Adult Contemporary ballads by artists like Celine Dion",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Falling Into You' initially based on genre assumptions, but after listening to both albums, discovered a preference for this style over the contemporary country album selected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "raw, experimental Pop/Rock albums like Grinderman 2",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "Selected 'Grinderman 2' over a 'Greatest Hits' compilation based on its described cohesive, album-centric approach with deep lyrical depth, but actual listening revealed dissatisfaction with this specific style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "comedy albums with acoustic country undertones",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.55,
+      "evidence": "Selected 'Morning Constitutions' over 'Best of' compilation based on preference for cohesive albums and country elements, but actual listening revealed dissatisfaction with this specific comedy/country hybrid style.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "cohesive studio albums over compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.35,
+      "evidence": "After selecting 'Firehouse' and 'Grinderman 2' over compilations, listening revealed dissatisfaction. Now also selected 'Morning Constitutions' over 'Best of' compilation based on album-centric preference, but actual listening revealed this preference was again not accurate.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock/Glam from late 80s/early 90s",
+      "attitude": "dislike",
+      "timestamp": 3,
+      "confidence": 0.6,
+      "evidence": "Chose 'Firehouse' based on its era and genre appeal, but actual listening led to dissatisfaction.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Country and Nashville Sound compilations",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.48,
+      "evidence": "Rejected 'The Essential Jim Ed Brown & The Browns' initially, but listening revealed a preference for it. Confirmed by choosing and enjoying 'Country Sunshine: Rca Hit Singles 1963 - 1974' over a rock compilation. However, after selecting 'Spring Break...Checkin' Out' over 'Falling Into You' based on country genre preference, the listening experience revealed this preference was not accurate for all country music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Country compilations from 1960s-1970s",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "Selected and enjoyed 'Country Sunshine: Rca Hit Singles 1963 - 1974', confirming preference for this specific era and format of country music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Contemporary Country from certain eras",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.44000000000000006,
+      "evidence": "Selected 'Spring Break...Checkin' Out' over 'Falling Into You' based on documented country music preferences, but actual listening revealed dissatisfaction with this specific contemporary country album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop/Adult Contemporary ballads by artists like Celine Dion",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Falling Into You' initially based on genre assumptions, but after listening to both albums, discovered a preference for this style over the contemporary country album selected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "raw, experimental Pop/Rock albums like Grinderman 2",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "Selected 'Grinderman 2' over a 'Greatest Hits' compilation based on its described cohesive, album-centric approach with deep lyrical depth, but actual listening revealed dissatisfaction with this specific style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "comedy albums with acoustic country undertones",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.55,
+      "evidence": "Selected 'Morning Constitutions' over 'Best of' compilation based on preference for cohesive albums and country elements, but actual listening revealed dissatisfaction with this specific comedy/country hybrid style.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

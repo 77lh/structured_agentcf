@@ -1,0 +1,119 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m15",
+      "entity_or_aspect": "My taste now embraces cohesive, album-length journeys by guitar virtuosos, where technical fretwork and extended solos deliver thrilling, immediate impact",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My taste now embraces cohesive, album-length journeys by guitar virtuosos, where technical fretwork and extended solos deliver thrilling, immediate impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "appreciate authentic, narrative-driven instrumental storytelling that maintains an organic, regional flavor and a roots-based musical vision",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I appreciate authentic, narrative-driven instrumental storytelling that maintains an organic, regional flavor and a roots-based musical vision.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "This builds upon my enduring appreciation for well-crafted songcraft, rhythmic drive, and anthemic, accessible listening experiences",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This builds upon my enduring appreciation for well-crafted songcraft, rhythmic drive, and anthemic, accessible listening experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "consistently music that prioritizes progressive or dense album-oriented structures, classical-inspired conceptual complexity, and extended compositions typical of progressive rock suites, which find lack the direct, resonant engagement seek",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I consistently dislike music that prioritizes progressive or dense album-oriented structures, classical-inspired conceptual complexity, and extended compositions typical of progressive rock suites, which I find lack the direct, resonant engagement I seek.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m15",
+      "entity_or_aspect": "My taste now embraces cohesive, album-length journeys by guitar virtuosos, where technical fretwork and extended solos deliver thrilling, immediate impact",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My taste now embraces cohesive, album-length journeys by guitar virtuosos, where technical fretwork and extended solos deliver thrilling, immediate impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "appreciate authentic, narrative-driven instrumental storytelling that maintains an organic, regional flavor and a roots-based musical vision",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I appreciate authentic, narrative-driven instrumental storytelling that maintains an organic, regional flavor and a roots-based musical vision.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "This builds upon my enduring appreciation for well-crafted songcraft, rhythmic drive, and anthemic, accessible listening experiences",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This builds upon my enduring appreciation for well-crafted songcraft, rhythmic drive, and anthemic, accessible listening experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "consistently music that prioritizes progressive or dense album-oriented structures, classical-inspired conceptual complexity, and extended compositions typical of progressive rock suites, which find lack the direct, resonant engagement seek",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I consistently dislike music that prioritizes progressive or dense album-oriented structures, classical-inspired conceptual complexity, and extended compositions typical of progressive rock suites, which I find lack the direct, resonant engagement I seek.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m15",
+      "entity_or_aspect": "My taste now embraces cohesive, album-length journeys by guitar virtuosos, where technical fretwork and extended solos deliver thrilling, immediate impact",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My taste now embraces cohesive, album-length journeys by guitar virtuosos, where technical fretwork and extended solos deliver thrilling, immediate impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "appreciate authentic, narrative-driven instrumental storytelling that maintains an organic, regional flavor and a roots-based musical vision",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I appreciate authentic, narrative-driven instrumental storytelling that maintains an organic, regional flavor and a roots-based musical vision.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "This builds upon my enduring appreciation for well-crafted songcraft, rhythmic drive, and anthemic, accessible listening experiences",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This builds upon my enduring appreciation for well-crafted songcraft, rhythmic drive, and anthemic, accessible listening experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "consistently music that prioritizes progressive or dense album-oriented structures, classical-inspired conceptual complexity, and extended compositions typical of progressive rock suites, which find lack the direct, resonant engagement seek",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I consistently dislike music that prioritizes progressive or dense album-oriented structures, classical-inspired conceptual complexity, and extended compositions typical of progressive rock suites, which I find lack the direct, resonant engagement I seek.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 18,
+  "last_raw_text": "My taste now embraces cohesive, album-length journeys by guitar virtuosos, where technical fretwork and extended solos deliver thrilling, immediate impact. I appreciate authentic, narrative-driven instrumental storytelling that maintains an organic, regional flavor and a roots-based musical vision. This builds upon my enduring appreciation for well-crafted songcraft, rhythmic drive, and anthemic, accessible listening experiences. I consistently dislike music that prioritizes progressive or dense album-oriented structures, classical-inspired conceptual complexity, and extended compositions typical of progressive rock suites, which I find lack the direct, resonant engagement I seek."
+}

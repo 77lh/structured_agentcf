@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "cohesive studio albums",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.06999999999999999,
+      "evidence": "Initially chose 'Firehouse' for its artistic integrity and cohesive vision, but discovered after listening that this preference was not as strong as assumed. Further reinforced by choosing 'Spring Break...Checkin' Out' based on described cohesive style but finding it disappointing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "compilation albums (Country; Classic Country; Nashville Sound; Today's Country)",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.9,
+      "evidence": "After listening, found 'The Essential Jim Ed Brown & The Browns' more enjoyable than the chosen studio album, indicating a previously unstated appreciation for this type of compilation. Further confirmed by choosing 'Greatest Hits (Country; Today's Country)' over 'Grinderman 2' and finding the choice correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "compilation albums with clear categorization and proven hits",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.95,
+      "evidence": "Chose 'Country Sunshine: Rca Hit Singles 1963 - 1974' over M\u00f6tley Cr\u00fce's greatest hits partly due to its clear, consistent categorization and promise of 'hit singles' from a defined era, which aligns with my enjoyment of well-curated compilations. This preference was reinforced by choosing 'Greatest Hits (Country; Today's Country)' over 'Grinderman 2' and further confirmed by choosing 'Best of' (Alternative Rock; New Wave & Post-Punk; New Wave) over a Comedy & Spoken Word album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Country music with laid-back, narrative-driven style",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "Chose 'Spring Break...Checkin' Out' over 'Falling Into You' based on described authentic, understated storytelling, but found the actual listening experience disappointing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop/Adult Contemporary studio albums with emotive ballads",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Falling Into You' initially due to perceived theatrical intensity, but discovered after comparison that its style was more enjoyable than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "compilation albums (Country; Today's Country)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "Chose 'Greatest Hits (Country; Today's Country)' over 'Grinderman 2' based on proven preference for hit-focused compilations, and confirmed this choice was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "compilation albums (Alternative Rock; New Wave & Post-Punk; New Wave)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Chose 'Best of' in the category 'Alternative Rock; New Wave & Post-Punk; New Wave' over a Comedy & Spoken Word album based on proven preference for hit-focused compilations, and confirmed this choice was correct after listening.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "cohesive studio albums",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.06999999999999999,
+      "evidence": "Initially chose 'Firehouse' for its artistic integrity and cohesive vision, but discovered after listening that this preference was not as strong as assumed. Further reinforced by choosing 'Spring Break...Checkin' Out' based on described cohesive style but finding it disappointing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "compilation albums (Country; Classic Country; Nashville Sound; Today's Country)",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.9,
+      "evidence": "After listening, found 'The Essential Jim Ed Brown & The Browns' more enjoyable than the chosen studio album, indicating a previously unstated appreciation for this type of compilation. Further confirmed by choosing 'Greatest Hits (Country; Today's Country)' over 'Grinderman 2' and finding the choice correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "compilation albums with clear categorization and proven hits",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.95,
+      "evidence": "Chose 'Country Sunshine: Rca Hit Singles 1963 - 1974' over M\u00f6tley Cr\u00fce's greatest hits partly due to its clear, consistent categorization and promise of 'hit singles' from a defined era, which aligns with my enjoyment of well-curated compilations. This preference was reinforced by choosing 'Greatest Hits (Country; Today's Country)' over 'Grinderman 2' and further confirmed by choosing 'Best of' (Alternative Rock; New Wave & Post-Punk; New Wave) over a Comedy & Spoken Word album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Country music with laid-back, narrative-driven style",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "Chose 'Spring Break...Checkin' Out' over 'Falling Into You' based on described authentic, understated storytelling, but found the actual listening experience disappointing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop/Adult Contemporary studio albums with emotive ballads",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Falling Into You' initially due to perceived theatrical intensity, but discovered after comparison that its style was more enjoyable than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "compilation albums (Country; Today's Country)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "Chose 'Greatest Hits (Country; Today's Country)' over 'Grinderman 2' based on proven preference for hit-focused compilations, and confirmed this choice was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "compilation albums (Alternative Rock; New Wave & Post-Punk; New Wave)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Chose 'Best of' in the category 'Alternative Rock; New Wave & Post-Punk; New Wave' over a Comedy & Spoken Word album based on proven preference for hit-focused compilations, and confirmed this choice was correct after listening.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "cohesive studio albums",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.06999999999999999,
+      "evidence": "Initially chose 'Firehouse' for its artistic integrity and cohesive vision, but discovered after listening that this preference was not as strong as assumed. Further reinforced by choosing 'Spring Break...Checkin' Out' based on described cohesive style but finding it disappointing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "compilation albums (Country; Classic Country; Nashville Sound; Today's Country)",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.9,
+      "evidence": "After listening, found 'The Essential Jim Ed Brown & The Browns' more enjoyable than the chosen studio album, indicating a previously unstated appreciation for this type of compilation. Further confirmed by choosing 'Greatest Hits (Country; Today's Country)' over 'Grinderman 2' and finding the choice correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "compilation albums with clear categorization and proven hits",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.95,
+      "evidence": "Chose 'Country Sunshine: Rca Hit Singles 1963 - 1974' over M\u00f6tley Cr\u00fce's greatest hits partly due to its clear, consistent categorization and promise of 'hit singles' from a defined era, which aligns with my enjoyment of well-curated compilations. This preference was reinforced by choosing 'Greatest Hits (Country; Today's Country)' over 'Grinderman 2' and further confirmed by choosing 'Best of' (Alternative Rock; New Wave & Post-Punk; New Wave) over a Comedy & Spoken Word album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Country music with laid-back, narrative-driven style",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "Chose 'Spring Break...Checkin' Out' over 'Falling Into You' based on described authentic, understated storytelling, but found the actual listening experience disappointing.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop/Adult Contemporary studio albums with emotive ballads",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Falling Into You' initially due to perceived theatrical intensity, but discovered after comparison that its style was more enjoyable than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "compilation albums (Country; Today's Country)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "Chose 'Greatest Hits (Country; Today's Country)' over 'Grinderman 2' based on proven preference for hit-focused compilations, and confirmed this choice was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "compilation albums (Alternative Rock; New Wave & Post-Punk; New Wave)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Chose 'Best of' in the category 'Alternative Rock; New Wave & Post-Punk; New Wave' over a Comedy & Spoken Word album based on proven preference for hit-focused compilations, and confirmed this choice was correct after listening.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

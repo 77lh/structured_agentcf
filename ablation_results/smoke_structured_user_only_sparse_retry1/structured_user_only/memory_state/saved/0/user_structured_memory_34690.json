@@ -1,0 +1,119 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "My newfound appreciation is for energetic, guitar-driven compilations of hit singles by definitive Classic Rock and AOR bands, which capture the raw, essential spirit of an era, as exemplified by 'Through The Past, Darkly'",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My newfound appreciation is for energetic, guitar-driven compilations of hit singles by definitive Classic Rock and AOR bands, which capture the raw, essential spirit of an era, as exemplified by 'Through The Past, Darkly'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "My past preferences remain for polished, energetic instrumental rock compilations like 'Rock Guitarists', and still enjoy dynamic multi-artist collections in Dance & Electronic, Disco, and curated \" Best of\" sets from R&B and Soul",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My past preferences remain for polished, energetic instrumental rock compilations like 'Rock Guitarists', and I still enjoy dynamic multi-artist collections in Dance & Electronic, Disco, and curated \"Very Best of\" sets from R&B and Soul.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "overproduced, anthemic 1980s rock that prioritizes mainstream sheen over authenticity, as found in albums like 'Pyromania'",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I dislike overproduced, anthemic 1980s rock that prioritizes mainstream sheen over authenticity, as found in albums like 'Pyromania'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "also generally heavily orchestrated, narrative-driven concept albums in Progressive Rock that favor cohesive artistic ambition over immediate, riff-based rock energy",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also generally avoid heavily orchestrated, narrative-driven concept albums in Progressive Rock that favor cohesive artistic ambition over immediate, riff-based rock energy.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "My newfound appreciation is for energetic, guitar-driven compilations of hit singles by definitive Classic Rock and AOR bands, which capture the raw, essential spirit of an era, as exemplified by 'Through The Past, Darkly'",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My newfound appreciation is for energetic, guitar-driven compilations of hit singles by definitive Classic Rock and AOR bands, which capture the raw, essential spirit of an era, as exemplified by 'Through The Past, Darkly'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "My past preferences remain for polished, energetic instrumental rock compilations like 'Rock Guitarists', and still enjoy dynamic multi-artist collections in Dance & Electronic, Disco, and curated \" Best of\" sets from R&B and Soul",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My past preferences remain for polished, energetic instrumental rock compilations like 'Rock Guitarists', and I still enjoy dynamic multi-artist collections in Dance & Electronic, Disco, and curated \"Very Best of\" sets from R&B and Soul.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "overproduced, anthemic 1980s rock that prioritizes mainstream sheen over authenticity, as found in albums like 'Pyromania'",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I dislike overproduced, anthemic 1980s rock that prioritizes mainstream sheen over authenticity, as found in albums like 'Pyromania'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "also generally heavily orchestrated, narrative-driven concept albums in Progressive Rock that favor cohesive artistic ambition over immediate, riff-based rock energy",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also generally avoid heavily orchestrated, narrative-driven concept albums in Progressive Rock that favor cohesive artistic ambition over immediate, riff-based rock energy.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "My newfound appreciation is for energetic, guitar-driven compilations of hit singles by definitive Classic Rock and AOR bands, which capture the raw, essential spirit of an era, as exemplified by 'Through The Past, Darkly'",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My newfound appreciation is for energetic, guitar-driven compilations of hit singles by definitive Classic Rock and AOR bands, which capture the raw, essential spirit of an era, as exemplified by 'Through The Past, Darkly'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "My past preferences remain for polished, energetic instrumental rock compilations like 'Rock Guitarists', and still enjoy dynamic multi-artist collections in Dance & Electronic, Disco, and curated \" Best of\" sets from R&B and Soul",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My past preferences remain for polished, energetic instrumental rock compilations like 'Rock Guitarists', and I still enjoy dynamic multi-artist collections in Dance & Electronic, Disco, and curated \"Very Best of\" sets from R&B and Soul.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "overproduced, anthemic 1980s rock that prioritizes mainstream sheen over authenticity, as found in albums like 'Pyromania'",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I dislike overproduced, anthemic 1980s rock that prioritizes mainstream sheen over authenticity, as found in albums like 'Pyromania'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "also generally heavily orchestrated, narrative-driven concept albums in Progressive Rock that favor cohesive artistic ambition over immediate, riff-based rock energy",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also generally avoid heavily orchestrated, narrative-driven concept albums in Progressive Rock that favor cohesive artistic ambition over immediate, riff-based rock energy.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 22,
+  "last_raw_text": "My newfound appreciation is for energetic, guitar-driven compilations of hit singles by definitive Classic Rock and AOR bands, which capture the raw, essential spirit of an era, as exemplified by 'Through The Past, Darkly'. My past preferences remain for polished, energetic instrumental rock compilations like 'Rock Guitarists', and I still enjoy dynamic multi-artist collections in Dance & Electronic, Disco, and curated \"Very Best of\" sets from R&B and Soul. I dislike overproduced, anthemic 1980s rock that prioritizes mainstream sheen over authenticity, as found in albums like 'Pyromania'. I also generally avoid heavily orchestrated, narrative-driven concept albums in Progressive Rock that favor cohesive artistic ambition over immediate, riff-based rock energy."
+}

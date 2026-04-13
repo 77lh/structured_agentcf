@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Oldies; Bubblegum",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'The Monkees - Greatest Hits', I found it less enjoyable than expected, indicating a potential dislike for its specific style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Blues; Vocal Blues",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.8,
+      "evidence": "After listening to 'People Hell & Angels', I found it more enjoyable than expected, indicating a preference for blues music. This was reinforced when I chose 'Down the Road' (Classic Rock/AOR) over an alternative pop option, as classic rock often incorporates blues influences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "After comparing 'Best Of Miami Vice' (Alternative Rock; Indie & Lo-Fi; Ambient Pop) and 'Down the Road' (Classic Rock; AOR), I selected and enjoyed 'Down the Road' because its classic rock/AOR style aligns with my blues preference and contrasts with my dislike for lighter pop-rock. This preference was reinforced when I chose a reflective classic rock album over a progressive rock album, confirming my alignment with classic rock's layered songwriting, melodic depth, and album-oriented listening experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Alternative Rock; Indie & Lo-Fi; Ambient Pop",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.5850000000000001,
+      "evidence": "Rejected 'Best Of Miami Vice' because its alternative/ambient pop style is distant from my blues preference and does not counter my known dislike for lighter, pop-oriented rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Traditional Vocal Pop; Broadway & Vocalists",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Staying Alive' because its traditional vocal pop and Broadway style is even further from my blues and classic rock preferences than the pop-rock I already dislike (e.g., The Monkees).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock; Reflective Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "Selected a reflective classic rock album over a progressive rock album previously, but later chose 'Pictures at an Exhibition' (Progressive Rock) over teen pop, indicating my preference for substantial music is not limited to classic rock and can include progressive rock when contrasted with pop styles I dislike.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Progressive Rock; Progressive",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Selected 'Pictures at an Exhibition' (Progressive Rock) over 'Attitude: Upbeat Teen Pop' because progressive rock shares key qualities I value: album-oriented, musically complex, and substantial listening experiences. Actual listening confirmed this choice was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Teen Pop; Upbeat Pop; Mainstream Pop",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Rejected 'Attitude: Upbeat Teen Pop' because its infectious, straightforward, catchy nature aligns with the lighter, pop-oriented styles I dislike (e.g., The Monkees) and contrasts with my preference for substantial, album-oriented listening experiences.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Oldies; Bubblegum",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'The Monkees - Greatest Hits', I found it less enjoyable than expected, indicating a potential dislike for its specific style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Blues; Vocal Blues",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.8,
+      "evidence": "After listening to 'People Hell & Angels', I found it more enjoyable than expected, indicating a preference for blues music. This was reinforced when I chose 'Down the Road' (Classic Rock/AOR) over an alternative pop option, as classic rock often incorporates blues influences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "After comparing 'Best Of Miami Vice' (Alternative Rock; Indie & Lo-Fi; Ambient Pop) and 'Down the Road' (Classic Rock; AOR), I selected and enjoyed 'Down the Road' because its classic rock/AOR style aligns with my blues preference and contrasts with my dislike for lighter pop-rock. This preference was reinforced when I chose a reflective classic rock album over a progressive rock album, confirming my alignment with classic rock's layered songwriting, melodic depth, and album-oriented listening experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Alternative Rock; Indie & Lo-Fi; Ambient Pop",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.5850000000000001,
+      "evidence": "Rejected 'Best Of Miami Vice' because its alternative/ambient pop style is distant from my blues preference and does not counter my known dislike for lighter, pop-oriented rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Traditional Vocal Pop; Broadway & Vocalists",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Staying Alive' because its traditional vocal pop and Broadway style is even further from my blues and classic rock preferences than the pop-rock I already dislike (e.g., The Monkees).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock; Reflective Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "Selected a reflective classic rock album over a progressive rock album previously, but later chose 'Pictures at an Exhibition' (Progressive Rock) over teen pop, indicating my preference for substantial music is not limited to classic rock and can include progressive rock when contrasted with pop styles I dislike.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Progressive Rock; Progressive",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Selected 'Pictures at an Exhibition' (Progressive Rock) over 'Attitude: Upbeat Teen Pop' because progressive rock shares key qualities I value: album-oriented, musically complex, and substantial listening experiences. Actual listening confirmed this choice was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Teen Pop; Upbeat Pop; Mainstream Pop",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Rejected 'Attitude: Upbeat Teen Pop' because its infectious, straightforward, catchy nature aligns with the lighter, pop-oriented styles I dislike (e.g., The Monkees) and contrasts with my preference for substantial, album-oriented listening experiences.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Oldies; Bubblegum",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'The Monkees - Greatest Hits', I found it less enjoyable than expected, indicating a potential dislike for its specific style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Blues; Vocal Blues",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.8,
+      "evidence": "After listening to 'People Hell & Angels', I found it more enjoyable than expected, indicating a preference for blues music. This was reinforced when I chose 'Down the Road' (Classic Rock/AOR) over an alternative pop option, as classic rock often incorporates blues influences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "After comparing 'Best Of Miami Vice' (Alternative Rock; Indie & Lo-Fi; Ambient Pop) and 'Down the Road' (Classic Rock; AOR), I selected and enjoyed 'Down the Road' because its classic rock/AOR style aligns with my blues preference and contrasts with my dislike for lighter pop-rock. This preference was reinforced when I chose a reflective classic rock album over a progressive rock album, confirming my alignment with classic rock's layered songwriting, melodic depth, and album-oriented listening experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Alternative Rock; Indie & Lo-Fi; Ambient Pop",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.5850000000000001,
+      "evidence": "Rejected 'Best Of Miami Vice' because its alternative/ambient pop style is distant from my blues preference and does not counter my known dislike for lighter, pop-oriented rock.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Traditional Vocal Pop; Broadway & Vocalists",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Staying Alive' because its traditional vocal pop and Broadway style is even further from my blues and classic rock preferences than the pop-rock I already dislike (e.g., The Monkees).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock; Reflective Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "Selected a reflective classic rock album over a progressive rock album previously, but later chose 'Pictures at an Exhibition' (Progressive Rock) over teen pop, indicating my preference for substantial music is not limited to classic rock and can include progressive rock when contrasted with pop styles I dislike.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Progressive Rock; Progressive",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Selected 'Pictures at an Exhibition' (Progressive Rock) over 'Attitude: Upbeat Teen Pop' because progressive rock shares key qualities I value: album-oriented, musically complex, and substantial listening experiences. Actual listening confirmed this choice was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Teen Pop; Upbeat Pop; Mainstream Pop",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Rejected 'Attitude: Upbeat Teen Pop' because its infectious, straightforward, catchy nature aligns with the lighter, pop-oriented styles I dislike (e.g., The Monkees) and contrasts with my preference for substantial, album-oriented listening experiences.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 13,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

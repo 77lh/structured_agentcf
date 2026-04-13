@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop music",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.95,
+      "evidence": "After listening, I discovered my choice of 'Valotte' (Pop) was wrong, indicating a potential dislike for its accessible, melodic sound. This was confirmed by rejecting '5 Classic Albums' (Pop) in favor of Metallica's '...And Justice For All', and further reinforced by rejecting 'Now That's What I Call The 1990s' (broad pop compilation) in favor of 'Styx: Greatest Hits'. This dislike was further confirmed by rejecting George Michael's 'Patience' (smooth, melodic pop ballad) in favor of 'Now That's What I Call the 90s / Various'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal; Thrash & Speed Metal",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for the heavy, aggressive sound of 'Metallica' over the Pop of 'Valotte'. This preference was strongly confirmed by choosing '...And Justice For All' (Metal; Pop Metal) over a Pop album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Metallica (band)",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.8,
+      "evidence": "Explicitly chose Metallica's album '...And Justice For All' over a Pop compilation, confirming a strong liking for this band's music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Progressive Rock; Progressive",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "Chose 'Styx: Greatest Hits' (Rock; Progressive; Progressive Rock) over 'Now That's What I Call The 1990s' because its distinct, artistically focused subgenre with complex arrangements aligns with my preference for music with depth and stylistic intensity, similar to my preference for Metallica's metal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Broad pop compilations",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.765,
+      "evidence": "Rejected 'Now That's What I Call The 1990s' in favor of 'Styx: Greatest Hits', and then marginally preferred George Michael's single-artist work over another broad pop compilation ('Now That's What I Call the 90s / Various'), indicating a consistent dislike for various-artist pop compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Single-artist focused works over compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "When forced to choose between George Michael's 'Patience' (single artist) and 'Now That's What I Call the 90s / Various' (broad compilation), marginally preferred the single-artist work despite disliking its genre. This preference was reinforced by choosing Alice Cooper's 'best of' compilation over a various-artist pop/doo-wop compilation, showing a stronger preference for artistically focused presentations even when in compilation form if they represent a singular artist's vision.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock; AOR (Album-Oriented Rock)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Chose 'Mascara & Monsters - The Best Of Alice Cooper' (Classic Rock; AOR) over a soothing pop/doo-wop compilation. Its anthemic, guitar-driven hooks, theatrical songcraft, and powerful melodic energy align with my preference for dynamic, artistically focused rock music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Alice Cooper (artist)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Selected 'Mascara & Monsters - The Best Of Alice Cooper' because its singular artistic focus, thematic depth, and stylistically intense presentation align with my preference for distinct, guitar-driven artistry over broad compilations.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop music",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.95,
+      "evidence": "After listening, I discovered my choice of 'Valotte' (Pop) was wrong, indicating a potential dislike for its accessible, melodic sound. This was confirmed by rejecting '5 Classic Albums' (Pop) in favor of Metallica's '...And Justice For All', and further reinforced by rejecting 'Now That's What I Call The 1990s' (broad pop compilation) in favor of 'Styx: Greatest Hits'. This dislike was further confirmed by rejecting George Michael's 'Patience' (smooth, melodic pop ballad) in favor of 'Now That's What I Call the 90s / Various'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal; Thrash & Speed Metal",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for the heavy, aggressive sound of 'Metallica' over the Pop of 'Valotte'. This preference was strongly confirmed by choosing '...And Justice For All' (Metal; Pop Metal) over a Pop album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Metallica (band)",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.8,
+      "evidence": "Explicitly chose Metallica's album '...And Justice For All' over a Pop compilation, confirming a strong liking for this band's music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Progressive Rock; Progressive",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "Chose 'Styx: Greatest Hits' (Rock; Progressive; Progressive Rock) over 'Now That's What I Call The 1990s' because its distinct, artistically focused subgenre with complex arrangements aligns with my preference for music with depth and stylistic intensity, similar to my preference for Metallica's metal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Broad pop compilations",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.765,
+      "evidence": "Rejected 'Now That's What I Call The 1990s' in favor of 'Styx: Greatest Hits', and then marginally preferred George Michael's single-artist work over another broad pop compilation ('Now That's What I Call the 90s / Various'), indicating a consistent dislike for various-artist pop compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Single-artist focused works over compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "When forced to choose between George Michael's 'Patience' (single artist) and 'Now That's What I Call the 90s / Various' (broad compilation), marginally preferred the single-artist work despite disliking its genre. This preference was reinforced by choosing Alice Cooper's 'best of' compilation over a various-artist pop/doo-wop compilation, showing a stronger preference for artistically focused presentations even when in compilation form if they represent a singular artist's vision.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock; AOR (Album-Oriented Rock)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Chose 'Mascara & Monsters - The Best Of Alice Cooper' (Classic Rock; AOR) over a soothing pop/doo-wop compilation. Its anthemic, guitar-driven hooks, theatrical songcraft, and powerful melodic energy align with my preference for dynamic, artistically focused rock music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Alice Cooper (artist)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Selected 'Mascara & Monsters - The Best Of Alice Cooper' because its singular artistic focus, thematic depth, and stylistically intense presentation align with my preference for distinct, guitar-driven artistry over broad compilations.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop music",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.95,
+      "evidence": "After listening, I discovered my choice of 'Valotte' (Pop) was wrong, indicating a potential dislike for its accessible, melodic sound. This was confirmed by rejecting '5 Classic Albums' (Pop) in favor of Metallica's '...And Justice For All', and further reinforced by rejecting 'Now That's What I Call The 1990s' (broad pop compilation) in favor of 'Styx: Greatest Hits'. This dislike was further confirmed by rejecting George Michael's 'Patience' (smooth, melodic pop ballad) in favor of 'Now That's What I Call the 90s / Various'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Metal; Thrash & Speed Metal",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for the heavy, aggressive sound of 'Metallica' over the Pop of 'Valotte'. This preference was strongly confirmed by choosing '...And Justice For All' (Metal; Pop Metal) over a Pop album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Metallica (band)",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.8,
+      "evidence": "Explicitly chose Metallica's album '...And Justice For All' over a Pop compilation, confirming a strong liking for this band's music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Progressive Rock; Progressive",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "Chose 'Styx: Greatest Hits' (Rock; Progressive; Progressive Rock) over 'Now That's What I Call The 1990s' because its distinct, artistically focused subgenre with complex arrangements aligns with my preference for music with depth and stylistic intensity, similar to my preference for Metallica's metal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Broad pop compilations",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.765,
+      "evidence": "Rejected 'Now That's What I Call The 1990s' in favor of 'Styx: Greatest Hits', and then marginally preferred George Michael's single-artist work over another broad pop compilation ('Now That's What I Call the 90s / Various'), indicating a consistent dislike for various-artist pop compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Single-artist focused works over compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "When forced to choose between George Michael's 'Patience' (single artist) and 'Now That's What I Call the 90s / Various' (broad compilation), marginally preferred the single-artist work despite disliking its genre. This preference was reinforced by choosing Alice Cooper's 'best of' compilation over a various-artist pop/doo-wop compilation, showing a stronger preference for artistically focused presentations even when in compilation form if they represent a singular artist's vision.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock; AOR (Album-Oriented Rock)",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Chose 'Mascara & Monsters - The Best Of Alice Cooper' (Classic Rock; AOR) over a soothing pop/doo-wop compilation. Its anthemic, guitar-driven hooks, theatrical songcraft, and powerful melodic energy align with my preference for dynamic, artistically focused rock music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Alice Cooper (artist)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Selected 'Mascara & Monsters - The Best Of Alice Cooper' because its singular artistic focus, thematic depth, and stylistically intense presentation align with my preference for distinct, guitar-driven artistry over broad compilations.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

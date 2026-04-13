@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Christmas music",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening to 'Christmas Songs By Sinatra', I discovered my choice was wrong, indicating I don't enjoy this type of holiday music as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock compilations",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.9,
+      "evidence": "Multiple correct choices reinforce this preference: choosing 'Greatest Hits, Vol. 2' over John Legend's 'Evolver', and now choosing 'Guitar Gods' compilation over 'Disintegration', both confirming my enjoyment of classic rock compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Greatest Hits compilations in Classic Rock/AOR",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "Selected 'Greatest Hits, Vol. 2' over a conceptually rich R&B/Soul studio album and confirmed the choice was correct, indicating a clear preference for accessible, hit-driven classic rock compilations over niche album experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Guitar-focused rock compilations",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.8,
+      "evidence": "After comparing 'Guitar Gods' compilation to 'Disintegration' and confirming my choice was correct, I demonstrated a preference for high-energy, virtuosic guitar-focused rock compilations over atmospheric, conceptually cohesive alternative/goth studio albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Greatest Hits compilation format",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "Chose 'Greatest Hits, Vol. 1' over an R&B/Funk album and confirmed the choice was correct, demonstrating that my preference extends beyond just classic rock to the 'Greatest Hits' compilation format itself\u2014valuing curated selections of iconic tracks, familiar satisfaction, and accessibility over niche or exploratory studio albums in other genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Niche or exploratory studio albums in non-rock genres",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Rejected John Legend's 'Evolver' (conceptually rich R&B/Soul studio album) in favor of 'Sleeping With The Past Remastered' (Classic Rock/AOR), consistent with previous rejections of conceptually rich R&B/Soul, R&B/Funk, and atmospheric alternative albums, strengthening the pattern of avoiding niche or exploratory studio albums in non-rock genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock/AOR studio albums",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Chose 'Sleeping With The Past Remastered' (Classic Rock/AOR) over John Legend's conceptually rich R&B/Soul studio album 'Evolver' and confirmed the choice was correct, indicating my preference extends beyond just compilations to include accessible classic rock studio albums over niche albums in other genres.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Christmas music",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening to 'Christmas Songs By Sinatra', I discovered my choice was wrong, indicating I don't enjoy this type of holiday music as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock compilations",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.9,
+      "evidence": "Multiple correct choices reinforce this preference: choosing 'Greatest Hits, Vol. 2' over John Legend's 'Evolver', and now choosing 'Guitar Gods' compilation over 'Disintegration', both confirming my enjoyment of classic rock compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Greatest Hits compilations in Classic Rock/AOR",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "Selected 'Greatest Hits, Vol. 2' over a conceptually rich R&B/Soul studio album and confirmed the choice was correct, indicating a clear preference for accessible, hit-driven classic rock compilations over niche album experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Guitar-focused rock compilations",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.8,
+      "evidence": "After comparing 'Guitar Gods' compilation to 'Disintegration' and confirming my choice was correct, I demonstrated a preference for high-energy, virtuosic guitar-focused rock compilations over atmospheric, conceptually cohesive alternative/goth studio albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Greatest Hits compilation format",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "Chose 'Greatest Hits, Vol. 1' over an R&B/Funk album and confirmed the choice was correct, demonstrating that my preference extends beyond just classic rock to the 'Greatest Hits' compilation format itself\u2014valuing curated selections of iconic tracks, familiar satisfaction, and accessibility over niche or exploratory studio albums in other genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Niche or exploratory studio albums in non-rock genres",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Rejected John Legend's 'Evolver' (conceptually rich R&B/Soul studio album) in favor of 'Sleeping With The Past Remastered' (Classic Rock/AOR), consistent with previous rejections of conceptually rich R&B/Soul, R&B/Funk, and atmospheric alternative albums, strengthening the pattern of avoiding niche or exploratory studio albums in non-rock genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock/AOR studio albums",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Chose 'Sleeping With The Past Remastered' (Classic Rock/AOR) over John Legend's conceptually rich R&B/Soul studio album 'Evolver' and confirmed the choice was correct, indicating my preference extends beyond just compilations to include accessible classic rock studio albums over niche albums in other genres.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.8,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Christmas music",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening to 'Christmas Songs By Sinatra', I discovered my choice was wrong, indicating I don't enjoy this type of holiday music as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock compilations",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.9,
+      "evidence": "Multiple correct choices reinforce this preference: choosing 'Greatest Hits, Vol. 2' over John Legend's 'Evolver', and now choosing 'Guitar Gods' compilation over 'Disintegration', both confirming my enjoyment of classic rock compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Greatest Hits compilations in Classic Rock/AOR",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.75,
+      "evidence": "Selected 'Greatest Hits, Vol. 2' over a conceptually rich R&B/Soul studio album and confirmed the choice was correct, indicating a clear preference for accessible, hit-driven classic rock compilations over niche album experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Guitar-focused rock compilations",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.8,
+      "evidence": "After comparing 'Guitar Gods' compilation to 'Disintegration' and confirming my choice was correct, I demonstrated a preference for high-energy, virtuosic guitar-focused rock compilations over atmospheric, conceptually cohesive alternative/goth studio albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Greatest Hits compilation format",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "Chose 'Greatest Hits, Vol. 1' over an R&B/Funk album and confirmed the choice was correct, demonstrating that my preference extends beyond just classic rock to the 'Greatest Hits' compilation format itself\u2014valuing curated selections of iconic tracks, familiar satisfaction, and accessibility over niche or exploratory studio albums in other genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Niche or exploratory studio albums in non-rock genres",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Rejected John Legend's 'Evolver' (conceptually rich R&B/Soul studio album) in favor of 'Sleeping With The Past Remastered' (Classic Rock/AOR), consistent with previous rejections of conceptually rich R&B/Soul, R&B/Funk, and atmospheric alternative albums, strengthening the pattern of avoiding niche or exploratory studio albums in non-rock genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock/AOR studio albums",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Chose 'Sleeping With The Past Remastered' (Classic Rock/AOR) over John Legend's conceptually rich R&B/Soul studio album 'Evolver' and confirmed the choice was correct, indicating my preference extends beyond just compilations to include accessible classic rock studio albums over niche albums in other genres.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 13,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

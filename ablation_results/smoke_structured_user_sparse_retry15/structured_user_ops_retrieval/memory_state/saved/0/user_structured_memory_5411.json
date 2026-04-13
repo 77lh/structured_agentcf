@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.9,
+      "evidence": "I enjoy listening to CDs very much, but my taste is more specific than previously assumed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "World Music / British Isles music",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "Chose 'Greatest Hits, Vol. 1' expecting broad appeal but found the actual listening experience unsatisfactory.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop music (especially non-mainstream/experimental)",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "Rejected 'Echoes from the Underground' based on its title initially, but later discovery suggests such niche or experimental pop might be more enjoyable. Confirmed by choosing 'Hypnotic Eye' over 'One of the Boys' due to its experimental/atmospheric title and enjoying the actual listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop albums with cohesive artistic vision rather than compilations",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.9,
+      "evidence": "Selected 'Dangerously Close' over 'The Best of Bread' because the latter's compilation format mirrored the disappointing 'Greatest Hits' experience, while the former suggested a more engaging full-album experience. Confirmed by choosing 'Hypnotic Eye' (implied cohesive album) over 'One of the Boys' (mainstream pop) and enjoying the result. Further confirmed by rejecting 'Rearviewmirror' (a Pearl Jam compilation) in favor of 'Return to Forever' due to compilation format being inherently less engaging as a complete listening journey.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Album titles suggesting conceptual/atmospheric content",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "Chose 'Hypnotic Eye' over 'One of the Boys' because its title implied a focused, immersive album experience, which aligned with preference for cohesive works. Actual listening confirmed this choice was correct. Further confirmed by choosing 'Return to Forever' over 'Rearviewmirror' because its title evokes journey, continuity, and thematic depth, promising a cohesive full-album experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Mainstream singer-songwriter pop with conventional themes",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.5,
+      "evidence": "Rejected 'One of the Boys' (Pop; Singer-Songwriters) due to its mainstream, conventional title suggesting chart-oriented pop, which risks mirroring the broad-but-unsatisfactory appeal of 'Greatest Hits, Vol. 1'. However, rejected 'Def Leppard' (categorized as Pop) in favor of 'Alice Cooper Classicks' based on genre assumptions, but the actual listening experience showed this rejection may have been premature.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Compilation albums (including artist-focused collections)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Rearviewmirror' (Pearl Jam compilation) despite artist's merit because compilation format mirrors disappointing 'Greatest Hits' experience, offering fragmented listening rather than cohesive album narrative. Confirmed by previous rejection of 'The Best of Bread' compilation. However, 'Alice Cooper Classicks' (a compilation) was chosen over 'Def Leppard' (a pop album) based on genre assumptions, but the actual listening experience showed the compilation was less satisfying than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Genre categorization as a reliable indicator of listening experience",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "Chose 'Alice Cooper Classicks' over 'Def Leppard' based on AOR categorization promising album-oriented experience versus Pop categorization suggesting mainstream singles, but actual listening showed the compilation format of 'Classicks' was less satisfying than expected, indicating genre labels alone are insufficient predictors of listening enjoyment.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.9,
+      "evidence": "I enjoy listening to CDs very much, but my taste is more specific than previously assumed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "World Music / British Isles music",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "Chose 'Greatest Hits, Vol. 1' expecting broad appeal but found the actual listening experience unsatisfactory.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop music (especially non-mainstream/experimental)",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "Rejected 'Echoes from the Underground' based on its title initially, but later discovery suggests such niche or experimental pop might be more enjoyable. Confirmed by choosing 'Hypnotic Eye' over 'One of the Boys' due to its experimental/atmospheric title and enjoying the actual listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop albums with cohesive artistic vision rather than compilations",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.9,
+      "evidence": "Selected 'Dangerously Close' over 'The Best of Bread' because the latter's compilation format mirrored the disappointing 'Greatest Hits' experience, while the former suggested a more engaging full-album experience. Confirmed by choosing 'Hypnotic Eye' (implied cohesive album) over 'One of the Boys' (mainstream pop) and enjoying the result. Further confirmed by rejecting 'Rearviewmirror' (a Pearl Jam compilation) in favor of 'Return to Forever' due to compilation format being inherently less engaging as a complete listening journey.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Album titles suggesting conceptual/atmospheric content",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "Chose 'Hypnotic Eye' over 'One of the Boys' because its title implied a focused, immersive album experience, which aligned with preference for cohesive works. Actual listening confirmed this choice was correct. Further confirmed by choosing 'Return to Forever' over 'Rearviewmirror' because its title evokes journey, continuity, and thematic depth, promising a cohesive full-album experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Mainstream singer-songwriter pop with conventional themes",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.5,
+      "evidence": "Rejected 'One of the Boys' (Pop; Singer-Songwriters) due to its mainstream, conventional title suggesting chart-oriented pop, which risks mirroring the broad-but-unsatisfactory appeal of 'Greatest Hits, Vol. 1'. However, rejected 'Def Leppard' (categorized as Pop) in favor of 'Alice Cooper Classicks' based on genre assumptions, but the actual listening experience showed this rejection may have been premature.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Compilation albums (including artist-focused collections)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Rearviewmirror' (Pearl Jam compilation) despite artist's merit because compilation format mirrors disappointing 'Greatest Hits' experience, offering fragmented listening rather than cohesive album narrative. Confirmed by previous rejection of 'The Best of Bread' compilation. However, 'Alice Cooper Classicks' (a compilation) was chosen over 'Def Leppard' (a pop album) based on genre assumptions, but the actual listening experience showed the compilation was less satisfying than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Genre categorization as a reliable indicator of listening experience",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "Chose 'Alice Cooper Classicks' over 'Def Leppard' based on AOR categorization promising album-oriented experience versus Pop categorization suggesting mainstream singles, but actual listening showed the compilation format of 'Classicks' was less satisfying than expected, indicating genre labels alone are insufficient predictors of listening enjoyment.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 4,
+      "confidence": 0.9,
+      "evidence": "I enjoy listening to CDs very much, but my taste is more specific than previously assumed.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "World Music / British Isles music",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "Chose 'Greatest Hits, Vol. 1' expecting broad appeal but found the actual listening experience unsatisfactory.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop music (especially non-mainstream/experimental)",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "Rejected 'Echoes from the Underground' based on its title initially, but later discovery suggests such niche or experimental pop might be more enjoyable. Confirmed by choosing 'Hypnotic Eye' over 'One of the Boys' due to its experimental/atmospheric title and enjoying the actual listening experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop albums with cohesive artistic vision rather than compilations",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.9,
+      "evidence": "Selected 'Dangerously Close' over 'The Best of Bread' because the latter's compilation format mirrored the disappointing 'Greatest Hits' experience, while the former suggested a more engaging full-album experience. Confirmed by choosing 'Hypnotic Eye' (implied cohesive album) over 'One of the Boys' (mainstream pop) and enjoying the result. Further confirmed by rejecting 'Rearviewmirror' (a Pearl Jam compilation) in favor of 'Return to Forever' due to compilation format being inherently less engaging as a complete listening journey.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Album titles suggesting conceptual/atmospheric content",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "Chose 'Hypnotic Eye' over 'One of the Boys' because its title implied a focused, immersive album experience, which aligned with preference for cohesive works. Actual listening confirmed this choice was correct. Further confirmed by choosing 'Return to Forever' over 'Rearviewmirror' because its title evokes journey, continuity, and thematic depth, promising a cohesive full-album experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Mainstream singer-songwriter pop with conventional themes",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.5,
+      "evidence": "Rejected 'One of the Boys' (Pop; Singer-Songwriters) due to its mainstream, conventional title suggesting chart-oriented pop, which risks mirroring the broad-but-unsatisfactory appeal of 'Greatest Hits, Vol. 1'. However, rejected 'Def Leppard' (categorized as Pop) in favor of 'Alice Cooper Classicks' based on genre assumptions, but the actual listening experience showed this rejection may have been premature.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Compilation albums (including artist-focused collections)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "Rejected 'Rearviewmirror' (Pearl Jam compilation) despite artist's merit because compilation format mirrors disappointing 'Greatest Hits' experience, offering fragmented listening rather than cohesive album narrative. Confirmed by previous rejection of 'The Best of Bread' compilation. However, 'Alice Cooper Classicks' (a compilation) was chosen over 'Def Leppard' (a pop album) based on genre assumptions, but the actual listening experience showed the compilation was less satisfying than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Genre categorization as a reliable indicator of listening experience",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.7,
+      "evidence": "Chose 'Alice Cooper Classicks' over 'Def Leppard' based on AOR categorization promising album-oriented experience versus Pop categorization suggesting mainstream singles, but actual listening showed the compilation format of 'Classicks' was less satisfying than expected, indicating genre labels alone are insufficient predictors of listening enjoyment.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

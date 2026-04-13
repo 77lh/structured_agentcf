@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Vocal Pop",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'All-Time Greatest Hits', I found it less enjoyable than expected, indicating a potential dislike for this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Blues; Contemporary Blues",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.78,
+      "evidence": "After listening to 'Don't Be Afraid of the Dark', I found it more enjoyable than expected, indicating a potential preference for this genre. This was confirmed when I chose and enjoyed a similar riff-driven, energetic blues-rock album over a Classic Rock/AOR option. Further confirmed by choosing 'Playlist: The Very Best Of The Jeff Healey Band' (blues-rock) over atmospheric concept album 'Disintegration'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Blues-Rock; Raw, straightforward sound with infectious hooks",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.72,
+      "evidence": "Chose and enjoyed a riff-driven, energetic blues-rock album described as having 'raw, straightforward sound' and 'infectious hooks' over 'Talk Is Cheap' (Classic Rock/AOR), confirming preference for this specific style. Reinforced by choosing Jeff Healey Band compilation (blues-rock with searing guitar work and accessible hooks) over atmospheric, introspective concept album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Overly complex or tedious prog-rock",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "Rejected candidate CD description mentioned it was 'ideal for listeners who find overly complex prog-rock tedious,' which aligned with my choice reasoning, suggesting an aversion to that style. Confirmed by rejecting 'Disintegration' (atmospheric concept album with melancholic themes and niche depth) as it aligns with complex, non-immediate artistry I dislike.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Adult Alternative (when rock-oriented with guitar-driven hooks)",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "Chose and enjoyed 'Grace Potter & The Nocturnals' (Pop/Adult Alternative) over a Classic Rock/AOR soundtrack. Their likely musical attributes\u2014catchy, guitar-based songs with modern rock energy\u2014correlate with my preference for riff-driven, energetic music with straightforward appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Alternative/American Punk; Satirical, inventive, energetically non-conformist art-rock",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Q: Are We Not Men? We Are Devo', I discovered unexpected enjoyment of its satirical, inventive, and energetically non-conformist approach, despite my previous reasoning suggesting it wouldn't align with my taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Blues-Rock; Guitar-centric compilations with immediate appeal",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.68,
+      "evidence": "Chose 'Playlist: The Very Best Of The Jeff Healey Band' (categorized as Pop but fundamentally blues-rock) over atmospheric concept album 'Disintegration'. Jeff Healey's style features searing guitar work, energetic performances, and accessible, hook-driven songs that match my preference for riff-driven, guitar-centric music with straightforward appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Atmospheric, introspective concept albums with melancholic themes",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Disintegration' (landmark concept album of atmospheric soundscapes and melancholic themes) in favor of blues-rock compilation. Its emphasis on cohesive artistic vision, niche depth, and introspective themes over guitar-centric virtuosity or broad-based hits conflicts with my preference for direct, energetic, hook-oriented rock music.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Vocal Pop",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'All-Time Greatest Hits', I found it less enjoyable than expected, indicating a potential dislike for this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Blues; Contemporary Blues",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.78,
+      "evidence": "After listening to 'Don't Be Afraid of the Dark', I found it more enjoyable than expected, indicating a potential preference for this genre. This was confirmed when I chose and enjoyed a similar riff-driven, energetic blues-rock album over a Classic Rock/AOR option. Further confirmed by choosing 'Playlist: The Very Best Of The Jeff Healey Band' (blues-rock) over atmospheric concept album 'Disintegration'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Blues-Rock; Raw, straightforward sound with infectious hooks",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.72,
+      "evidence": "Chose and enjoyed a riff-driven, energetic blues-rock album described as having 'raw, straightforward sound' and 'infectious hooks' over 'Talk Is Cheap' (Classic Rock/AOR), confirming preference for this specific style. Reinforced by choosing Jeff Healey Band compilation (blues-rock with searing guitar work and accessible hooks) over atmospheric, introspective concept album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Overly complex or tedious prog-rock",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "Rejected candidate CD description mentioned it was 'ideal for listeners who find overly complex prog-rock tedious,' which aligned with my choice reasoning, suggesting an aversion to that style. Confirmed by rejecting 'Disintegration' (atmospheric concept album with melancholic themes and niche depth) as it aligns with complex, non-immediate artistry I dislike.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Adult Alternative (when rock-oriented with guitar-driven hooks)",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "Chose and enjoyed 'Grace Potter & The Nocturnals' (Pop/Adult Alternative) over a Classic Rock/AOR soundtrack. Their likely musical attributes\u2014catchy, guitar-based songs with modern rock energy\u2014correlate with my preference for riff-driven, energetic music with straightforward appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Alternative/American Punk; Satirical, inventive, energetically non-conformist art-rock",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Q: Are We Not Men? We Are Devo', I discovered unexpected enjoyment of its satirical, inventive, and energetically non-conformist approach, despite my previous reasoning suggesting it wouldn't align with my taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Blues-Rock; Guitar-centric compilations with immediate appeal",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.68,
+      "evidence": "Chose 'Playlist: The Very Best Of The Jeff Healey Band' (categorized as Pop but fundamentally blues-rock) over atmospheric concept album 'Disintegration'. Jeff Healey's style features searing guitar work, energetic performances, and accessible, hook-driven songs that match my preference for riff-driven, guitar-centric music with straightforward appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Atmospheric, introspective concept albums with melancholic themes",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Disintegration' (landmark concept album of atmospheric soundscapes and melancholic themes) in favor of blues-rock compilation. Its emphasis on cohesive artistic vision, niche depth, and introspective themes over guitar-centric virtuosity or broad-based hits conflicts with my preference for direct, energetic, hook-oriented rock music.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Vocal Pop",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'All-Time Greatest Hits', I found it less enjoyable than expected, indicating a potential dislike for this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Blues; Contemporary Blues",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.78,
+      "evidence": "After listening to 'Don't Be Afraid of the Dark', I found it more enjoyable than expected, indicating a potential preference for this genre. This was confirmed when I chose and enjoyed a similar riff-driven, energetic blues-rock album over a Classic Rock/AOR option. Further confirmed by choosing 'Playlist: The Very Best Of The Jeff Healey Band' (blues-rock) over atmospheric concept album 'Disintegration'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Blues-Rock; Raw, straightforward sound with infectious hooks",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.72,
+      "evidence": "Chose and enjoyed a riff-driven, energetic blues-rock album described as having 'raw, straightforward sound' and 'infectious hooks' over 'Talk Is Cheap' (Classic Rock/AOR), confirming preference for this specific style. Reinforced by choosing Jeff Healey Band compilation (blues-rock with searing guitar work and accessible hooks) over atmospheric, introspective concept album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Overly complex or tedious prog-rock",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "Rejected candidate CD description mentioned it was 'ideal for listeners who find overly complex prog-rock tedious,' which aligned with my choice reasoning, suggesting an aversion to that style. Confirmed by rejecting 'Disintegration' (atmospheric concept album with melancholic themes and niche depth) as it aligns with complex, non-immediate artistry I dislike.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Adult Alternative (when rock-oriented with guitar-driven hooks)",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "Chose and enjoyed 'Grace Potter & The Nocturnals' (Pop/Adult Alternative) over a Classic Rock/AOR soundtrack. Their likely musical attributes\u2014catchy, guitar-based songs with modern rock energy\u2014correlate with my preference for riff-driven, energetic music with straightforward appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Alternative/American Punk; Satirical, inventive, energetically non-conformist art-rock",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Q: Are We Not Men? We Are Devo', I discovered unexpected enjoyment of its satirical, inventive, and energetically non-conformist approach, despite my previous reasoning suggesting it wouldn't align with my taste.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Blues-Rock; Guitar-centric compilations with immediate appeal",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.68,
+      "evidence": "Chose 'Playlist: The Very Best Of The Jeff Healey Band' (categorized as Pop but fundamentally blues-rock) over atmospheric concept album 'Disintegration'. Jeff Healey's style features searing guitar work, energetic performances, and accessible, hook-driven songs that match my preference for riff-driven, guitar-centric music with straightforward appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Atmospheric, introspective concept albums with melancholic themes",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Disintegration' (landmark concept album of atmospheric soundscapes and melancholic themes) in favor of blues-rock compilation. Its emphasis on cohesive artistic vision, niche depth, and introspective themes over guitar-centric virtuosity or broad-based hits conflicts with my preference for direct, energetic, hook-oriented rock music.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

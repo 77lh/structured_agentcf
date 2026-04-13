@@ -1,0 +1,119 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My recent enjoyment of the smooth jazz album \"Thunder\" has solidified my appreciation for instrumental music with strong rhythmic grooves, sophisticated brass textures, and a soulful, dynamic performance style that connects to R&B and funk",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent enjoyment of the smooth jazz album \"Thunder\" has solidified my appreciation for instrumental music with strong rhythmic grooves, sophisticated brass textures, and a soulful, dynamic performance style that connects to R&B and funk.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "This complements my core for rhythmically intense, synth-driven dance music with post-disco and soul roots, as well as classic funk, Memphis Soul, R&B, and gospel\u2014all characterized by powerhouse horn sections and energetic, soulful delivery",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my core love for rhythmically intense, synth-driven dance music with post-disco and soul roots, as well as classic funk, Memphis Soul, R&B, and gospel\u2014all characterized by powerhouse horn sections and energetic, soulful delivery.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "consistently seek out music with this rich instrumental and rhythmic lineage",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I consistently seek out music with this rich instrumental and rhythmic lineage.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "maintain a specific for guitar-centric rock genres like the anthemic, guitar-driven style of U2's compilation, which lack engaging brass and complex rhythmic textures, as well as the polished, vocal-centric Nashville Sound and mainstream classic country",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I maintain a specific dislike for guitar-centric rock genres like the anthemic, guitar-driven style of U2's compilation, which lack engaging brass and complex rhythmic textures, as well as the polished, vocal-centric Nashville Sound and mainstream classic country.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My recent enjoyment of the smooth jazz album \"Thunder\" has solidified my appreciation for instrumental music with strong rhythmic grooves, sophisticated brass textures, and a soulful, dynamic performance style that connects to R&B and funk",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent enjoyment of the smooth jazz album \"Thunder\" has solidified my appreciation for instrumental music with strong rhythmic grooves, sophisticated brass textures, and a soulful, dynamic performance style that connects to R&B and funk.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "This complements my core for rhythmically intense, synth-driven dance music with post-disco and soul roots, as well as classic funk, Memphis Soul, R&B, and gospel\u2014all characterized by powerhouse horn sections and energetic, soulful delivery",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my core love for rhythmically intense, synth-driven dance music with post-disco and soul roots, as well as classic funk, Memphis Soul, R&B, and gospel\u2014all characterized by powerhouse horn sections and energetic, soulful delivery.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "consistently seek out music with this rich instrumental and rhythmic lineage",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I consistently seek out music with this rich instrumental and rhythmic lineage.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "maintain a specific for guitar-centric rock genres like the anthemic, guitar-driven style of U2's compilation, which lack engaging brass and complex rhythmic textures, as well as the polished, vocal-centric Nashville Sound and mainstream classic country",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I maintain a specific dislike for guitar-centric rock genres like the anthemic, guitar-driven style of U2's compilation, which lack engaging brass and complex rhythmic textures, as well as the polished, vocal-centric Nashville Sound and mainstream classic country.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My recent enjoyment of the smooth jazz album \"Thunder\" has solidified my appreciation for instrumental music with strong rhythmic grooves, sophisticated brass textures, and a soulful, dynamic performance style that connects to R&B and funk",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent enjoyment of the smooth jazz album \"Thunder\" has solidified my appreciation for instrumental music with strong rhythmic grooves, sophisticated brass textures, and a soulful, dynamic performance style that connects to R&B and funk.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "This complements my core for rhythmically intense, synth-driven dance music with post-disco and soul roots, as well as classic funk, Memphis Soul, R&B, and gospel\u2014all characterized by powerhouse horn sections and energetic, soulful delivery",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my core love for rhythmically intense, synth-driven dance music with post-disco and soul roots, as well as classic funk, Memphis Soul, R&B, and gospel\u2014all characterized by powerhouse horn sections and energetic, soulful delivery.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "consistently seek out music with this rich instrumental and rhythmic lineage",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I consistently seek out music with this rich instrumental and rhythmic lineage.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "maintain a specific for guitar-centric rock genres like the anthemic, guitar-driven style of U2's compilation, which lack engaging brass and complex rhythmic textures, as well as the polished, vocal-centric Nashville Sound and mainstream classic country",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I maintain a specific dislike for guitar-centric rock genres like the anthemic, guitar-driven style of U2's compilation, which lack engaging brass and complex rhythmic textures, as well as the polished, vocal-centric Nashville Sound and mainstream classic country.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 19,
+  "last_raw_text": "My recent enjoyment of the smooth jazz album \"Thunder\" has solidified my appreciation for instrumental music with strong rhythmic grooves, sophisticated brass textures, and a soulful, dynamic performance style that connects to R&B and funk. This complements my core love for rhythmically intense, synth-driven dance music with post-disco and soul roots, as well as classic funk, Memphis Soul, R&B, and gospel\u2014all characterized by powerhouse horn sections and energetic, soulful delivery. I consistently seek out music with this rich instrumental and rhythmic lineage. I maintain a specific dislike for guitar-centric rock genres like the anthemic, guitar-driven style of U2's compilation, which lack engaging brass and complex rhythmic textures, as well as the polished, vocal-centric Nashville Sound and mainstream classic country."
+}

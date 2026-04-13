@@ -1,0 +1,362 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "classic rock music",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.765,
+      "evidence": "Selected 'Journey - Departure' over world music compilation, citing classic rock's musical complexity, iconic status, and enduring appeal as aligning with CD enthusiast tastes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "studio albums over greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 20,
+      "confidence": 0.6400000000000001,
+      "evidence": "Chose a studio album ('Journey - Departure') for its cohesive listening experience and representation of a specific era, over 'The Platinum Collection' greatest hits compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Journey (band)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.95,
+      "evidence": "Selected 'Journey - Departure', noted Journey as a well-known band with strong fan base and hits. Confirmed preference by choosing Journey's 'Escape' and 'Frontiers' over other albums, citing Journey's work, landmark studio album status, and iconic hits as key factors.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Journey's album 'Escape'",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "Chose 'Escape' over 'Together Through Life' because it is Journey's iconic 1981 studio album containing hits like 'Don't Stop Believin'', offers cohesive track sequence, represents Journey's peak era, and embodies musical complexity and enduring appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "studio albums with era-defining impact and proven hit power",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.85,
+      "evidence": "Rejected 'Together Through Life' due to lack of era-defining impact and proven hit power, and similarly rejected Pop/Oldies compilation in favor of 'Street Talk' which has era-defining AOR sound and hit 'Oh Sherrie', reinforcing preference for albums with proven hit power.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Journey's album 'Frontiers'",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "Selected 'Frontiers' over 'Wasting Light' because it is Journey's 1983 Classic Rock/AOR album, direct follow-up to 'Escape', includes iconic hits like 'Separate Ways (Worlds Apart)', represents the same peak era, and aligns with my preference for era-defining, hit-driven AOR albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "early-1980s AOR era representation",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.95,
+      "evidence": "Rejected 'Wasting Light' (2011) in favor of 'Frontiers' (1983) because the latter represents the specific early-1980s AOR peak era I favor, reinforced by selecting 'Street Talk' (1984) over softer Pop/Oldies compilation, and confirmed by choosing 'Vault: Def Leppard Greatest Hits' (featuring early-80s AOR/hard rock) over Otis Redding's 1960s soul compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Steve Perry's solo work (especially 'Street Talk')",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Selected 'Street Talk' over a Pop/Oldies compilation because it's Steve Perry's 1984 solo debut, includes hit 'Oh Sherrie', embodies early-1980s AOR sound, and is directly connected to Journey whose albums I champion.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "early-1980s AOR albums with radio-friendly hits and polished production",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.8,
+      "evidence": "Chose 'Street Talk' (1984) over softer Pop/Oldies compilation, reinforcing my preference for era-defining, hit-driven AOR with big vocals and polished production from that period.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "harder-edged, anthemic AOR style over softer Pop/Oldies/Traditional Pop",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "Rejected Pop/Oldies/Traditional Pop compilation described as 'resonant choice for those who dislike harder classic rock sounds,' confirming my rejection of softer alternatives in favor of driving AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m12",
+      "entity_or_aspect": "Def Leppard (band)",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.75,
+      "evidence": "Selected 'Vault: Def Leppard Greatest Hits' over Otis Redding compilation because Def Leppard represents the early-1980s AOR/hard rock era I favor, with guitar-centric sound, driving rock anthems, and proven hit power like 'Photograph' and 'Pour Some Sugar on Me'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m13",
+      "entity_or_aspect": "guitar-centric AOR compilations with driving rock anthems",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.8,
+      "evidence": "Chose 'Vault: Def Leppard Greatest Hits' because it offers 'strong artistic continuity and stylistic cohesion' and an 'immersive, uninterrupted album experience built around driving rock anthems,' aligning with my preference for cohesive AOR works over eclectic genre explorations.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "classic rock music",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.765,
+      "evidence": "Selected 'Journey - Departure' over world music compilation, citing classic rock's musical complexity, iconic status, and enduring appeal as aligning with CD enthusiast tastes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "studio albums over greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 20,
+      "confidence": 0.6400000000000001,
+      "evidence": "Chose a studio album ('Journey - Departure') for its cohesive listening experience and representation of a specific era, over 'The Platinum Collection' greatest hits compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Journey (band)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.95,
+      "evidence": "Selected 'Journey - Departure', noted Journey as a well-known band with strong fan base and hits. Confirmed preference by choosing Journey's 'Escape' and 'Frontiers' over other albums, citing Journey's work, landmark studio album status, and iconic hits as key factors.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Journey's album 'Escape'",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "Chose 'Escape' over 'Together Through Life' because it is Journey's iconic 1981 studio album containing hits like 'Don't Stop Believin'', offers cohesive track sequence, represents Journey's peak era, and embodies musical complexity and enduring appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "studio albums with era-defining impact and proven hit power",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.85,
+      "evidence": "Rejected 'Together Through Life' due to lack of era-defining impact and proven hit power, and similarly rejected Pop/Oldies compilation in favor of 'Street Talk' which has era-defining AOR sound and hit 'Oh Sherrie', reinforcing preference for albums with proven hit power.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Journey's album 'Frontiers'",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "Selected 'Frontiers' over 'Wasting Light' because it is Journey's 1983 Classic Rock/AOR album, direct follow-up to 'Escape', includes iconic hits like 'Separate Ways (Worlds Apart)', represents the same peak era, and aligns with my preference for era-defining, hit-driven AOR albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "early-1980s AOR era representation",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.95,
+      "evidence": "Rejected 'Wasting Light' (2011) in favor of 'Frontiers' (1983) because the latter represents the specific early-1980s AOR peak era I favor, reinforced by selecting 'Street Talk' (1984) over softer Pop/Oldies compilation, and confirmed by choosing 'Vault: Def Leppard Greatest Hits' (featuring early-80s AOR/hard rock) over Otis Redding's 1960s soul compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Steve Perry's solo work (especially 'Street Talk')",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Selected 'Street Talk' over a Pop/Oldies compilation because it's Steve Perry's 1984 solo debut, includes hit 'Oh Sherrie', embodies early-1980s AOR sound, and is directly connected to Journey whose albums I champion.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "early-1980s AOR albums with radio-friendly hits and polished production",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.8,
+      "evidence": "Chose 'Street Talk' (1984) over softer Pop/Oldies compilation, reinforcing my preference for era-defining, hit-driven AOR with big vocals and polished production from that period.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "harder-edged, anthemic AOR style over softer Pop/Oldies/Traditional Pop",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "Rejected Pop/Oldies/Traditional Pop compilation described as 'resonant choice for those who dislike harder classic rock sounds,' confirming my rejection of softer alternatives in favor of driving AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m12",
+      "entity_or_aspect": "Def Leppard (band)",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.75,
+      "evidence": "Selected 'Vault: Def Leppard Greatest Hits' over Otis Redding compilation because Def Leppard represents the early-1980s AOR/hard rock era I favor, with guitar-centric sound, driving rock anthems, and proven hit power like 'Photograph' and 'Pour Some Sugar on Me'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m13",
+      "entity_or_aspect": "guitar-centric AOR compilations with driving rock anthems",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.8,
+      "evidence": "Chose 'Vault: Def Leppard Greatest Hits' because it offers 'strong artistic continuity and stylistic cohesion' and an 'immersive, uninterrupted album experience built around driving rock anthems,' aligning with my preference for cohesive AOR works over eclectic genre explorations.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "classic rock music",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.765,
+      "evidence": "Selected 'Journey - Departure' over world music compilation, citing classic rock's musical complexity, iconic status, and enduring appeal as aligning with CD enthusiast tastes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "studio albums over greatest hits compilations",
+      "attitude": "prefer",
+      "timestamp": 20,
+      "confidence": 0.6400000000000001,
+      "evidence": "Chose a studio album ('Journey - Departure') for its cohesive listening experience and representation of a specific era, over 'The Platinum Collection' greatest hits compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Journey (band)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.95,
+      "evidence": "Selected 'Journey - Departure', noted Journey as a well-known band with strong fan base and hits. Confirmed preference by choosing Journey's 'Escape' and 'Frontiers' over other albums, citing Journey's work, landmark studio album status, and iconic hits as key factors.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Journey's album 'Escape'",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "Chose 'Escape' over 'Together Through Life' because it is Journey's iconic 1981 studio album containing hits like 'Don't Stop Believin'', offers cohesive track sequence, represents Journey's peak era, and embodies musical complexity and enduring appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "studio albums with era-defining impact and proven hit power",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.85,
+      "evidence": "Rejected 'Together Through Life' due to lack of era-defining impact and proven hit power, and similarly rejected Pop/Oldies compilation in favor of 'Street Talk' which has era-defining AOR sound and hit 'Oh Sherrie', reinforcing preference for albums with proven hit power.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Journey's album 'Frontiers'",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "Selected 'Frontiers' over 'Wasting Light' because it is Journey's 1983 Classic Rock/AOR album, direct follow-up to 'Escape', includes iconic hits like 'Separate Ways (Worlds Apart)', represents the same peak era, and aligns with my preference for era-defining, hit-driven AOR albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "early-1980s AOR era representation",
+      "attitude": "prefer",
+      "timestamp": 19,
+      "confidence": 0.95,
+      "evidence": "Rejected 'Wasting Light' (2011) in favor of 'Frontiers' (1983) because the latter represents the specific early-1980s AOR peak era I favor, reinforced by selecting 'Street Talk' (1984) over softer Pop/Oldies compilation, and confirmed by choosing 'Vault: Def Leppard Greatest Hits' (featuring early-80s AOR/hard rock) over Otis Redding's 1960s soul compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Steve Perry's solo work (especially 'Street Talk')",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "Selected 'Street Talk' over a Pop/Oldies compilation because it's Steve Perry's 1984 solo debut, includes hit 'Oh Sherrie', embodies early-1980s AOR sound, and is directly connected to Journey whose albums I champion.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "early-1980s AOR albums with radio-friendly hits and polished production",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.8,
+      "evidence": "Chose 'Street Talk' (1984) over softer Pop/Oldies compilation, reinforcing my preference for era-defining, hit-driven AOR with big vocals and polished production from that period.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "harder-edged, anthemic AOR style over softer Pop/Oldies/Traditional Pop",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "Rejected Pop/Oldies/Traditional Pop compilation described as 'resonant choice for those who dislike harder classic rock sounds,' confirming my rejection of softer alternatives in favor of driving AOR.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m12",
+      "entity_or_aspect": "Def Leppard (band)",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.75,
+      "evidence": "Selected 'Vault: Def Leppard Greatest Hits' over Otis Redding compilation because Def Leppard represents the early-1980s AOR/hard rock era I favor, with guitar-centric sound, driving rock anthems, and proven hit power like 'Photograph' and 'Pour Some Sugar on Me'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m13",
+      "entity_or_aspect": "guitar-centric AOR compilations with driving rock anthems",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.8,
+      "evidence": "Chose 'Vault: Def Leppard Greatest Hits' because it offers 'strong artistic continuity and stylistic cohesion' and an 'immersive, uninterrupted album experience built around driving rock anthems,' aligning with my preference for cohesive AOR works over eclectic genre explorations.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 20,
+  "memory_id_counter": 13,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

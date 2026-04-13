@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.39199999999999996,
+      "evidence": "After listening to 'Vault: Def Leppard Greatest Hits', I found it did not match my taste despite its reputation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.36000000000000004,
+      "evidence": "My correct choice of 'Unbreakable' (Pop) over 'Playlist: The Very Best of Rick Springfield Eco-Friendly' (Pop; Oldies; Bubblegum) further confirms that my Pop preference is highly specific and unpredictable from genre labels alone, but tends to align better with straightforward Pop categorizations rather than hybrid subgenres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Adult Contemporary Pop",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.65,
+      "evidence": "After choosing 'The Traveling Wilburys Collection' (Pop; Adult Contemporary) over 'Love + War' (Pop) based on genre alignment, I discovered my choice was wrong upon actual listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock compilations marketed as Pop",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After choosing 'NOW Classic Rock' (categorized as Pop) over 'Dodge and Burn' (Alternative Rock) based on Pop categorization and expecting pop-friendly classic rock, I discovered my choice was wrong upon actual listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "straightforward Pop categorization",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.5249999999999999,
+      "evidence": "After comparing 'Playlist: The Very Best of Rick Springfield Eco-Friendly' (Pop; Oldies; Bubblegum) with 'Unbreakable' (Pop) and choosing the latter based on its simple Pop categorization, I confirmed my choice was correct upon listening. This reinforces that my Pop preference aligns better with straightforward Pop labels rather than hybrid subgenres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop with Oldies/Bubblegum subgenres",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "I rejected 'Playlist: The Very Best of Rick Springfield Eco-Friendly' (Pop; Oldies; Bubblegum) due to its multi-label classification, which resembled my previous errors with hybrid Pop categories. Upon listening, I confirmed this CD did not match my taste, similar to my experiences with 'NOW Classic Rock' and 'The Traveling Wilburys Collection'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "extended 12-inch single mixes with rhythmic grooves and danceable beats",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.55,
+      "evidence": "After choosing '12\"ers' (described as pop framework with energetic remixes) over '25' (Rock) based on my preference for straightforward Pop, I discovered my choice was wrong upon actual listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Rock (single genre categorization)",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.5,
+      "evidence": "After rejecting '25' (Rock) based on my previous Rock-related rejections, I discovered upon listening that my choice of '12\"ers' was wrong, suggesting my preference may include some Rock despite previous assumptions.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.39199999999999996,
+      "evidence": "After listening to 'Vault: Def Leppard Greatest Hits', I found it did not match my taste despite its reputation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.36000000000000004,
+      "evidence": "My correct choice of 'Unbreakable' (Pop) over 'Playlist: The Very Best of Rick Springfield Eco-Friendly' (Pop; Oldies; Bubblegum) further confirms that my Pop preference is highly specific and unpredictable from genre labels alone, but tends to align better with straightforward Pop categorizations rather than hybrid subgenres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Adult Contemporary Pop",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.65,
+      "evidence": "After choosing 'The Traveling Wilburys Collection' (Pop; Adult Contemporary) over 'Love + War' (Pop) based on genre alignment, I discovered my choice was wrong upon actual listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock compilations marketed as Pop",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After choosing 'NOW Classic Rock' (categorized as Pop) over 'Dodge and Burn' (Alternative Rock) based on Pop categorization and expecting pop-friendly classic rock, I discovered my choice was wrong upon actual listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "straightforward Pop categorization",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.5249999999999999,
+      "evidence": "After comparing 'Playlist: The Very Best of Rick Springfield Eco-Friendly' (Pop; Oldies; Bubblegum) with 'Unbreakable' (Pop) and choosing the latter based on its simple Pop categorization, I confirmed my choice was correct upon listening. This reinforces that my Pop preference aligns better with straightforward Pop labels rather than hybrid subgenres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop with Oldies/Bubblegum subgenres",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "I rejected 'Playlist: The Very Best of Rick Springfield Eco-Friendly' (Pop; Oldies; Bubblegum) due to its multi-label classification, which resembled my previous errors with hybrid Pop categories. Upon listening, I confirmed this CD did not match my taste, similar to my experiences with 'NOW Classic Rock' and 'The Traveling Wilburys Collection'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "extended 12-inch single mixes with rhythmic grooves and danceable beats",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.55,
+      "evidence": "After choosing '12\"ers' (described as pop framework with energetic remixes) over '25' (Rock) based on my preference for straightforward Pop, I discovered my choice was wrong upon actual listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Rock (single genre categorization)",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.5,
+      "evidence": "After rejecting '25' (Rock) based on my previous Rock-related rejections, I discovered upon listening that my choice of '12\"ers' was wrong, suggesting my preference may include some Rock despite previous assumptions.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.39199999999999996,
+      "evidence": "After listening to 'Vault: Def Leppard Greatest Hits', I found it did not match my taste despite its reputation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.36000000000000004,
+      "evidence": "My correct choice of 'Unbreakable' (Pop) over 'Playlist: The Very Best of Rick Springfield Eco-Friendly' (Pop; Oldies; Bubblegum) further confirms that my Pop preference is highly specific and unpredictable from genre labels alone, but tends to align better with straightforward Pop categorizations rather than hybrid subgenres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Adult Contemporary Pop",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.65,
+      "evidence": "After choosing 'The Traveling Wilburys Collection' (Pop; Adult Contemporary) over 'Love + War' (Pop) based on genre alignment, I discovered my choice was wrong upon actual listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock compilations marketed as Pop",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "After choosing 'NOW Classic Rock' (categorized as Pop) over 'Dodge and Burn' (Alternative Rock) based on Pop categorization and expecting pop-friendly classic rock, I discovered my choice was wrong upon actual listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "straightforward Pop categorization",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.5249999999999999,
+      "evidence": "After comparing 'Playlist: The Very Best of Rick Springfield Eco-Friendly' (Pop; Oldies; Bubblegum) with 'Unbreakable' (Pop) and choosing the latter based on its simple Pop categorization, I confirmed my choice was correct upon listening. This reinforces that my Pop preference aligns better with straightforward Pop labels rather than hybrid subgenres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop with Oldies/Bubblegum subgenres",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "I rejected 'Playlist: The Very Best of Rick Springfield Eco-Friendly' (Pop; Oldies; Bubblegum) due to its multi-label classification, which resembled my previous errors with hybrid Pop categories. Upon listening, I confirmed this CD did not match my taste, similar to my experiences with 'NOW Classic Rock' and 'The Traveling Wilburys Collection'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "extended 12-inch single mixes with rhythmic grooves and danceable beats",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.55,
+      "evidence": "After choosing '12\"ers' (described as pop framework with energetic remixes) over '25' (Rock) based on my preference for straightforward Pop, I discovered my choice was wrong upon actual listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Rock (single genre categorization)",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.5,
+      "evidence": "After rejecting '25' (Rock) based on my previous Rock-related rejections, I discovered upon listening that my choice of '12\"ers' was wrong, suggesting my preference may include some Rock despite previous assumptions.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 16,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

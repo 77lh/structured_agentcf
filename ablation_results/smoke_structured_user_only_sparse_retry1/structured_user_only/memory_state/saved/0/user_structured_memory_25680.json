@@ -1,0 +1,146 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My newfound appreciation is firmly rooted in quintessential Classic Rock and Album-Oriented Rock (AOR) greatest hits collections, which value for their timeless, hit-packed tracklists, broad mainstream appeal, and the blend of studio-quality production with strong melodic vocals characteristic of the soft rock sphere",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My newfound appreciation is firmly rooted in quintessential Classic Rock and Album-Oriented Rock (AOR) greatest hits collections, which I value for their timeless, hit-packed tracklists, broad mainstream appeal, and the blend of studio-quality production with strong melodic vocals characteristic of the soft rock sphere.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "My long-standing preference remains for timeless greatest hits from classic rock and Oldies/Doo Wop vocal groups, favoring high-energy tracks",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My long-standing preference remains for timeless greatest hits from classic rock and Oldies/Doo Wop vocal groups, favoring high-energy tracks.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "also deeply raw, guitar-driven blues compilations that emphasize passionate instrumental solos",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also deeply enjoy raw, guitar-driven blues compilations that emphasize passionate instrumental solos.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "tend to modern pop and adult contemporary genres that prioritize vocal-centric production and modern rhythmic sensibility over instrumental power and the timeless rock aesthetic",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I tend to dislike modern pop and adult contemporary genres that prioritize vocal-centric production and modern rhythmic sensibility over instrumental power and the timeless rock aesthetic.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "have no interest in non-musical genres such as stand-up comedy",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I have no interest in non-musical genres such as stand-up comedy.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My newfound appreciation is firmly rooted in quintessential Classic Rock and Album-Oriented Rock (AOR) greatest hits collections, which value for their timeless, hit-packed tracklists, broad mainstream appeal, and the blend of studio-quality production with strong melodic vocals characteristic of the soft rock sphere",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My newfound appreciation is firmly rooted in quintessential Classic Rock and Album-Oriented Rock (AOR) greatest hits collections, which I value for their timeless, hit-packed tracklists, broad mainstream appeal, and the blend of studio-quality production with strong melodic vocals characteristic of the soft rock sphere.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "My long-standing preference remains for timeless greatest hits from classic rock and Oldies/Doo Wop vocal groups, favoring high-energy tracks",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My long-standing preference remains for timeless greatest hits from classic rock and Oldies/Doo Wop vocal groups, favoring high-energy tracks.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "also deeply raw, guitar-driven blues compilations that emphasize passionate instrumental solos",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also deeply enjoy raw, guitar-driven blues compilations that emphasize passionate instrumental solos.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "tend to modern pop and adult contemporary genres that prioritize vocal-centric production and modern rhythmic sensibility over instrumental power and the timeless rock aesthetic",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I tend to dislike modern pop and adult contemporary genres that prioritize vocal-centric production and modern rhythmic sensibility over instrumental power and the timeless rock aesthetic.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "have no interest in non-musical genres such as stand-up comedy",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I have no interest in non-musical genres such as stand-up comedy.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My newfound appreciation is firmly rooted in quintessential Classic Rock and Album-Oriented Rock (AOR) greatest hits collections, which value for their timeless, hit-packed tracklists, broad mainstream appeal, and the blend of studio-quality production with strong melodic vocals characteristic of the soft rock sphere",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My newfound appreciation is firmly rooted in quintessential Classic Rock and Album-Oriented Rock (AOR) greatest hits collections, which I value for their timeless, hit-packed tracklists, broad mainstream appeal, and the blend of studio-quality production with strong melodic vocals characteristic of the soft rock sphere.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "My long-standing preference remains for timeless greatest hits from classic rock and Oldies/Doo Wop vocal groups, favoring high-energy tracks",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My long-standing preference remains for timeless greatest hits from classic rock and Oldies/Doo Wop vocal groups, favoring high-energy tracks.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "also deeply raw, guitar-driven blues compilations that emphasize passionate instrumental solos",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also deeply enjoy raw, guitar-driven blues compilations that emphasize passionate instrumental solos.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "tend to modern pop and adult contemporary genres that prioritize vocal-centric production and modern rhythmic sensibility over instrumental power and the timeless rock aesthetic",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I tend to dislike modern pop and adult contemporary genres that prioritize vocal-centric production and modern rhythmic sensibility over instrumental power and the timeless rock aesthetic.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "have no interest in non-musical genres such as stand-up comedy",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I have no interest in non-musical genres such as stand-up comedy.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 22,
+  "last_raw_text": "My newfound appreciation is firmly rooted in quintessential Classic Rock and Album-Oriented Rock (AOR) greatest hits collections, which I value for their timeless, hit-packed tracklists, broad mainstream appeal, and the blend of studio-quality production with strong melodic vocals characteristic of the soft rock sphere. My long-standing preference remains for timeless greatest hits from classic rock and Oldies/Doo Wop vocal groups, favoring high-energy tracks. I also deeply enjoy raw, guitar-driven blues compilations that emphasize passionate instrumental solos. I tend to dislike modern pop and adult contemporary genres that prioritize vocal-centric production and modern rhythmic sensibility over instrumental power and the timeless rock aesthetic. I have no interest in non-musical genres such as stand-up comedy."
+}

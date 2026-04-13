@@ -1,0 +1,119 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My recent listening has revealed a strong appreciation for high-energy, guitar-driven instrumental rock, particularly Surf Rock and its compilations that showcase raw, reverb-drenched virtuosity and a direct, rhythmic punch",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has revealed a strong appreciation for high-energy, guitar-driven instrumental rock, particularly Surf Rock and its compilations that showcase raw, reverb-drenched virtuosity and a direct, rhythmic punch.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "This complements my long-standing enjoyment of Classic Rock and mainstream rock anthems, as well as my appreciation for the profound soundscapes of North American and Native American World Music",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my long-standing enjoyment of Classic Rock and mainstream rock anthems, as well as my appreciation for the profound soundscapes of North American and Native American World Music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "specifically Progressive Rock albums that, despite claims of deep emotional cohesion, result in an overly complex or ponderous listening experience that lacks immediate rhythmic engagement and visceral impact",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I specifically dislike Progressive Rock albums that, despite claims of deep emotional cohesion, result in an overly complex or ponderous listening experience that lacks immediate rhythmic engagement and visceral impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "also maintain my for R&B, Soul, Blue-Eyed Soul, Jazz, Dance, Disco, and Funk-oriented music",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also maintain my dislike for R&B, Soul, Blue-Eyed Soul, Jazz, Dance, Disco, and Funk-oriented music.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My recent listening has revealed a strong appreciation for high-energy, guitar-driven instrumental rock, particularly Surf Rock and its compilations that showcase raw, reverb-drenched virtuosity and a direct, rhythmic punch",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has revealed a strong appreciation for high-energy, guitar-driven instrumental rock, particularly Surf Rock and its compilations that showcase raw, reverb-drenched virtuosity and a direct, rhythmic punch.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "This complements my long-standing enjoyment of Classic Rock and mainstream rock anthems, as well as my appreciation for the profound soundscapes of North American and Native American World Music",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my long-standing enjoyment of Classic Rock and mainstream rock anthems, as well as my appreciation for the profound soundscapes of North American and Native American World Music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "specifically Progressive Rock albums that, despite claims of deep emotional cohesion, result in an overly complex or ponderous listening experience that lacks immediate rhythmic engagement and visceral impact",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I specifically dislike Progressive Rock albums that, despite claims of deep emotional cohesion, result in an overly complex or ponderous listening experience that lacks immediate rhythmic engagement and visceral impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "also maintain my for R&B, Soul, Blue-Eyed Soul, Jazz, Dance, Disco, and Funk-oriented music",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also maintain my dislike for R&B, Soul, Blue-Eyed Soul, Jazz, Dance, Disco, and Funk-oriented music.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My recent listening has revealed a strong appreciation for high-energy, guitar-driven instrumental rock, particularly Surf Rock and its compilations that showcase raw, reverb-drenched virtuosity and a direct, rhythmic punch",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent listening has revealed a strong appreciation for high-energy, guitar-driven instrumental rock, particularly Surf Rock and its compilations that showcase raw, reverb-drenched virtuosity and a direct, rhythmic punch.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "This complements my long-standing enjoyment of Classic Rock and mainstream rock anthems, as well as my appreciation for the profound soundscapes of North American and Native American World Music",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my long-standing enjoyment of Classic Rock and mainstream rock anthems, as well as my appreciation for the profound soundscapes of North American and Native American World Music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "specifically Progressive Rock albums that, despite claims of deep emotional cohesion, result in an overly complex or ponderous listening experience that lacks immediate rhythmic engagement and visceral impact",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I specifically dislike Progressive Rock albums that, despite claims of deep emotional cohesion, result in an overly complex or ponderous listening experience that lacks immediate rhythmic engagement and visceral impact.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "also maintain my for R&B, Soul, Blue-Eyed Soul, Jazz, Dance, Disco, and Funk-oriented music",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also maintain my dislike for R&B, Soul, Blue-Eyed Soul, Jazz, Dance, Disco, and Funk-oriented music.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 19,
+  "last_raw_text": "My recent listening has revealed a strong appreciation for high-energy, guitar-driven instrumental rock, particularly Surf Rock and its compilations that showcase raw, reverb-drenched virtuosity and a direct, rhythmic punch. This complements my long-standing enjoyment of Classic Rock and mainstream rock anthems, as well as my appreciation for the profound soundscapes of North American and Native American World Music. I specifically dislike Progressive Rock albums that, despite claims of deep emotional cohesion, result in an overly complex or ponderous listening experience that lacks immediate rhythmic engagement and visceral impact. I also maintain my dislike for R&B, Soul, Blue-Eyed Soul, Jazz, Dance, Disco, and Funk-oriented music."
+}

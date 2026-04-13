@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'He !', I discovered my choice was wrong, indicating I do not enjoy this genre as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "After listening to 'Mariah Carey - Greatest Hits', I realized I should have chosen it, and this preference was reinforced when I chose 'Crossword Puzzle' (Pop; Oldies; Bubblegum) over garage-rock revival. After comparing 'Shadow Dancing' (Disco) with 'Living Proof' (Pop; Adult Contemporary), I selected and enjoyed 'Living Proof', confirming my preference for this pop-oriented genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; Oldies; Bubblegum",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After comparing a garage-rock revival album with 'Crossword Puzzle' (Pop; Oldies; Bubblegum), I selected and enjoyed 'Crossword Puzzle', confirming my preference for this pop-oriented genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Garage-rock revival; Blues-rock",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "I rejected a 2011 garage-rock revival album with raw blues-rock riffs in favor of pop/bubblegum music, indicating disinterest in this raw, guitar-driven rock style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.9,
+      "evidence": "After comparing 'Diva' (R&B; Soul; Blue-Eyed Soul) with 'Ultimate Collection' (Pop; Oldies; Traditional Pop), I selected and enjoyed 'Ultimate Collection', confirming my preference for this traditional pop style. After comparing 'Pagan Folk' (Pop/Folk blend) with 'Verve Remixed' (Pop; Oldies; Traditional Pop), I selected and enjoyed 'Verve Remixed', further reinforcing my preference for this melodic, vocal-focused, accessible pop style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.78,
+      "evidence": "After comparing 'Shadow Dancing' (Disco) with 'Living Proof' (Pop; Adult Contemporary), I selected and enjoyed 'Living Proof', confirming my preference for this melodic, accessible pop style over rhythm-driven dance genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Disco; Electronic Dance",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "After comparing 'Shadow Dancing' (Disco) with 'Living Proof' (Pop; Adult Contemporary), I rejected 'Shadow Dancing' due to its focus on rhythmic grooves and electronic instrumentation, which diverges from my preference for vocal- and melody-centric pop styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.88,
+      "evidence": "After comparing 'Pagan Folk' (Pop/Folk blend emphasizing raw emotional energy and folk intensity) with 'Verve Remixed' (Pop; Oldies; Traditional Pop), I selected and enjoyed 'Verve Remixed', confirming my preference for polished, melody-forward, vocal-centric traditional pop over more rustic or intensity-driven folk-pop blends.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Folk-pop blends with raw/alternative intensity",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.68,
+      "evidence": "After comparing 'Pagan Folk' (blends Pop accessibility with folk intensity, raw emotional energy, and alternative rock elements) with 'Verve Remixed' (Pop; Oldies; Traditional Pop), I rejected 'Pagan Folk' due to its emphasis on folk intensity and raw energy, which diverges from my established preference for polished, melody-centric pop styles.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'He !', I discovered my choice was wrong, indicating I do not enjoy this genre as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "After listening to 'Mariah Carey - Greatest Hits', I realized I should have chosen it, and this preference was reinforced when I chose 'Crossword Puzzle' (Pop; Oldies; Bubblegum) over garage-rock revival. After comparing 'Shadow Dancing' (Disco) with 'Living Proof' (Pop; Adult Contemporary), I selected and enjoyed 'Living Proof', confirming my preference for this pop-oriented genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; Oldies; Bubblegum",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After comparing a garage-rock revival album with 'Crossword Puzzle' (Pop; Oldies; Bubblegum), I selected and enjoyed 'Crossword Puzzle', confirming my preference for this pop-oriented genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Garage-rock revival; Blues-rock",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "I rejected a 2011 garage-rock revival album with raw blues-rock riffs in favor of pop/bubblegum music, indicating disinterest in this raw, guitar-driven rock style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.9,
+      "evidence": "After comparing 'Diva' (R&B; Soul; Blue-Eyed Soul) with 'Ultimate Collection' (Pop; Oldies; Traditional Pop), I selected and enjoyed 'Ultimate Collection', confirming my preference for this traditional pop style. After comparing 'Pagan Folk' (Pop/Folk blend) with 'Verve Remixed' (Pop; Oldies; Traditional Pop), I selected and enjoyed 'Verve Remixed', further reinforcing my preference for this melodic, vocal-focused, accessible pop style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.78,
+      "evidence": "After comparing 'Shadow Dancing' (Disco) with 'Living Proof' (Pop; Adult Contemporary), I selected and enjoyed 'Living Proof', confirming my preference for this melodic, accessible pop style over rhythm-driven dance genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Disco; Electronic Dance",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "After comparing 'Shadow Dancing' (Disco) with 'Living Proof' (Pop; Adult Contemporary), I rejected 'Shadow Dancing' due to its focus on rhythmic grooves and electronic instrumentation, which diverges from my preference for vocal- and melody-centric pop styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.88,
+      "evidence": "After comparing 'Pagan Folk' (Pop/Folk blend emphasizing raw emotional energy and folk intensity) with 'Verve Remixed' (Pop; Oldies; Traditional Pop), I selected and enjoyed 'Verve Remixed', confirming my preference for polished, melody-forward, vocal-centric traditional pop over more rustic or intensity-driven folk-pop blends.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Folk-pop blends with raw/alternative intensity",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.68,
+      "evidence": "After comparing 'Pagan Folk' (blends Pop accessibility with folk intensity, raw emotional energy, and alternative rock elements) with 'Verve Remixed' (Pop; Oldies; Traditional Pop), I rejected 'Pagan Folk' due to its emphasis on folk intensity and raw energy, which diverges from my established preference for polished, melody-centric pop styles.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; British Invasion",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to 'He !', I discovered my choice was wrong, indicating I do not enjoy this genre as much as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.8,
+      "evidence": "After listening to 'Mariah Carey - Greatest Hits', I realized I should have chosen it, and this preference was reinforced when I chose 'Crossword Puzzle' (Pop; Oldies; Bubblegum) over garage-rock revival. After comparing 'Shadow Dancing' (Disco) with 'Living Proof' (Pop; Adult Contemporary), I selected and enjoyed 'Living Proof', confirming my preference for this pop-oriented genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; Oldies; Bubblegum",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After comparing a garage-rock revival album with 'Crossword Puzzle' (Pop; Oldies; Bubblegum), I selected and enjoyed 'Crossword Puzzle', confirming my preference for this pop-oriented genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Garage-rock revival; Blues-rock",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "I rejected a 2011 garage-rock revival album with raw blues-rock riffs in favor of pop/bubblegum music, indicating disinterest in this raw, guitar-driven rock style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.9,
+      "evidence": "After comparing 'Diva' (R&B; Soul; Blue-Eyed Soul) with 'Ultimate Collection' (Pop; Oldies; Traditional Pop), I selected and enjoyed 'Ultimate Collection', confirming my preference for this traditional pop style. After comparing 'Pagan Folk' (Pop/Folk blend) with 'Verve Remixed' (Pop; Oldies; Traditional Pop), I selected and enjoyed 'Verve Remixed', further reinforcing my preference for this melodic, vocal-focused, accessible pop style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.78,
+      "evidence": "After comparing 'Shadow Dancing' (Disco) with 'Living Proof' (Pop; Adult Contemporary), I selected and enjoyed 'Living Proof', confirming my preference for this melodic, accessible pop style over rhythm-driven dance genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Disco; Electronic Dance",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "After comparing 'Shadow Dancing' (Disco) with 'Living Proof' (Pop; Adult Contemporary), I rejected 'Shadow Dancing' due to its focus on rhythmic grooves and electronic instrumentation, which diverges from my preference for vocal- and melody-centric pop styles.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.88,
+      "evidence": "After comparing 'Pagan Folk' (Pop/Folk blend emphasizing raw emotional energy and folk intensity) with 'Verve Remixed' (Pop; Oldies; Traditional Pop), I selected and enjoyed 'Verve Remixed', confirming my preference for polished, melody-forward, vocal-centric traditional pop over more rustic or intensity-driven folk-pop blends.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Folk-pop blends with raw/alternative intensity",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.68,
+      "evidence": "After comparing 'Pagan Folk' (blends Pop accessibility with folk intensity, raw emotional energy, and alternative rock elements) with 'Verve Remixed' (Pop; Oldies; Traditional Pop), I rejected 'Pagan Folk' due to its emphasis on folk intensity and raw energy, which diverges from my established preference for polished, melody-centric pop styles.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 14,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

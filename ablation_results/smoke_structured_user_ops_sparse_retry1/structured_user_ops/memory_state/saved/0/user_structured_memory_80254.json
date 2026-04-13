@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "The Beatles' 1967-1970 The Blue Album",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.44799999999999995,
+      "evidence": "After listening, I discovered my choice was wrong; the album did not match my enjoyment expectations despite its general acclaim.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "live concert recordings or progressive rock with cinematic qualities",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.9,
+      "evidence": "Multiple experiences confirm this preference: after selecting 'Night at Red Rocks VHS', 'Moody Blues - Live at Montreux 1991', and 'Caught Live +5', I found all live progressive rock recordings deliver immersive, narrative qualities I enjoy over compilation albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "progressive rock or complex compositions",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.85,
+      "evidence": "The genres Rock, Progressive, Progressive Rock in 'Night at Red Rocks VHS' delivered thematic depth, and 'Moody Blues - Live at Montreux 1991' and 'Caught Live +5' further confirmed my enjoyment of complex compositions over straightforward Pop or greatest hits compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Moody Blues - Live at Montreux 1991",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "After comparing 'Turn It On Again: The Hits' and 'Moody Blues - Live at Montreux 1991', I selected the latter and confirmed my choice was correct. This live progressive rock recording matches my preferences for complex compositions, thematic depth, and immersive concert experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "live recordings of progressive rock bands in renowned venues",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.8,
+      "evidence": "Choosing 'Moody Blues - Live at Montreux 1991' over a greatest hits compilation reinforced my preference for live progressive rock performances, particularly in quality venues like Montreux that offer dynamic, narrative-driven experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Caught Live +5",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "After comparing 'Greatest Hits, Vol. 1' and 'Caught Live +5', I selected the latter and confirmed my choice was correct. This live progressive rock recording matches my preferences for complex compositions, thematic depth, and immersive concert experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "live progressive rock albums with '+5' or bonus track formats",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.675,
+      "evidence": "Choosing 'Caught Live +5' over a greatest hits compilation reinforced my preference for live progressive rock recordings that include additional studio tracks or bonuses while maintaining a concert experience core.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "live Classic Rock/AOR concert recordings",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Honky Tonk Amnesia: The Hard Country Sound Of Moe Bandy' and 'Foreigner: All Access Tonight - Live in Concert', I selected the latter and confirmed my choice was correct. This live Classic Rock/AOR recording aligns with my preferences for immersive concert experiences and more elaborate compositions compared to straightforward pop or country.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Foreigner: All Access Tonight - Live in Concert",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.7,
+      "evidence": "After listening, I confirmed that 'Foreigner: All Access Tonight - Live in Concert' matched my enjoyment expectations. The live Classic Rock/AOR format provided the dynamic, immersive concert experience I prefer, reinforcing my documented taste for live rock recordings over studio compilations.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "The Beatles' 1967-1970 The Blue Album",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.44799999999999995,
+      "evidence": "After listening, I discovered my choice was wrong; the album did not match my enjoyment expectations despite its general acclaim.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "live concert recordings or progressive rock with cinematic qualities",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.9,
+      "evidence": "Multiple experiences confirm this preference: after selecting 'Night at Red Rocks VHS', 'Moody Blues - Live at Montreux 1991', and 'Caught Live +5', I found all live progressive rock recordings deliver immersive, narrative qualities I enjoy over compilation albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "progressive rock or complex compositions",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.85,
+      "evidence": "The genres Rock, Progressive, Progressive Rock in 'Night at Red Rocks VHS' delivered thematic depth, and 'Moody Blues - Live at Montreux 1991' and 'Caught Live +5' further confirmed my enjoyment of complex compositions over straightforward Pop or greatest hits compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Moody Blues - Live at Montreux 1991",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "After comparing 'Turn It On Again: The Hits' and 'Moody Blues - Live at Montreux 1991', I selected the latter and confirmed my choice was correct. This live progressive rock recording matches my preferences for complex compositions, thematic depth, and immersive concert experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "live recordings of progressive rock bands in renowned venues",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.8,
+      "evidence": "Choosing 'Moody Blues - Live at Montreux 1991' over a greatest hits compilation reinforced my preference for live progressive rock performances, particularly in quality venues like Montreux that offer dynamic, narrative-driven experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Caught Live +5",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "After comparing 'Greatest Hits, Vol. 1' and 'Caught Live +5', I selected the latter and confirmed my choice was correct. This live progressive rock recording matches my preferences for complex compositions, thematic depth, and immersive concert experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "live progressive rock albums with '+5' or bonus track formats",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.675,
+      "evidence": "Choosing 'Caught Live +5' over a greatest hits compilation reinforced my preference for live progressive rock recordings that include additional studio tracks or bonuses while maintaining a concert experience core.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "live Classic Rock/AOR concert recordings",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Honky Tonk Amnesia: The Hard Country Sound Of Moe Bandy' and 'Foreigner: All Access Tonight - Live in Concert', I selected the latter and confirmed my choice was correct. This live Classic Rock/AOR recording aligns with my preferences for immersive concert experiences and more elaborate compositions compared to straightforward pop or country.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Foreigner: All Access Tonight - Live in Concert",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.7,
+      "evidence": "After listening, I confirmed that 'Foreigner: All Access Tonight - Live in Concert' matched my enjoyment expectations. The live Classic Rock/AOR format provided the dynamic, immersive concert experience I prefer, reinforcing my documented taste for live rock recordings over studio compilations.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "The Beatles' 1967-1970 The Blue Album",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.44799999999999995,
+      "evidence": "After listening, I discovered my choice was wrong; the album did not match my enjoyment expectations despite its general acclaim.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "live concert recordings or progressive rock with cinematic qualities",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.9,
+      "evidence": "Multiple experiences confirm this preference: after selecting 'Night at Red Rocks VHS', 'Moody Blues - Live at Montreux 1991', and 'Caught Live +5', I found all live progressive rock recordings deliver immersive, narrative qualities I enjoy over compilation albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "progressive rock or complex compositions",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.85,
+      "evidence": "The genres Rock, Progressive, Progressive Rock in 'Night at Red Rocks VHS' delivered thematic depth, and 'Moody Blues - Live at Montreux 1991' and 'Caught Live +5' further confirmed my enjoyment of complex compositions over straightforward Pop or greatest hits compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Moody Blues - Live at Montreux 1991",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.85,
+      "evidence": "After comparing 'Turn It On Again: The Hits' and 'Moody Blues - Live at Montreux 1991', I selected the latter and confirmed my choice was correct. This live progressive rock recording matches my preferences for complex compositions, thematic depth, and immersive concert experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "live recordings of progressive rock bands in renowned venues",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.8,
+      "evidence": "Choosing 'Moody Blues - Live at Montreux 1991' over a greatest hits compilation reinforced my preference for live progressive rock performances, particularly in quality venues like Montreux that offer dynamic, narrative-driven experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Caught Live +5",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.85,
+      "evidence": "After comparing 'Greatest Hits, Vol. 1' and 'Caught Live +5', I selected the latter and confirmed my choice was correct. This live progressive rock recording matches my preferences for complex compositions, thematic depth, and immersive concert experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "live progressive rock albums with '+5' or bonus track formats",
+      "attitude": "prefer",
+      "timestamp": 18,
+      "confidence": 0.675,
+      "evidence": "Choosing 'Caught Live +5' over a greatest hits compilation reinforced my preference for live progressive rock recordings that include additional studio tracks or bonuses while maintaining a concert experience core.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "live Classic Rock/AOR concert recordings",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Honky Tonk Amnesia: The Hard Country Sound Of Moe Bandy' and 'Foreigner: All Access Tonight - Live in Concert', I selected the latter and confirmed my choice was correct. This live Classic Rock/AOR recording aligns with my preferences for immersive concert experiences and more elaborate compositions compared to straightforward pop or country.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Foreigner: All Access Tonight - Live in Concert",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.7,
+      "evidence": "After listening, I confirmed that 'Foreigner: All Access Tonight - Live in Concert' matched my enjoyment expectations. The live Classic Rock/AOR format provided the dynamic, immersive concert experience I prefer, reinforcing my documented taste for live rock recordings over studio compilations.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 18,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.5,
+      "evidence": "After listening, I discovered my choice of 'Give It Up' was wrong, indicating a dislike for its genre; however, my recent incorrect rejection of 'Hot Rocks' suggests my aversion to Classic Rock/AOR may be less strong than previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for Taylor Swift's 'Fearless' and its genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music; Europe; British Isles; Britain",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for 'Greatest Hits' (World Music/Britain) over the Classic Rock/AOR option.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.55,
+      "evidence": "After listening, I discovered my choice of 'Your Songs' was wrong, indicating a dislike for its genre despite its Pop association; however, my correct selection of 'The Definitive Collection' (Pop; Oldies; Traditional Pop) suggests a preference for compilation-style albums in this genre. My incorrect choice of 'Hung Up' (Pop; Adult Contemporary) suggests my preference for Pop may be more specific to certain sub-genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Compilation albums; Greatest Hits collections",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7200000000000001,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for 'Greatest Hits' (World Music/Britain) over the Classic Rock/AOR option, and my correct selection of 'The Definitive Collection' (Pop; Oldies; Traditional Pop) reinforces a preference for compilation-style albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Progressive Rock; Documentary-style releases",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was correct in rejecting 'Legend of a Band - The Story of the Moody Blues VHS' (Rock; Progressive; Progressive Rock), indicating a dislike for progressive rock and non-compilation documentary formats.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered my choice of 'Hung Up' was wrong, implying a preference for 'She's So Unusual' (Alternative Rock; New Wave & Post-Punk; New Wave) over the Pop/Adult Contemporary option.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.5,
+      "evidence": "After listening, I discovered my choice of 'Give It Up' was wrong, indicating a dislike for its genre; however, my recent incorrect rejection of 'Hot Rocks' suggests my aversion to Classic Rock/AOR may be less strong than previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for Taylor Swift's 'Fearless' and its genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music; Europe; British Isles; Britain",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for 'Greatest Hits' (World Music/Britain) over the Classic Rock/AOR option.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.55,
+      "evidence": "After listening, I discovered my choice of 'Your Songs' was wrong, indicating a dislike for its genre despite its Pop association; however, my correct selection of 'The Definitive Collection' (Pop; Oldies; Traditional Pop) suggests a preference for compilation-style albums in this genre. My incorrect choice of 'Hung Up' (Pop; Adult Contemporary) suggests my preference for Pop may be more specific to certain sub-genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Compilation albums; Greatest Hits collections",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7200000000000001,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for 'Greatest Hits' (World Music/Britain) over the Classic Rock/AOR option, and my correct selection of 'The Definitive Collection' (Pop; Oldies; Traditional Pop) reinforces a preference for compilation-style albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Progressive Rock; Documentary-style releases",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was correct in rejecting 'Legend of a Band - The Story of the Moody Blues VHS' (Rock; Progressive; Progressive Rock), indicating a dislike for progressive rock and non-compilation documentary formats.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered my choice of 'Hung Up' was wrong, implying a preference for 'She's So Unusual' (Alternative Rock; New Wave & Post-Punk; New Wave) over the Pop/Adult Contemporary option.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.5,
+      "evidence": "After listening, I discovered my choice of 'Give It Up' was wrong, indicating a dislike for its genre; however, my recent incorrect rejection of 'Hot Rocks' suggests my aversion to Classic Rock/AOR may be less strong than previously thought.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for Taylor Swift's 'Fearless' and its genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "World Music; Europe; British Isles; Britain",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for 'Greatest Hits' (World Music/Britain) over the Classic Rock/AOR option.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Oldies; Traditional Pop",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.55,
+      "evidence": "After listening, I discovered my choice of 'Your Songs' was wrong, indicating a dislike for its genre despite its Pop association; however, my correct selection of 'The Definitive Collection' (Pop; Oldies; Traditional Pop) suggests a preference for compilation-style albums in this genre. My incorrect choice of 'Hung Up' (Pop; Adult Contemporary) suggests my preference for Pop may be more specific to certain sub-genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Compilation albums; Greatest Hits collections",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7200000000000001,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for 'Greatest Hits' (World Music/Britain) over the Classic Rock/AOR option, and my correct selection of 'The Definitive Collection' (Pop; Oldies; Traditional Pop) reinforces a preference for compilation-style albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Progressive Rock; Documentary-style releases",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was correct in rejecting 'Legend of a Band - The Story of the Moody Blues VHS' (Rock; Progressive; Progressive Rock), indicating a dislike for progressive rock and non-compilation documentary formats.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Alternative Rock; New Wave & Post-Punk; New Wave",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered my choice of 'Hung Up' was wrong, implying a preference for 'She's So Unusual' (Alternative Rock; New Wave & Post-Punk; New Wave) over the Pop/Adult Contemporary option.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 12,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

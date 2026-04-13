@@ -1,0 +1,227 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "progressive rock",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to both CDs, I discovered I actually enjoyed 'A Show of Hands' more than 'Greatest Hits', indicating a preference for progressive rock despite my initial assumption.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Greatest Hits compilations specifically",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.32000000000000006,
+      "evidence": "The 'Greatest Hits' CD was less enjoyable than expected, but my rejection of 'Through The Past, Darkly Big Hits Vol. 2' was wrong, suggesting my dislike may not generalize to all compilation albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock/AOR compilations",
+      "attitude": "like",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered I actually enjoyed 'Through The Past, Darkly Big Hits Vol. 2' despite it being a compilation, indicating my previous assumption about disliking all compilations was incorrect for this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "British world music",
+      "attitude": "like",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Face the Music' (World Music; Europe; British Isles; Britain), I discovered I actually enjoyed it despite initially rejecting it based on genre assumptions, indicating a preference for British world music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B/Funk",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.6,
+      "evidence": "After listening to 'Emergency' (R&B/Funk), I discovered I did not enjoy it as much as expected, indicating a potential dislike for R&B/Funk despite its mainstream appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock/AOR studio albums",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "After listening to 'Against the Wind' (Classic Rock; Album-Oriented Rock), I confirmed my choice was correct, indicating a preference for cohesive studio albums in this genre over uncertain pop compilations. This preference was reinforced by choosing 'Homo Erraticus 5.1 Mi Media Book' (Classic Rock) over a gospel compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock special editions/format variations",
+      "attitude": "like",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "I chose 'Homo Erraticus 5.1 Mi Media Book' (Classic Rock) over a gospel compilation, confirming my preference for Classic Rock extends to special editions and format variations within that genre.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "progressive rock",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to both CDs, I discovered I actually enjoyed 'A Show of Hands' more than 'Greatest Hits', indicating a preference for progressive rock despite my initial assumption.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Greatest Hits compilations specifically",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.32000000000000006,
+      "evidence": "The 'Greatest Hits' CD was less enjoyable than expected, but my rejection of 'Through The Past, Darkly Big Hits Vol. 2' was wrong, suggesting my dislike may not generalize to all compilation albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock/AOR compilations",
+      "attitude": "like",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered I actually enjoyed 'Through The Past, Darkly Big Hits Vol. 2' despite it being a compilation, indicating my previous assumption about disliking all compilations was incorrect for this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "British world music",
+      "attitude": "like",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Face the Music' (World Music; Europe; British Isles; Britain), I discovered I actually enjoyed it despite initially rejecting it based on genre assumptions, indicating a preference for British world music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B/Funk",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.6,
+      "evidence": "After listening to 'Emergency' (R&B/Funk), I discovered I did not enjoy it as much as expected, indicating a potential dislike for R&B/Funk despite its mainstream appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock/AOR studio albums",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "After listening to 'Against the Wind' (Classic Rock; Album-Oriented Rock), I confirmed my choice was correct, indicating a preference for cohesive studio albums in this genre over uncertain pop compilations. This preference was reinforced by choosing 'Homo Erraticus 5.1 Mi Media Book' (Classic Rock) over a gospel compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock special editions/format variations",
+      "attitude": "like",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "I chose 'Homo Erraticus 5.1 Mi Media Book' (Classic Rock) over a gospel compilation, confirming my preference for Classic Rock extends to special editions and format variations within that genre.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "progressive rock",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening to both CDs, I discovered I actually enjoyed 'A Show of Hands' more than 'Greatest Hits', indicating a preference for progressive rock despite my initial assumption.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Greatest Hits compilations specifically",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.32000000000000006,
+      "evidence": "The 'Greatest Hits' CD was less enjoyable than expected, but my rejection of 'Through The Past, Darkly Big Hits Vol. 2' was wrong, suggesting my dislike may not generalize to all compilation albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock/AOR compilations",
+      "attitude": "like",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered I actually enjoyed 'Through The Past, Darkly Big Hits Vol. 2' despite it being a compilation, indicating my previous assumption about disliking all compilations was incorrect for this genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "British world music",
+      "attitude": "like",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "After listening to 'Face the Music' (World Music; Europe; British Isles; Britain), I discovered I actually enjoyed it despite initially rejecting it based on genre assumptions, indicating a preference for British world music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "R&B/Funk",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.6,
+      "evidence": "After listening to 'Emergency' (R&B/Funk), I discovered I did not enjoy it as much as expected, indicating a potential dislike for R&B/Funk despite its mainstream appeal.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Classic Rock/AOR studio albums",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.8,
+      "evidence": "After listening to 'Against the Wind' (Classic Rock; Album-Oriented Rock), I confirmed my choice was correct, indicating a preference for cohesive studio albums in this genre over uncertain pop compilations. This preference was reinforced by choosing 'Homo Erraticus 5.1 Mi Media Book' (Classic Rock) over a gospel compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock special editions/format variations",
+      "attitude": "like",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "I chose 'Homo Erraticus 5.1 Mi Media Book' (Classic Rock) over a gospel compilation, confirming my preference for Classic Rock extends to special editions and format variations within that genre.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 12,
+  "memory_id_counter": 8,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

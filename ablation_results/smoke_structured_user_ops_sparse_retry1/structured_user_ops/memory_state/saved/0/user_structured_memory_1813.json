@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; American Alternative",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.5,
+      "evidence": "After listening, I found 'Dragline' less enjoyable than expected based on its genre's broad appeal, but this pattern may not be consistent across all broadly appealing genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Glam",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.5,
+      "evidence": "After listening, I discovered I enjoyed 'Gett Off / Violet / Gangster Glam / Jizz' more than anticipated, appreciating its niche style, but my preference for niche styles may not extend to all niche-sounding music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Rap & Hip-Hop; Pop Rap",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.6,
+      "evidence": "After listening, I found 'Blood Moon: Year Of The Wolf' less enjoyable than expected despite its niche-sounding title and genre description.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered I enjoyed 'Ladies & Gentlemen, The Best of George Michael' more than anticipated, appreciating its polished production despite its broad appeal. This pattern was reinforced by choosing 'Turn It On Again: The Hits'\u2014another broadly appealing but well-curated compilation\u2014over a generic greatest hits album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock; Compilation Albums; Cohesive Studio Albums",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.8,
+      "evidence": "After comparing 'Turn It On Again: The Hits' with 'Greatest Hits, Vol. 2', I selected and enjoyed the former for its explicit, descriptive title and thorough, well-curated format. This preference extends to cohesive studio albums (like the classic rock/AOR album I just enjoyed) that offer substantive musical narratives, confirming my broader preference for trustworthy, curated listening experiences over generic or disjointed collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Latin Music; Latin Pop",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.45,
+      "evidence": "I rejected 'Greatest Hits, Vol. 2' due to its generic, non-descriptive title suggesting a broad, possibly uncurated compilation, which aligns with my pattern of distrusting generic greatest hits titles unless exceptional qualities are indicated. This pattern was confirmed when I also rejected 'Greatest Hits, Vol. 1' for the same reason.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Dance & Electronic; Disco; Live Albums",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.55,
+      "evidence": "After selecting 'The Jacksons: Live' over 'Greatest Hits, Vol. 1' due to its specific, descriptive title and live format, I confirmed through listening that I enjoy well-defined live albums in the disco genre, appreciating their curated, performance-specific experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Rock; Classic Rock; AOR; Studio Albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "After selecting the cohesive classic rock/AOR studio album over a soundtrack/movie score CD, I confirmed through listening that I enjoy well-defined studio albums that offer fulfilling album-length journeys with substantive musical narratives, warm organic production, and mature songwriting, aligning with my preference for curated, intentional experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Soundtracks; Movie Scores",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.55,
+      "evidence": "I rejected the soundtrack/movie score CD because its format typically consists of functional collections of disparate cues rather than curated, artist-driven narratives, making it analogous to the generic compilations I distrust, and my listening experience confirmed this lack of cohesive musical journey.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; American Alternative",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.5,
+      "evidence": "After listening, I found 'Dragline' less enjoyable than expected based on its genre's broad appeal, but this pattern may not be consistent across all broadly appealing genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Glam",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.5,
+      "evidence": "After listening, I discovered I enjoyed 'Gett Off / Violet / Gangster Glam / Jizz' more than anticipated, appreciating its niche style, but my preference for niche styles may not extend to all niche-sounding music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Rap & Hip-Hop; Pop Rap",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.6,
+      "evidence": "After listening, I found 'Blood Moon: Year Of The Wolf' less enjoyable than expected despite its niche-sounding title and genre description.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered I enjoyed 'Ladies & Gentlemen, The Best of George Michael' more than anticipated, appreciating its polished production despite its broad appeal. This pattern was reinforced by choosing 'Turn It On Again: The Hits'\u2014another broadly appealing but well-curated compilation\u2014over a generic greatest hits album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock; Compilation Albums; Cohesive Studio Albums",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.8,
+      "evidence": "After comparing 'Turn It On Again: The Hits' with 'Greatest Hits, Vol. 2', I selected and enjoyed the former for its explicit, descriptive title and thorough, well-curated format. This preference extends to cohesive studio albums (like the classic rock/AOR album I just enjoyed) that offer substantive musical narratives, confirming my broader preference for trustworthy, curated listening experiences over generic or disjointed collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Latin Music; Latin Pop",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.45,
+      "evidence": "I rejected 'Greatest Hits, Vol. 2' due to its generic, non-descriptive title suggesting a broad, possibly uncurated compilation, which aligns with my pattern of distrusting generic greatest hits titles unless exceptional qualities are indicated. This pattern was confirmed when I also rejected 'Greatest Hits, Vol. 1' for the same reason.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Dance & Electronic; Disco; Live Albums",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.55,
+      "evidence": "After selecting 'The Jacksons: Live' over 'Greatest Hits, Vol. 1' due to its specific, descriptive title and live format, I confirmed through listening that I enjoy well-defined live albums in the disco genre, appreciating their curated, performance-specific experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Rock; Classic Rock; AOR; Studio Albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "After selecting the cohesive classic rock/AOR studio album over a soundtrack/movie score CD, I confirmed through listening that I enjoy well-defined studio albums that offer fulfilling album-length journeys with substantive musical narratives, warm organic production, and mature songwriting, aligning with my preference for curated, intentional experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Soundtracks; Movie Scores",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.55,
+      "evidence": "I rejected the soundtrack/movie score CD because its format typically consists of functional collections of disparate cues rather than curated, artist-driven narratives, making it analogous to the generic compilations I distrust, and my listening experience confirmed this lack of cohesive musical journey.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Alternative Rock; American Alternative",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.5,
+      "evidence": "After listening, I found 'Dragline' less enjoyable than expected based on its genre's broad appeal, but this pattern may not be consistent across all broadly appealing genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock; Glam",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.5,
+      "evidence": "After listening, I discovered I enjoyed 'Gett Off / Violet / Gangster Glam / Jizz' more than anticipated, appreciating its niche style, but my preference for niche styles may not extend to all niche-sounding music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Rap & Hip-Hop; Pop Rap",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.6,
+      "evidence": "After listening, I found 'Blood Moon: Year Of The Wolf' less enjoyable than expected despite its niche-sounding title and genre description.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered I enjoyed 'Ladies & Gentlemen, The Best of George Michael' more than anticipated, appreciating its polished production despite its broad appeal. This pattern was reinforced by choosing 'Turn It On Again: The Hits'\u2014another broadly appealing but well-curated compilation\u2014over a generic greatest hits album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Rock; Compilation Albums; Cohesive Studio Albums",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.8,
+      "evidence": "After comparing 'Turn It On Again: The Hits' with 'Greatest Hits, Vol. 2', I selected and enjoyed the former for its explicit, descriptive title and thorough, well-curated format. This preference extends to cohesive studio albums (like the classic rock/AOR album I just enjoyed) that offer substantive musical narratives, confirming my broader preference for trustworthy, curated listening experiences over generic or disjointed collections.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Latin Music; Latin Pop",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.45,
+      "evidence": "I rejected 'Greatest Hits, Vol. 2' due to its generic, non-descriptive title suggesting a broad, possibly uncurated compilation, which aligns with my pattern of distrusting generic greatest hits titles unless exceptional qualities are indicated. This pattern was confirmed when I also rejected 'Greatest Hits, Vol. 1' for the same reason.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Dance & Electronic; Disco; Live Albums",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.55,
+      "evidence": "After selecting 'The Jacksons: Live' over 'Greatest Hits, Vol. 1' due to its specific, descriptive title and live format, I confirmed through listening that I enjoy well-defined live albums in the disco genre, appreciating their curated, performance-specific experience.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Rock; Classic Rock; AOR; Studio Albums",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.7,
+      "evidence": "After selecting the cohesive classic rock/AOR studio album over a soundtrack/movie score CD, I confirmed through listening that I enjoy well-defined studio albums that offer fulfilling album-length journeys with substantive musical narratives, warm organic production, and mature songwriting, aligning with my preference for curated, intentional experiences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Soundtracks; Movie Scores",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.55,
+      "evidence": "I rejected the soundtrack/movie score CD because its format typically consists of functional collections of disparate cues rather than curated, artist-driven narratives, making it analogous to the generic compilations I distrust, and my listening experience confirmed this lack of cohesive musical journey.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 16,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,200 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Metal; Alternative Metal",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'House of Gold & Bones Part One' was wrong, indicating a dislike for its genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for the rejected 'Alive' album's genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "neutral",
+      "timestamp": 4,
+      "confidence": 0.65,
+      "evidence": "Selected 'In Pieces' over 'Hedwig And The Angry Inch' as country music is neutral\u2014neither explicitly liked nor disliked\u2014and avoids disliked theatrical rock elements.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "neutral",
+      "timestamp": 9,
+      "confidence": 0.5,
+      "evidence": "Rejected 'Just Whitney' (Pop/Adult Contemporary) in favor of Classic Rock/AOR, and rejected 'Hard Road: The Mark 1 Studio Recordings '1968-69'' (Pop) in favor of 'The Best Of Gene Pitney' (Pop; Oldies), but later discovered a preference for Disco over straightforward hit compilations, indicating my avoidance of pure Pop may not be absolute.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Oldies",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.6000000000000001,
+      "evidence": "Selected 'The Best Of Gene Pitney' (Pop; Oldies) over 'Hard Road: The Mark 1 Studio Recordings '1968-69'' (Pop) and confirmed the choice was correct after listening, indicating a preference for Oldies-influenced Pop that incorporates early rock and roll elements over pure Pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Dance & Electronic; Disco",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Greatest Hits, Vol. 1' was wrong, implying a preference for the rejected 'Off the Wall' album's genre.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Metal; Alternative Metal",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'House of Gold & Bones Part One' was wrong, indicating a dislike for its genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for the rejected 'Alive' album's genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "neutral",
+      "timestamp": 4,
+      "confidence": 0.65,
+      "evidence": "Selected 'In Pieces' over 'Hedwig And The Angry Inch' as country music is neutral\u2014neither explicitly liked nor disliked\u2014and avoids disliked theatrical rock elements.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "neutral",
+      "timestamp": 9,
+      "confidence": 0.5,
+      "evidence": "Rejected 'Just Whitney' (Pop/Adult Contemporary) in favor of Classic Rock/AOR, and rejected 'Hard Road: The Mark 1 Studio Recordings '1968-69'' (Pop) in favor of 'The Best Of Gene Pitney' (Pop; Oldies), but later discovered a preference for Disco over straightforward hit compilations, indicating my avoidance of pure Pop may not be absolute.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Oldies",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.6000000000000001,
+      "evidence": "Selected 'The Best Of Gene Pitney' (Pop; Oldies) over 'Hard Road: The Mark 1 Studio Recordings '1968-69'' (Pop) and confirmed the choice was correct after listening, indicating a preference for Oldies-influenced Pop that incorporates early rock and roll elements over pure Pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Dance & Electronic; Disco",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Greatest Hits, Vol. 1' was wrong, implying a preference for the rejected 'Off the Wall' album's genre.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Metal; Alternative Metal",
+      "attitude": "dislike",
+      "timestamp": 2,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'House of Gold & Bones Part One' was wrong, indicating a dislike for its genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "prefer",
+      "timestamp": 3,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for the rejected 'Alive' album's genre.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "neutral",
+      "timestamp": 4,
+      "confidence": 0.65,
+      "evidence": "Selected 'In Pieces' over 'Hedwig And The Angry Inch' as country music is neutral\u2014neither explicitly liked nor disliked\u2014and avoids disliked theatrical rock elements.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Pop; Adult Contemporary",
+      "attitude": "neutral",
+      "timestamp": 9,
+      "confidence": 0.5,
+      "evidence": "Rejected 'Just Whitney' (Pop/Adult Contemporary) in favor of Classic Rock/AOR, and rejected 'Hard Road: The Mark 1 Studio Recordings '1968-69'' (Pop) in favor of 'The Best Of Gene Pitney' (Pop; Oldies), but later discovered a preference for Disco over straightforward hit compilations, indicating my avoidance of pure Pop may not be absolute.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Pop; Oldies",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.6000000000000001,
+      "evidence": "Selected 'The Best Of Gene Pitney' (Pop; Oldies) over 'Hard Road: The Mark 1 Studio Recordings '1968-69'' (Pop) and confirmed the choice was correct after listening, indicating a preference for Oldies-influenced Pop that incorporates early rock and roll elements over pure Pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Dance & Electronic; Disco",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "After listening, I discovered my choice of 'Greatest Hits, Vol. 1' was wrong, implying a preference for the rejected 'Off the Wall' album's genre.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 10,
+  "memory_id_counter": 7,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

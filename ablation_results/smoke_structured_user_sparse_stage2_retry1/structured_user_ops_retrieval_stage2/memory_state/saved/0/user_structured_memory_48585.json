@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Dance Pop",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening to 'Michael Jackson's This Is It', I discovered my choice was wrong, indicating I don't enjoy this genre as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Oldies",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "I rejected 'William Hung - Hangin' with Hung' initially but later discovered my choice was wrong, suggesting I might actually enjoy this genre more. After choosing 'Miracles:Happy Summer' (Pop; Oldies) over 'Big Bambu' (Comedy), I confirmed this preference was correct. After choosing 'American Idol: The Best & Worst of American Idol' (Pop; Oldies) over 'One Night Only' (Classic Rock; AOR), I confirmed this choice was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; Oldies",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "I selected 'Miracles:Happy Summer' over 'Big Bambu' and confirmed this choice was correct after listening, indicating I enjoy upbeat, nostalgic pop oldies. After choosing 'American Idol: The Best & Worst of American Idol' (Pop; Oldies) over 'One Night Only' (Classic Rock; AOR), I confirmed this preference was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.4800000000000001,
+      "evidence": "After choosing 'The Greatest Hits' (Classic Rock; Psychedelic Rock) over 'Mascara & Monsters - The Best Of Alice Cooper' (Classic Rock; AOR), I discovered my choice was wrong, indicating I actually enjoy the theatrical, harder rock style of Alice Cooper more than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Psychedelic Rock",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "After choosing 'The Greatest Hits' (Classic Rock; Psychedelic Rock) over 'Mascara & Monsters - The Best Of Alice Cooper' (Classic Rock; AOR), I discovered my choice was wrong, indicating I don't enjoy psychedelic rock as much as I expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "After choosing 'Actual Size' (Classic Rock; Glam) over 'Something To Be Proud Of: The Best Of 1999-2005' (Country; Today's Country), I discovered my choice was wrong, indicating I actually enjoy modern country music more than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock; Glam",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "After choosing 'Actual Size' (Classic Rock; Glam) over 'Something To Be Proud Of: The Best Of 1999-2005' (Country; Today's Country), I discovered my choice was wrong, indicating I don't enjoy glam rock as much as I expected based on my appreciation for Alice Cooper's theatrical style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop; Oldies with novelty/performance elements",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.7,
+      "evidence": "After rejecting 'William Hung - Hangin' with Hung' initially but discovering that was wrong, and then choosing 'American Idol: The Best & Worst of American Idol' (Pop; Oldies) over 'One Night Only' (Classic Rock; AOR) and confirming this choice was correct, I enjoy pop/oldies recordings that include novelty or performance elements.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Dance Pop",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening to 'Michael Jackson's This Is It', I discovered my choice was wrong, indicating I don't enjoy this genre as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Oldies",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "I rejected 'William Hung - Hangin' with Hung' initially but later discovered my choice was wrong, suggesting I might actually enjoy this genre more. After choosing 'Miracles:Happy Summer' (Pop; Oldies) over 'Big Bambu' (Comedy), I confirmed this preference was correct. After choosing 'American Idol: The Best & Worst of American Idol' (Pop; Oldies) over 'One Night Only' (Classic Rock; AOR), I confirmed this choice was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; Oldies",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "I selected 'Miracles:Happy Summer' over 'Big Bambu' and confirmed this choice was correct after listening, indicating I enjoy upbeat, nostalgic pop oldies. After choosing 'American Idol: The Best & Worst of American Idol' (Pop; Oldies) over 'One Night Only' (Classic Rock; AOR), I confirmed this preference was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.4800000000000001,
+      "evidence": "After choosing 'The Greatest Hits' (Classic Rock; Psychedelic Rock) over 'Mascara & Monsters - The Best Of Alice Cooper' (Classic Rock; AOR), I discovered my choice was wrong, indicating I actually enjoy the theatrical, harder rock style of Alice Cooper more than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Psychedelic Rock",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "After choosing 'The Greatest Hits' (Classic Rock; Psychedelic Rock) over 'Mascara & Monsters - The Best Of Alice Cooper' (Classic Rock; AOR), I discovered my choice was wrong, indicating I don't enjoy psychedelic rock as much as I expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "After choosing 'Actual Size' (Classic Rock; Glam) over 'Something To Be Proud Of: The Best Of 1999-2005' (Country; Today's Country), I discovered my choice was wrong, indicating I actually enjoy modern country music more than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock; Glam",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "After choosing 'Actual Size' (Classic Rock; Glam) over 'Something To Be Proud Of: The Best Of 1999-2005' (Country; Today's Country), I discovered my choice was wrong, indicating I don't enjoy glam rock as much as I expected based on my appreciation for Alice Cooper's theatrical style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop; Oldies with novelty/performance elements",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.7,
+      "evidence": "After rejecting 'William Hung - Hangin' with Hung' initially but discovering that was wrong, and then choosing 'American Idol: The Best & Worst of American Idol' (Pop; Oldies) over 'One Night Only' (Classic Rock; AOR) and confirming this choice was correct, I enjoy pop/oldies recordings that include novelty or performance elements.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Dance Pop",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 0.5599999999999999,
+      "evidence": "After listening to 'Michael Jackson's This Is It', I discovered my choice was wrong, indicating I don't enjoy this genre as expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Pop; Oldies",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.75,
+      "evidence": "I rejected 'William Hung - Hangin' with Hung' initially but later discovered my choice was wrong, suggesting I might actually enjoy this genre more. After choosing 'Miracles:Happy Summer' (Pop; Oldies) over 'Big Bambu' (Comedy), I confirmed this preference was correct. After choosing 'American Idol: The Best & Worst of American Idol' (Pop; Oldies) over 'One Night Only' (Classic Rock; AOR), I confirmed this choice was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Pop; Oldies",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "I selected 'Miracles:Happy Summer' over 'Big Bambu' and confirmed this choice was correct after listening, indicating I enjoy upbeat, nostalgic pop oldies. After choosing 'American Idol: The Best & Worst of American Idol' (Pop; Oldies) over 'One Night Only' (Classic Rock; AOR), I confirmed this preference was correct.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 17,
+      "confidence": 0.4800000000000001,
+      "evidence": "After choosing 'The Greatest Hits' (Classic Rock; Psychedelic Rock) over 'Mascara & Monsters - The Best Of Alice Cooper' (Classic Rock; AOR), I discovered my choice was wrong, indicating I actually enjoy the theatrical, harder rock style of Alice Cooper more than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Psychedelic Rock",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.7,
+      "evidence": "After choosing 'The Greatest Hits' (Classic Rock; Psychedelic Rock) over 'Mascara & Monsters - The Best Of Alice Cooper' (Classic Rock; AOR), I discovered my choice was wrong, indicating I don't enjoy psychedelic rock as much as I expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Country; Today's Country",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "After choosing 'Actual Size' (Classic Rock; Glam) over 'Something To Be Proud Of: The Best Of 1999-2005' (Country; Today's Country), I discovered my choice was wrong, indicating I actually enjoy modern country music more than expected.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Classic Rock; Glam",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.6,
+      "evidence": "After choosing 'Actual Size' (Classic Rock; Glam) over 'Something To Be Proud Of: The Best Of 1999-2005' (Country; Today's Country), I discovered my choice was wrong, indicating I don't enjoy glam rock as much as I expected based on my appreciation for Alice Cooper's theatrical style.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Pop; Oldies with novelty/performance elements",
+      "attitude": "prefer",
+      "timestamp": 16,
+      "confidence": 0.7,
+      "evidence": "After rejecting 'William Hung - Hangin' with Hung' initially but discovering that was wrong, and then choosing 'American Idol: The Best & Worst of American Idol' (Pop; Oldies) over 'One Night Only' (Classic Rock; AOR) and confirming this choice was correct, I enjoy pop/oldies recordings that include novelty or performance elements.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 17,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

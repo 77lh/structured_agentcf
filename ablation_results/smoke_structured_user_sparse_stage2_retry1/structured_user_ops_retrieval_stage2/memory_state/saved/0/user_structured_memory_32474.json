@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Country; Classic Country; Nashville Sound",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered my choice of 'The Essential Jim Ed Brown & The Browns' was wrong, indicating a dislike for this style. Confirmed by rejecting 'Slow Me Down' (Country).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "R&B; Soul; Memphis Soul",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for 'The Best of The Bar-Kays' and its genre. Further confirmed by choosing 'Pickin' Up the Pieces: The Best of Average White Band 1974-1980' for its funk and R&B qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Contemporary Gospel; Gospel with Pop/R&B influences",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Chose 'WOW Gospel 2014' over 'Slow Me Down' and confirmed the choice was correct after listening. The gospel music with pop/contemporary influences shares rhythmic and soulful qualities with preferred R&B/soul genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Funk; R&B; Soul; British Funk",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.8,
+      "evidence": "Chose 'Pickin' Up the Pieces: The Best of Average White Band 1974-1980' over 'Special Forces' and confirmed the choice was correct after listening. The Average White Band's funk and R&B style features strong horn sections, tight rhythms, and soulful vocals, directly aligning with my preference for rhythmic, soulful music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR); Guitar-driven Rock",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Rejected 'Special Forces' because classic rock typically lacks soulful, R&B-influenced grooves. Further confirmed by rejecting 'Greatest Hits (Classic Rock; AOR)' and U2's rock compilation, all emphasizing guitar-driven sounds and rock structures over rhythmic and soulful qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Dance Pop with R&B/Funk influences",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "Chose 'Jody Watley - Greatest Hits' over 'Greatest Hits (Classic Rock; AOR)' and confirmed the choice was correct after listening. The dance-pop style is built on R&B and funk foundations, offering rhythmic complexity and soulful vocal elements aligned with my preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Smooth Jazz; Jazz with R&B/Funk influences",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Chose 'Thunder' (Jazz; Smooth Jazz) over U2's rock compilation and confirmed the choice was correct after listening. Smooth jazz shares rhythmic, groove-oriented, and soulful instrumental qualities with my preferred R&B/funk genres, while avoiding the guitar-driven rock structures I dislike.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Rock; Guitar-driven Rock; Anthemic Rock",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Rejected U2 compilation described as 'iconic anthems through raw, organic instrumentation and earnest depth' despite blues connections, as its guitar-driven, anthemic rock style lacks the rhythmic, soulful, and groove-oriented qualities I prefer. Confirmed after listening.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Country; Classic Country; Nashville Sound",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered my choice of 'The Essential Jim Ed Brown & The Browns' was wrong, indicating a dislike for this style. Confirmed by rejecting 'Slow Me Down' (Country).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "R&B; Soul; Memphis Soul",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for 'The Best of The Bar-Kays' and its genre. Further confirmed by choosing 'Pickin' Up the Pieces: The Best of Average White Band 1974-1980' for its funk and R&B qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Contemporary Gospel; Gospel with Pop/R&B influences",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Chose 'WOW Gospel 2014' over 'Slow Me Down' and confirmed the choice was correct after listening. The gospel music with pop/contemporary influences shares rhythmic and soulful qualities with preferred R&B/soul genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Funk; R&B; Soul; British Funk",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.8,
+      "evidence": "Chose 'Pickin' Up the Pieces: The Best of Average White Band 1974-1980' over 'Special Forces' and confirmed the choice was correct after listening. The Average White Band's funk and R&B style features strong horn sections, tight rhythms, and soulful vocals, directly aligning with my preference for rhythmic, soulful music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR); Guitar-driven Rock",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Rejected 'Special Forces' because classic rock typically lacks soulful, R&B-influenced grooves. Further confirmed by rejecting 'Greatest Hits (Classic Rock; AOR)' and U2's rock compilation, all emphasizing guitar-driven sounds and rock structures over rhythmic and soulful qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Dance Pop with R&B/Funk influences",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "Chose 'Jody Watley - Greatest Hits' over 'Greatest Hits (Classic Rock; AOR)' and confirmed the choice was correct after listening. The dance-pop style is built on R&B and funk foundations, offering rhythmic complexity and soulful vocal elements aligned with my preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Smooth Jazz; Jazz with R&B/Funk influences",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Chose 'Thunder' (Jazz; Smooth Jazz) over U2's rock compilation and confirmed the choice was correct after listening. Smooth jazz shares rhythmic, groove-oriented, and soulful instrumental qualities with my preferred R&B/funk genres, while avoiding the guitar-driven rock structures I dislike.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Rock; Guitar-driven Rock; Anthemic Rock",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Rejected U2 compilation described as 'iconic anthems through raw, organic instrumentation and earnest depth' despite blues connections, as its guitar-driven, anthemic rock style lacks the rhythmic, soulful, and groove-oriented qualities I prefer. Confirmed after listening.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Country; Classic Country; Nashville Sound",
+      "attitude": "dislike",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered my choice of 'The Essential Jim Ed Brown & The Browns' was wrong, indicating a dislike for this style. Confirmed by rejecting 'Slow Me Down' (Country).",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "R&B; Soul; Memphis Soul",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "After listening, I discovered my choice was wrong, implying a preference for 'The Best of The Bar-Kays' and its genre. Further confirmed by choosing 'Pickin' Up the Pieces: The Best of Average White Band 1974-1980' for its funk and R&B qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Contemporary Gospel; Gospel with Pop/R&B influences",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Chose 'WOW Gospel 2014' over 'Slow Me Down' and confirmed the choice was correct after listening. The gospel music with pop/contemporary influences shares rhythmic and soulful qualities with preferred R&B/soul genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Funk; R&B; Soul; British Funk",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.8,
+      "evidence": "Chose 'Pickin' Up the Pieces: The Best of Average White Band 1974-1980' over 'Special Forces' and confirmed the choice was correct after listening. The Average White Band's funk and R&B style features strong horn sections, tight rhythms, and soulful vocals, directly aligning with my preference for rhythmic, soulful music.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR); Guitar-driven Rock",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.85,
+      "evidence": "Rejected 'Special Forces' because classic rock typically lacks soulful, R&B-influenced grooves. Further confirmed by rejecting 'Greatest Hits (Classic Rock; AOR)' and U2's rock compilation, all emphasizing guitar-driven sounds and rock structures over rhythmic and soulful qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Dance Pop with R&B/Funk influences",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "Chose 'Jody Watley - Greatest Hits' over 'Greatest Hits (Classic Rock; AOR)' and confirmed the choice was correct after listening. The dance-pop style is built on R&B and funk foundations, offering rhythmic complexity and soulful vocal elements aligned with my preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Smooth Jazz; Jazz with R&B/Funk influences",
+      "attitude": "prefer",
+      "timestamp": 11,
+      "confidence": 0.75,
+      "evidence": "Chose 'Thunder' (Jazz; Smooth Jazz) over U2's rock compilation and confirmed the choice was correct after listening. Smooth jazz shares rhythmic, groove-oriented, and soulful instrumental qualities with my preferred R&B/funk genres, while avoiding the guitar-driven rock structures I dislike.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Rock; Guitar-driven Rock; Anthemic Rock",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.8,
+      "evidence": "Rejected U2 compilation described as 'iconic anthems through raw, organic instrumentation and earnest depth' despite blues connections, as its guitar-driven, anthemic rock style lacks the rhythmic, soulful, and groove-oriented qualities I prefer. Confirmed after listening.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 13,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

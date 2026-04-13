@@ -1,0 +1,146 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My musical passion is firmly rooted in World Music, folk traditions, and authentic regional identity",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My musical passion is firmly rooted in World Music, folk traditions, and authentic regional identity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "have a newfound appreciation for cohesive supergroup projects where distinct artistic personalities blend to create melodic, accessible pop with a warm, consistent sound and clear artistic ambition, avoiding narrow, documentary-style concepts",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I have a newfound appreciation for cohesive supergroup projects where distinct artistic personalities blend to create melodic, accessible pop with a warm, consistent sound and clear artistic ambition, avoiding narrow, documentary-style concepts.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "This complements my enduring for narrative-driven, folk-derived country music, as exemplified by artists Johnny Cash",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my enduring love for narrative-driven, folk-derived country music, as exemplified by artists like Johnny Cash.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "generally mainstream pop music and mainstream rock, including accessible classic rock and greatest hits compilations",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I generally dislike mainstream pop music and mainstream rock, including accessible classic rock and greatest hits compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "also gritty, blues-influenced classic rock celebrated for raw, energetic guitar work and an \"authentic\" southern rock sound, finding it lacks the collaborative songcraft and melodic focus now value",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also dislike gritty, blues-influenced classic rock celebrated for raw, energetic guitar work and an \"authentic\" southern rock sound, finding it lacks the collaborative songcraft and melodic focus I now value.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My musical passion is firmly rooted in World Music, folk traditions, and authentic regional identity",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My musical passion is firmly rooted in World Music, folk traditions, and authentic regional identity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "have a newfound appreciation for cohesive supergroup projects where distinct artistic personalities blend to create melodic, accessible pop with a warm, consistent sound and clear artistic ambition, avoiding narrow, documentary-style concepts",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I have a newfound appreciation for cohesive supergroup projects where distinct artistic personalities blend to create melodic, accessible pop with a warm, consistent sound and clear artistic ambition, avoiding narrow, documentary-style concepts.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "This complements my enduring for narrative-driven, folk-derived country music, as exemplified by artists Johnny Cash",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my enduring love for narrative-driven, folk-derived country music, as exemplified by artists like Johnny Cash.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "generally mainstream pop music and mainstream rock, including accessible classic rock and greatest hits compilations",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I generally dislike mainstream pop music and mainstream rock, including accessible classic rock and greatest hits compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "also gritty, blues-influenced classic rock celebrated for raw, energetic guitar work and an \"authentic\" southern rock sound, finding it lacks the collaborative songcraft and melodic focus now value",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also dislike gritty, blues-influenced classic rock celebrated for raw, energetic guitar work and an \"authentic\" southern rock sound, finding it lacks the collaborative songcraft and melodic focus I now value.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "My musical passion is firmly rooted in World Music, folk traditions, and authentic regional identity",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My musical passion is firmly rooted in World Music, folk traditions, and authentic regional identity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "have a newfound appreciation for cohesive supergroup projects where distinct artistic personalities blend to create melodic, accessible pop with a warm, consistent sound and clear artistic ambition, avoiding narrow, documentary-style concepts",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I have a newfound appreciation for cohesive supergroup projects where distinct artistic personalities blend to create melodic, accessible pop with a warm, consistent sound and clear artistic ambition, avoiding narrow, documentary-style concepts.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "This complements my enduring for narrative-driven, folk-derived country music, as exemplified by artists Johnny Cash",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my enduring love for narrative-driven, folk-derived country music, as exemplified by artists like Johnny Cash.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "generally mainstream pop music and mainstream rock, including accessible classic rock and greatest hits compilations",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I generally dislike mainstream pop music and mainstream rock, including accessible classic rock and greatest hits compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "also gritty, blues-influenced classic rock celebrated for raw, energetic guitar work and an \"authentic\" southern rock sound, finding it lacks the collaborative songcraft and melodic focus now value",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also dislike gritty, blues-influenced classic rock celebrated for raw, energetic guitar work and an \"authentic\" southern rock sound, finding it lacks the collaborative songcraft and melodic focus I now value.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 22,
+  "last_raw_text": "My musical passion is firmly rooted in World Music, folk traditions, and authentic regional identity. I have a newfound appreciation for cohesive supergroup projects where distinct artistic personalities blend to create melodic, accessible pop with a warm, consistent sound and clear artistic ambition, avoiding narrow, documentary-style concepts. This complements my enduring love for narrative-driven, folk-derived country music, as exemplified by artists like Johnny Cash. I generally dislike mainstream pop music and mainstream rock, including accessible classic rock and greatest hits compilations. I also dislike gritty, blues-influenced classic rock celebrated for raw, energetic guitar work and an \"authentic\" southern rock sound, finding it lacks the collaborative songcraft and melodic focus I now value."
+}

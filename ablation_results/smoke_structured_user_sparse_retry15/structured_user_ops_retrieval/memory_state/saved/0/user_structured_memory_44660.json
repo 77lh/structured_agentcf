@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "Previously selected 'Greatest Hits' compilations for broad appeal, but experience with 'Thriller' shows that universal popularity alone doesn't guarantee personal enjoyment; genre alignment matters more.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "Chose 'Greatest Hits' in Classic Rock/AOR genre for its universal appeal and well-loved songs, which proved enjoyable upon listening. The positive experience with 'King Of The Surf Guitar' further supports that accessible rock compilations, even in niche subgenres, align with my preferences, though not all rock subgenres guarantee enjoyment (as with 'Diver Down').",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "specialized jazz albums like 'That's Life'",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.4320000000000001,
+      "evidence": "Rejected 'That's Life' due to its niche jazz focus, which was less appealing than the broader rock compilation, confirming the choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Michael Jackson's 'Thriller'",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.63,
+      "evidence": "After listening, discovered 'Thriller' was not as enjoyable as expected despite its universal appeal and iconic status, indicating my preference for rock compilations over pop/dance albums even when they are broadly popular.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "M\u00f6tley Cr\u00fce's Greatest Hits (blues/acoustic version)",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "After listening, found the blues/acoustic interpretation of M\u00f6tley Cr\u00fce's hits more enjoyable than anticipated, showing that niche adaptations of familiar rock material can have appeal despite initial categorization concerns.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Van Halen's 'Diver Down'",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "After listening, found 'Diver Down' less enjoyable than expected despite its rock and guitar-focused categorization, indicating that not all rock guitar albums align with my preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Native American world music like 'Heart Of The Wind'",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered unexpected enjoyment of 'Heart Of The Wind' despite initial rejection based on world music categorization, showing that some niche non-rock genres can be appealing contrary to expectations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Surf Rock compilations like 'King Of The Surf Guitar'",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "After listening, confirmed that 'King Of The Surf Guitar: The Best Of Dick Dale & His Del-Tones' was enjoyable, showing that niche rock subgenre compilations with energetic, accessible instrumental music align well with my preferences for definitive, well-loved songs in an enjoyable format.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Progressive Rock albums emphasizing complexity over accessibility like 'It's Like You Never Left'",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "Rejected 'It's Like You Never Left' due to its focus on intricate compositions and experimental soundscapes, which I found less appealing than the accessible, compilation-based Surf Rock album, confirming that I prefer music with universal appeal over deliberately challenging structures.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "Previously selected 'Greatest Hits' compilations for broad appeal, but experience with 'Thriller' shows that universal popularity alone doesn't guarantee personal enjoyment; genre alignment matters more.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "Chose 'Greatest Hits' in Classic Rock/AOR genre for its universal appeal and well-loved songs, which proved enjoyable upon listening. The positive experience with 'King Of The Surf Guitar' further supports that accessible rock compilations, even in niche subgenres, align with my preferences, though not all rock subgenres guarantee enjoyment (as with 'Diver Down').",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "specialized jazz albums like 'That's Life'",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.4320000000000001,
+      "evidence": "Rejected 'That's Life' due to its niche jazz focus, which was less appealing than the broader rock compilation, confirming the choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Michael Jackson's 'Thriller'",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.63,
+      "evidence": "After listening, discovered 'Thriller' was not as enjoyable as expected despite its universal appeal and iconic status, indicating my preference for rock compilations over pop/dance albums even when they are broadly popular.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "M\u00f6tley Cr\u00fce's Greatest Hits (blues/acoustic version)",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "After listening, found the blues/acoustic interpretation of M\u00f6tley Cr\u00fce's hits more enjoyable than anticipated, showing that niche adaptations of familiar rock material can have appeal despite initial categorization concerns.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Van Halen's 'Diver Down'",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "After listening, found 'Diver Down' less enjoyable than expected despite its rock and guitar-focused categorization, indicating that not all rock guitar albums align with my preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Native American world music like 'Heart Of The Wind'",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered unexpected enjoyment of 'Heart Of The Wind' despite initial rejection based on world music categorization, showing that some niche non-rock genres can be appealing contrary to expectations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Surf Rock compilations like 'King Of The Surf Guitar'",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "After listening, confirmed that 'King Of The Surf Guitar: The Best Of Dick Dale & His Del-Tones' was enjoyable, showing that niche rock subgenre compilations with energetic, accessible instrumental music align well with my preferences for definitive, well-loved songs in an enjoyable format.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Progressive Rock albums emphasizing complexity over accessibility like 'It's Like You Never Left'",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "Rejected 'It's Like You Never Left' due to its focus on intricate compositions and experimental soundscapes, which I found less appealing than the accessible, compilation-based Surf Rock album, confirming that I prefer music with universal appeal over deliberately challenging structures.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Greatest Hits compilations",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.7,
+      "evidence": "Previously selected 'Greatest Hits' compilations for broad appeal, but experience with 'Thriller' shows that universal popularity alone doesn't guarantee personal enjoyment; genre alignment matters more.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Classic Rock and Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.75,
+      "evidence": "Chose 'Greatest Hits' in Classic Rock/AOR genre for its universal appeal and well-loved songs, which proved enjoyable upon listening. The positive experience with 'King Of The Surf Guitar' further supports that accessible rock compilations, even in niche subgenres, align with my preferences, though not all rock subgenres guarantee enjoyment (as with 'Diver Down').",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "specialized jazz albums like 'That's Life'",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.4320000000000001,
+      "evidence": "Rejected 'That's Life' due to its niche jazz focus, which was less appealing than the broader rock compilation, confirming the choice after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Michael Jackson's 'Thriller'",
+      "attitude": "dislike",
+      "timestamp": 17,
+      "confidence": 0.63,
+      "evidence": "After listening, discovered 'Thriller' was not as enjoyable as expected despite its universal appeal and iconic status, indicating my preference for rock compilations over pop/dance albums even when they are broadly popular.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "M\u00f6tley Cr\u00fce's Greatest Hits (blues/acoustic version)",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.65,
+      "evidence": "After listening, found the blues/acoustic interpretation of M\u00f6tley Cr\u00fce's hits more enjoyable than anticipated, showing that niche adaptations of familiar rock material can have appeal despite initial categorization concerns.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Van Halen's 'Diver Down'",
+      "attitude": "dislike",
+      "timestamp": 9,
+      "confidence": 0.75,
+      "evidence": "After listening, found 'Diver Down' less enjoyable than expected despite its rock and guitar-focused categorization, indicating that not all rock guitar albums align with my preferences.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Native American world music like 'Heart Of The Wind'",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.7,
+      "evidence": "After listening, discovered unexpected enjoyment of 'Heart Of The Wind' despite initial rejection based on world music categorization, showing that some niche non-rock genres can be appealing contrary to expectations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Surf Rock compilations like 'King Of The Surf Guitar'",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "After listening, confirmed that 'King Of The Surf Guitar: The Best Of Dick Dale & His Del-Tones' was enjoyable, showing that niche rock subgenre compilations with energetic, accessible instrumental music align well with my preferences for definitive, well-loved songs in an enjoyable format.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Progressive Rock albums emphasizing complexity over accessibility like 'It's Like You Never Left'",
+      "attitude": "dislike",
+      "timestamp": 14,
+      "confidence": 0.8,
+      "evidence": "Rejected 'It's Like You Never Left' due to its focus on intricate compositions and experimental soundscapes, which I found less appealing than the accessible, compilation-based Surf Rock album, confirming that I prefer music with universal appeal over deliberately challenging structures.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 17,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

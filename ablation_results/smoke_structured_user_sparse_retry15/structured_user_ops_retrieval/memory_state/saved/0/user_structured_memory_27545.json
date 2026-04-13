@@ -1,0 +1,281 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop music",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.765,
+      "evidence": "After listening to 'Playlist: The Very Best Of Air Supply', I discovered I didn't enjoy it as expected despite its general popularity. This was confirmed when I rejected 'The Best of Cranberries' (Pop; Adult Alternative) in favor of Rap & Hip-Hop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rap & Hip-Hop; East Coast",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "After discovering my initial choice was wrong, I realized I should have chosen the Rap & Hip-Hop CD instead. This was confirmed when I selected 'Greatest Hits' (Rap & Hip-Hop; East Coast) over 'Hatful of Rain' (melodic rock compilation) and found the choice correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Gangsta & Hardcore subgenre",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Selected a CD with 'Gangsta & Hardcore' categorization over Pop/Adult Alternative, and confirmed the choice was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Rock/Progressive Rock compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.52,
+      "evidence": "Selected 'Turn It On Again: The Hits' (Rock/Progressive Rock compilation) over 'Here We Are Again' (Classic Rock; Psychedelic Rock) and confirmed the choice was correct after listening. Appreciated the hits compilation format for efficient sampling and the varied musical complexity that bridges to preferred genres' intensity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Psychedelic Rock",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.48,
+      "evidence": "Rejected 'Here We Are Again' (Classic Rock; Psychedelic Rock) as its genre-specific focus was too distant from preferred modern, gritty, beat-centric genres, risking being mellow or sonically abstract.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Greatest Hits compilations in Rap & Hip-Hop",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "Selected 'Greatest Hits' (Rap & Hip-Hop; East Coast) over 'Hatful of Rain' (melodic rock compilation) and confirmed the choice was correct after listening. The compilation format provides efficient sampling of the genre's modern, gritty, beat-centric qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "melodic rock compilations with album-like flow",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Hatful of Rain' (definitive single-artist compilation of melodic rock with cohesive, album-like flow) as its focus was too distant from preferred modern, gritty, beat-centric genres, risking being too mellow or sonically abstract.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "R&B; Contemporary R&B",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "After selecting 'Songs in the Attic' (Classic Rock; AOR) over the R&B CD and discovering my choice was wrong upon listening, I realized I actually enjoy Contemporary R&B despite previously thinking it lacked the gritty intensity I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Selected 'Songs in the Attic' (Classic Rock; AOR) over an R&B CD based on my rock spectrum preference, but discovered upon listening that this specific Classic Rock/AOR album did not align with my tastes.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop music",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.765,
+      "evidence": "After listening to 'Playlist: The Very Best Of Air Supply', I discovered I didn't enjoy it as expected despite its general popularity. This was confirmed when I rejected 'The Best of Cranberries' (Pop; Adult Alternative) in favor of Rap & Hip-Hop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rap & Hip-Hop; East Coast",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "After discovering my initial choice was wrong, I realized I should have chosen the Rap & Hip-Hop CD instead. This was confirmed when I selected 'Greatest Hits' (Rap & Hip-Hop; East Coast) over 'Hatful of Rain' (melodic rock compilation) and found the choice correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Gangsta & Hardcore subgenre",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Selected a CD with 'Gangsta & Hardcore' categorization over Pop/Adult Alternative, and confirmed the choice was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Rock/Progressive Rock compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.52,
+      "evidence": "Selected 'Turn It On Again: The Hits' (Rock/Progressive Rock compilation) over 'Here We Are Again' (Classic Rock; Psychedelic Rock) and confirmed the choice was correct after listening. Appreciated the hits compilation format for efficient sampling and the varied musical complexity that bridges to preferred genres' intensity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Psychedelic Rock",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.48,
+      "evidence": "Rejected 'Here We Are Again' (Classic Rock; Psychedelic Rock) as its genre-specific focus was too distant from preferred modern, gritty, beat-centric genres, risking being mellow or sonically abstract.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Greatest Hits compilations in Rap & Hip-Hop",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "Selected 'Greatest Hits' (Rap & Hip-Hop; East Coast) over 'Hatful of Rain' (melodic rock compilation) and confirmed the choice was correct after listening. The compilation format provides efficient sampling of the genre's modern, gritty, beat-centric qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "melodic rock compilations with album-like flow",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Hatful of Rain' (definitive single-artist compilation of melodic rock with cohesive, album-like flow) as its focus was too distant from preferred modern, gritty, beat-centric genres, risking being too mellow or sonically abstract.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "R&B; Contemporary R&B",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "After selecting 'Songs in the Attic' (Classic Rock; AOR) over the R&B CD and discovering my choice was wrong upon listening, I realized I actually enjoy Contemporary R&B despite previously thinking it lacked the gritty intensity I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Selected 'Songs in the Attic' (Classic Rock; AOR) over an R&B CD based on my rock spectrum preference, but discovered upon listening that this specific Classic Rock/AOR album did not align with my tastes.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop music",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.765,
+      "evidence": "After listening to 'Playlist: The Very Best Of Air Supply', I discovered I didn't enjoy it as expected despite its general popularity. This was confirmed when I rejected 'The Best of Cranberries' (Pop; Adult Alternative) in favor of Rap & Hip-Hop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rap & Hip-Hop; East Coast",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "After discovering my initial choice was wrong, I realized I should have chosen the Rap & Hip-Hop CD instead. This was confirmed when I selected 'Greatest Hits' (Rap & Hip-Hop; East Coast) over 'Hatful of Rain' (melodic rock compilation) and found the choice correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Gangsta & Hardcore subgenre",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.75,
+      "evidence": "Selected a CD with 'Gangsta & Hardcore' categorization over Pop/Adult Alternative, and confirmed the choice was correct after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Rock/Progressive Rock compilations",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.52,
+      "evidence": "Selected 'Turn It On Again: The Hits' (Rock/Progressive Rock compilation) over 'Here We Are Again' (Classic Rock; Psychedelic Rock) and confirmed the choice was correct after listening. Appreciated the hits compilation format for efficient sampling and the varied musical complexity that bridges to preferred genres' intensity.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Psychedelic Rock",
+      "attitude": "dislike",
+      "timestamp": 15,
+      "confidence": 0.48,
+      "evidence": "Rejected 'Here We Are Again' (Classic Rock; Psychedelic Rock) as its genre-specific focus was too distant from preferred modern, gritty, beat-centric genres, risking being mellow or sonically abstract.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Greatest Hits compilations in Rap & Hip-Hop",
+      "attitude": "prefer",
+      "timestamp": 10,
+      "confidence": 0.75,
+      "evidence": "Selected 'Greatest Hits' (Rap & Hip-Hop; East Coast) over 'Hatful of Rain' (melodic rock compilation) and confirmed the choice was correct after listening. The compilation format provides efficient sampling of the genre's modern, gritty, beat-centric qualities.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "melodic rock compilations with album-like flow",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.65,
+      "evidence": "Rejected 'Hatful of Rain' (definitive single-artist compilation of melodic rock with cohesive, album-like flow) as its focus was too distant from preferred modern, gritty, beat-centric genres, risking being too mellow or sonically abstract.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "R&B; Contemporary R&B",
+      "attitude": "prefer",
+      "timestamp": 12,
+      "confidence": 0.7,
+      "evidence": "After selecting 'Songs in the Attic' (Classic Rock; AOR) over the R&B CD and discovering my choice was wrong upon listening, I realized I actually enjoy Contemporary R&B despite previously thinking it lacked the gritty intensity I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.7,
+      "evidence": "Selected 'Songs in the Attic' (Classic Rock; AOR) over an R&B CD based on my rock spectrum preference, but discovered upon listening that this specific Classic Rock/AOR album did not align with my tastes.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 10,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,146 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "My recent enjoyment of Luke Bryan's 'Kill The Lights' reinforces my core preference for cohesive, thematic modern country studio albums",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent enjoyment of Luke Bryan's 'Kill The Lights' reinforces my core preference for cohesive, thematic modern country studio albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "value the 'Today's Country' framework\u2014energetic, relatable, and accessible with polished production and introspective storytelling, as exemplified by albums 'Fuse' and 'Riser'",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I value the 'Today's Country' framework\u2014energetic, relatable, and accessible with polished production and introspective storytelling, as exemplified by albums like 'Fuse' and 'Riser'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "This builds on my longstanding appreciation for straightforward, melodic modern country and catchy pop",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This builds on my longstanding appreciation for straightforward, melodic modern country and catchy pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m25",
+      "entity_or_aspect": "strongly novelty or comedic albums that prioritize quirky, niche appeal over substantive musicality and cohesive themes, such as 'William Hung - Hangin' with Hung'",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I strongly dislike novelty or comedic albums that prioritize quirky, niche appeal over substantive musicality and cohesive themes, such as 'William Hung - Hangin' with Hung'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m26",
+      "entity_or_aspect": "also retrospective greatest hits compilations, which feel dated, and have a clear disinterest in overly theatrical rock productions and genres like World Music, which fall outside my preferred structural and stylistic scope",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also avoid retrospective greatest hits compilations, which feel dated, and have a clear disinterest in overly theatrical rock productions and genres like World Music, which fall outside my preferred structural and stylistic scope.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "My recent enjoyment of Luke Bryan's 'Kill The Lights' reinforces my core preference for cohesive, thematic modern country studio albums",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent enjoyment of Luke Bryan's 'Kill The Lights' reinforces my core preference for cohesive, thematic modern country studio albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "value the 'Today's Country' framework\u2014energetic, relatable, and accessible with polished production and introspective storytelling, as exemplified by albums 'Fuse' and 'Riser'",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I value the 'Today's Country' framework\u2014energetic, relatable, and accessible with polished production and introspective storytelling, as exemplified by albums like 'Fuse' and 'Riser'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "This builds on my longstanding appreciation for straightforward, melodic modern country and catchy pop",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This builds on my longstanding appreciation for straightforward, melodic modern country and catchy pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m25",
+      "entity_or_aspect": "strongly novelty or comedic albums that prioritize quirky, niche appeal over substantive musicality and cohesive themes, such as 'William Hung - Hangin' with Hung'",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I strongly dislike novelty or comedic albums that prioritize quirky, niche appeal over substantive musicality and cohesive themes, such as 'William Hung - Hangin' with Hung'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m26",
+      "entity_or_aspect": "also retrospective greatest hits compilations, which feel dated, and have a clear disinterest in overly theatrical rock productions and genres like World Music, which fall outside my preferred structural and stylistic scope",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also avoid retrospective greatest hits compilations, which feel dated, and have a clear disinterest in overly theatrical rock productions and genres like World Music, which fall outside my preferred structural and stylistic scope.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "My recent enjoyment of Luke Bryan's 'Kill The Lights' reinforces my core preference for cohesive, thematic modern country studio albums",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent enjoyment of Luke Bryan's 'Kill The Lights' reinforces my core preference for cohesive, thematic modern country studio albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "value the 'Today's Country' framework\u2014energetic, relatable, and accessible with polished production and introspective storytelling, as exemplified by albums 'Fuse' and 'Riser'",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I value the 'Today's Country' framework\u2014energetic, relatable, and accessible with polished production and introspective storytelling, as exemplified by albums like 'Fuse' and 'Riser'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "This builds on my longstanding appreciation for straightforward, melodic modern country and catchy pop",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This builds on my longstanding appreciation for straightforward, melodic modern country and catchy pop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m25",
+      "entity_or_aspect": "strongly novelty or comedic albums that prioritize quirky, niche appeal over substantive musicality and cohesive themes, such as 'William Hung - Hangin' with Hung'",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I strongly dislike novelty or comedic albums that prioritize quirky, niche appeal over substantive musicality and cohesive themes, such as 'William Hung - Hangin' with Hung'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m26",
+      "entity_or_aspect": "also retrospective greatest hits compilations, which feel dated, and have a clear disinterest in overly theatrical rock productions and genres like World Music, which fall outside my preferred structural and stylistic scope",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also avoid retrospective greatest hits compilations, which feel dated, and have a clear disinterest in overly theatrical rock productions and genres like World Music, which fall outside my preferred structural and stylistic scope.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 26,
+  "last_raw_text": "My recent enjoyment of Luke Bryan's 'Kill The Lights' reinforces my core preference for cohesive, thematic modern country studio albums. I value the 'Today's Country' framework\u2014energetic, relatable, and accessible with polished production and introspective storytelling, as exemplified by albums like 'Fuse' and 'Riser'. This builds on my longstanding appreciation for straightforward, melodic modern country and catchy pop. I strongly dislike novelty or comedic albums that prioritize quirky, niche appeal over substantive musicality and cohesive themes, such as 'William Hung - Hangin' with Hung'. I also avoid retrospective greatest hits compilations, which feel dated, and have a clear disinterest in overly theatrical rock productions and genres like World Music, which fall outside my preferred structural and stylistic scope."
+}

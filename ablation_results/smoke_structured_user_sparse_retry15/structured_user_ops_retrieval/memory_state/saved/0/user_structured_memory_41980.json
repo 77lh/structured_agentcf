@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Oldies; Bubblegum",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.8,
+      "evidence": "After listening to 'The Monkees - Greatest Hits', I discovered my choice was wrong, indicating I do not actually enjoy this genre as much as expected based on its mainstream appeal. This was reinforced when I rejected 'Best Of Miami Vice' due to its likely synth-pop and soundtrack-oriented nature echoing similar mainstream pop characteristics.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Blues; Vocal Blues",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.8,
+      "evidence": "After listening, I realized I should have chosen 'People Hell & Angels', indicating a preference for Blues and Vocal Blues over Pop/Oldies/Bubblegum in this instance. This preference extends to blues-influenced genres like Classic Rock/AOR, as confirmed by my choice of 'Down the Road'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "After comparing 'Best Of Miami Vice' and 'Down the Road', selected and confirmed enjoyment of 'Down the Road'. Further confirmed by choosing Paul McCartney's album-oriented rock experience over Progressive Rock, reinforcing preference for blues-influenced, organic, album-focused Classic Rock/AOR over other album-oriented but less roots-based genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Traditional Vocal Pop; Broadway & Vocalists",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Staying Alive' (Broadway & Vocalists; Traditional Vocal Pop) in favor of 'Carry On' (Pop), finding its polished, theatrical vocal style too mainstream and non-bluesy, aligning with previous rejections of mainstream pop characteristics.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Album-Oriented Rock (AOR) with blues/roots influences",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "Selected Paul McCartney's reflective, album-oriented rock experience over Progressive Rock ('It's Like You Never Left'), confirming preference for cohesive, substantive albums with blues/rock roots rather than complex, experimental prog structures.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Progressive Rock",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "Rejected 'It's Like You Never Left' (Progressive Rock) in favor of Paul McCartney's album-oriented rock, finding prog's complex structures and experimental nature less aligned with my blues-influenced, organic rock preferences despite both being album-focused. However, when faced with a choice between Progressive Rock ('Pictures at an Exhibition') and Teen Pop ('Attitude'), I selected the Progressive Rock album, indicating my dislike for mainstream pop outweighs my relative preference against prog rock in direct comparisons.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Teen Pop",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "Rejected 'Attitude' (Pop; Teen Pop) in favor of 'Pictures at an Exhibition' (Progressive Rock), finding its infectious hooks, upbeat mainstream sound, and emphasis on melodic accessibility over instrumental complexity to align with the pop/bubblegum characteristics I have consistently rejected, representing the exact mainstream pop sensibility I dislike.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Album-oriented, substantive rock music (even when not blues-influenced)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "When choosing between Teen Pop and Progressive Rock, selected 'Pictures at an Exhibition' because it offers layered, experience-driven, album-focused listening with instrumental complexity and conceptual depth, which aligns with my preference for substantive music over mainstream pop, even when the rock genre isn't specifically blues-influenced.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Oldies; Bubblegum",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.8,
+      "evidence": "After listening to 'The Monkees - Greatest Hits', I discovered my choice was wrong, indicating I do not actually enjoy this genre as much as expected based on its mainstream appeal. This was reinforced when I rejected 'Best Of Miami Vice' due to its likely synth-pop and soundtrack-oriented nature echoing similar mainstream pop characteristics.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Blues; Vocal Blues",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.8,
+      "evidence": "After listening, I realized I should have chosen 'People Hell & Angels', indicating a preference for Blues and Vocal Blues over Pop/Oldies/Bubblegum in this instance. This preference extends to blues-influenced genres like Classic Rock/AOR, as confirmed by my choice of 'Down the Road'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "After comparing 'Best Of Miami Vice' and 'Down the Road', selected and confirmed enjoyment of 'Down the Road'. Further confirmed by choosing Paul McCartney's album-oriented rock experience over Progressive Rock, reinforcing preference for blues-influenced, organic, album-focused Classic Rock/AOR over other album-oriented but less roots-based genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Traditional Vocal Pop; Broadway & Vocalists",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Staying Alive' (Broadway & Vocalists; Traditional Vocal Pop) in favor of 'Carry On' (Pop), finding its polished, theatrical vocal style too mainstream and non-bluesy, aligning with previous rejections of mainstream pop characteristics.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Album-Oriented Rock (AOR) with blues/roots influences",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "Selected Paul McCartney's reflective, album-oriented rock experience over Progressive Rock ('It's Like You Never Left'), confirming preference for cohesive, substantive albums with blues/rock roots rather than complex, experimental prog structures.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Progressive Rock",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "Rejected 'It's Like You Never Left' (Progressive Rock) in favor of Paul McCartney's album-oriented rock, finding prog's complex structures and experimental nature less aligned with my blues-influenced, organic rock preferences despite both being album-focused. However, when faced with a choice between Progressive Rock ('Pictures at an Exhibition') and Teen Pop ('Attitude'), I selected the Progressive Rock album, indicating my dislike for mainstream pop outweighs my relative preference against prog rock in direct comparisons.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Teen Pop",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "Rejected 'Attitude' (Pop; Teen Pop) in favor of 'Pictures at an Exhibition' (Progressive Rock), finding its infectious hooks, upbeat mainstream sound, and emphasis on melodic accessibility over instrumental complexity to align with the pop/bubblegum characteristics I have consistently rejected, representing the exact mainstream pop sensibility I dislike.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Album-oriented, substantive rock music (even when not blues-influenced)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "When choosing between Teen Pop and Progressive Rock, selected 'Pictures at an Exhibition' because it offers layered, experience-driven, album-focused listening with instrumental complexity and conceptual depth, which aligns with my preference for substantive music over mainstream pop, even when the rock genre isn't specifically blues-influenced.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Oldies; Bubblegum",
+      "attitude": "dislike",
+      "timestamp": 5,
+      "confidence": 0.8,
+      "evidence": "After listening to 'The Monkees - Greatest Hits', I discovered my choice was wrong, indicating I do not actually enjoy this genre as much as expected based on its mainstream appeal. This was reinforced when I rejected 'Best Of Miami Vice' due to its likely synth-pop and soundtrack-oriented nature echoing similar mainstream pop characteristics.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Blues; Vocal Blues",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 0.8,
+      "evidence": "After listening, I realized I should have chosen 'People Hell & Angels', indicating a preference for Blues and Vocal Blues over Pop/Oldies/Bubblegum in this instance. This preference extends to blues-influenced genres like Classic Rock/AOR, as confirmed by my choice of 'Down the Road'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 9,
+      "confidence": 0.85,
+      "evidence": "After comparing 'Best Of Miami Vice' and 'Down the Road', selected and confirmed enjoyment of 'Down the Road'. Further confirmed by choosing Paul McCartney's album-oriented rock experience over Progressive Rock, reinforcing preference for blues-influenced, organic, album-focused Classic Rock/AOR over other album-oriented but less roots-based genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Traditional Vocal Pop; Broadway & Vocalists",
+      "attitude": "dislike",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "Rejected 'Staying Alive' (Broadway & Vocalists; Traditional Vocal Pop) in favor of 'Carry On' (Pop), finding its polished, theatrical vocal style too mainstream and non-bluesy, aligning with previous rejections of mainstream pop characteristics.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Album-Oriented Rock (AOR) with blues/roots influences",
+      "attitude": "prefer",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "Selected Paul McCartney's reflective, album-oriented rock experience over Progressive Rock ('It's Like You Never Left'), confirming preference for cohesive, substantive albums with blues/rock roots rather than complex, experimental prog structures.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Progressive Rock",
+      "attitude": "dislike",
+      "timestamp": 11,
+      "confidence": 0.6,
+      "evidence": "Rejected 'It's Like You Never Left' (Progressive Rock) in favor of Paul McCartney's album-oriented rock, finding prog's complex structures and experimental nature less aligned with my blues-influenced, organic rock preferences despite both being album-focused. However, when faced with a choice between Progressive Rock ('Pictures at an Exhibition') and Teen Pop ('Attitude'), I selected the Progressive Rock album, indicating my dislike for mainstream pop outweighs my relative preference against prog rock in direct comparisons.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Teen Pop",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.85,
+      "evidence": "Rejected 'Attitude' (Pop; Teen Pop) in favor of 'Pictures at an Exhibition' (Progressive Rock), finding its infectious hooks, upbeat mainstream sound, and emphasis on melodic accessibility over instrumental complexity to align with the pop/bubblegum characteristics I have consistently rejected, representing the exact mainstream pop sensibility I dislike.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Album-oriented, substantive rock music (even when not blues-influenced)",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.75,
+      "evidence": "When choosing between Teen Pop and Progressive Rock, selected 'Pictures at an Exhibition' because it offers layered, experience-driven, album-focused listening with instrumental complexity and conceptual depth, which aligns with my preference for substantive music over mainstream pop, even when the rock genre isn't specifically blues-influenced.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 13,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

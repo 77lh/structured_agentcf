@@ -1,0 +1,146 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My newest experience reveals a strong appreciation for artist-centric compilations, particularly from the 1990s Adult Alternative and Pop-Rock genres, valuing distinct vocal character, melodic songcraft, and guitar-driven arrangements within a cohesive body of work",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My newest experience reveals a strong appreciation for artist-centric compilations, particularly from the 1990s Adult Alternative and Pop-Rock genres, valuing distinct vocal character, melodic songcraft, and guitar-driven arrangements within a cohesive body of work.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "Historically, have also consistently preferred well-curated multi-artist compilations from Classic Rock, AOR, and 1960s Pop, especially those rich with vocal harmonies and melodic craftsmanship",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Historically, I have also consistently preferred well-curated multi-artist compilations from Classic Rock, AOR, and 1960s Pop, especially those rich with vocal harmonies and melodic craftsmanship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "maintain my appreciation for the rhythmic textures and regional authenticity found in European World Music compilations from the 1980s and early 1990s",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I maintain my appreciation for the rhythmic textures and regional authenticity found in European World Music compilations from the 1980s and early 1990s.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "consistently compilations that prioritize a vague, overarching atmospheric mood over strong songwriting and artist identity, such as those in curated Dance or Electronic genres",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I consistently dislike compilations that prioritize a vague, overarching atmospheric mood over strong songwriting and artist identity, such as those in curated Dance or Electronic genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "also mainstream Pop compilations from the early to mid-1970s and polished, narrative-driven country craftsmanship",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also dislike mainstream Pop compilations from the early to mid-1970s and polished, narrative-driven country craftsmanship.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My newest experience reveals a strong appreciation for artist-centric compilations, particularly from the 1990s Adult Alternative and Pop-Rock genres, valuing distinct vocal character, melodic songcraft, and guitar-driven arrangements within a cohesive body of work",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My newest experience reveals a strong appreciation for artist-centric compilations, particularly from the 1990s Adult Alternative and Pop-Rock genres, valuing distinct vocal character, melodic songcraft, and guitar-driven arrangements within a cohesive body of work.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "Historically, have also consistently preferred well-curated multi-artist compilations from Classic Rock, AOR, and 1960s Pop, especially those rich with vocal harmonies and melodic craftsmanship",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Historically, I have also consistently preferred well-curated multi-artist compilations from Classic Rock, AOR, and 1960s Pop, especially those rich with vocal harmonies and melodic craftsmanship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "maintain my appreciation for the rhythmic textures and regional authenticity found in European World Music compilations from the 1980s and early 1990s",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I maintain my appreciation for the rhythmic textures and regional authenticity found in European World Music compilations from the 1980s and early 1990s.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "consistently compilations that prioritize a vague, overarching atmospheric mood over strong songwriting and artist identity, such as those in curated Dance or Electronic genres",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I consistently dislike compilations that prioritize a vague, overarching atmospheric mood over strong songwriting and artist identity, such as those in curated Dance or Electronic genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "also mainstream Pop compilations from the early to mid-1970s and polished, narrative-driven country craftsmanship",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also dislike mainstream Pop compilations from the early to mid-1970s and polished, narrative-driven country craftsmanship.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m16",
+      "entity_or_aspect": "My newest experience reveals a strong appreciation for artist-centric compilations, particularly from the 1990s Adult Alternative and Pop-Rock genres, valuing distinct vocal character, melodic songcraft, and guitar-driven arrangements within a cohesive body of work",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My newest experience reveals a strong appreciation for artist-centric compilations, particularly from the 1990s Adult Alternative and Pop-Rock genres, valuing distinct vocal character, melodic songcraft, and guitar-driven arrangements within a cohesive body of work.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "Historically, have also consistently preferred well-curated multi-artist compilations from Classic Rock, AOR, and 1960s Pop, especially those rich with vocal harmonies and melodic craftsmanship",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Historically, I have also consistently preferred well-curated multi-artist compilations from Classic Rock, AOR, and 1960s Pop, especially those rich with vocal harmonies and melodic craftsmanship.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "maintain my appreciation for the rhythmic textures and regional authenticity found in European World Music compilations from the 1980s and early 1990s",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I maintain my appreciation for the rhythmic textures and regional authenticity found in European World Music compilations from the 1980s and early 1990s.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "consistently compilations that prioritize a vague, overarching atmospheric mood over strong songwriting and artist identity, such as those in curated Dance or Electronic genres",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I consistently dislike compilations that prioritize a vague, overarching atmospheric mood over strong songwriting and artist identity, such as those in curated Dance or Electronic genres.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "also mainstream Pop compilations from the early to mid-1970s and polished, narrative-driven country craftsmanship",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also dislike mainstream Pop compilations from the early to mid-1970s and polished, narrative-driven country craftsmanship.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 20,
+  "last_raw_text": "My newest experience reveals a strong appreciation for artist-centric compilations, particularly from the 1990s Adult Alternative and Pop-Rock genres, valuing distinct vocal character, melodic songcraft, and guitar-driven arrangements within a cohesive body of work. Historically, I have also consistently preferred well-curated multi-artist compilations from Classic Rock, AOR, and 1960s Pop, especially those rich with vocal harmonies and melodic craftsmanship. I maintain my appreciation for the rhythmic textures and regional authenticity found in European World Music compilations from the 1980s and early 1990s. I consistently dislike compilations that prioritize a vague, overarching atmospheric mood over strong songwriting and artist identity, such as those in curated Dance or Electronic genres. I also dislike mainstream Pop compilations from the early to mid-1970s and polished, narrative-driven country craftsmanship."
+}

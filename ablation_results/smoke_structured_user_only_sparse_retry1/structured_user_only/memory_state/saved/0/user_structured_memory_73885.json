@@ -1,0 +1,119 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "My recent experience reaffirms a strong preference for \"Best Of\" compilations from iconic arena rock bands and guitar legends, such as Aerosmith, which deliver anthemic, guitar-centric energy and historical breadth",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent experience reaffirms a strong preference for \"Best Of\" compilations from iconic arena rock bands and guitar legends, such as Aerosmith, which deliver anthemic, guitar-centric energy and historical breadth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "This complements my long-standing enjoyment of cohesive studio albums in rock and progressive genres that feature complex structures and intense, driving soundscapes, as exemplified by 'Vapor Trails'",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my long-standing enjoyment of cohesive studio albums in rock and progressive genres that feature complex structures and intense, driving soundscapes, as exemplified by 'Vapor Trails'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "consistently seek powerful dynamism and layered instrumentation",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I consistently seek powerful dynamism and layered instrumentation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "maintain a clear for narrative-driven, folk-derived country storytelling, finding it lacks the powerful, guitar-focused energy crave, and have an aversion to raw, aggressive thrash metal",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I maintain a clear dislike for narrative-driven, folk-derived country storytelling, finding it lacks the powerful, guitar-focused energy I crave, and I have an aversion to raw, aggressive thrash metal.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "My recent experience reaffirms a strong preference for \"Best Of\" compilations from iconic arena rock bands and guitar legends, such as Aerosmith, which deliver anthemic, guitar-centric energy and historical breadth",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent experience reaffirms a strong preference for \"Best Of\" compilations from iconic arena rock bands and guitar legends, such as Aerosmith, which deliver anthemic, guitar-centric energy and historical breadth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "This complements my long-standing enjoyment of cohesive studio albums in rock and progressive genres that feature complex structures and intense, driving soundscapes, as exemplified by 'Vapor Trails'",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my long-standing enjoyment of cohesive studio albums in rock and progressive genres that feature complex structures and intense, driving soundscapes, as exemplified by 'Vapor Trails'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "consistently seek powerful dynamism and layered instrumentation",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I consistently seek powerful dynamism and layered instrumentation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "maintain a clear for narrative-driven, folk-derived country storytelling, finding it lacks the powerful, guitar-focused energy crave, and have an aversion to raw, aggressive thrash metal",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I maintain a clear dislike for narrative-driven, folk-derived country storytelling, finding it lacks the powerful, guitar-focused energy I crave, and I have an aversion to raw, aggressive thrash metal.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m17",
+      "entity_or_aspect": "My recent experience reaffirms a strong preference for \"Best Of\" compilations from iconic arena rock bands and guitar legends, such as Aerosmith, which deliver anthemic, guitar-centric energy and historical breadth",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My recent experience reaffirms a strong preference for \"Best Of\" compilations from iconic arena rock bands and guitar legends, such as Aerosmith, which deliver anthemic, guitar-centric energy and historical breadth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m18",
+      "entity_or_aspect": "This complements my long-standing enjoyment of cohesive studio albums in rock and progressive genres that feature complex structures and intense, driving soundscapes, as exemplified by 'Vapor Trails'",
+      "attitude": "like",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This complements my long-standing enjoyment of cohesive studio albums in rock and progressive genres that feature complex structures and intense, driving soundscapes, as exemplified by 'Vapor Trails'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m19",
+      "entity_or_aspect": "consistently seek powerful dynamism and layered instrumentation",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I consistently seek powerful dynamism and layered instrumentation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "maintain a clear for narrative-driven, folk-derived country storytelling, finding it lacks the powerful, guitar-focused energy crave, and have an aversion to raw, aggressive thrash metal",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I maintain a clear dislike for narrative-driven, folk-derived country storytelling, finding it lacks the powerful, guitar-focused energy I crave, and I have an aversion to raw, aggressive thrash metal.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 20,
+  "last_raw_text": "My recent experience reaffirms a strong preference for \"Best Of\" compilations from iconic arena rock bands and guitar legends, such as Aerosmith, which deliver anthemic, guitar-centric energy and historical breadth. This complements my long-standing enjoyment of cohesive studio albums in rock and progressive genres that feature complex structures and intense, driving soundscapes, as exemplified by 'Vapor Trails'. I consistently seek powerful dynamism and layered instrumentation. I maintain a clear dislike for narrative-driven, folk-derived country storytelling, finding it lacks the powerful, guitar-focused energy I crave, and I have an aversion to raw, aggressive thrash metal."
+}

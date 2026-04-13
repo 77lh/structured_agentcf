@@ -1,0 +1,146 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "My musical taste is firmly rooted in the rock tradition, with a specific and deepened appreciation for Progressive Rock, as it perfectly delivers the structured journeys, intricate complexity, and conceptual cohesion seek",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My musical taste is firmly rooted in the rock tradition, with a specific and deepened appreciation for Progressive Rock, as it perfectly delivers the structured journeys, intricate complexity, and conceptual cohesion I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "This extends to Classic Rock and Psychedelic Rock, where value authentic depth and artistically cohesive retrospectives",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This extends to Classic Rock and Psychedelic Rock, where I value authentic depth and artistically cohesive retrospectives.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "strongly comedy and spoken word albums",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I strongly dislike comedy and spoken word albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "also generally genres outside my core interests, such as Blues, and averse to broad, marketing-driven pop compilations",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also generally avoid genres outside my core interests, such as Blues, and am averse to broad, marketing-driven pop compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "Furthermore, have a clear disinterest in the frenetic, stripped-down energy of punk and new wave, including rhythmically charged Alternative and American Punk, as find it lacks the layered, narrative-driven composition",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Furthermore, I have a clear disinterest in the frenetic, stripped-down energy of punk and new wave, including rhythmically charged Alternative and American Punk, as I find it lacks the layered, narrative-driven composition I prefer.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "My musical taste is firmly rooted in the rock tradition, with a specific and deepened appreciation for Progressive Rock, as it perfectly delivers the structured journeys, intricate complexity, and conceptual cohesion seek",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My musical taste is firmly rooted in the rock tradition, with a specific and deepened appreciation for Progressive Rock, as it perfectly delivers the structured journeys, intricate complexity, and conceptual cohesion I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "This extends to Classic Rock and Psychedelic Rock, where value authentic depth and artistically cohesive retrospectives",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This extends to Classic Rock and Psychedelic Rock, where I value authentic depth and artistically cohesive retrospectives.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "strongly comedy and spoken word albums",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I strongly dislike comedy and spoken word albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "also generally genres outside my core interests, such as Blues, and averse to broad, marketing-driven pop compilations",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also generally avoid genres outside my core interests, such as Blues, and am averse to broad, marketing-driven pop compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "Furthermore, have a clear disinterest in the frenetic, stripped-down energy of punk and new wave, including rhythmically charged Alternative and American Punk, as find it lacks the layered, narrative-driven composition",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Furthermore, I have a clear disinterest in the frenetic, stripped-down energy of punk and new wave, including rhythmically charged Alternative and American Punk, as I find it lacks the layered, narrative-driven composition I prefer.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m20",
+      "entity_or_aspect": "My musical taste is firmly rooted in the rock tradition, with a specific and deepened appreciation for Progressive Rock, as it perfectly delivers the structured journeys, intricate complexity, and conceptual cohesion seek",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "My musical taste is firmly rooted in the rock tradition, with a specific and deepened appreciation for Progressive Rock, as it perfectly delivers the structured journeys, intricate complexity, and conceptual cohesion I seek.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m21",
+      "entity_or_aspect": "This extends to Classic Rock and Psychedelic Rock, where value authentic depth and artistically cohesive retrospectives",
+      "attitude": "neutral",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "This extends to Classic Rock and Psychedelic Rock, where I value authentic depth and artistically cohesive retrospectives.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m22",
+      "entity_or_aspect": "strongly comedy and spoken word albums",
+      "attitude": "dislike",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I strongly dislike comedy and spoken word albums.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m23",
+      "entity_or_aspect": "also generally genres outside my core interests, such as Blues, and averse to broad, marketing-driven pop compilations",
+      "attitude": "avoid",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "I also generally avoid genres outside my core interests, such as Blues, and am averse to broad, marketing-driven pop compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m24",
+      "entity_or_aspect": "Furthermore, have a clear disinterest in the frenetic, stripped-down energy of punk and new wave, including rhythmically charged Alternative and American Punk, as find it lacks the layered, narrative-driven composition",
+      "attitude": "prefer",
+      "timestamp": 6,
+      "confidence": 1.0,
+      "evidence": "Furthermore, I have a clear disinterest in the frenetic, stripped-down energy of punk and new wave, including rhythmically charged Alternative and American Punk, as I find it lacks the layered, narrative-driven composition I prefer.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 6,
+  "memory_id_counter": 24,
+  "last_raw_text": "My musical taste is firmly rooted in the rock tradition, with a specific and deepened appreciation for Progressive Rock, as it perfectly delivers the structured journeys, intricate complexity, and conceptual cohesion I seek. This extends to Classic Rock and Psychedelic Rock, where I value authentic depth and artistically cohesive retrospectives. I strongly dislike comedy and spoken word albums. I also generally avoid genres outside my core interests, such as Blues, and am averse to broad, marketing-driven pop compilations. Furthermore, I have a clear disinterest in the frenetic, stripped-down energy of punk and new wave, including rhythmically charged Alternative and American Punk, as I find it lacks the layered, narrative-driven composition I prefer."
+}

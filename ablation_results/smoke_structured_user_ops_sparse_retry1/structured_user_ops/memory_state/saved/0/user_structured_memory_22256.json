@@ -1,0 +1,254 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Dance Pop",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "After listening, I found 'The Best of Kylie Minogue' less enjoyable than expected, indicating a potential dislike for this pop/dance pop style. This was reinforced when I rejected 'Best of Bobby Vinton' (Pop; Oldies; Traditional Pop) due to its pop genre correlation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Alternative Rock; Singer-Songwriters",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.72,
+      "evidence": "After listening, I discovered 'Hotel Paper' was more enjoyable, suggesting a preference for alternative rock/singer-songwriter music. This preference was confirmed when I selected and enjoyed an acclaimed alternative rock and singer-songwriter album over 'All I Intended to Be' (Country; Americana), finding its introspective lyrics and acoustic-driven melodies directly aligned with my tastes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Rock; Progressive Rock; Overly Polished/Formulaic Rock",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered 'Styx - Greatest Hits, Part II' was less enjoyable than expected, indicating a dislike for overly polished or formulaic rock styles. This was reinforced when I rejected '35 Biggest Hits' (Country) due to similar compilation/polished characteristics, while preferring rock-based albums like 'Hope & Glory' and 'Dirt Farmer'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Comedy & Spoken Word; Country Comedy",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered 'Morning Constitutions' was more enjoyable than expected, indicating an unexpected appreciation for comedy/spoken word despite no prior evidence.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Best of Bobby Vinton' (Pop; Oldies; Traditional Pop) and 'Hope & Glory' (Classic Rock; AOR), I selected and enjoyed 'Hope & Glory', finding its rock foundation and emphasis on lyrical/musical craftsmanship aligned with my preferences for alternative rock and narrative depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Country Rock; Narrative Depth",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.68,
+      "evidence": "After comparing '35 Biggest Hits' (Country) and 'Dirt Farmer' (Rock; Country Rock), I selected and enjoyed 'Dirt Farmer', finding its rock foundation blended with country elements and emphasis on narrative depth and organic instrumentation aligned with my preferences. However, my subsequent rejection of 'All I Intended to Be' (Country; Americana) indicates my appreciation for country elements is conditional on a strong rock foundation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Country Compilations; Polished/Formulaic Country",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.73,
+      "evidence": "I rejected '35 Biggest Hits' (Country) due to its compilation nature and potential for being polished or formulaic. This dislike for polished/formulaic country was reinforced when I rejected 'All I Intended to Be' (Country; Americana) due to its primary country categorization carrying a higher risk of diverging from my rock-centric tastes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Alternative Rock; Singer-Songwriter; Acoustic-Driven; Introspective Lyrics",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.78,
+      "evidence": "I selected and enjoyed an acclaimed alternative rock and singer-songwriter album over 'All I Intended to Be' (Country; Americana), confirming my preference for introspective lyrics, acoustic-driven melodies, and thoughtful guitar-based styles that contrast with mainstream pop production.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Dance Pop",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "After listening, I found 'The Best of Kylie Minogue' less enjoyable than expected, indicating a potential dislike for this pop/dance pop style. This was reinforced when I rejected 'Best of Bobby Vinton' (Pop; Oldies; Traditional Pop) due to its pop genre correlation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Alternative Rock; Singer-Songwriters",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.72,
+      "evidence": "After listening, I discovered 'Hotel Paper' was more enjoyable, suggesting a preference for alternative rock/singer-songwriter music. This preference was confirmed when I selected and enjoyed an acclaimed alternative rock and singer-songwriter album over 'All I Intended to Be' (Country; Americana), finding its introspective lyrics and acoustic-driven melodies directly aligned with my tastes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Rock; Progressive Rock; Overly Polished/Formulaic Rock",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered 'Styx - Greatest Hits, Part II' was less enjoyable than expected, indicating a dislike for overly polished or formulaic rock styles. This was reinforced when I rejected '35 Biggest Hits' (Country) due to similar compilation/polished characteristics, while preferring rock-based albums like 'Hope & Glory' and 'Dirt Farmer'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Comedy & Spoken Word; Country Comedy",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered 'Morning Constitutions' was more enjoyable than expected, indicating an unexpected appreciation for comedy/spoken word despite no prior evidence.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Best of Bobby Vinton' (Pop; Oldies; Traditional Pop) and 'Hope & Glory' (Classic Rock; AOR), I selected and enjoyed 'Hope & Glory', finding its rock foundation and emphasis on lyrical/musical craftsmanship aligned with my preferences for alternative rock and narrative depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Country Rock; Narrative Depth",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.68,
+      "evidence": "After comparing '35 Biggest Hits' (Country) and 'Dirt Farmer' (Rock; Country Rock), I selected and enjoyed 'Dirt Farmer', finding its rock foundation blended with country elements and emphasis on narrative depth and organic instrumentation aligned with my preferences. However, my subsequent rejection of 'All I Intended to Be' (Country; Americana) indicates my appreciation for country elements is conditional on a strong rock foundation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Country Compilations; Polished/Formulaic Country",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.73,
+      "evidence": "I rejected '35 Biggest Hits' (Country) due to its compilation nature and potential for being polished or formulaic. This dislike for polished/formulaic country was reinforced when I rejected 'All I Intended to Be' (Country; Americana) due to its primary country categorization carrying a higher risk of diverging from my rock-centric tastes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Alternative Rock; Singer-Songwriter; Acoustic-Driven; Introspective Lyrics",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.78,
+      "evidence": "I selected and enjoyed an acclaimed alternative rock and singer-songwriter album over 'All I Intended to Be' (Country; Americana), confirming my preference for introspective lyrics, acoustic-driven melodies, and thoughtful guitar-based styles that contrast with mainstream pop production.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop; Dance Pop",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.85,
+      "evidence": "After listening, I found 'The Best of Kylie Minogue' less enjoyable than expected, indicating a potential dislike for this pop/dance pop style. This was reinforced when I rejected 'Best of Bobby Vinton' (Pop; Oldies; Traditional Pop) due to its pop genre correlation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Alternative Rock; Singer-Songwriters",
+      "attitude": "prefer",
+      "timestamp": 13,
+      "confidence": 0.72,
+      "evidence": "After listening, I discovered 'Hotel Paper' was more enjoyable, suggesting a preference for alternative rock/singer-songwriter music. This preference was confirmed when I selected and enjoyed an acclaimed alternative rock and singer-songwriter album over 'All I Intended to Be' (Country; Americana), finding its introspective lyrics and acoustic-driven melodies directly aligned with my tastes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "Rock; Progressive Rock; Overly Polished/Formulaic Rock",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.75,
+      "evidence": "After listening, I discovered 'Styx - Greatest Hits, Part II' was less enjoyable than expected, indicating a dislike for overly polished or formulaic rock styles. This was reinforced when I rejected '35 Biggest Hits' (Country) due to similar compilation/polished characteristics, while preferring rock-based albums like 'Hope & Glory' and 'Dirt Farmer'.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Comedy & Spoken Word; Country Comedy",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.65,
+      "evidence": "After listening, I discovered 'Morning Constitutions' was more enjoyable than expected, indicating an unexpected appreciation for comedy/spoken word despite no prior evidence.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Classic Rock; Album-Oriented Rock (AOR)",
+      "attitude": "prefer",
+      "timestamp": 7,
+      "confidence": 0.75,
+      "evidence": "After comparing 'Best of Bobby Vinton' (Pop; Oldies; Traditional Pop) and 'Hope & Glory' (Classic Rock; AOR), I selected and enjoyed 'Hope & Glory', finding its rock foundation and emphasis on lyrical/musical craftsmanship aligned with my preferences for alternative rock and narrative depth.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Rock; Country Rock; Narrative Depth",
+      "attitude": "prefer",
+      "timestamp": 15,
+      "confidence": 0.68,
+      "evidence": "After comparing '35 Biggest Hits' (Country) and 'Dirt Farmer' (Rock; Country Rock), I selected and enjoyed 'Dirt Farmer', finding its rock foundation blended with country elements and emphasis on narrative depth and organic instrumentation aligned with my preferences. However, my subsequent rejection of 'All I Intended to Be' (Country; Americana) indicates my appreciation for country elements is conditional on a strong rock foundation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Country Compilations; Polished/Formulaic Country",
+      "attitude": "dislike",
+      "timestamp": 16,
+      "confidence": 0.73,
+      "evidence": "I rejected '35 Biggest Hits' (Country) due to its compilation nature and potential for being polished or formulaic. This dislike for polished/formulaic country was reinforced when I rejected 'All I Intended to Be' (Country; Americana) due to its primary country categorization carrying a higher risk of diverging from my rock-centric tastes.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Alternative Rock; Singer-Songwriter; Acoustic-Driven; Introspective Lyrics",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.78,
+      "evidence": "I selected and enjoyed an acclaimed alternative rock and singer-songwriter album over 'All I Intended to Be' (Country; Americana), confirming my preference for introspective lyrics, acoustic-driven melodies, and thoughtful guitar-based styles that contrast with mainstream pop production.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 16,
+  "memory_id_counter": 9,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}

@@ -1,0 +1,308 @@
+{
+  "short_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop and Adult Alternative music",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.9,
+      "evidence": "Chose 'The Best of Cranberries' over a Rap/Hip-Hop CD and enjoyed it upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rap & Hip-Hop; Gangsta & Hardcore music",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.5,
+      "evidence": "Rejected a CD in this genre category and confirmed dislike after listening, but later discovered enjoyment of East Coast Rap & Hip-Hop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "The Cranberries",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "Selected and enjoyed 'The Best of Cranberries' compilation album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Greatest Hits Compilations (Rock)",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "Selected 'Turn It On Again: The Hits' over a psychedelic rock album and confirmed enjoyment after listening, mirroring previous choice of 'The Best of Cranberries' compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Accessible/Mainstream Rock Music",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.39199999999999996,
+      "evidence": "Chose 'Turn It On Again: The Hits' described as 'highly accessible' with 'mainstream appeal' over a more experimental psychedelic rock album, confirming preference for familiar, curated compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Del Amitri",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "Selected 'Hatful of Rain: Best of Del Amitri' based on preferences for accessible rock compilations but discovered dislike after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Rap & Hip-Hop; East Coast",
+      "attitude": "like",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Greatest Hits' (Rap & Hip-Hop; East Coast) based on previous genre preferences but discovered enjoyment after listening to both CDs.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Billy Joel",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Selected 'Songs in the Attic' based on preferences for accessible classic rock compilations but discovered dislike after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Live Albums (Classic Rock)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "Selected 'Songs in the Attic' (live album) expecting curated, accessible format but discovered dislike after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "R&B; Contemporary R&B",
+      "attitude": "like",
+      "timestamp": 15,
+      "confidence": 0.55,
+      "evidence": "Rejected R&B CD based on previous genre preferences but discovered enjoyment after listening to both CDs.",
+      "source_step": null
+    }
+  ],
+  "long_term_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop and Adult Alternative music",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.9,
+      "evidence": "Chose 'The Best of Cranberries' over a Rap/Hip-Hop CD and enjoyed it upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rap & Hip-Hop; Gangsta & Hardcore music",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.5,
+      "evidence": "Rejected a CD in this genre category and confirmed dislike after listening, but later discovered enjoyment of East Coast Rap & Hip-Hop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "The Cranberries",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "Selected and enjoyed 'The Best of Cranberries' compilation album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Greatest Hits Compilations (Rock)",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "Selected 'Turn It On Again: The Hits' over a psychedelic rock album and confirmed enjoyment after listening, mirroring previous choice of 'The Best of Cranberries' compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Accessible/Mainstream Rock Music",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.39199999999999996,
+      "evidence": "Chose 'Turn It On Again: The Hits' described as 'highly accessible' with 'mainstream appeal' over a more experimental psychedelic rock album, confirming preference for familiar, curated compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Del Amitri",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "Selected 'Hatful of Rain: Best of Del Amitri' based on preferences for accessible rock compilations but discovered dislike after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Rap & Hip-Hop; East Coast",
+      "attitude": "like",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Greatest Hits' (Rap & Hip-Hop; East Coast) based on previous genre preferences but discovered enjoyment after listening to both CDs.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Billy Joel",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Selected 'Songs in the Attic' based on preferences for accessible classic rock compilations but discovered dislike after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Live Albums (Classic Rock)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "Selected 'Songs in the Attic' (live album) expecting curated, accessible format but discovered dislike after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "R&B; Contemporary R&B",
+      "attitude": "like",
+      "timestamp": 15,
+      "confidence": 0.55,
+      "evidence": "Rejected R&B CD based on previous genre preferences but discovered enjoyment after listening to both CDs.",
+      "source_step": null
+    }
+  ],
+  "latest_committed_units": [
+    {
+      "memory_id": "m1",
+      "entity_or_aspect": "listening to CDs much",
+      "attitude": "like",
+      "timestamp": 1,
+      "confidence": 1.0,
+      "evidence": "I enjoy listening to CDs very much.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m2",
+      "entity_or_aspect": "Pop and Adult Alternative music",
+      "attitude": "prefer",
+      "timestamp": 2,
+      "confidence": 0.9,
+      "evidence": "Chose 'The Best of Cranberries' over a Rap/Hip-Hop CD and enjoyed it upon listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m3",
+      "entity_or_aspect": "Rap & Hip-Hop; Gangsta & Hardcore music",
+      "attitude": "dislike",
+      "timestamp": 10,
+      "confidence": 0.5,
+      "evidence": "Rejected a CD in this genre category and confirmed dislike after listening, but later discovered enjoyment of East Coast Rap & Hip-Hop.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m4",
+      "entity_or_aspect": "The Cranberries",
+      "attitude": "prefer",
+      "timestamp": 4,
+      "confidence": 0.85,
+      "evidence": "Selected and enjoyed 'The Best of Cranberries' compilation album.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m5",
+      "entity_or_aspect": "Greatest Hits Compilations (Rock)",
+      "attitude": "prefer",
+      "timestamp": 5,
+      "confidence": 0.85,
+      "evidence": "Selected 'Turn It On Again: The Hits' over a psychedelic rock album and confirmed enjoyment after listening, mirroring previous choice of 'The Best of Cranberries' compilation.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m6",
+      "entity_or_aspect": "Accessible/Mainstream Rock Music",
+      "attitude": "prefer",
+      "timestamp": 14,
+      "confidence": 0.39199999999999996,
+      "evidence": "Chose 'Turn It On Again: The Hits' described as 'highly accessible' with 'mainstream appeal' over a more experimental psychedelic rock album, confirming preference for familiar, curated compilations.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m7",
+      "entity_or_aspect": "Del Amitri",
+      "attitude": "dislike",
+      "timestamp": 8,
+      "confidence": 0.75,
+      "evidence": "Selected 'Hatful of Rain: Best of Del Amitri' based on preferences for accessible rock compilations but discovered dislike after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m8",
+      "entity_or_aspect": "Rap & Hip-Hop; East Coast",
+      "attitude": "like",
+      "timestamp": 9,
+      "confidence": 0.7,
+      "evidence": "Rejected 'Greatest Hits' (Rap & Hip-Hop; East Coast) based on previous genre preferences but discovered enjoyment after listening to both CDs.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m9",
+      "entity_or_aspect": "Billy Joel",
+      "attitude": "dislike",
+      "timestamp": 12,
+      "confidence": 0.65,
+      "evidence": "Selected 'Songs in the Attic' based on preferences for accessible classic rock compilations but discovered dislike after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m10",
+      "entity_or_aspect": "Live Albums (Classic Rock)",
+      "attitude": "dislike",
+      "timestamp": 13,
+      "confidence": 0.6,
+      "evidence": "Selected 'Songs in the Attic' (live album) expecting curated, accessible format but discovered dislike after listening.",
+      "source_step": null
+    },
+    {
+      "memory_id": "m11",
+      "entity_or_aspect": "R&B; Contemporary R&B",
+      "attitude": "like",
+      "timestamp": 15,
+      "confidence": 0.55,
+      "evidence": "Rejected R&B CD based on previous genre preferences but discovered enjoyment after listening to both CDs.",
+      "source_step": null
+    }
+  ],
+  "step_counter": 15,
+  "memory_id_counter": 11,
+  "last_raw_text": " I enjoy listening to CDs very much."
+}
